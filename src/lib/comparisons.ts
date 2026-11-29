@@ -336,4 +336,28 @@ export const projectNotes: Record<string, string> = {
   "gow2-hd-recomp": "Windows，工作集",
   // 巴洛克
   "baroque-recomp": "Windows，源码构建",
+  // 马力欧派对 超级明星
+  "mps-recomp": "Windows，v1.0.0",
+  // 潜龙谍影：孪蛇
+  "mgs-twin-snakes-recomp": "Windows，源码构建",
+  // 女神异闻录 2：罚
+  "persona-2-ep-recomp": "Win / Linux，WIP",
+  // 涂鸦小子未来版
+  "jsrf-pc": "Win / Linux，源码构建",
+  // 跑车浪漫旅 3 A-Spec
+  "gt3-revisited": "Win / Linux / macOS，源码构建",
+  // 光神话：帕尔提娜之镜
+  "uprising-recompiled": "Win / macOS / Linux，源码构建",
+  // 捉猴啦
+  "ape-escape-recomp": "Windows，源码构建",
+  // 汤姆巴！
+  "tomba-recomp": "Windows，源码构建",
+  // 洛克人 X6
+  "mega-man-x6-recomp": "Windows，源码构建",
+  // 游戏王：被封印的记忆
+  "ygo-fm-recomp": "Windows，源码构建",
+  // 兽化格斗 2
+  "bloody-roar-2-recomp": "Win / Linux，源码构建",
+  // 大力士
+  "hercules-recomp": "Windows，源码构建",
 };

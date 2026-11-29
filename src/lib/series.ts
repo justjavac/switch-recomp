@@ -719,6 +719,56 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Fighters Megamix",
     description: "世嘉土星的跨界格斗，集结 AM2 旗下多部作品的角色。",
   },
+  {
+    slug: "mgs",
+    name: "潜龙谍影",
+    description: "小岛秀夫打造的潜入动作系列，以战术谍报与电影化叙事著称。",
+  },
+  {
+    slug: "persona",
+    name: "女神异闻录",
+    description: "Atlus 的现代都市 RPG 系列，围绕 Persona 与校园生活展开。",
+  },
+  {
+    slug: "jet-set-radio",
+    name: "涂鸦小子",
+    description: "世嘉的街头涂鸦动作系列，以嘻哈音乐与滑轮玩法闻名。",
+  },
+  {
+    slug: "kid-icarus",
+    name: "光神话",
+    description: "任天堂以希腊神话为灵感的动作射击系列。",
+  },
+  {
+    slug: "ape-escape",
+    name: "捉猴啦",
+    description: "索尼的捕获猴子主题平台动作系列，以双摇杆操作开创先河。",
+  },
+  {
+    slug: "tomba",
+    name: "汤姆巴",
+    description: "Whoopee Camp 打造的 PS1 平台动作系列，以猪鼻主角与粉色头发闻名。",
+  },
+  {
+    slug: "mega-man",
+    name: "洛克人",
+    description: "卡普空的动作平台系列，涵盖元祖、X、Zero 等多个分支。",
+  },
+  {
+    slug: "yu-gi-oh",
+    name: "游戏王",
+    description: "改编自高桥和希漫画的卡牌对战 RPG 系列。",
+  },
+  {
+    slug: "bloody-roar",
+    name: "兽化格斗",
+    description: "以人兽变身系统为核心的 3D 格斗系列。",
+  },
+  {
+    slug: "disney",
+    name: "迪士尼",
+    description: "迪士尼授权的改编游戏系列，涵盖多部动画电影题材。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
