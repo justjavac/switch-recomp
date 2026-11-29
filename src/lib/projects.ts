@@ -3845,7 +3845,7 @@ export const projects: Project[] = [
   },
   {
     id: "yatmb",
-    titleZh: "耀西与神秘之书（重编译）",
+    titleZh: "耀西与不可思议的图鉴（重编译）",
     game: "Yoshi and the Mysterious Book",
     repo: "STS78721/YATMB",
     host: "github",
@@ -3856,7 +3856,7 @@ export const projects: Project[] = [
     icon: Sparkles,
     description:
       "Switch 2 版 1.0.2 静态重编译，0.1.2 提供 Windows 启动器，支持 4K、FSR 与帧生成，需自备游戏文件。",
-    aliases: ["yatmb", "yoshi", "耀西", "神秘之书"],
+    aliases: ["yatmb", "yoshi", "耀西", "图鉴", "神秘之书"],
   },
 ];
 

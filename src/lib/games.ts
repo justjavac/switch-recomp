@@ -2839,7 +2839,7 @@ const gameDefinitions: GameDefinition[] = [
   },
   {
     slug: "yoshi-mysterious-book",
-    titleZh: "耀西与神秘之书",
+    titleZh: "耀西与不可思议的图鉴",
     titleEn: "Yoshi and the Mysterious Book",
     series: "耀西",
     year: 2026,
@@ -2848,7 +2848,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#3a2410] via-[#1d1208] to-[#080604]",
     blurb:
-      "Good-Feel 开发的 Switch 2 平台游戏：耀西进入一本会呼吸的百科全书，与书中生物互动解谜。",
+      "Good-Feel 开发的 Switch 2 平台游戏：耀西进入一本会呼吸的图鉴，与书中生物互动解谜。",
     projectIds: ["yatmb"],
   },
 ];

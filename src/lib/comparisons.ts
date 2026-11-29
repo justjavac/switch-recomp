@@ -314,6 +314,6 @@ export const projectNotes: Record<string, string> = {
   "aria-of-sorrow-recomp": "Windows，0.1.0 预览",
   // 指环王：王者归来
   "lotr-rotk-recomp": "Windows，0.3.3",
-  // 耀西与神秘之书
+  // 耀西与不可思议的图鉴
   "yatmb": "Windows，0.1.2",
 };
