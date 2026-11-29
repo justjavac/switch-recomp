@@ -54,7 +54,7 @@ export const projectNotes: Record<string, string> = {
   // 异度神剑 2
   "xc2-recomp": "研究项目，附移植笔记与工具",
   "xc2-akshar": "主力版本，可玩到新游戏开场",
-  "xc2-ns2": "Switch 2 版，Windows + Vulkan",
+  "xc2-ns2": "Switch 2 版，Windows + Vulkan，0.3.1",
   // 星际火狐
   "space-animals-recomp": "Switch 2 版，Windows 原生",
   "starfox-vulkan": "Vulkan 后端 PC 版",
@@ -316,4 +316,24 @@ export const projectNotes: Record<string, string> = {
   "lotr-rotk-recomp": "Windows，0.3.3",
   // 耀西与不可思议的图鉴
   "yatmb": "Windows，0.1.2",
+  // 战神：奥林匹斯之链
+  "gow-psp-recomp": "Win / macOS，1.6.0",
+  // 第三次生日
+  "the-3rd-birthday-recomp": "Windows，0.9.20",
+  // 山脊赛车 PSP
+  "ridge-racer-psp-recomp": "Windows，beta1.4",
+  // 杀戮地带：解放
+  "killzone-liberation-recomp": "Win / macOS，源码构建",
+  // 反重力赛车：纯正
+  "wipeout-pure-recomp": "Win / macOS，0.2.0",
+  // 梦幻之星携带版 2 无限
+  "psp2i-recomp": "Win / Android，构建版",
+  // Fighters Megamix
+  "fighters-megamix-recomp": "Win / Linux / macOS，0.2.1",
+  // 光明力量 III
+  "sfiii-recomp": "Win / Linux / macOS，0.9.2",
+  // 战神 II HD
+  "gow2-hd-recomp": "Windows，工作集",
+  // 巴洛克
+  "baroque-recomp": "Windows，源码构建",
 };

@@ -689,6 +689,36 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "耀西",
     description: "任天堂的耀西平台系列，以吞蛋、投蛋与手工风格关卡为特色。",
   },
+  {
+    slug: "parasite-eve",
+    name: "寄生前夜",
+    description: "Square 的科幻恐怖 RPG 系列，以线粒体异变与纽约为舞台。",
+  },
+  {
+    slug: "wipeout",
+    name: "反重力赛车",
+    description: "索尼的反重力竞速系列，以高速、武器与电子音乐为标志。",
+  },
+  {
+    slug: "phantasy-star",
+    name: "梦幻之星",
+    description: "世嘉的科幻 RPG 系列，涵盖正统编号作与携带版等衍生作品。",
+  },
+  {
+    slug: "baroque",
+    name: "巴洛克",
+    description: "以神经塔与扭曲世界观为核心的 Roguelike 动作 RPG 系列。",
+  },
+  {
+    slug: "shining-force",
+    name: "光明力量",
+    description: "世嘉的战棋 RPG 系列，以兵种相克与大规模战场为特色。",
+  },
+  {
+    slug: "fighters-megamix",
+    name: "Fighters Megamix",
+    description: "世嘉土星的跨界格斗，集结 AM2 旗下多部作品的角色。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

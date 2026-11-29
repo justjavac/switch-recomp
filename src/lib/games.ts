@@ -40,8 +40,10 @@ export type GameConsole =
   | "Game Boy"
   | "Game Boy Advance"
   | "Dreamcast"
+  | "Sega Saturn"
   | "PlayStation"
   | "PlayStation 2"
+  | "PlayStation Portable"
   | "PlayStation 3"
   | "PlayStation 4"
   | "Xbox 360"
@@ -218,6 +220,16 @@ const recentlyAdded: Record<string, string> = {
   "aria-of-sorrow": "2026-11-29",
   "lotr-rotk": "2026-11-29",
   "yoshi-mysterious-book": "2026-11-29",
+  "gow-chains-of-olympus": "2026-11-29",
+  "the-3rd-birthday": "2026-11-29",
+  "ridge-racer-psp": "2026-11-29",
+  "killzone-liberation": "2026-11-29",
+  "wipeout-pure": "2026-11-29",
+  "phantasy-star-portable-2": "2026-11-29",
+  "fighters-megamix": "2026-11-29",
+  "shining-force-3": "2026-11-29",
+  "gow-2-hd": "2026-11-29",
+  "baroque": "2026-11-29",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -2850,6 +2862,146 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "Good-Feel 开发的 Switch 2 平台游戏：耀西进入一本会呼吸的图鉴，与书中生物互动解谜。",
     projectIds: ["yatmb"],
+  },
+  {
+    slug: "gow-chains-of-olympus",
+    titleZh: "战神：奥林匹斯之链",
+    titleEn: "God of War: Chains of Olympus",
+    series: "战神",
+    year: 2008,
+    console: "PlayStation Portable",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#331a10] via-[#1a0d08] to-[#080604]",
+    blurb:
+      "PSP 上的战神前传：奎托斯为摆脱噩梦，踏上寻找太阳神赫利俄斯的旅程。",
+    projectIds: ["gow-psp-recomp"],
+  },
+  {
+    slug: "the-3rd-birthday",
+    titleZh: "第三次生日",
+    titleEn: "The 3rd Birthday",
+    series: "寄生前夜",
+    year: 2010,
+    console: "PlayStation Portable",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1a2e] via-[#0d0d17] to-[#050508]",
+    blurb:
+      "《寄生前夜》衍生作：艾雅在纽约对抗扭曲体，第三人称射击与身体切换构成核心。",
+    projectIds: ["the-3rd-birthday-recomp"],
+  },
+  {
+    slug: "ridge-racer-psp",
+    titleZh: "山脊赛车（PSP）",
+    titleEn: "Ridge Racer",
+    series: "山脊赛车",
+    year: 2004,
+    console: "PlayStation Portable",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
+    blurb:
+      "PSP 首发竞速：漂移手感与 60 帧画面成为掌机标杆，赛道与车辆围绕掌机重新设计。",
+    projectIds: ["ridge-racer-psp-recomp"],
+  },
+  {
+    slug: "killzone-liberation",
+    titleZh: "杀戮地带：解放",
+    titleEn: "Killzone: Liberation",
+    series: "杀戮地带",
+    year: 2006,
+    console: "PlayStation Portable",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#2a2414] via-[#15120a] to-[#070605]",
+    blurb:
+      "PSP 上的俯视角战术射击：掩体、手雷与多人联机，延续 ISA 对抗赫尔盖斯特的战争。",
+    projectIds: ["killzone-liberation-recomp"],
+  },
+  {
+    slug: "wipeout-pure",
+    titleZh: "反重力赛车：纯正",
+    titleEn: "Wipeout Pure",
+    series: "反重力赛车",
+    year: 2005,
+    console: "PlayStation Portable",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#0f2a3a] via-[#08151d] to-[#05080a]",
+    blurb:
+      "PSP 首发反重力竞速：高速赛道、气动刹车与电子音乐，掌机上的未来竞速标杆。",
+    projectIds: ["wipeout-pure-recomp"],
+  },
+  {
+    slug: "phantasy-star-portable-2",
+    titleZh: "梦幻之星携带版 2",
+    titleEn: "Phantasy Star Portable 2",
+    series: "梦幻之星",
+    year: 2009,
+    console: "PlayStation Portable",
+    category: "rpg",
+    icon: Mountain,
+    cover: "from-[#1a2430] via-[#0d1218] to-[#05080a]",
+    blurb:
+      "《梦幻之星宇宙》衍生：自定义角色、四人联机与刷装备，后续推出「无限」扩展版。",
+    projectIds: ["psp2i-recomp"],
+  },
+  {
+    slug: "fighters-megamix",
+    titleZh: "Fighters Megamix",
+    titleEn: "Fighters Megamix",
+    series: "Fighters Megamix",
+    year: 1996,
+    console: "Sega Saturn",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#3a1010] via-[#1c0808] to-[#080404]",
+    blurb:
+      "世嘉土星的跨界格斗：集结 VR 战士、格斗之蛇与 AM2 角色，含隐藏的汽车与香蕉斗士。",
+    projectIds: ["fighters-megamix-recomp"],
+  },
+  {
+    slug: "shining-force-3",
+    titleZh: "光明力量 III",
+    titleEn: "Shining Force III",
+    series: "光明力量",
+    year: 1997,
+    console: "Sega Saturn",
+    category: "rpg",
+    icon: Crown,
+    cover: "from-[#1a2430] via-[#0d1218] to-[#05080a]",
+    blurb:
+      "土星战棋经典：三部曲分卷发售，剧情与存档互相联动，被视为 SRPG 高峰之一。",
+    projectIds: ["sfiii-recomp"],
+  },
+  {
+    slug: "gow-2-hd",
+    titleZh: "战神 II",
+    titleEn: "God of War II",
+    series: "战神",
+    year: 2007,
+    console: "PlayStation 3",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#331a10] via-[#1a0d08] to-[#080604]",
+    blurb:
+      "奎托斯成为战神后遭宙斯背叛，踏上复仇之路，系列规模与演出全面升级。",
+    projectIds: ["gow2-hd-recomp"],
+  },
+  {
+    slug: "baroque",
+    titleZh: "巴洛克",
+    titleEn: "Baroque",
+    series: "巴洛克",
+    year: 1998,
+    console: "Sega Saturn",
+    category: "rpg",
+    icon: Mountain,
+    cover: "from-[#1a1a2e] via-[#0d0d17] to-[#050508]",
+    blurb:
+      "Roguelike 动作 RPG：在扭曲的神经塔中反复探索，以不安的叙事与氛围著称。",
+    projectIds: ["baroque-recomp"],
   },
 ];
 
