@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/components/app-link";
 import { notFound } from "next/navigation";
-import { connection } from "next/server";
 import { ArrowLeft, ArrowUpRight, ShieldAlert, Star } from "lucide-react";
 import { GithubIcon, GitlabIcon } from "@/components/brand-icons";
 import { games } from "@/lib/games";
@@ -65,7 +64,6 @@ export async function generateMetadata({
 }
 
 export default async function GoPage({ params }: GoPageProps) {
-  await connection();
   const { id } = await params;
   const project = projects.find((item) => item.id === id);
   const isGithubProfile = id === GITHUB_TARGET_ID;

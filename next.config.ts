@@ -24,6 +24,10 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: "/go/:path*",
+        headers: [{ key: "Cache-Control", value: "no-store, max-age=0" }],
+      },
+      {
         source: "/covers/:path*",
         headers: [
           {
