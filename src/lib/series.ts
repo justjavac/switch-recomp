@@ -489,6 +489,201 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "改编自鸟山明漫画的动作与 RPG 游戏系列，覆盖多个世代的剧情。",
   },
+  {
+    slug: "banjo",
+    name: "班卓熊",
+    description: "Rare 的 3D 平台收集系列，以熊鸟搭档与关卡探索为特色。",
+  },
+  {
+    slug: "skate",
+    name: "滑板",
+    description: "EA 的滑板模拟系列，以双摇杆操控与真实地形闻名。",
+  },
+  {
+    slug: "castlevania",
+    name: "恶魔城",
+    description: "科乐美的哥特动作系列，以鞭子、副武器与城堡探索为核心。",
+  },
+  {
+    slug: "goldeneye",
+    name: "黄金眼",
+    description: "基于 007 电影的第一人称射击，主机多人对战的经典。",
+  },
+  {
+    slug: "lost-odyssey",
+    name: "失落的奥德赛",
+    description: "坂口博信操刀的 Xbox 360 JRPG，以千年不死者与短篇小说见长。",
+  },
+  {
+    slug: "dantes-inferno",
+    name: "但丁地狱",
+    description: "以《神曲》九层地狱为舞台的动作冒险，EA 发行。",
+  },
+  {
+    slug: "grand-theft-auto",
+    name: "侠盗猎车手",
+    description: "Rockstar 的开放世界犯罪系列，以城市沙盒与叙事任务为核心。",
+  },
+  {
+    slug: "fable",
+    name: "神鬼寓言",
+    description: "Lionhead 的奇幻 RPG 系列，以善恶选择与角色成长著称。",
+  },
+  {
+    slug: "spider-man",
+    name: "蜘蛛侠",
+    description: "漫威蜘蛛侠题材的动作游戏系列，涵盖电影改编与原创故事。",
+  },
+  {
+    slug: "conker",
+    name: "Conker",
+    description: "Rare 的成人向平台系列，以恶搞叙事与多样玩法闻名。",
+  },
+  {
+    slug: "goemon",
+    name: "五右卫门",
+    description: "科乐美的和风动作系列，以石川五右卫门与伙伴的冒险为题材。",
+  },
+  {
+    slug: "king-kong",
+    name: "金刚",
+    description: "改编自《金刚》电影的动作冒险系列，以巨兽与孤岛场景为特色。",
+  },
+  {
+    slug: "harvest-moon",
+    name: "牧场物语",
+    description: "Marvelous 的农场生活模拟系列，以种植、畜牧与小镇社交为核心。",
+  },
+  {
+    slug: "jet-force-gemini",
+    name: "Jet Force Gemini",
+    description: "Rare 的科幻第三人称射击，以小队协作与虫族战斗为特色。",
+  },
+  {
+    slug: "perfect-dark",
+    name: "完美黑暗",
+    description: "Rare 的科幻射击系列，以谍战剧情与多人对战著称。",
+  },
+  {
+    slug: "snowboard-kids",
+    name: "滑雪板少年",
+    description: "N64 的卡通滑雪竞速系列，以道具与夸张赛道为特色。",
+  },
+  {
+    slug: "sin-and-punishment",
+    name: "罪与罚",
+    description: "Treasure 的轨道射击系列，以高速弹幕与双人协作为特色。",
+  },
+  {
+    slug: "binding-of-isaac",
+    name: "以撒的结合",
+    description: "Edmund McMillen 的 roguelike 射击，以随机道具组合与多结局著称。",
+  },
+  {
+    slug: "rush",
+    name: "Rush",
+    description: "Atari 的街机竞速系列，以特技跳跃与美式赛道为特色。",
+  },
+  {
+    slug: "beetle-adventure-racing",
+    name: "甲壳虫赛车",
+    description: "N64 的甲壳虫主题竞速，以隐藏捷径与夸张碰撞闻名。",
+  },
+  {
+    slug: "wwf",
+    name: "WWF",
+    description: "以世界摔角娱乐为题材的摔角游戏系列。",
+  },
+  {
+    slug: "lamborghini",
+    name: "Automobili Lamborghini",
+    description: "以兰博基尼跑车为主题的竞速游戏。",
+  },
+  {
+    slug: "super-robot-wars",
+    name: "超级机器人大战",
+    description: "万代的跨界战棋系列，集结多部机器人动画作品。",
+  },
+  {
+    slug: "mario-party",
+    name: "马力欧派对",
+    description: "任天堂的派对游戏系列，以棋盘、小游戏与多人同乐为核心。",
+  },
+  {
+    slug: "aerogauge",
+    name: "AeroGauge",
+    description: "N64 的未来竞速游戏，以悬浮赛车与高速赛道为特色。",
+  },
+  {
+    slug: "wcw",
+    name: "WCW",
+    description: "以世界冠军摔角为题材的摔角游戏系列。",
+  },
+  {
+    slug: "killer-instinct",
+    name: "杀手本能",
+    description: "Rare 的格斗系列，以连击系统与角色多样性著称。",
+  },
+  {
+    slug: "starcraft",
+    name: "星际争霸",
+    description: "暴雪的科幻即时战略系列，以三族对抗与竞技平衡闻名。",
+  },
+  {
+    slug: "angry-birds",
+    name: "愤怒的小鸟",
+    description: "Rovio 的物理弹射游戏系列，以鸟类与猪的对抗为主题。",
+  },
+  {
+    slug: "body-harvest",
+    name: "Body Harvest",
+    description: "DMA Design 的开放世界动作游戏，以载具与外星入侵为特色。",
+  },
+  {
+    slug: "iss",
+    name: "ISS",
+    description: "科乐美的足球游戏系列，以国际超级明星足球为名。",
+  },
+  {
+    slug: "winback",
+    name: "WinBack",
+    description: "科乐美的第三人称掩体射击，被视为该类型的早期尝试。",
+  },
+  {
+    slug: "hybrid-heaven",
+    name: "Hybrid Heaven",
+    description: "科乐美的科幻 RPG，以回合制格斗与地下设施探索为特色。",
+  },
+  {
+    slug: "animal-crossing",
+    name: "动物森友会",
+    description: "任天堂的生活模拟系列，以慢节奏日常、钓鱼与岛屿建设为核心。",
+  },
+  {
+    slug: "shin-megami-tensei",
+    name: "真·女神转生",
+    description: "Atlus 的暗黑 RPG 系列，以恶魔交涉、仲魔合成与多结局著称。",
+  },
+  {
+    slug: "bomberman",
+    name: "炸弹人",
+    description: "科乐美的炸弹放置对战系列，以多人混战与关卡解谜为核心。",
+  },
+  {
+    slug: "street-fighter",
+    name: "街头霸王",
+    description: "卡普空的格斗招牌系列，以必杀技输入与角色对决闻名。",
+  },
+  {
+    slug: "lord-of-the-rings",
+    name: "指环王",
+    description: "改编自托尔金小说的游戏系列，涵盖动作、策略与 RPG。",
+  },
+  {
+    slug: "blue-stinger",
+    name: "蓝刺",
+    description: "Dreamcast 时代的科幻动作冒险，以孤岛异变与怪诞演出为特色。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

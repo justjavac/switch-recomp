@@ -294,4 +294,24 @@ export const projectNotes: Record<string, string> = {
   "buus-fury-recomp": "Windows，0.0.10",
   // 飞行俱乐部：度假胜地
   "woohoo-flight-school": "Win / Linux，0.1.2",
+  // 超级马力欧 3D 乐园
+  "sm3dl-recomp": "Win / Linux，1.1.10",
+  // 真·女神转生 IV
+  "smt4-recomp": "Windows，0.1.10",
+  // 新 超级马力欧兄弟 2
+  "nsmb2-recomp": "Windows，1.1.4",
+  // 蓝刺
+  "blue-stinger-recomp": "Windows，0.9.7",
+  // 炸弹人 Online
+  "bomberman-online-recomp": "Win / Linux / macOS，2.0.0",
+  // 灵魂能力（DC）
+  "soulcalibur-dc-recomp": "Windows，源码构建",
+  // 街头霸王 Alpha 3
+  "sfa3-recomp": "Win / Linux，0.2.17",
+  // 龙珠 Z：悟空的遗产
+  "dbz-log-recomp": "Windows，0.0.6",
+  // 恶魔城：晓月圆舞曲
+  "aria-of-sorrow-recomp": "Windows，0.1.0 预览",
+  // 指环王：王者归来
+  "lotr-rotk-recomp": "Windows，0.3.3",
 };

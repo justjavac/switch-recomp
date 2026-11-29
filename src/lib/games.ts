@@ -39,6 +39,7 @@ export type GameConsole =
   | "Nintendo Wii U"
   | "Game Boy"
   | "Game Boy Advance"
+  | "Dreamcast"
   | "PlayStation"
   | "PlayStation 2"
   | "PlayStation 3"
@@ -206,6 +207,16 @@ const recentlyAdded: Record<string, string> = {
   "sacred-stones": "2026-11-27",
   "buus-fury": "2026-11-27",
   "pilotwings-resort": "2026-11-27",
+  "super-mario-3d-land": "2026-11-29",
+  "smt4": "2026-11-29",
+  "new-super-mario-bros-2": "2026-11-29",
+  "blue-stinger": "2026-11-29",
+  "bomberman-online": "2026-11-29",
+  "soulcalibur": "2026-11-29",
+  "sfa3": "2026-11-29",
+  "dbz-log": "2026-11-29",
+  "aria-of-sorrow": "2026-11-29",
+  "lotr-rotk": "2026-11-29",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -2684,6 +2695,146 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "3DS 度假岛飞行挑战：滑翔机、喷气背包与飞行器，在乌胡岛完成限时任务与拍照。",
     projectIds: ["woohoo-flight-school"],
+  },
+  {
+    slug: "super-mario-3d-land",
+    titleZh: "超级马力欧 3D 乐园",
+    titleEn: "Super Mario 3D Land",
+    series: "超级马力欧",
+    year: 2011,
+    console: "Nintendo 3DS",
+    category: "mario",
+    icon: Star,
+    cover: "from-[#3a1414] via-[#1c0a0a] to-[#080505]",
+    blurb:
+      "3D 马力欧的掌机回归：固定视角箱庭关卡搭配狸猫装、回旋镖装等变身，围绕旗杆冲刺。",
+    projectIds: ["sm3dl-recomp"],
+  },
+  {
+    slug: "smt4",
+    titleZh: "真·女神转生 IV",
+    titleEn: "Shin Megami Tensei IV",
+    series: "真·女神转生",
+    year: 2013,
+    console: "Nintendo 3DS",
+    category: "rpg",
+    icon: Mountain,
+    cover: "from-[#1a1a2e] via-[#0d0d17] to-[#050508]",
+    blurb:
+      "在东之御所与恶魔交涉、合成仲魔，阵营选择通向不同结局，系列正统编号作。",
+    projectIds: ["smt4-recomp"],
+  },
+  {
+    slug: "new-super-mario-bros-2",
+    titleZh: "新 超级马力欧兄弟 2",
+    titleEn: "New Super Mario Bros. 2",
+    series: "超级马力欧",
+    year: 2012,
+    console: "Nintendo 3DS",
+    category: "mario",
+    icon: Blocks,
+    cover: "from-[#3a1414] via-[#1c0a0a] to-[#080505]",
+    blurb:
+      "以收集金币为核心目标的 2D 马力欧：黄金花、金币 rush 与双人协作。",
+    projectIds: ["nsmb2-recomp"],
+  },
+  {
+    slug: "blue-stinger",
+    titleZh: "蓝刺",
+    titleEn: "Blue Stinger",
+    series: "蓝刺",
+    year: 1999,
+    console: "Dreamcast",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#0f2a3a] via-[#08151d] to-[#05080a]",
+    blurb:
+      "Dreamcast 首发期动作冒险：南美孤岛异变，远程武器与近战并用，风格怪诞。",
+    projectIds: ["blue-stinger-recomp"],
+  },
+  {
+    slug: "bomberman-online",
+    titleZh: "炸弹人 Online",
+    titleEn: "Bomberman Online",
+    series: "炸弹人",
+    year: 2001,
+    console: "Dreamcast",
+    category: "action",
+    icon: CircleDot,
+    cover: "from-[#1a2430] via-[#0d1218] to-[#05080a]",
+    blurb:
+      "系列首款网络对战作品：四人对战、角色能力与自定义规则，现已由社区恢复联机。",
+    projectIds: ["bomberman-online-recomp"],
+  },
+  {
+    slug: "soulcalibur",
+    titleZh: "灵魂能力",
+    titleEn: "Soulcalibur",
+    series: "灵魂能力",
+    year: 1999,
+    console: "Dreamcast",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#2a2414] via-[#15120a] to-[#070605]",
+    blurb:
+      "Dreamcast 首发格斗：武器对决与 8-way run，被视为 3D 格斗的里程碑。",
+    projectIds: ["soulcalibur-dc-recomp"],
+  },
+  {
+    slug: "sfa3",
+    titleZh: "街头霸王 Alpha 3",
+    titleEn: "Street Fighter Alpha 3",
+    series: "街头霸王",
+    year: 1998,
+    console: "Dreamcast",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#3a1010] via-[#1c0808] to-[#080404]",
+    blurb:
+      "Alpha 系列集大成：空中格挡、ISM 系统与庞大角色阵容，Dreamcast 版最完整。",
+    projectIds: ["sfa3-recomp"],
+  },
+  {
+    slug: "dbz-log",
+    titleZh: "龙珠 Z：悟空的遗产",
+    titleEn: "Dragon Ball Z: The Legacy of Goku",
+    series: "龙珠",
+    year: 2002,
+    console: "Game Boy Advance",
+    category: "rpg",
+    icon: WandSparkles,
+    cover: "from-[#3a2410] via-[#1d1208] to-[#080604]",
+    blurb:
+      "从赛亚人篇开始的动作 RPG：操控悟空探索地图、升级并解锁技能。",
+    projectIds: ["dbz-log-recomp"],
+  },
+  {
+    slug: "aria-of-sorrow",
+    titleZh: "恶魔城：晓月圆舞曲",
+    titleEn: "Castlevania: Aria of Sorrow",
+    series: "恶魔城",
+    year: 2003,
+    console: "Game Boy Advance",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#1a1a2e] via-[#0d0d17] to-[#050508]",
+    blurb:
+      "GBA 恶魔城代表作：来须苍真吸收怪物灵魂获得能力，在德古拉城堡探索。",
+    projectIds: ["aria-of-sorrow-recomp"],
+  },
+  {
+    slug: "lotr-rotk",
+    titleZh: "指环王：王者归来",
+    titleEn: "The Lord of the Rings: The Return of the King",
+    series: "指环王",
+    year: 2003,
+    console: "Game Boy Advance",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#2a1a14] via-[#150d0a] to-[#070505]",
+    blurb:
+      "改编自电影的动作游戏：多条角色路线与砍杀战斗，GBA 版另有俯视角玩法。",
+    projectIds: ["lotr-rotk-recomp"],
   },
 ];
 

@@ -28,9 +28,7 @@ type PlatformPageProps = {
   params: Promise<{ id: string }>;
 };
 
-export function generateStaticParams() {
-  return platforms.map((platform) => ({ id: platform.id }));
-}
+export const instant = false;
 
 export async function generateMetadata({
   params,
