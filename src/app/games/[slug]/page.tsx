@@ -30,9 +30,7 @@ type GamePageProps = {
   params: Promise<{ slug: string }>;
 };
 
-export function generateStaticParams() {
-  return games.map((game) => ({ slug: game.slug }));
-}
+export const instant = false;
 
 export async function generateMetadata({
   params,
