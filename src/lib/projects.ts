@@ -3843,6 +3843,21 @@ export const projects: Project[] = [
       "GBA 版重编译并整合 ROTK Expanded 模组，0.3.3 提供 Windows 构建。",
     aliases: ["lotr", "return of the king", "指环王", "王者归来"],
   },
+  {
+    id: "yatmb",
+    titleZh: "耀西与神秘之书（重编译）",
+    game: "Yoshi and the Mysterious Book",
+    repo: "STS78721/YATMB",
+    host: "github",
+    stars: 10,
+    category: "mario",
+    platforms: ["windows"],
+    status: "beta",
+    icon: Sparkles,
+    description:
+      "Switch 2 版 1.0.2 静态重编译，0.1.2 提供 Windows 启动器，支持 4K、FSR 与帧生成，需自备游戏文件。",
+    aliases: ["yatmb", "yoshi", "耀西", "神秘之书"],
+  },
 ];
 
 export function repoUrl(project: Project) {

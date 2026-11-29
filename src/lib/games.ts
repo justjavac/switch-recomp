@@ -217,6 +217,7 @@ const recentlyAdded: Record<string, string> = {
   "dbz-log": "2026-11-29",
   "aria-of-sorrow": "2026-11-29",
   "lotr-rotk": "2026-11-29",
+  "yoshi-mysterious-book": "2026-11-29",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -2835,6 +2836,20 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "改编自电影的动作游戏：多条角色路线与砍杀战斗，GBA 版另有俯视角玩法。",
     projectIds: ["lotr-rotk-recomp"],
+  },
+  {
+    slug: "yoshi-mysterious-book",
+    titleZh: "耀西与神秘之书",
+    titleEn: "Yoshi and the Mysterious Book",
+    series: "耀西",
+    year: 2026,
+    console: "Nintendo Switch 2",
+    category: "mario",
+    icon: Sparkles,
+    cover: "from-[#3a2410] via-[#1d1208] to-[#080604]",
+    blurb:
+      "Good-Feel 开发的 Switch 2 平台游戏：耀西进入一本会呼吸的百科全书，与书中生物互动解谜。",
+    projectIds: ["yatmb"],
   },
 ];
 

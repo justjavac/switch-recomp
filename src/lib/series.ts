@@ -684,6 +684,11 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "蓝刺",
     description: "Dreamcast 时代的科幻动作冒险，以孤岛异变与怪诞演出为特色。",
   },
+  {
+    slug: "yoshi",
+    name: "耀西",
+    description: "任天堂的耀西平台系列，以吞蛋、投蛋与手工风格关卡为特色。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
