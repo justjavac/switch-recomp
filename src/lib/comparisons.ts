@@ -360,4 +360,48 @@ export const projectNotes: Record<string, string> = {
   "bloody-roar-2-recomp": "Win / Linux，源码构建",
   // 大力士
   "hercules-recomp": "Windows，源码构建",
+  // 洛克人 X4
+  "mmx4-recomp": "Windows，源码构建",
+  // 铁拳 3
+  "tekken3-recomp": "Windows，预览版",
+  // 女神侧身像
+  "valkyrie-recomp": "Windows，源码构建",
+  // 放浪冒险谭
+  "vagrant-story-recomp": "Windows，源码构建",
+  // 最终幻想 战略版
+  "fft-recomp": "Windows，源码构建",
+  // 虹吸战士 2
+  "syphon-filter-2-recomp": "Windows，实验版",
+  // 风之克罗诺亚
+  "klonoa-recomp": "Windows，源码构建",
+  // 山脊赛车 4
+  "rr4-recomp": "Windows，源码构建",
+  // 横冲直撞 3
+  "burnout-3-recomp": "Win / Linux / macOS，源码构建",
+  // BLACK
+  "black-xbe-recomp": "Windows，源码构建",
+  // 马力欧卡丁车 DS
+  "mario-kart-ds-recomp": "Windows，源码构建",
+  // 瓦力欧大陆：摇晃！
+  "wario-land-shake-recomp": "Windows，测试构建",
+  // 任天堂明星大乱斗 特别版
+  "ssbu-recomp": "Windows，工具与运行时",
+  // 极品飞车：最高通缉
+  "nfsmw-speedbreaker": "Win / Linux / macOS，Steam Deck 友好",
+  // 战神（原生 PC 重编译）
+  "gow-native-pc": "Windows，60 FPS，含汉化",
+  // 战神（PC 移植版）
+  "gow-pc-port": "Win / Linux，OpenGL 渲染",
+  // Hybrid Heaven
+  "hybrid-heaven-dg": "Windows，源码构建",
+  // 罪与罚
+  "snp-n64recomp": "Windows，进行中",
+  // 时之笛
+  "oot-jonbdev": "Windows，光线追踪与插帧",
+  // 新宝可梦随乐拍
+  "new-snap-finalpantasy": "Windows，4K / 144 FPS",
+  // 街头霸王 Alpha 3
+  "sfa3-psxrecomp": "Windows，源码构建",
+  // 恶魔城：月下夜想曲（土星）
+  "sotn-saturn": "Windows，实验工程",
 };

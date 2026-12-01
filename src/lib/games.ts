@@ -242,6 +242,18 @@ const recentlyAdded: Record<string, string> = {
   "yu-gi-oh-forbidden-memories": "2026-11-29",
   "bloody-roar-2": "2026-11-29",
   "disneys-hercules": "2026-11-29",
+  "mega-man-x4": "2026-12-01",
+  "tekken-3": "2026-12-01",
+  "valkyrie-profile": "2026-12-01",
+  "vagrant-story": "2026-12-01",
+  "final-fantasy-tactics": "2026-12-01",
+  "syphon-filter-2": "2026-12-01",
+  "klonoa-door-to-phantomile": "2026-12-01",
+  "ridge-racer-type-4": "2026-12-01",
+  "burnout-3-takedown": "2026-12-01",
+  "black": "2026-12-01",
+  "mario-kart-ds": "2026-12-01",
+  "wario-land-shake-it": "2026-12-01",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -373,7 +385,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#3b2010] via-[#1d1008] to-[#080604]",
     blurb:
       "任天堂明星大乱斗的集大成之作，系列历代斗士全员回归，收录上百张舞台与上千首游戏音乐。",
-    projectIds: ["ssbu"],
+    projectIds: ["ssbu", "ssbu-recomp"],
   },
   {
     slug: "bayonetta-2",
@@ -611,7 +623,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#1b2a12] via-[#0d1509] to-[#050805]",
     blurb:
       "N64 经典在 Switch 2 上的全新重制：林克拔起大师之剑，穿梭过去与未来，阻止加侬多夫夺取三角力量。",
-    projectIds: ["oot-recomp", "oot-echora", "oot-ios", "oot-greenkid", "oot-pc-recomp", "oot-hookshot", "oot-relink"],
+    projectIds: ["oot-recomp", "oot-echora", "oot-ios", "oot-greenkid", "oot-pc-recomp", "oot-hookshot", "oot-relink", "oot-jonbdev"],
   },
   {
     slug: "echoes-of-wisdom",
@@ -758,7 +770,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#143a22] via-[#0a1f12] to-[#050b07]",
     blurb:
       "在蓝蒂尔地区乘飞行器拍摄野生宝可梦的摄影冒险，生态表现与昼夜变化是系列亮点。",
-    projectIds: ["new-snap-recomp", "new-snap-maty"],
+    projectIds: ["new-snap-recomp", "new-snap-maty", "new-snap-finalpantasy"],
   },
   {
     slug: "yokai-watch-4",
@@ -1095,7 +1107,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#301410] via-[#190a08] to-[#080504]",
     blurb:
       "Treasure 的轨道射击名作：主角在末日都市中高速移动、锁定射击，混合近战反击与巨型 Boss 战。",
-    projectIds: ["sin-punishment-recomp"],
+    projectIds: ["sin-punishment-recomp", "snp-n64recomp"],
   },
   {
     slug: "mario-party",
@@ -1459,7 +1471,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#1c1c2c] via-[#0f0f18] to-[#06060a]",
     blurb:
       "KONAMI 的动作 RPG：地底基地中的外星阴谋，战斗采用可锁定部位的一对一格斗系统。",
-    projectIds: ["hybrid-heaven-recomp"],
+    projectIds: ["hybrid-heaven-recomp", "hybrid-heaven-dg"],
   },
   {
     slug: "mario-kart-64",
@@ -1613,7 +1625,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#251a3a] via-[#120d1e] to-[#060409]",
     blurb:
       "系列公认巅峰：阿鲁卡多探索倒置城堡，以装备、使魔与地图完成度定义「银河城」玩法。",
-    projectIds: ["sotn-symphony", "sotn-nocturne"],
+    projectIds: ["sotn-symphony", "sotn-nocturne", "sotn-saturn"],
   },
   {
     slug: "lost-odyssey",
@@ -1781,7 +1793,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#3a1414] via-[#1d0909] to-[#080404]",
     blurb:
       "奎托斯为摆脱众神诅咒踏上复仇之路，以链刃、QTE 与宏大 Boss 战定义 PS2 时代动作游戏。",
-    projectIds: ["god-of-war-recomp"],
+    projectIds: ["god-of-war-recomp", "gow-native-pc", "gow-pc-port"],
   },
   {
     slug: "star-wars-shadows-of-the-empire",
@@ -1907,7 +1919,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#1b2030] via-[#0d1018] to-[#05060a]",
     blurb:
       "系列经典的警匪追逐作：在 Rockport 市从黑名单末尾一路挑战，躲避通缉等级与警察围堵。",
-    projectIds: ["nfs-most-wanted-recomp"],
+    projectIds: ["nfs-most-wanted-recomp", "nfsmw-speedbreaker"],
   },
   {
     slug: "the-simpsons-game",
@@ -2817,7 +2829,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#3a1010] via-[#1c0808] to-[#080404]",
     blurb:
       "Alpha 系列集大成：空中格挡、ISM 系统与庞大角色阵容，Dreamcast 版最完整。",
-    projectIds: ["sfa3-recomp"],
+    projectIds: ["sfa3-recomp", "sfa3-psxrecomp"],
   },
   {
     slug: "dbz-log",
@@ -3182,6 +3194,174 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "改编自动画电影《大力士》，以横版动作与神话怪物战斗为主线。",
     projectIds: ["hercules-recomp"],
+  },
+  {
+    slug: "mega-man-x4",
+    titleZh: "洛克人 X4",
+    titleEn: "Mega Man X4",
+    series: "洛克人",
+    year: 1997,
+    console: "PlayStation",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#10203a] via-[#08111d] to-[#04070a]",
+    blurb:
+      "X 系列第四作，加入 Zero 作为可操作角色，以动画过场与双主角路线著称。",
+    projectIds: ["mmx4-recomp"],
+  },
+  {
+    slug: "tekken-3",
+    titleZh: "铁拳 3",
+    titleEn: "Tekken 3",
+    series: "铁拳",
+    year: 1998,
+    console: "PlayStation",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#2a1014] via-[#15080a] to-[#070505]",
+    blurb:
+      "系列人气巅峰之一，新增侧移系统与大量角色，街机与家用机都极受欢迎。",
+    projectIds: ["tekken3-recomp"],
+  },
+  {
+    slug: "valkyrie-profile",
+    titleZh: "女神侧身像",
+    titleEn: "Valkyrie Profile",
+    series: "女神侧身像",
+    year: 1999,
+    console: "PlayStation",
+    category: "rpg",
+    icon: WandSparkles,
+    cover: "from-[#1a1430] via-[#0e0a1a] to-[#050508]",
+    blurb:
+      "tri-Ace 的北欧神话 RPG，以「灵魂选定」与连段战斗系统独树一帜。",
+    projectIds: ["valkyrie-recomp"],
+  },
+  {
+    slug: "vagrant-story",
+    titleZh: "放浪冒险谭",
+    titleEn: "Vagrant Story",
+    series: "放浪冒险谭",
+    year: 2000,
+    console: "PlayStation",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#241a12] via-[#130d09] to-[#070504]",
+    blurb:
+      "松野泰己执导的暗黑动作 RPG，以武器合成与部位破坏系统闻名。",
+    projectIds: ["vagrant-story-recomp"],
+  },
+  {
+    slug: "final-fantasy-tactics",
+    titleZh: "最终幻想 战略版",
+    titleEn: "Final Fantasy Tactics",
+    series: "最终幻想",
+    year: 1997,
+    console: "PlayStation",
+    category: "rpg",
+    icon: Swords,
+    cover: "from-[#1c2236] via-[#0e111b] to-[#05060a]",
+    blurb:
+      "以伊瓦利斯为舞台的战棋 RPG，围绕狮子战争与双主角展开。",
+    projectIds: ["fft-recomp"],
+  },
+  {
+    slug: "syphon-filter-2",
+    titleZh: "虹吸战士 2",
+    titleEn: "Syphon Filter 2",
+    series: "虹吸战士",
+    year: 2000,
+    console: "PlayStation",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#12242a] via-[#091317] to-[#04080a]",
+    blurb:
+      "第三人称谍战射击，延续加布·洛根的特工行动与锁定射击系统。",
+    projectIds: ["syphon-filter-2-recomp"],
+  },
+  {
+    slug: "klonoa-door-to-phantomile",
+    titleZh: "风之克罗诺亚：幻界之门",
+    titleEn: "Klonoa: Door to Phantomile",
+    series: "风之克罗诺亚",
+    year: 1997,
+    console: "PlayStation",
+    category: "action",
+    icon: Sparkles,
+    cover: "from-[#18263a] via-[#0c141f] to-[#05080b]",
+    blurb:
+      "南梦宫的 2.5D 平台动作，以「风之弹」抓取敌人跳跃解谜。",
+    projectIds: ["klonoa-recomp"],
+  },
+  {
+    slug: "ridge-racer-type-4",
+    titleZh: "山脊赛车 4",
+    titleEn: "R4: Ridge Racer Type 4",
+    series: "山脊赛车",
+    year: 1998,
+    console: "PlayStation",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#102a3a] via-[#08151d] to-[#04070a]",
+    blurb:
+      "山脊赛车系列巅峰之一，含赛车养成与「R4」剧情模式。",
+    projectIds: ["rr4-recomp"],
+  },
+  {
+    slug: "burnout-3-takedown",
+    titleZh: "横冲直撞 3：击溃",
+    titleEn: "Burnout 3: Takedown",
+    series: "横冲直撞",
+    year: 2004,
+    console: "Xbox",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#3a1a10] via-[#1d0d08] to-[#080504]",
+    blurb:
+      "以高速碰撞与「击溃」机制闻名的竞速游戏，收录大量赛道与车辆。",
+    projectIds: ["burnout-3-recomp"],
+  },
+  {
+    slug: "black",
+    titleZh: "BLACK",
+    titleEn: "Black",
+    series: "BLACK",
+    year: 2006,
+    console: "Xbox",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1a1a] via-[#0d0d0d] to-[#050505]",
+    blurb:
+      "Criterion 打造的枪战 FPS，以可破坏场景与电影化演出著称。",
+    projectIds: ["black-xbe-recomp"],
+  },
+  {
+    slug: "mario-kart-ds",
+    titleZh: "马力欧卡丁车 DS",
+    titleEn: "Mario Kart DS",
+    series: "马力欧卡丁车",
+    year: 2005,
+    console: "Nintendo DS",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#3a1414] via-[#1c0a0a] to-[#080505]",
+    blurb:
+      "NDS 上的马力欧卡丁车，首次加入「复古赛道」与网络对战。",
+    projectIds: ["mario-kart-ds-recomp"],
+  },
+  {
+    slug: "wario-land-shake-it",
+    titleZh: "瓦力欧大陆：摇晃！",
+    titleEn: "Wario Land: Shake It!",
+    series: "瓦力欧",
+    year: 2008,
+    console: "Nintendo Wii",
+    category: "action",
+    icon: Star,
+    cover: "from-[#331c10] via-[#1a0e08] to-[#080604]",
+    blurb:
+      "Wii 平台的瓦力欧横版动作，用体感摇晃夺取金币与敌人。",
+    projectIds: ["wario-land-shake-recomp"],
   },
 ];
 

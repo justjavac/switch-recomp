@@ -769,6 +769,36 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "迪士尼",
     description: "迪士尼授权的改编游戏系列，涵盖多部动画电影题材。",
   },
+  {
+    slug: "valkyrie-profile",
+    name: "女神侧身像",
+    description: "tri-Ace 的北欧神话 RPG 系列，以灵魂选定与连段战斗为特色。",
+  },
+  {
+    slug: "vagrant-story",
+    name: "放浪冒险谭",
+    description: "松野泰己执导的暗黑动作 RPG，以武器合成与部位破坏闻名。",
+  },
+  {
+    slug: "syphon-filter",
+    name: "虹吸战士",
+    description: "索尼的谍战射击系列，围绕特工加布·洛根的行动展开。",
+  },
+  {
+    slug: "klonoa",
+    name: "风之克罗诺亚",
+    description: "南梦宫的 2.5D 平台动作系列，以风之弹与梦境世界为特色。",
+  },
+  {
+    slug: "burnout",
+    name: "横冲直撞",
+    description: "以高速碰撞与击溃机制闻名的竞速系列。",
+  },
+  {
+    slug: "black",
+    name: "BLACK",
+    description: "Criterion 打造的枪战 FPS，以可破坏场景与电影化演出著称。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
