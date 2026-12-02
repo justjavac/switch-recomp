@@ -404,4 +404,28 @@ export const projectNotes: Record<string, string> = {
   "sfa3-psxrecomp": "Windows，源码构建",
   // 恶魔城：月下夜想曲（土星）
   "sotn-saturn": "Windows，实验工程",
+  // 烈火战车 4
+  "tm4-recomp": "Windows，源码构建",
+  // Wild 9
+  "wild9-recomp": "Windows，宽屏与模组",
+  // 破坏者
+  "disruptor-recomp": "Win / Linux，60 FPS",
+  // 玩具总动员 2
+  "toy-story-2-recomp": "Windows，需自备 BIOS",
+  // 异形：复活
+  "alien-resurrection-recomp": "Windows，现代渲染",
+  // 义警 8
+  "vigilante-8-recomp": "Windows，v1.1 最终版",
+  // 蜘蛛侠（2000）
+  "spider-man-2000-recomp": "Windows，已归档",
+  // 数码宝贝世界 2003
+  "digimon-world-2003-recomp": "Windows，源码构建",
+  // 武士之刃 2
+  "bushido-blade-2-recomp": "Windows，实验版",
+  // 洛克人 DASH 2
+  "mega-man-legends-2-recomp": "Windows，实验版",
+  // 猎头者
+  "headhunter-recomp": "Windows，C++20",
+  // 细胞分裂：双重间谍
+  "scda-recomp": "Windows，源码构建",
 };

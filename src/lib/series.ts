@@ -799,6 +799,51 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "BLACK",
     description: "Criterion 打造的枪战 FPS，以可破坏场景与电影化演出著称。",
   },
+  {
+    slug: "wild-9",
+    name: "Wild 9",
+    description: "以可伸缩抓取器为核心的 PS1 横版动作系列。",
+  },
+  {
+    slug: "disruptor",
+    name: "破坏者",
+    description: "Insomniac 的早期第一人称射击系列，结合枪战与超能力。",
+  },
+  {
+    slug: "toy-story",
+    name: "玩具总动员",
+    description: "改编自皮克斯动画的电影游戏系列。",
+  },
+  {
+    slug: "alien",
+    name: "异形",
+    description: "改编自《异形》电影系列的科幻恐怖游戏系列。",
+  },
+  {
+    slug: "vigilante-8",
+    name: "义警 8",
+    description: "以改装车对战为核心的车辆战斗系列。",
+  },
+  {
+    slug: "digimon",
+    name: "数码宝贝",
+    description: "改编自数码宝贝动画与游戏的养成 RPG 系列。",
+  },
+  {
+    slug: "bushido-blade",
+    name: "武士之刃",
+    description: "以一击必杀与真实剑术为特色的 3D 格斗系列。",
+  },
+  {
+    slug: "headhunter",
+    name: "猎头者",
+    description: "Dreamcast 时代的第三人称动作冒险系列。",
+  },
+  {
+    slug: "splinter-cell",
+    name: "细胞分裂",
+    description: "汤姆·克兰西的潜入谍战系列，围绕山姆·费舍尔展开。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
