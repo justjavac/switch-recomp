@@ -482,4 +482,32 @@ export const projectNotes: Record<string, string> = {
   "gta-stories-recomp": "Win / macOS / Android，合并世界",
   // Estacado
   "estacado-recomp": "Windows，Xbox 360 重编译",
+  // 恶魔城编年史
+  "castlevania-chronicles-recomp": "Win / macOS，实验版",
+  // 辛普森一家：摔角
+  "simpsons-wrestling-recomp": "Win / Linux，60 FPS",
+  // 公路狂飙：越狱
+  "jailbreak-recomp": "Windows，源码构建",
+  // C-12：最终抵抗
+  "c12-recomp": "Windows，含 VR 模组",
+  // Point Blank
+  "point-blank-recomp": "Windows，无需光枪",
+  // 斯派罗
+  "spyro-trilogy-recomp": "Windows，三部曲 WIP",
+  // Def Jam：为纽约而战
+  "def-jam-ffny-recomp": "Win / macOS，D3D11 / Vulkan",
+  // 漫威终极联盟
+  "mua-bundle-recomp": "Win / Linux，1 代 + 2 代合集",
+  // 指环王：双塔奇兵
+  "lotr-two-towers-recomp": "Windows，源码构建",
+  // Daxter
+  "daxter-recomp": "Windows，macOS 进行中",
+  // GTA：唐人街战争
+  "chinatown-wars-psp-recomp": "Win / Linux，PSP 版",
+  // 极品飞车：最高通缉（Android）
+  "mostwanted-android": "Android arm64，Vulkan",
+  // 数码宝贝世界 3：决定版
+  "dw3-definitive": "Win / Android，增强版",
+  // Conker: Live & Reloaded
+  "live-and-recompiled": "Windows，源码构建",
 };

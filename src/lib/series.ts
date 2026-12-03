@@ -914,6 +914,41 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "幽灵行动",
     description: "汤姆·克兰西的战术射击系列，强调小队指挥。",
   },
+  {
+    slug: "simpsons",
+    name: "辛普森一家",
+    description: "改编自《辛普森一家》动画的游戏系列。",
+  },
+  {
+    slug: "road-rash",
+    name: "公路狂飙",
+    description: "以公路竞速与近身袭击为特色的摩托竞速系列。",
+  },
+  {
+    slug: "c-12",
+    name: "C-12",
+    description: "以外星入侵为背景的第三人称射击系列。",
+  },
+  {
+    slug: "point-blank",
+    name: "Point Blank",
+    description: "南梦宫的光枪射击系列，以迷你关卡与双人合作闻名。",
+  },
+  {
+    slug: "spyro",
+    name: "斯派罗",
+    description: "紫色小龙斯派罗的 3D 平台冒险系列。",
+  },
+  {
+    slug: "marvel",
+    name: "漫威",
+    description: "改编自漫威超级英雄的动作游戏系列。",
+  },
+  {
+    slug: "daxter",
+    name: "Daxter",
+    description: "《杰克与达斯特》世界观的外传动作系列。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
