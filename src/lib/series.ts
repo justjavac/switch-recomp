@@ -844,6 +844,26 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "细胞分裂",
     description: "汤姆·克兰西的潜入谍战系列，围绕山姆·费舍尔展开。",
   },
+  {
+    slug: "geist",
+    name: "Geist",
+    description: "GameCube 独占的超自然附身题材第一人称射击。",
+  },
+  {
+    slug: "pn03",
+    name: "P.N.03",
+    description: "卡普空的科幻射击系列，以闪避与连射的节奏感为核心。",
+  },
+  {
+    slug: "nfl-blitz",
+    name: "NFL Blitz",
+    description: "以冲撞与华丽动作著称的美式橄榄球街机游戏系列。",
+  },
+  {
+    slug: "serious-sam",
+    name: "英雄萨姆",
+    description: "以海量敌人与爽快射击闻名的第一人称射击系列。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

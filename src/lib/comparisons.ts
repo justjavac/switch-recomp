@@ -428,4 +428,28 @@ export const projectNotes: Record<string, string> = {
   "headhunter-recomp": "Windows，C++20",
   // 细胞分裂：双重间谍
   "scda-recomp": "Windows，源码构建",
+  // 密特罗德 究极
+  "metroid-prime-vr": "Win + Quest，VR 移植",
+  // 密特罗德 究极 2
+  "metroid-prime-2-vr": "Win + Quest，VR 移植",
+  // 索尼克英雄
+  "sonic-heroes-recomp": "Switch 优先，PC / 移动端 WIP",
+  // 星际火狐：冒险
+  "pocket-hollow": "Android ARM64，Vulkan",
+  // Geist
+  "geist-recomp": "Windows，8x 分辨率",
+  // 数码宝贝 格斗竞技场 2
+  "digimon-ra2-recomp": "Win / Linux，OpenGL 3.3",
+  // P.N.03
+  "pn03-winport": "Windows，Vulkan / D3D11",
+  // NFL Blitz 2003
+  "nfl-blitz-2003-pc": "Win / Linux，源码构建",
+  // 黄昏公主 HD
+  "tp-hd-recomp": "macOS（Apple Silicon），Metal",
+  // 英雄萨姆：次世代遭遇战
+  "serious-sam-ne-recomp": "Windows，x64 重编译",
+  // 生化危机 4
+  "re4-native-port": "Android arm64，实验性",
+  // 索尼克 释放（Wii）
+  "unwiished-recomp": "Windows，源码构建",
 };
