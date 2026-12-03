@@ -1,0 +1,651 @@
+"use client";
+
+import { Fragment, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import {
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  Filter,
+  Flame,
+  Gamepad2,
+  Layers,
+  MonitorSmartphone,
+  RotateCcw,
+  Search,
+  X,
+} from "lucide-react";
+import { AdSlot } from "@/components/ad-slot";
+import { GameCard } from "@/components/game-card";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { adSlots } from "@/lib/ads";
+import { type GameConsole } from "@/lib/games";
+import {
+  PAGE_SIZE,
+  consoleCoverage,
+  genreCoverage,
+  indexedGames,
+  platformCoverage,
+  shortConsole,
+  sortOptions,
+  statusCoverage,
+  type SortId,
+} from "@/lib/game-index";
+import type { GameStats } from "@/lib/game-stats";
+import {
+  statuses,
+  type CategoryId,
+  type PlatformFilterId,
+  type StatusId,
+} from "@/lib/projects";
+import { cn } from "@/lib/utils";
+
+type GameBrowserProps = {
+  stats: Record<string, GameStats>;
+  initialQuery?: string;
+  initialConsole?: "all" | GameConsole;
+  initialPlatform?: PlatformFilterId;
+};
+
+function getPageItems(current: number, total: number): (number | "gap")[] {
+  if (total <= 7) {
+    return Array.from({ length: total }, (_, index) => index + 1);
+  }
+
+  const items: (number | "gap")[] = [1];
+  const start = Math.max(2, current - 1);
+  const end = Math.min(total - 1, current + 1);
+
+  if (start > 2) items.push("gap");
+  for (let page = start; page <= end; page += 1) items.push(page);
+  if (end < total - 1) items.push("gap");
+  items.push(total);
+
+  return items;
+}
+
+export function GameBrowser({
+  stats,
+  initialQuery = "",
+  initialConsole = "all",
+  initialPlatform = "all",
+}: GameBrowserProps) {
+  const [query, setQuery] = useState(initialQuery);
+  const [platform, setPlatform] = useState<PlatformFilterId>(initialPlatform);
+  const [gameConsole, setGameConsole] =
+    useState<"all" | GameConsole>(initialConsole);
+  const [genre, setGenre] = useState<"all" | CategoryId>("all");
+  const [status, setStatus] = useState<"all" | StatusId>("all");
+  const [playableOnly, setPlayableOnly] = useState(false);
+  const [sort, setSort] = useState<SortId>("stars");
+  const [pagination, setPagination] = useState({ key: "", page: 1 });
+  const deferredQuery = useDeferredValue(query);
+  const searchRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      const target = event.target;
+      const isTyping =
+        target instanceof HTMLInputElement ||
+        target instanceof HTMLTextAreaElement;
+
+      if (event.key === "/" && !isTyping) {
+        event.preventDefault();
+        searchRef.current?.focus();
+      }
+
+      if (event.key === "Escape" && target === searchRef.current) {
+        setQuery("");
+        searchRef.current?.blur();
+      }
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
+
+  const results = useMemo(() => {
+    const terms = deferredQuery
+      .trim()
+      .toLowerCase()
+      .split(/\s+/)
+      .filter(Boolean);
+
+    const filtered = indexedGames
+      .filter(({ game, haystack }) => {
+        if (platform !== "all" && !game.platforms.includes(platform)) {
+          return false;
+        }
+        if (gameConsole !== "all" && game.console !== gameConsole) {
+          return false;
+        }
+        if (genre !== "all" && game.category !== genre) {
+          return false;
+        }
+        if (status !== "all" && game.status !== status) {
+          return false;
+        }
+        if (playableOnly && !(stats[game.slug]?.playable > 0)) {
+          return false;
+        }
+        return terms.every((term) => haystack.includes(term));
+      })
+      .map(({ game }) => game);
+
+    return filtered.sort((a, b) => {
+      const statsA = stats[a.slug];
+      const statsB = stats[b.slug];
+
+      if (sort === "updated") {
+        return (
+          (statsB?.updatedAt ?? "").localeCompare(statsA?.updatedAt ?? "") ||
+          b.stars - a.stars
+        );
+      }
+
+      if (sort === "reviews") {
+        return (
+          (statsB?.reviewAverage ?? 0) - (statsA?.reviewAverage ?? 0) ||
+          b.stars - a.stars
+        );
+      }
+
+      return b.stars - a.stars;
+    });
+  }, [deferredQuery, platform, gameConsole, genre, status, playableOnly, sort, stats]);
+
+  const filterKey = [
+    deferredQuery,
+    platform,
+    gameConsole,
+    genre,
+    status,
+    playableOnly ? "playable" : "all",
+    sort,
+  ].join("|");
+  const totalPages = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
+  const currentPage =
+    pagination.key === filterKey
+      ? Math.min(Math.max(1, pagination.page), totalPages)
+      : 1;
+  const pageResults = results.slice(
+    (currentPage - 1) * PAGE_SIZE,
+    currentPage * PAGE_SIZE,
+  );
+  const filtersActive =
+    query.trim() !== "" ||
+    platform !== "all" ||
+    gameConsole !== "all" ||
+    genre !== "all" ||
+    status !== "all" ||
+    playableOnly;
+  const sortLabel =
+    sortOptions.find((option) => option.id === sort)?.label ?? "热度";
+  const playableGameCount = results.filter(
+    (game) => (stats[game.slug]?.playable ?? 0) > 0,
+  ).length;
+
+  function resetFilters() {
+    setQuery("");
+    setPlatform("all");
+    setGameConsole("all");
+    setGenre("all");
+    setStatus("all");
+    setPlayableOnly(false);
+    setPagination({ key: "", page: 1 });
+  }
+
+  function goToPage(page: number) {
+    setPagination({ key: filterKey, page });
+    document
+      .getElementById("games-list")
+      ?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  return (
+    <>
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <div className="relative w-full sm:max-w-md">
+          <div className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-muted-foreground">
+            <Search className="size-4" />
+          </div>
+          <Input
+            ref={searchRef}
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            aria-label="搜索游戏"
+            placeholder="搜索游戏、系列或仓库名…"
+            className="h-11 rounded-xl border-border bg-card pr-14 pl-11 text-sm shadow-none transition-shadow focus-visible:border-brand/50 focus-visible:ring-2 focus-visible:ring-brand/20"
+          />
+          {query ? (
+            <button
+              type="button"
+              onClick={() => {
+                setQuery("");
+                searchRef.current?.focus();
+              }}
+              aria-label="清除搜索"
+              className="absolute top-1/2 right-3 grid size-7 -translate-y-1/2 place-items-center rounded-md text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+            >
+              <X className="size-3.5" />
+            </button>
+          ) : (
+            <kbd className="pointer-events-none absolute top-1/2 right-3.5 -translate-y-1/2 rounded border border-border bg-muted px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground">
+              /
+            </kbd>
+          )}
+        </div>
+        <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-[11.5px] text-muted-foreground">
+          <Flame className="size-3.5 text-orange-400" />
+          按{sortLabel}排序
+        </span>
+      </div>
+
+      <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:items-start">
+        <span className="inline-flex items-center gap-1.5 text-[12px] font-medium text-muted-foreground sm:mr-1 sm:pt-1.5">
+          <Layers className="size-3.5" />
+          原作主机
+        </span>
+        <div
+          className="flex flex-wrap items-center gap-1.5"
+          role="group"
+          aria-label="按原作主机筛选"
+        >
+          <button
+            type="button"
+            onClick={() => setGameConsole("all")}
+            aria-pressed={gameConsole === "all"}
+            className={cn(
+              "inline-flex h-8 items-center gap-2 rounded-full border px-3 text-[11.5px] font-medium transition-all duration-150",
+              gameConsole === "all"
+                ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white"
+                : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
+            )}
+          >
+            全部主机
+            <span
+              className={cn(
+                "text-[10px] tabular-nums",
+                gameConsole === "all"
+                  ? "text-white/75"
+                  : "text-muted-foreground",
+              )}
+            >
+              {results.length}
+            </span>
+          </button>
+          {consoleCoverage.map(({ id, count }) => {
+            const active = gameConsole === id;
+            return (
+              <button
+                key={id}
+                type="button"
+                onClick={() => setGameConsole(id)}
+                aria-pressed={active}
+                className={cn(
+                  "inline-flex h-8 items-center gap-1.5 rounded-full border px-3 text-[11.5px] font-medium transition-all duration-150",
+                  active
+                    ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white"
+                    : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
+                )}
+              >
+                {shortConsole(id)}
+                <span
+                  className={cn(
+                    "text-[10px] tabular-nums",
+                    active ? "text-white/75" : "text-muted-foreground",
+                  )}
+                >
+                  {count}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      <div className="mt-3 flex flex-col gap-2.5 sm:flex-row sm:items-center">
+        <span className="inline-flex items-center gap-1.5 text-[12px] font-medium text-muted-foreground sm:mr-1">
+          <MonitorSmartphone className="size-3.5" />
+          目标平台
+        </span>
+        <div
+          className="flex flex-wrap items-center gap-2"
+          role="group"
+          aria-label="按目标平台筛选"
+        >
+          <button
+            type="button"
+            onClick={() => setPlatform("all")}
+            aria-pressed={platform === "all"}
+            className={cn(
+              "inline-flex h-9 items-center gap-2 rounded-full border px-3.5 text-[12.5px] font-medium transition-all duration-150",
+              platform === "all"
+                ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white shadow-[0_10px_24px_-14px_var(--brand)]"
+                : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
+            )}
+          >
+            全部平台
+            <span
+              className={cn(
+                "text-[10.5px] tabular-nums",
+                platform === "all" ? "text-white/75" : "text-muted-foreground",
+              )}
+            >
+              {results.length}
+            </span>
+          </button>
+
+          {platformCoverage.map(({ id, label, icon: PlatformIcon, count }) => {
+            const active = platform === id;
+            return (
+              <button
+                key={id}
+                type="button"
+                onClick={() => setPlatform(id)}
+                aria-pressed={active}
+                className={cn(
+                  "inline-flex h-9 items-center gap-2 rounded-full border px-3.5 text-[12.5px] font-medium transition-all duration-150",
+                  active
+                    ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white shadow-[0_10px_24px_-14px_var(--brand)]"
+                    : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
+                )}
+              >
+                <PlatformIcon className="size-3.5" />
+                {label}
+                <span
+                  className={cn(
+                    "text-[10.5px] tabular-nums",
+                    active ? "text-white/75" : "text-muted-foreground",
+                  )}
+                >
+                  {count}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      <details className="group mt-3 rounded-xl border border-border bg-card/40 px-3 py-2">
+        <summary className="flex cursor-pointer list-none items-center justify-between gap-2 text-[12px] font-medium text-muted-foreground [&::-webkit-details-marker]:hidden">
+          <span className="inline-flex items-center gap-1.5">
+            <Filter className="size-3.5" />
+            类型与状态筛选
+            {genre !== "all" || status !== "all" ? (
+              <span className="rounded-full bg-brand/10 px-1.5 py-0.5 text-[10px] font-semibold text-brand">
+                已启用
+              </span>
+            ) : null}
+          </span>
+          <ChevronDown className="size-3.5 transition-transform duration-200 group-open:rotate-180" />
+        </summary>
+        <div className="mt-3 space-y-2.5">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span className="w-10 shrink-0 text-[11px] text-muted-foreground">
+              类型
+            </span>
+            <button
+              type="button"
+              onClick={() => setGenre("all")}
+              aria-pressed={genre === "all"}
+              className={cn(
+                "inline-flex h-7 items-center rounded-full border px-2.5 text-[11px] font-medium transition-colors",
+                genre === "all"
+                  ? "border-transparent bg-foreground/90 text-background"
+                  : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
+              )}
+            >
+              全部
+            </button>
+            {genreCoverage.map(({ id, label, count }) => (
+              <button
+                key={id}
+                type="button"
+                onClick={() => setGenre(id)}
+                aria-pressed={genre === id}
+                className={cn(
+                  "inline-flex h-7 items-center gap-1.5 rounded-full border px-2.5 text-[11px] font-medium transition-colors",
+                  genre === id
+                    ? "border-transparent bg-foreground/90 text-background"
+                    : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
+                )}
+              >
+                {label}
+                <span
+                  className={cn(
+                    "text-[10px] tabular-nums",
+                    genre === id
+                      ? "text-background/70"
+                      : "text-muted-foreground",
+                  )}
+                >
+                  {count}
+                </span>
+              </button>
+            ))}
+          </div>
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span className="w-10 shrink-0 text-[11px] text-muted-foreground">
+              状态
+            </span>
+            <button
+              type="button"
+              onClick={() => setStatus("all")}
+              aria-pressed={status === "all"}
+              className={cn(
+                "inline-flex h-7 items-center rounded-full border px-2.5 text-[11px] font-medium transition-colors",
+                status === "all"
+                  ? "border-transparent bg-foreground/90 text-background"
+                  : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
+              )}
+            >
+              全部
+            </button>
+            {statusCoverage.map(({ id, label, count }) => (
+              <button
+                key={id}
+                type="button"
+                onClick={() => setStatus(id)}
+                aria-pressed={status === id}
+                className={cn(
+                  "inline-flex h-7 items-center gap-1.5 rounded-full border px-2.5 text-[11px] font-medium transition-colors",
+                  status === id
+                    ? "border-transparent bg-foreground/90 text-background"
+                    : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
+                )}
+              >
+                <span className={cn("size-1.5 rounded-full", statuses[id].dot)} />
+                {label}
+                <span
+                  className={cn(
+                    "text-[10px] tabular-nums",
+                    status === id
+                      ? "text-background/70"
+                      : "text-muted-foreground",
+                  )}
+                >
+                  {count}
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
+      </details>
+
+      <div className="mt-4 flex flex-col gap-3 border-t border-border pt-4 lg:flex-row lg:items-center lg:justify-between">
+        <p aria-live="polite" className="text-[13px] leading-6 text-muted-foreground">
+          共{" "}
+          <span className="font-semibold text-foreground tabular-nums">
+            {results.length}
+          </span>{" "}
+          款游戏
+          {results.length > 0 ? (
+            <>
+              {" "}
+              · 第{" "}
+              <span className="text-foreground tabular-nums">{currentPage}</span> /{" "}
+              <span className="tabular-nums">{totalPages}</span> 页
+            </>
+          ) : null}
+          {query.trim() && (
+            <>
+              {" "}
+              · 关键词「<span className="text-foreground">{query.trim()}</span>」
+            </>
+          )}
+        </p>
+        <div className="flex flex-wrap items-center gap-2">
+          <div
+            role="group"
+            aria-label="排序方式"
+            className="inline-flex items-center gap-0.5 rounded-full border border-border bg-card p-0.5"
+          >
+            {sortOptions.map((option) => (
+              <button
+                key={option.id}
+                type="button"
+                onClick={() => setSort(option.id)}
+                aria-pressed={sort === option.id}
+                className={cn(
+                  "h-7 rounded-full px-2.5 text-[11.5px] font-medium transition-colors",
+                  sort === option.id
+                    ? "bg-foreground/90 text-background"
+                    : "text-muted-foreground hover:text-foreground",
+                )}
+              >
+                {option.label}
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            onClick={() => setPlayableOnly((value) => !value)}
+            aria-pressed={playableOnly}
+            className={cn(
+              "inline-flex h-8 items-center gap-1.5 rounded-full border px-3 text-[11.5px] font-medium transition-colors",
+              playableOnly
+                ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white"
+                : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
+            )}
+          >
+            <Gamepad2 className="size-3" />
+            只看可玩
+            <span
+              className={cn(
+                "tabular-nums",
+                playableOnly ? "text-white/75" : "text-muted-foreground",
+              )}
+            >
+              {playableGameCount}
+            </span>
+          </button>
+          {filtersActive && (
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={resetFilters}
+              className="h-8 w-fit gap-1.5 rounded-full px-2.5 text-[12px] text-muted-foreground"
+            >
+              <RotateCcw className="size-3.5" />
+              清除筛选
+            </Button>
+          )}
+        </div>
+      </div>
+
+      <div id="games-list" className="scroll-mt-24">
+        {results.length > 0 ? (
+          <>
+            <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+              {pageResults.map((game, index) => (
+                <Fragment key={game.slug}>
+                  <GameCard game={game} stats={stats[game.slug]} index={index} />
+                  {currentPage === 1 && index === 5 && adSlots.homeInFeed ? (
+                    <div className="sm:col-span-2 lg:col-span-3 xl:col-span-4">
+                      <AdSlot
+                        slot={adSlots.homeInFeed}
+                        format="horizontal"
+                        minHeight={250}
+                      />
+                    </div>
+                  ) : null}
+                </Fragment>
+              ))}
+            </div>
+
+            {totalPages > 1 ? (
+              <nav
+                aria-label="分页"
+                className="mt-8 flex flex-wrap items-center justify-center gap-1.5"
+              >
+                <button
+                  type="button"
+                  onClick={() => goToPage(currentPage - 1)}
+                  disabled={currentPage === 1}
+                  aria-label="上一页"
+                  className="inline-flex size-8 items-center justify-center rounded-full border border-border bg-card text-muted-foreground transition-colors hover:text-foreground disabled:cursor-not-allowed disabled:opacity-40"
+                >
+                  <ChevronLeft className="size-4" />
+                </button>
+                {getPageItems(currentPage, totalPages).map((item, index) =>
+                  item === "gap" ? (
+                    <span
+                      key={`gap-${index}`}
+                      className="px-1 text-[12px] text-muted-foreground"
+                    >
+                      …
+                    </span>
+                  ) : (
+                    <button
+                      key={item}
+                      type="button"
+                      onClick={() => goToPage(item)}
+                      aria-current={item === currentPage ? "page" : undefined}
+                      className={cn(
+                        "inline-flex size-8 items-center justify-center rounded-full border text-[12px] font-medium tabular-nums transition-colors",
+                        item === currentPage
+                          ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white"
+                          : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
+                      )}
+                    >
+                      {item}
+                    </button>
+                  ),
+                )}
+                <button
+                  type="button"
+                  onClick={() => goToPage(currentPage + 1)}
+                  disabled={currentPage === totalPages}
+                  aria-label="下一页"
+                  className="inline-flex size-8 items-center justify-center rounded-full border border-border bg-card text-muted-foreground transition-colors hover:text-foreground disabled:cursor-not-allowed disabled:opacity-40"
+                >
+                  <ChevronRight className="size-4" />
+                </button>
+              </nav>
+            ) : null}
+          </>
+        ) : (
+          <div className="mt-5 rounded-2xl border border-dashed border-border bg-card/30 px-6 py-20 text-center">
+            <div className="mx-auto grid size-11 place-items-center rounded-xl border border-border bg-muted/50">
+              <Search className="size-4 text-muted-foreground" />
+            </div>
+            <h3 className="mt-4 text-base font-semibold">没有找到匹配的游戏</h3>
+            <p className="mx-auto mt-2 max-w-sm text-[13px] leading-7 text-muted-foreground">
+              试试更短的关键词，或清除筛选条件后再搜索。
+            </p>
+            <Button
+              onClick={resetFilters}
+              variant="outline"
+              size="sm"
+              className="mt-5 gap-1.5 rounded-full"
+            >
+              <RotateCcw className="size-3.5" />
+              重置筛选
+            </Button>
+          </div>
+        )}
+      </div>
+    </>
+  );
+}

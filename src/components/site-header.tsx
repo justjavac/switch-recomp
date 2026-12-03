@@ -15,7 +15,8 @@ import { siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 const navItems = [
-  { href: "/", label: "游戏库", icon: LayoutGrid },
+  { href: "/", label: "首页", icon: LayoutGrid },
+  { href: "/games", label: "游戏库", icon: Gamepad2 },
   { href: "/series", label: "系列", icon: Layers },
   { href: "/platforms", label: "平台支持", icon: MonitorSmartphone },
   { href: "/about", label: "收录说明", icon: Info },
@@ -34,9 +35,7 @@ function NavLinks({
     <nav aria-label="主导航" className={cn("items-center gap-0.5", className)}>
       {navItems.map(({ href, label, icon: Icon }) => {
         const active =
-          href === "/"
-            ? pathname === "/" || pathname.startsWith("/games")
-            : pathname.startsWith(href);
+          href === "/" ? pathname === "/" : pathname.startsWith(href);
         return (
           <Link
             key={href}
