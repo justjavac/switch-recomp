@@ -452,4 +452,34 @@ export const projectNotes: Record<string, string> = {
   "re4-native-port": "Android arm64，实验性",
   // 索尼克 释放（Wii）
   "unwiished-recomp": "Windows，源码构建",
+  // 骷髅骑士
+  "medievil-recomp": "Windows，源码构建",
+  // 天诛
+  "tenchu-recomp": "Windows，C# 工具链",
+  // 街头霸王 EX2 Plus
+  "sfex2plus-recomp": "Windows，PSXRecomp",
+  // 龙战士 IV
+  "bof4-recomp": "Windows，Odin 重编译",
+  // 装甲核心
+  "armored-core-recomp": "Win / Linux，实验版",
+  // 摩托英豪
+  "motoracer-recomp": "Win / Linux / macOS / PSP，4K 宽屏",
+  // Urban Reign
+  "urban-reign-recomp": "Windows，60 FPS / 8 人",
+  // Shinobi（PS2）
+  "shinobi-ps2-recomp": "Windows，含启动器",
+  // Def Jam：复仇
+  "def-jam-vendetta-recomp": "Windows，仅源码",
+  // 变形金刚（PS2）
+  "transformers-armada-recomp": "Windows，D3D12 / 240 FPS",
+  // 幽灵行动 2
+  "ghost-recon-2-recomp": "Windows，Vulkan / FSR 1",
+  // 铁拳：暗黑复苏
+  "tkdr-recomp": "Windows / WebAssembly",
+  // 战神（PS2 重编译）
+  "god-of-war-ps2-recomp": "Windows，PS2Recomp",
+  // GTA 传奇两部曲
+  "gta-stories-recomp": "Win / macOS / Android，合并世界",
+  // Estacado
+  "estacado-recomp": "Windows，Xbox 360 重编译",
 };

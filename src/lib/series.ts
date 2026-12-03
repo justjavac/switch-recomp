@@ -864,6 +864,56 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "英雄萨姆",
     description: "以海量敌人与爽快射击闻名的第一人称射击系列。",
   },
+  {
+    slug: "medievil",
+    name: "骷髅骑士",
+    description: "以骷髅骑士丹尼尔为主角的哥特动作冒险系列。",
+  },
+  {
+    slug: "tenchu",
+    name: "天诛",
+    description: "以潜行暗杀为核心的和风忍者动作系列。",
+  },
+  {
+    slug: "breath-of-fire",
+    name: "龙战士",
+    description: "卡普空的经典 RPG 系列，以龙变身与连携系统为特色。",
+  },
+  {
+    slug: "armored-core",
+    name: "装甲核心",
+    description: "FromSoftware 的机甲定制动作系列。",
+  },
+  {
+    slug: "moto-racer",
+    name: "摩托英豪",
+    description: "街机风格的摩托竞速系列，兼顾越野与公路赛道。",
+  },
+  {
+    slug: "urban-reign",
+    name: "Urban Reign",
+    description: "南梦宫的街头群殴格斗系列。",
+  },
+  {
+    slug: "shinobi",
+    name: "Shinobi",
+    description: "世嘉的忍者动作系列，以杀阵与高速连斩为特色。",
+  },
+  {
+    slug: "def-jam",
+    name: "Def Jam",
+    description: "以嘻哈明星为主角的街头摔角格斗系列。",
+  },
+  {
+    slug: "transformers",
+    name: "变形金刚",
+    description: "改编自变形金刚动画与电影的动作游戏系列。",
+  },
+  {
+    slug: "ghost-recon",
+    name: "幽灵行动",
+    description: "汤姆·克兰西的战术射击系列，强调小队指挥。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
