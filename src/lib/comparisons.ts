@@ -530,4 +530,24 @@ export const projectNotes: Record<string, string> = {
   "hp-cos-recomp": "Windows，实验工程",
   // 风之杖
   "bluewake-recomp": "全平台，原生重编译",
+  // 怪物猎人：自由联合
+  "mhforever": "Win / macOS，静态重编译",
+  // 战神：斯巴达之魂
+  "gow-gos-pc": "Win / macOS，Vulkan",
+  // 战场女武神 2
+  "gallian-chronicles": "Windows，VC2 / VC3",
+  // 灵魂能力（Dreamcast）
+  "voldorium": "Win / Linux，回滚网络",
+  // 太空频道 5
+  "sc5-native": "Win / Linux / macOS，原生移植",
+  // Vandal Hearts
+  "vandal-hearts-pc": "Win / Linux，反编译移植",
+  // 数码宝贝世界 2
+  "dw2-pc": "Windows，反编译移植",
+  // 车神
+  "driver1-pc": "Windows，反编译 WIP",
+  // 山脊赛车（PS1）
+  "rr-pc-port": "Windows，移植脚手架",
+  // 数码宝贝世界 2003（原生移植）
+  "dw3-native-port": "Windows，dw3_decomp",
 };

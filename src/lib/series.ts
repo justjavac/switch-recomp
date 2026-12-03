@@ -974,6 +974,26 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Rampage",
     description: "操控巨型怪兽破坏城市的街机动作系列。",
   },
+  {
+    slug: "valkyria-chronicles",
+    name: "战场女武神",
+    description: "世嘉的战术 RPG 系列，以 BLiTZ 战斗系统为特色。",
+  },
+  {
+    slug: "space-channel-5",
+    name: "Space Channel 5",
+    description: "世嘉的节奏游戏系列，以太空主播乌拉拉为主角。",
+  },
+  {
+    slug: "vandal-hearts",
+    name: "Vandal Hearts",
+    description: "以高难度与多结局著称的战术 RPG 系列。",
+  },
+  {
+    slug: "driver",
+    name: "车神",
+    description: "以电影化追车与高难度驾驶闻名的竞速系列。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
