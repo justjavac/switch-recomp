@@ -949,6 +949,31 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Daxter",
     description: "《杰克与达斯特》世界观的外传动作系列。",
   },
+  {
+    slug: "tony-hawk",
+    name: "托尼霍克",
+    description: "以职业滑板手托尼·霍克命名的滑板游戏系列。",
+  },
+  {
+    slug: "medal-of-honor",
+    name: "荣誉勋章",
+    description: "以二战为背景的第一人称射击系列。",
+  },
+  {
+    slug: "custom-robo",
+    name: "组装机器人",
+    description: "以机器人部件组装与竞技场对战为核心的动作 RPG 系列。",
+  },
+  {
+    slug: "harry-potter",
+    name: "哈利·波特",
+    description: "改编自《哈利·波特》小说与电影的动作冒险系列。",
+  },
+  {
+    slug: "rampage",
+    name: "Rampage",
+    description: "操控巨型怪兽破坏城市的街机动作系列。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

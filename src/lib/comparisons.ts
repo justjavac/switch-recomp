@@ -510,4 +510,24 @@ export const projectNotes: Record<string, string> = {
   "dw3-definitive": "Win / Android，增强版",
   // Conker: Live & Reloaded
   "live-and-recompiled": "Windows，源码构建",
+  // 极品飞车：地下狂飙 2
+  "nfsu2-recomp": "Windows，pcrecomp 重编译",
+  // 炸弹人 64：第二次攻击
+  "pommy-recomp": "Windows，N64Recomp",
+  // Rampage
+  "rampage-recomp": "Windows，N64Recomp",
+  // 宝可梦 随乐拍（Apple）
+  "snappad": "iOS / macOS，原生移植",
+  // 托尼霍克职业滑板 2（N64）
+  "thps2-64-recomp": "Win / macOS，N64 版",
+  // 荣誉勋章：前线
+  "moh-frontline-recomp": "Windows，DolRecomp",
+  // 水上摩托：蓝色风暴
+  "bluestorm-recomp": "Win / macOS / Linux，含 VR",
+  // 组装机器人
+  "custom-robo-recomp": "New 3DS，实验版",
+  // 哈利·波特与密室
+  "hp-cos-recomp": "Windows，实验工程",
+  // 风之杖
+  "bluewake-recomp": "全平台，原生重编译",
 };
