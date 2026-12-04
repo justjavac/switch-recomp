@@ -550,4 +550,24 @@ export const projectNotes: Record<string, string> = {
   "rr-pc-port": "Windows，移植脚手架",
   // 数码宝贝世界 2003（原生移植）
   "dw3-native-port": "Windows，dw3_decomp",
+  // 任天堂明星大乱斗 DX
+  "melee-unlocked": "Win / Linux，源码移植 + 重编译双引擎",
+  // 迪迪刚赛车队
+  "dkr-recomp": "Win / Linux / macOS / iOS，v1.0.17",
+  // 密特罗德：萨姆斯归来
+  "msr2ds": "Win / Linux / macOS / Android，4K / 144 FPS",
+  // 怪物猎人 4G
+  "mh4u-native": "Android / Windows，Vulkan",
+  // Daytona USA
+  "daytona-recomp": "全桌面 / 手机，Model 2 重编译",
+  // 雇佣兵：破坏游乐场
+  "mercenaries-recomp": "Windows，xboxrecomp",
+  // 真人快打：少林武僧
+  "shaolin-monks-android": "Android arm64，实验版",
+  // 生化危机：安布雷拉历代记
+  "reuc-recomp": "Win / Linux，解锁帧率与在线合作",
+  // 乐高次元
+  "dimensions-recomp": "Windows，原生 GPU 0.2.0",
+  // 新超级马力欧兄弟 U
+  "nsmbu-recomp": "全平台，四人同屏",
 };

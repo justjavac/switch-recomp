@@ -994,6 +994,30 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "车神",
     description: "以电影化追车与高难度驾驶闻名的竞速系列。",
   },
+  {
+    slug: "daytona",
+    name: "Daytona USA",
+    description:
+      "世嘉 Model 2 街机赛车系列，以高速椭圆赛道、40 人同场与爽快漂移闻名。",
+  },
+  {
+    slug: "mercenaries",
+    name: "Mercenaries",
+    description:
+      "Pandemic 的开放世界破坏射击系列，以阵营委托、空袭与通缉系统为特色。",
+  },
+  {
+    slug: "mortal-kombat",
+    name: "真人快打",
+    description:
+      "以血腥终结技与跨维度格斗闻名的美式格斗系列，涵盖正传与动作外传。",
+  },
+  {
+    slug: "lego",
+    name: "乐高",
+    description:
+      "以乐高积木世界为舞台的跨界游戏系列，涵盖动作冒险与玩具互动玩法。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
