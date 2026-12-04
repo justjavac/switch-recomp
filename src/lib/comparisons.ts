@@ -620,4 +620,24 @@ export const projectNotes: Record<string, string> = {
   "tenchu-z-recomp": "Windows，WIP",
   "blood-wake-recomp": "Windows，4K，原版+Remastered",
   "bully-recomp": "Windows，ReXGlue，WIP",
+  // 狂城丽影
+  "haunting-ground-recomp": "Win / Linux，4K，0.1 测试版",
+  // 兽化格斗 极限
+  "bloody-roar-extreme-recomp": "Windows，Vulkan，60 FPS",
+  // 耀西物语
+  "dinotale": "Win / Linux，RT64，真宽屏",
+  // 火焰纹章 觉醒
+  "fe-awakening-recomp": "Win / Linux，zakuro",
+  // 荣誉勋章
+  "moh-psx-recomp": "Windows，键鼠 + 实验性 VR",
+  // 皇牌空战 3
+  "ace-combat-3-recomp": "Windows，增强 Vulkan 渲染",
+  // 虚拟战士 4
+  "vf4-recomp": "Windows，Naomi 2 重编译",
+  // 勇者斗恶龙 IX
+  "dq9-recompiled": "Windows，单屏 UI，QoL",
+  // 恶魔城：苍月的十字架
+  "castlevania-dos-recomp": "Windows，模块化模组",
+  // 托尼霍克职业滑板 2X
+  "thps2x-recomp": "Win / Linux / Android，Vulkan",
 };

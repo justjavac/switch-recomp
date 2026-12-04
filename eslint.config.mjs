@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Project skills are standalone tooling, not part of the app build.
+    ".trae/**",
   ]),
 ]);
 

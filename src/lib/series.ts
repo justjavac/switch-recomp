@@ -1114,6 +1114,24 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "Rockstar 校园沙盒经典，在布沃斯学院搞恶作剧与对抗校园帮派。",
   },
+  {
+    slug: "haunting-ground",
+    name: "狂城丽影",
+    description:
+      "卡普空的生存恐怖系列，以古堡追猎、恐慌值与白狼同伴为核心机制。",
+  },
+  {
+    slug: "ace-combat",
+    name: "皇牌空战",
+    description:
+      "南梦宫的飞行射击系列，以近未来战争、架空机体与电影化空战演出闻名。",
+  },
+  {
+    slug: "virtua-fighter",
+    name: "虚拟战士",
+    description:
+      "世嘉的 3D 格斗系列，以严谨的帧数据、侧移系统与真实武术动作为特色。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
