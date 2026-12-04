@@ -610,4 +610,14 @@ export const projectNotes: Record<string, string> = {
   "sm2-recomp": "Windows，实验性",
   // Blast Corps
   "blastcorps-recomp": "Win / Linux / macOS，RT64",
+  "hard-corps-uprising-recomp": "Win / Linux exp.，ReXGlue，宽屏，DLC",
+  "gears-of-war-3-recomp": "Windows，D3D12，战役可玩",
+  "speedbreaker-carbon": "Win / Linux / Mac，SpeedBreaker，Steam Deck",
+  "doa3-recomp": "Win / Linux / Mac，D3D11/Vulkan",
+  "far-cry-instincts-recomp": "Windows，D3D11",
+  "crimson-skies-recomp": "Windows，XBE Recomp，1.16.0 通关",
+  "otogi-recomp": "Windows，4x 分辨率",
+  "tenchu-z-recomp": "Windows，WIP",
+  "blood-wake-recomp": "Windows，4K，原版+Remastered",
+  "bully-recomp": "Windows，ReXGlue，WIP",
 };

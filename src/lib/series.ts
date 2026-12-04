@@ -1078,6 +1078,42 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "Rare 的爆破解谜系列，以驾驶工程车辆清除路障、为核弹运输车开路为核心玩法。",
   },
+  {
+    slug: "contra",
+    name: "魂斗罗",
+    description:
+      "科乐美经典横向卷轴射击系列，Bill 和 Lance 对抗外星威胁与反叛军队。",
+  },
+  {
+    slug: "crimson-skies",
+    name: "深红天空",
+    description:
+      "架空 1930 年代的海盗空战冒险系列，驾驶战机对抗敌舰与飞艇。",
+  },
+  {
+    slug: "far-cry",
+    name: "孤岛惊魂",
+    description:
+      "育碧开放世界射击系列，在丛林、岛屿与雪山中对抗敌人与环境威胁。",
+  },
+  {
+    slug: "otogi",
+    name: "御伽",
+    description:
+      "FromSoftware 出品的和风动作系列，讨伐百鬼夜行的奇幻冒险。",
+  },
+  {
+    slug: "blood-wake",
+    name: "血醒",
+    description:
+      "Xbox 首发独占舰船战斗射击系列，海盗船长的复仇海战。",
+  },
+  {
+    slug: "bully",
+    name: "恶霸鲁尼",
+    description:
+      "Rockstar 校园沙盒经典，在布沃斯学院搞恶作剧与对抗校园帮派。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
