@@ -1186,6 +1186,42 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "以苏格兰拉力车手命名的竞速系列，强调真实赛段、车辆损伤与职业模式。",
   },
+  {
+    slug: "breakdown",
+    name: "崩溃",
+    description:
+      "Namco 的第一人称动作系列，以徒手格斗、超能力与沉浸视角为特色。",
+  },
+  {
+    slug: "midtown-madness",
+    name: "疯狂都市",
+    description:
+      "微软的开放都市竞速系列，以真实城市赛道、自由漫游与多人混战为核心。",
+  },
+  {
+    slug: "auto-modellista",
+    name: "自动模型",
+    description:
+      "卡普空的卡通渲染赛车系列，以描边画风、车辆改装与街机漂移为标志。",
+  },
+  {
+    slug: "blinx",
+    name: "BLiNX",
+    description:
+      "Xbox 的时间操控动作系列，以暂停、倒带、快进与录制时间解决关卡谜题。",
+  },
+  {
+    slug: "shadow-tower",
+    name: "暗影之塔",
+    description:
+      "FromSoftware 的第一人称地牢 RPG 系列，以黑暗世界观、部位破坏与高难度探索著称。",
+  },
+  {
+    slug: "wii-series",
+    name: "Wii 系列",
+    description:
+      "任天堂以 Wii 品牌推出的体感派对与休闲游戏系列，强调多人同乐。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

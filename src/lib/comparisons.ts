@@ -680,4 +680,24 @@ export const projectNotes: Record<string, string> = {
   "dmc3-recomp": "Android，DXVK，实验性",
   // 科林麦克雷拉力赛 2005
   "colin-mcrae-2005-recomp": "Windows，64 位 + 现代手柄",
+  // 漫威复仇女神
+  "marvel-nemesis-recomp": "Windows，D3D12，alpha",
+  // 女神侧身像 2
+  "vp2s-recomp": "Windows，原生渲染",
+  // 崩溃
+  "breakdown-recomp": "Windows，v0.3.0",
+  // 疯狂都市 3
+  "midtown-madness-3-recomp": "Win / Linux，实验性",
+  // 自动模型
+  "automodellista-recomp": "全平台，3x 渲染",
+  // 旧共和国武士
+  "kotor-recomp": "全平台，原生 C，alpha",
+  // 模拟人生：纯属意外
+  "bustinout-recomp": "Win / Linux，D3D12 / Vulkan",
+  // BLiNX 2
+  "blinx2-recomp": "全平台，高渲染倍率",
+  // 暗影之塔：深渊
+  "shadow-tower-abyss-recomp": "Windows，6x 分辨率",
+  // Wii 派对
+  "wii-party-recomp": "Win / Linux，93% 完成度",
 };
