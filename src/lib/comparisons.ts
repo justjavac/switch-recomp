@@ -660,4 +660,24 @@ export const projectNotes: Record<string, string> = {
   "genma-recomp": "Win / Linux，v0.6.1",
   // 梦幻之星在线 Episode I & II
   "pso-plus-recomp": "Windows，自由相机 + 联机",
+  // 痛苦
+  "suffering-recomp": "Win / Linux，D3D12 / Vulkan",
+  // 怪兽大战争
+  "war-of-the-monsters-recomp": "Windows，4 人同屏 + 模组",
+  // 生化危机：爆发
+  "re-outbreak-recomp": "Windows，在线联机",
+  // 最终幻想水晶编年史：时之回声
+  "ffcc-eot-recomp": "Win / Linux，16x 分辨率",
+  // 滑雪板少年
+  "snowboard-kids-recomp": "全平台，RT64",
+  // 圣斗士星矢：冥王十二宫篇
+  "saint-seiya-recomp": "Win / Linux / macOS，16:9 60Hz",
+  // 50 Cent：防弹
+  "50cent-recomp": "Windows，D3D12 / D3D11",
+  // 最终幻想 VIII
+  "ff8-recomp-android": "Android ARM64，FFNx",
+  // 鬼泣 3
+  "dmc3-recomp": "Android，DXVK，实验性",
+  // 科林麦克雷拉力赛 2005
+  "colin-mcrae-2005-recomp": "Windows，64 位 + 现代手柄",
 };

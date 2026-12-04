@@ -1156,6 +1156,36 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "卡普空的战国动作系列，以幻魔、鬼之笼手与「一闪」反击系统为标志。",
   },
+  {
+    slug: "the-suffering",
+    name: "痛苦",
+    description:
+      "Midway 的恐怖射击系列，以监狱怪物、善恶选择与变身机制为核心。",
+  },
+  {
+    slug: "war-of-the-monsters",
+    name: "怪兽大战争",
+    description:
+      "以巨型怪兽拆城与竞技场格斗为卖点的动作系列，强调场景破坏与道具利用。",
+  },
+  {
+    slug: "saint-seiya",
+    name: "圣斗士星矢",
+    description:
+      "改编自车田正美漫画的对战系列，以小宇宙、圣衣与必杀技演出为特色。",
+  },
+  {
+    slug: "50-cent",
+    name: "50 Cent",
+    description:
+      "由说唱歌手 50 Cent 参与的动作射击系列，围绕黑帮复仇与 G-Unit 展开。",
+  },
+  {
+    slug: "colin-mcrae",
+    name: "科林麦克雷",
+    description:
+      "以苏格兰拉力车手命名的竞速系列，强调真实赛段、车辆损伤与职业模式。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
