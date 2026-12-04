@@ -1042,6 +1042,42 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "糸井重里参与创作的现代背景 RPG 系列，以幽默日常与音乐战斗为标志。",
   },
+  {
+    slug: "project-gotham",
+    name: "世界街头赛车",
+    description:
+      "微软的都市竞速系列，以 Kudos 技巧积分与真实城市赛道为特色。",
+  },
+  {
+    slug: "ssx",
+    name: "SSX",
+    description:
+      "EA 的极限滑雪系列，以夸张特技、整座雪山地图与电子音乐著称。",
+  },
+  {
+    slug: "james-bond",
+    name: "007",
+    description:
+      "改编自詹姆斯·邦德电影与原创剧情的动作游戏系列，涵盖射击、驾驶与潜行。",
+  },
+  {
+    slug: "true-crime",
+    name: "真实犯罪",
+    description:
+      "以都市执法与开放世界犯罪为题材的动作系列，强调善恶评价与街头案件。",
+  },
+  {
+    slug: "crash-bandicoot",
+    name: "古惑狼",
+    description:
+      "PlayStation 时代的袋狸平台动作系列，以旋转攻击、木箱与搞怪角色闻名。",
+  },
+  {
+    slug: "blast-corps",
+    name: "Blast Corps",
+    description:
+      "Rare 的爆破解谜系列，以驾驶工程车辆清除路障、为核弹运输车开路为核心玩法。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

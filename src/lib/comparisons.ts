@@ -590,4 +590,24 @@ export const projectNotes: Record<string, string> = {
   "rule-of-rose-recomp": "Win / Linux，启动器构建",
   // 最终幻想 VII
   "ff7-recomp-android": "Android ARM64，FFNx",
+  // 塞尔达传说：幻影沙漏
+  "phantom-hourglass-recomp": "Win / Linux / Android，8x 分辨率",
+  // 世界街头赛车 2
+  "pgr2-recomp": "Windows，最高 144 FPS",
+  // SSX 3
+  "ssx3-recomp": "Win / Linux，60 FPS",
+  // 007：谁与争锋
+  "007eon-recomp": "Windows，D3D12",
+  // 真实犯罪：纽约城
+  "true-crime-nyc-recomp": "Win / Linux，beta 6.5",
+  // 最终幻想 IX
+  "ff9-recomp-android": "Android ARM64，Memoria + Moguri",
+  // 勇者斗恶龙 IV
+  "dqiv-recompiled": "Windows，双屏合并 16:9",
+  // 古惑狼：泰坦
+  "mojo-recomp": "Windows，0.2.0-alpha",
+  // 蜘蛛侠 2
+  "sm2-recomp": "Windows，实验性",
+  // Blast Corps
+  "blastcorps-recomp": "Win / Linux / macOS，RT64",
 };
