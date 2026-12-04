@@ -1222,6 +1222,42 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "任天堂以 Wii 品牌推出的体感派对与休闲游戏系列，强调多人同乐。",
   },
+  {
+    slug: "unreal",
+    name: "虚幻竞技场",
+    description:
+      "Epic 的科幻竞技场射击系列，以快节奏移动、多样武器与近战处决为特色。",
+  },
+  {
+    slug: "star-trek",
+    name: "星际迷航",
+    description:
+      "改编自《星际迷航》影视作品的动作冒险系列，涵盖太空战、舰内射击与探索。",
+  },
+  {
+    slug: "dynasty-warriors",
+    name: "真·三国无双",
+    description:
+      "光荣特库摩的割草动作系列，以三国武将与一骑当千的战场演出为核心。",
+  },
+  {
+    slug: "dino-crisis",
+    name: "恐龙危机",
+    description:
+      "卡普空的恐龙题材系列，从生存恐怖逐步转向快节奏动作射击。",
+  },
+  {
+    slug: "virtua-tennis",
+    name: "虚拟网球",
+    description:
+      "世嘉的街机网球系列，以易上手的操作、真实球星与多人双打为特色。",
+  },
+  {
+    slug: "darkwatch",
+    name: "暗夜守望",
+    description:
+      "西部哥特风的射击系列，以吸血鬼能力、双持武器与善恶抉择为核心。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

@@ -700,4 +700,24 @@ export const projectNotes: Record<string, string> = {
   "shadow-tower-abyss-recomp": "Windows，6x 分辨率",
   // Wii 派对
   "wii-party-recomp": "Win / Linux，93% 完成度",
+  // 灵魂能力 III
+  "soulcalibur-3-recomp": "Win / Linux，原生渲染",
+  // 死或生 2 终极版
+  "doa2u-recomp": "Windows，4K + Insignia 联机",
+  // 虚幻竞技场 2
+  "unreal-championship-2-recomp": "Windows，原生重编译",
+  // 星际迷航：精英部队
+  "elite-force-recomp": "全平台，合作 + Holomatch",
+  // 虚拟网球
+  "virtua-tennis-recomp": "Win / Linux，含续作",
+  // 哈利·波特与魔法石
+  "hp-philosophers-stone-recomp": "Windows，4K + 16:9",
+  // 真·三国无双 5
+  "dw5-recomp": "Android，Vulkan，开发中",
+  // 恐龙危机 2
+  "dino-crisis-2-recomp": "全平台，v0.1.4",
+  // 宝可梦不可思议迷宫：探险队之空
+  "pmd-sky-recomp": "全平台 + iOS，AOT",
+  // 暗夜守望
+  "darkwatch-recomp": "Windows，双人合作",
 };
