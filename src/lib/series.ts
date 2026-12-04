@@ -1132,6 +1132,30 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "世嘉的 3D 格斗系列，以严谨的帧数据、侧移系统与真实武术动作为特色。",
   },
+  {
+    slug: "scarface",
+    name: "疤面煞星",
+    description:
+      "改编自电影《疤面煞星》的开放世界犯罪系列，以帝国重建、交火与地盘经营为核心。",
+  },
+  {
+    slug: "the-sims",
+    name: "模拟人生",
+    description:
+      "Maxis 的生活模拟系列，以建造房屋、安排日常与观察市民人生为核心玩法。",
+  },
+  {
+    slug: "tactics-ogre",
+    name: "皇家骑士团",
+    description:
+      "松野泰己创作的战棋 RPG 系列，以分支剧情、转职与道德选择闻名。",
+  },
+  {
+    slug: "onimusha",
+    name: "鬼武者",
+    description:
+      "卡普空的战国动作系列，以幻魔、鬼之笼手与「一闪」反击系统为标志。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

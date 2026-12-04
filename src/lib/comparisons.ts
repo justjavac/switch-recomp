@@ -640,4 +640,24 @@ export const projectNotes: Record<string, string> = {
   "castlevania-dos-recomp": "Windows，模块化模组",
   // 托尼霍克职业滑板 2X
   "thps2x-recomp": "Win / Linux / Android，Vulkan",
+  // 疤面煞星：世界属于你
+  "scarface-recomp": "Windows，D3D12，v1.3.2",
+  // 模拟人生 2
+  "sims2-recomp": "Win / Linux，D3D12 / Vulkan",
+  // 真·女神转生 NINE
+  "smt-nine-recomp": "Windows，多后端 + 中文补丁",
+  // 皇家骑士团外传
+  "knight-of-lodis-recomp": "全平台，原味 / 增强预设",
+  // F-Zero
+  "fzero-recomp": "Win / Linux / macOS，32:9",
+  // 合金装备
+  "mgs-recomp": "Win / Linux / macOS，v0.1.4",
+  // 众神的三角力量
+  "moonpearl": "Android，zelda3",
+  // 索尼克大冒险 2 战斗
+  "sa2b-recomp": "Windows，在线合作",
+  // 鬼武者
+  "genma-recomp": "Win / Linux，v0.6.1",
+  // 梦幻之星在线 Episode I & II
+  "pso-plus-recomp": "Windows，自由相机 + 联机",
 };

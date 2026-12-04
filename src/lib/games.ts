@@ -33,6 +33,7 @@ export type GameConsole =
   | "Nintendo Switch / Nintendo Switch 2"
   | "Nintendo GameCube"
   | "Nintendo 64"
+  | "Super Nintendo"
   | "Nintendo DS"
   | "Nintendo 3DS"
   | "Nintendo Wii"
@@ -366,6 +367,16 @@ const recentlyAdded: Record<string, string> = {
   "dragon-quest-ix": "2026-12-04",
   "castlevania-dawn-of-sorrow": "2026-12-04",
   "thps2x": "2026-12-04",
+  "scarface": "2026-12-04",
+  "the-sims-2": "2026-12-04",
+  "smt-nine": "2026-12-04",
+  "tactics-ogre-knight-of-lodis": "2026-12-04",
+  "f-zero": "2026-12-04",
+  "metal-gear-solid": "2026-12-04",
+  "a-link-to-the-past": "2026-12-04",
+  "sonic-adventure-2-battle": "2026-12-04",
+  "genma-onimusha": "2026-12-04",
+  "phantasy-star-online-episode-1-2": "2026-12-04",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -5042,6 +5053,146 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "Xbox 首发加强版，整合 1、2 代关卡并新增独占场地，支持四人同屏与自定义滑手。",
     projectIds: ["thps2x-recomp"],
+  },
+  {
+    slug: "scarface",
+    titleZh: "疤面煞星：世界属于你",
+    titleEn: "Scarface: The World Is Yours",
+    series: "疤面煞星",
+    year: 2006,
+    console: "Xbox",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#2a1a14] via-[#150d0a] to-[#070504]",
+    blurb:
+      "电影续写式的开放世界犯罪游戏：托尼·蒙塔纳从废墟中重建帝国，以交火、飙车与地盘经营为核心。",
+    projectIds: ["scarface-recomp"],
+  },
+  {
+    slug: "the-sims-2",
+    titleZh: "模拟人生 2",
+    titleEn: "The Sims 2",
+    series: "模拟人生",
+    year: 2005,
+    console: "Xbox",
+    category: "simulation",
+    icon: Sparkles,
+    cover: "from-[#102a2a] via-[#081515] to-[#050808]",
+    blurb:
+      "系列首次引入完整人生阶段与遗传系统，让模拟市民从婴儿成长到老年，并留下家族故事。",
+    projectIds: ["sims2-recomp"],
+  },
+  {
+    slug: "smt-nine",
+    titleZh: "真·女神转生 NINE",
+    titleEn: "Shin Megami Tensei NINE",
+    series: "真·女神转生",
+    year: 2002,
+    console: "Xbox",
+    category: "rpg",
+    icon: Ghost,
+    cover: "from-[#1a1020] via-[#0d0812] to-[#05040a]",
+    blurb:
+      "Xbox 独占的正传作品，以近未来东京与「NINE」计划为舞台，保留仲魔交涉与多结局传统。",
+    projectIds: ["smt-nine-recomp"],
+  },
+  {
+    slug: "tactics-ogre-knight-of-lodis",
+    titleZh: "皇家骑士团外传：罗迪斯的骑士",
+    titleEn: "Tactics Ogre: The Knight of Lodis",
+    series: "皇家骑士团",
+    year: 2001,
+    console: "Game Boy Advance",
+    category: "rpg",
+    icon: Swords,
+    cover: "from-[#2a2414] via-[#15120a] to-[#070605]",
+    blurb:
+      "GBA 上的战棋名作，以罗迪斯骑士阿隆的视角展开，包含分支剧情、转职与徽章系统。",
+    projectIds: ["knight-of-lodis-recomp"],
+  },
+  {
+    slug: "f-zero",
+    titleZh: "F-Zero",
+    titleEn: "F-Zero",
+    series: "F-Zero",
+    year: 1990,
+    console: "Super Nintendo",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#101c3a] via-[#08101d] to-[#05070a]",
+    blurb:
+      "SNES 首发的未来竞速，以 Mode 7 伪 3D、极高速度与能量管理奠定系列基调。",
+    projectIds: ["fzero-recomp"],
+  },
+  {
+    slug: "metal-gear-solid",
+    titleZh: "合金装备",
+    titleEn: "Metal Gear Solid",
+    series: "潜龙谍影",
+    year: 1998,
+    console: "PlayStation",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1a14] via-[#0d0d0a] to-[#050504]",
+    blurb:
+      "小岛秀夫的战术谍报经典，以无线电对话、心理战与电影化演出重新定义了潜入游戏。",
+    projectIds: ["mgs-recomp"],
+  },
+  {
+    slug: "a-link-to-the-past",
+    titleZh: "塞尔达传说：众神的三角力量",
+    titleEn: "The Legend of Zelda: A Link to the Past",
+    series: "塞尔达传说",
+    year: 1991,
+    console: "Super Nintendo",
+    category: "zelda",
+    icon: Sword,
+    cover: "from-[#12352a] via-[#0a1a14] to-[#050807]",
+    blurb:
+      "SNES 上的系列巅峰，以光与暗两个海拉鲁、丰富的道具解谜与线性叙事奠定 2D 塞尔达模板。",
+    projectIds: ["moonpearl"],
+  },
+  {
+    slug: "sonic-adventure-2-battle",
+    titleZh: "索尼克大冒险 2 战斗",
+    titleEn: "Sonic Adventure 2 Battle",
+    series: "索尼克",
+    year: 2001,
+    console: "Nintendo GameCube",
+    category: "action",
+    icon: Star,
+    cover: "from-[#101c3a] via-[#08101d] to-[#05070a]",
+    blurb:
+      "索尼克与暗影双线叙事的高速 3D 动作，加入 Chao 养成、卡丁车与双人对战。",
+    projectIds: ["sa2b-recomp"],
+  },
+  {
+    slug: "genma-onimusha",
+    titleZh: "鬼武者",
+    titleEn: "Genma Onimusha",
+    series: "鬼武者",
+    year: 2001,
+    console: "Xbox",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#2a1010] via-[#150808] to-[#070505]",
+    blurb:
+      "《鬼武者》的 Xbox 加强版，以战国时代、幻魔与「一闪」系统为核心，追加新区域与敌人。",
+    projectIds: ["genma-recomp"],
+  },
+  {
+    slug: "phantasy-star-online-episode-1-2",
+    titleZh: "梦幻之星在线 Episode I & II",
+    titleEn: "Phantasy Star Online Episode I & II",
+    series: "梦幻之星",
+    year: 2002,
+    console: "Nintendo GameCube",
+    category: "rpg",
+    icon: Sparkles,
+    cover: "from-[#101c2a] via-[#08101a] to-[#05070a]",
+    blurb:
+      "DC 版与续章的合集，以四人联机刷宝、职业分工与科幻世界观成为主机在线 RPG 的先驱。",
+    projectIds: ["pso-plus-recomp"],
   },
 ];
 
