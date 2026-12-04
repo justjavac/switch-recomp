@@ -1018,6 +1018,30 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "以乐高积木世界为舞台的跨界游戏系列，涵盖动作冒险与玩具互动玩法。",
   },
+  {
+    slug: "panzer-dragoon",
+    name: "铁甲飞龙",
+    description:
+      "世嘉的轨道射击系列，以骑乘飞龙、变身与末日科幻世界观为特色。",
+  },
+  {
+    slug: "zone-of-the-enders",
+    name: "终极地带",
+    description:
+      "小岛秀夫监制的机甲动作系列，以高速空战与轨道兵器为核心。",
+  },
+  {
+    slug: "rule-of-rose",
+    name: "玫瑰法则",
+    description:
+      "以 1930 年代孤儿院为舞台的生存恐怖系列，以隐喻叙事与同伴系统闻名。",
+  },
+  {
+    slug: "earthbound",
+    name: "地球冒险",
+    description:
+      "糸井重里参与创作的现代背景 RPG 系列，以幽默日常与音乐战斗为标志。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

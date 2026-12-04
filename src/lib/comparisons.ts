@@ -570,4 +570,24 @@ export const projectNotes: Record<string, string> = {
   "dimensions-recomp": "Windows，原生 GPU 0.2.0",
   // 新超级马力欧兄弟 U
   "nsmbu-recomp": "全平台，四人同屏",
+  // 马力欧卡丁车 7
+  "mk7-recomp": "Win / Linux，v1.1.3",
+  // 塞尔达传说：灵魂轨迹
+  "spirit-tracks-recomp": "Win / Android，单屏 21:9",
+  // 宝可梦 魂银
+  "ssrecomp": "Win / Linux / macOS，已停止更新",
+  // MOTHER 3
+  "mother3-recomp": "Win / Linux / Android，v1.0.8",
+  // 怪物猎人 3G
+  "cha-cha": "Win / Linux，Android 实验版",
+  // 铁甲飞龙 Orta
+  "orta-recomp": "Win / Linux / Android，8x 分辨率",
+  // 终极地带
+  "zoe-recomp": "Windows，60 FPS",
+  // 极限竞速
+  "redline-recompiled": "Windows，0.3.0 alpha",
+  // 玫瑰法则
+  "rule-of-rose-recomp": "Win / Linux，启动器构建",
+  // 最终幻想 VII
+  "ff7-recomp-android": "Android ARM64，FFNx",
 };
