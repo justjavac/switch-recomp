@@ -1,22 +1,12 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import Link from "@/components/app-link";
 import { Layers } from "lucide-react";
 import { GameBrowser } from "@/components/game-browser";
 import { gameStats } from "@/lib/game-stats";
-import { games, type GameConsole } from "@/lib/games";
-import { consoleCoverage } from "@/lib/game-index";
-import { platforms, projects, type PlatformFilterId } from "@/lib/projects";
+import { games } from "@/lib/games";
+import { projects } from "@/lib/projects";
 import { siteConfig } from "@/lib/site";
-
-export const instant = false;
-
-type GamesPageProps = {
-  searchParams: Promise<{
-    q?: string | string[];
-    console?: string | string[];
-    platform?: string | string[];
-  }>;
-};
 
 export const metadata: Metadata = {
   title: "游戏库",
@@ -32,27 +22,7 @@ export const metadata: Metadata = {
   },
 };
 
-function first(value: string | string[] | undefined) {
-  return Array.isArray(value) ? value[0] : value;
-}
-
-export default async function GamesPage({ searchParams }: GamesPageProps) {
-  const params = await searchParams;
-  const query = (first(params.q) ?? "").slice(0, 60);
-  const consoleParam = first(params.console);
-  const platformParam = first(params.platform);
-
-  const initialConsole: "all" | GameConsole = consoleCoverage.some(
-    (entry) => entry.id === consoleParam,
-  )
-    ? (consoleParam as GameConsole)
-    : "all";
-  const initialPlatform: PlatformFilterId = platforms.some(
-    (entry) => entry.id === platformParam,
-  )
-    ? (platformParam as PlatformFilterId)
-    : "all";
-
+export default function GamesPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 pt-6 pb-14 sm:px-6">
       <nav
@@ -75,20 +45,38 @@ export default async function GamesPage({ searchParams }: GamesPageProps) {
           全部游戏
         </h1>
         <p className="mt-2.5 max-w-2xl text-[14px] leading-7 text-muted-foreground">
-          共 <span className="font-semibold text-foreground tabular-nums">{games.length}</span>{" "}
+          共{" "}
+          <span className="font-semibold text-foreground tabular-nums">
+            {games.length}
+          </span>{" "}
           款游戏、{" "}
-          <span className="font-semibold text-foreground tabular-nums">{projects.length}</span>{" "}
+          <span className="font-semibold text-foreground tabular-nums">
+            {projects.length}
+          </span>{" "}
           个社区原生移植项目。可按原作主机、目标平台、类型与状态筛选，并按热度、更新时间或评分排序。
         </p>
       </header>
 
       <div className="mt-7">
-        <GameBrowser
-          stats={gameStats}
-          initialQuery={query}
-          initialConsole={initialConsole}
-          initialPlatform={initialPlatform}
-        />
+        <Suspense
+          fallback={
+            <div className="flex flex-col gap-3">
+              <div className="h-11 w-full max-w-md animate-pulse rounded-xl border border-border bg-card/60" />
+              <div className="h-9 w-full animate-pulse rounded-full border border-border bg-card/40" />
+              <div className="h-9 w-4/5 animate-pulse rounded-full border border-border bg-card/40" />
+              <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                {Array.from({ length: 8 }).map((_, index) => (
+                  <div
+                    key={index}
+                    className="aspect-[3/4] animate-pulse rounded-xl border border-border bg-card/40"
+                  />
+                ))}
+              </div>
+            </div>
+          }
+        >
+          <GameBrowser stats={gameStats} />
+        </Suspense>
       </div>
     </div>
   );

@@ -1,6 +1,7 @@
 "use client";
 
 import { Fragment, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import {
   ChevronDown,
   ChevronLeft,
@@ -33,6 +34,7 @@ import {
 } from "@/lib/game-index";
 import type { GameStats } from "@/lib/game-stats";
 import {
+  platforms,
   statuses,
   type CategoryId,
   type PlatformFilterId,
@@ -42,10 +44,14 @@ import { cn } from "@/lib/utils";
 
 type GameBrowserProps = {
   stats: Record<string, GameStats>;
-  initialQuery?: string;
-  initialConsole?: "all" | GameConsole;
-  initialPlatform?: PlatformFilterId;
 };
+
+function normalizeConsole(value: string | null): "all" | GameConsole {
+  if (!value) return "all";
+  return consoleCoverage.some((entry) => entry.id === value)
+    ? (value as GameConsole)
+    : "all";
+}
 
 function getPageItems(current: number, total: number): (number | "gap")[] {
   if (total <= 7) {
@@ -64,16 +70,20 @@ function getPageItems(current: number, total: number): (number | "gap")[] {
   return items;
 }
 
-export function GameBrowser({
-  stats,
-  initialQuery = "",
-  initialConsole = "all",
-  initialPlatform = "all",
-}: GameBrowserProps) {
-  const [query, setQuery] = useState(initialQuery);
-  const [platform, setPlatform] = useState<PlatformFilterId>(initialPlatform);
-  const [gameConsole, setGameConsole] =
-    useState<"all" | GameConsole>(initialConsole);
+export function GameBrowser({ stats }: GameBrowserProps) {
+  const searchParams = useSearchParams();
+  const [query, setQuery] = useState(
+    () => searchParams.get("q")?.slice(0, 60) ?? "",
+  );
+  const [platform, setPlatform] = useState<PlatformFilterId>(() => {
+    const value = searchParams.get("platform");
+    return platforms.some((entry) => entry.id === value)
+      ? (value as PlatformFilterId)
+      : "all";
+  });
+  const [gameConsole, setGameConsole] = useState<"all" | GameConsole>(() =>
+    normalizeConsole(searchParams.get("console")),
+  );
   const [genre, setGenre] = useState<"all" | CategoryId>("all");
   const [status, setStatus] = useState<"all" | StatusId>("all");
   const [playableOnly, setPlayableOnly] = useState(false);
