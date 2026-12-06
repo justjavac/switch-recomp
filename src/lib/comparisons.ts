@@ -3,6 +3,9 @@
  * 项目数 ≥ 2 的游戏详情页会展示对比表。
  */
 export const projectNotes: Record<string, string> = {
+  // 塞尔达传说：智慧的再现
+  "eow-recomp": "早期版本，Win / Linux / Mac / Android",
+  "retri-recomp": "完成度更高，含 Apple Silicon MetalFX 与移动端 nightly",
   // 塞尔达传说：织梦岛
   "las-recomp": "主力版本，支持 8K 与超宽屏，Win / Linux / Mac",
   "zlaa-android": "Android 专用，适合移动端",

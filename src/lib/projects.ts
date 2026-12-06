@@ -626,13 +626,13 @@ export const projects: Project[] = [
     game: "The Legend of Zelda: Echoes of Wisdom",
     repo: "Nycolazs/EoWRecomp",
     host: "github",
-    stars: 133,
+    stars: 205,
     category: "zelda",
-    platforms: ["windows", "linux", "android"],
-    status: "beta",
+    platforms: ["windows", "linux", "macos", "android"],
+    status: "experimental",
     icon: WandSparkles,
     description:
-      "原生重编译，Windows / Linux 可运行，另有 Alpha 阶段的 Android 版本，基于游戏 1.0.0。",
+      "早期开发版，基于 LAS Recomp；Linux 可玩到开场与首个可控场景，macOS / Android 构建已能启动，需自备 1.0.0 游戏与 prod.keys。",
     aliases: ["eow", "echoes of wisdom", "智慧的再现"],
   },
   {
@@ -6962,6 +6962,21 @@ export const projects: Project[] = [
     description:
       "Xbox 版原生重编译，D3D12 / XAudio2，追加双人分屏合作战役、4K 与键鼠支持，需自备光盘。",
     aliases: ["darkwatch", "暗夜守望", "西部吸血鬼", "xbox"],
+  },
+  {
+    id: "retri-recomp",
+    titleZh: "塞尔达传说：智慧的再现（ReTri）",
+    game: "The Legend of Zelda: Echoes of Wisdom",
+    repo: "peiikai/ReTri",
+    host: "github",
+    stars: 138,
+    category: "zelda",
+    platforms: ["windows", "linux", "macos", "android", "ios"],
+    status: "beta",
+    icon: WandSparkles,
+    description:
+      "静态重编译，Windows / Linux 走 Vulkan、Apple Silicon 走 Metal + MetalFX；Android 与 iPhone / iPad 处于 nightly 测试，需自备游戏与密钥。",
+    aliases: ["retri", "eow", "echoes of wisdom", "智慧的再现"],
   },
 ];
 

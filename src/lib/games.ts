@@ -789,7 +789,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#2a1b3a] via-[#150d1d] to-[#070508]",
     blurb:
       "系列首次以塞尔达公主为主角：她借助「复制」能力造出物体与怪物，在没有林克的海拉鲁寻找真相。",
-    projectIds: ["eow-recomp"],
+    projectIds: ["eow-recomp", "retri-recomp"],
   },
   {
     slug: "mario-kart-world",
