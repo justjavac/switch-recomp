@@ -1258,6 +1258,42 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "西部哥特风的射击系列，以吸血鬼能力、双持武器与善恶抉择为核心。",
   },
+  {
+    slug: "turok",
+    name: "恐龙猎人",
+    description:
+      "以恐龙与科幻武器混搭的射击系列，涵盖丛林狩猎、时间旅行与多人对战。",
+  },
+  {
+    slug: "motorstorm",
+    name: "机车风暴",
+    description:
+      "索尼的越野竞速系列，以多车辆混战、泥地物理与极限赛道为特色。",
+  },
+  {
+    slug: "psi-ops",
+    name: "超能力战警",
+    description:
+      "以念力、精神控制与场景互动为核心的科幻动作系列。",
+  },
+  {
+    slug: "batman",
+    name: "蝙蝠侠",
+    description:
+      "改编自 DC 漫画的动作冒险系列，以潜行、格斗与哥谭市的故事为特色。",
+  },
+  {
+    slug: "naruto",
+    name: "火影忍者",
+    description:
+      "改编自岸本齐史漫画的对战与冒险系列，以忍术、结印与角色羁绊为核心。",
+  },
+  {
+    slug: "dark-cloud",
+    name: "暗云",
+    description:
+      "Level-5 的地牢探索 RPG 系列，以随机迷宫、武器养成与村庄重建为特色。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

@@ -723,4 +723,24 @@ export const projectNotes: Record<string, string> = {
   "pmd-sky-recomp": "全平台 + iOS，AOT",
   // 暗夜守望
   "darkwatch-recomp": "Windows，双人合作",
+  // 恐龙猎人：进化
+  "turok-evolution-recomp": "Windows，XISO 本地构建",
+  // 恶魔城：暗黑的诅咒
+  "ccod-recomp": "Windows，持续更新",
+  // 机车风暴：极地边缘
+  "motorstorm-ae-recomp": "Windows，4x 分辨率 120 FPS",
+  // 超能力战警
+  "psi-ops-recomp": "Win / Linux，D3D12 / Vulkan",
+  // 蝙蝠侠：侠影之谜
+  "batman-begins-recomp": "Windows，可通关，D3D12",
+  // 火影忍者：终极英雄
+  "naruto-ultimate-ninja-recomp": "Android，在线对战",
+  // GTA：自由城故事
+  "gta-lcs-recomp": "全平台，0.1.3 可玩",
+  // 暗云
+  "dark-cloud-recomp": "Win / Linux，BozoEngine",
+  // 古惑狼 3
+  "crash-3-recomp": "全平台，v0.1.4",
+  // 超级马力欧乐园 2
+  "sml2-recomp": "全平台，宽屏 + DX 配色",
 };
