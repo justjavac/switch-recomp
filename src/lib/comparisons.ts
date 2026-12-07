@@ -743,4 +743,24 @@ export const projectNotes: Record<string, string> = {
   "crash-3-recomp": "全平台，v0.1.4",
   // 超级马力欧乐园 2
   "sml2-recomp": "全平台，宽屏 + DX 配色",
+  // 荣誉勋章：地下抵抗
+  "moh-underground-recomp": "全平台，含 6DoF VR",
+  // 恐龙危机
+  "dino-crisis-recomp": "全平台，v0.1.4",
+  // 寂静岭：起源
+  "sh-origins-recomp": "Win / macOS，可通关",
+  // 辐射：钢铁兄弟会
+  "fallout-bos-recomp": "Windows，16:9",
+  // 战斗坦克：全球突击
+  "battletanx-ga-recomp": "Win / Android，RT64",
+  // 潜龙谍影：掌上行动
+  "mgs-po-recomp": "Windows，已进入游戏内",
+  // 捉猴啦 3
+  "ape-escape-3-recomp": "Windows，可玩但有崩溃风险",
+  // SSX Tricky
+  "ssx-tricky-recomp": "Linux，Windows 未验证",
+  // 模拟人生
+  "sims-recomp": "Win / Linux，D3D12 / Vulkan",
+  // 马力欧网球
+  "mario-tennis-recomp": "Windows，RT64",
 };

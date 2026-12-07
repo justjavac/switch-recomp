@@ -1294,6 +1294,24 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "Level-5 的地牢探索 RPG 系列，以随机迷宫、武器养成与村庄重建为特色。",
   },
+  {
+    slug: "fallout",
+    name: "辐射",
+    description:
+      "以核战废土为舞台的角色扮演系列，涵盖回合制、实时射击与主机动作外传。",
+  },
+  {
+    slug: "battletanx",
+    name: "战斗坦克",
+    description:
+      "N64 时代的末日坦克动作系列，以城市废墟中的车辆混战与多人模式为特色。",
+  },
+  {
+    slug: "mario-tennis",
+    name: "马力欧网球",
+    description:
+      "马力欧世界观下的网球系列，以蓄力击球、角色属性与多样化场地为特色。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
