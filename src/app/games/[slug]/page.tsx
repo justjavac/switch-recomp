@@ -251,7 +251,7 @@ export default async function GamePage({ params }: GamePageProps) {
       <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_320px] xl:items-start xl:gap-10">
       <div className="min-w-0">
       <nav aria-label="面包屑" className="text-[12px] leading-6 text-muted-foreground">
-        <Link href="/" className="transition-colors hover:text-foreground">
+        <Link href="/games" className="transition-colors hover:text-foreground">
           游戏库
         </Link>
         <span className="mx-2 text-border">/</span>
@@ -744,7 +744,7 @@ export default async function GamePage({ params }: GamePageProps) {
       </div>
 
       <Link
-        href="/"
+        href="/games"
         className="mt-8 inline-flex items-center gap-1.5 text-[12px] text-muted-foreground transition-colors hover:text-foreground"
       >
         <ArrowLeft className="size-3.5" />

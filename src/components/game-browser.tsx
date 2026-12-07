@@ -53,6 +53,58 @@ function normalizeConsole(value: string | null): "all" | GameConsole {
     : "all";
 }
 
+type ParsedFilters = {
+  query: string;
+  platform: PlatformFilterId;
+  gameConsole: "all" | GameConsole;
+  genre: "all" | CategoryId;
+  status: "all" | StatusId;
+  playableOnly: boolean;
+  sort: SortId;
+  page: number;
+};
+
+function parseFilters(params: {
+  get(key: string): string | null;
+}): ParsedFilters {
+  const platformValue = params.get("platform");
+  const genreValue = params.get("genre");
+  const statusValue = params.get("status");
+  const sortValue = params.get("sort");
+  const parsedPage = Number(params.get("page"));
+
+  return {
+    query: params.get("q")?.slice(0, 60) ?? "",
+    platform: platforms.some((entry) => entry.id === platformValue)
+      ? (platformValue as PlatformFilterId)
+      : "all",
+    gameConsole: normalizeConsole(params.get("console")),
+    genre: genreCoverage.some((entry) => entry.id === genreValue)
+      ? (genreValue as CategoryId)
+      : "all",
+    status: statusCoverage.some((entry) => entry.id === statusValue)
+      ? (statusValue as StatusId)
+      : "all",
+    playableOnly: params.get("playable") === "1",
+    sort: sortOptions.some((option) => option.id === sortValue)
+      ? (sortValue as SortId)
+      : "stars",
+    page: Number.isFinite(parsedPage) && parsedPage > 0 ? parsedPage : 1,
+  };
+}
+
+function toFilterKey(filters: Omit<ParsedFilters, "page">): string {
+  return [
+    filters.query,
+    filters.platform,
+    filters.gameConsole,
+    filters.genre,
+    filters.status,
+    filters.playableOnly ? "playable" : "all",
+    filters.sort,
+  ].join("|");
+}
+
 function getPageItems(current: number, total: number): (number | "gap")[] {
   if (total <= 7) {
     return Array.from({ length: total }, (_, index) => index + 1);
@@ -72,23 +124,20 @@ function getPageItems(current: number, total: number): (number | "gap")[] {
 
 export function GameBrowser({ stats }: GameBrowserProps) {
   const searchParams = useSearchParams();
-  const [query, setQuery] = useState(
-    () => searchParams.get("q")?.slice(0, 60) ?? "",
+  const [initial] = useState(() => parseFilters(searchParams));
+  const [query, setQuery] = useState(initial.query);
+  const [platform, setPlatform] = useState<PlatformFilterId>(initial.platform);
+  const [gameConsole, setGameConsole] = useState<"all" | GameConsole>(
+    initial.gameConsole,
   );
-  const [platform, setPlatform] = useState<PlatformFilterId>(() => {
-    const value = searchParams.get("platform");
-    return platforms.some((entry) => entry.id === value)
-      ? (value as PlatformFilterId)
-      : "all";
+  const [genre, setGenre] = useState<"all" | CategoryId>(initial.genre);
+  const [status, setStatus] = useState<"all" | StatusId>(initial.status);
+  const [playableOnly, setPlayableOnly] = useState(initial.playableOnly);
+  const [sort, setSort] = useState<SortId>(initial.sort);
+  const [pagination, setPagination] = useState({
+    key: toFilterKey(initial),
+    page: initial.page,
   });
-  const [gameConsole, setGameConsole] = useState<"all" | GameConsole>(() =>
-    normalizeConsole(searchParams.get("console")),
-  );
-  const [genre, setGenre] = useState<"all" | CategoryId>("all");
-  const [status, setStatus] = useState<"all" | StatusId>("all");
-  const [playableOnly, setPlayableOnly] = useState(false);
-  const [sort, setSort] = useState<SortId>("stars");
-  const [pagination, setPagination] = useState({ key: "", page: 1 });
   const deferredQuery = useDeferredValue(query);
   const searchRef = useRef<HTMLInputElement>(null);
 
@@ -195,6 +244,109 @@ export function GameBrowser({ stats }: GameBrowserProps) {
     (game) => (stats[game.slug]?.playable ?? 0) > 0,
   ).length;
 
+  // 把筛选、排序与页码同步到地址栏，便于分享与刷新后保持状态
+  useEffect(() => {
+    const params = new URLSearchParams();
+    if (query.trim()) params.set("q", query.trim());
+    if (platform !== "all") params.set("platform", platform);
+    if (gameConsole !== "all") params.set("console", gameConsole);
+    if (genre !== "all") params.set("genre", genre);
+    if (status !== "all") params.set("status", status);
+    if (playableOnly) params.set("playable", "1");
+    if (sort !== "stars") params.set("sort", sort);
+    if (currentPage > 1) params.set("page", String(currentPage));
+
+    const next = params.toString();
+    const nextUrl = `${window.location.pathname}${next ? `?${next}` : ""}`;
+    const currentUrl = `${window.location.pathname}${window.location.search}`;
+
+    if (nextUrl !== currentUrl) {
+      window.history.replaceState(null, "", nextUrl);
+    }
+  }, [
+    query,
+    platform,
+    gameConsole,
+    genre,
+    status,
+    playableOnly,
+    sort,
+    currentPage,
+  ]);
+
+  // 支持浏览器前进 / 后退时恢复筛选状态
+  useEffect(() => {
+    const onPopState = () => {
+      const next = parseFilters(
+        new URLSearchParams(window.location.search),
+      );
+
+      setQuery(next.query);
+      setPlatform(next.platform);
+      setGameConsole(next.gameConsole);
+      setGenre(next.genre);
+      setStatus(next.status);
+      setPlayableOnly(next.playableOnly);
+      setSort(next.sort);
+      setPagination({ key: toFilterKey(next), page: next.page });
+    };
+
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
+
+  const activeChips: { id: string; label: string; clear: () => void }[] = [];
+
+  if (query.trim()) {
+    activeChips.push({
+      id: "q",
+      label: `关键词「${query.trim()}」`,
+      clear: () => setQuery(""),
+    });
+  }
+  if (gameConsole !== "all") {
+    activeChips.push({
+      id: "console",
+      label: `主机：${shortConsole(gameConsole)}`,
+      clear: () => setGameConsole("all"),
+    });
+  }
+  if (platform !== "all") {
+    activeChips.push({
+      id: "platform",
+      label:
+        `平台：${
+          platformCoverage.find((entry) => entry.id === platform)?.label ??
+          platform
+        }`,
+      clear: () => setPlatform("all"),
+    });
+  }
+  if (genre !== "all") {
+    activeChips.push({
+      id: "genre",
+      label:
+        `类型：${
+          genreCoverage.find((entry) => entry.id === genre)?.label ?? genre
+        }`,
+      clear: () => setGenre("all"),
+    });
+  }
+  if (status !== "all") {
+    activeChips.push({
+      id: "status",
+      label: `状态：${statuses[status].label}`,
+      clear: () => setStatus("all"),
+    });
+  }
+  if (playableOnly) {
+    activeChips.push({
+      id: "playable",
+      label: "只看可玩",
+      clear: () => setPlayableOnly(false),
+    });
+  }
+
   function resetFilters() {
     setQuery("");
     setPlatform("all");
@@ -257,7 +409,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
           原作主机
         </span>
         <div
-          className="flex flex-wrap items-center gap-1.5"
+          className="-mx-4 flex items-center gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0 [&::-webkit-scrollbar]:hidden"
           role="group"
           aria-label="按原作主机筛选"
         >
@@ -266,7 +418,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
             onClick={() => setGameConsole("all")}
             aria-pressed={gameConsole === "all"}
             className={cn(
-              "inline-flex h-8 items-center gap-2 rounded-full border px-3 text-[11.5px] font-medium transition-all duration-150",
+              "inline-flex h-8 shrink-0 items-center gap-2 rounded-full border px-3 text-[11.5px] font-medium transition-all duration-150",
               gameConsole === "all"
                 ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white"
                 : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
@@ -293,7 +445,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
                 onClick={() => setGameConsole(id)}
                 aria-pressed={active}
                 className={cn(
-                  "inline-flex h-8 items-center gap-1.5 rounded-full border px-3 text-[11.5px] font-medium transition-all duration-150",
+                  "inline-flex h-8 shrink-0 items-center gap-1.5 rounded-full border px-3 text-[11.5px] font-medium transition-all duration-150",
                   active
                     ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white"
                     : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
@@ -320,7 +472,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
           目标平台
         </span>
         <div
-          className="flex flex-wrap items-center gap-2"
+          className="-mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0 [&::-webkit-scrollbar]:hidden"
           role="group"
           aria-label="按目标平台筛选"
         >
@@ -329,7 +481,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
             onClick={() => setPlatform("all")}
             aria-pressed={platform === "all"}
             className={cn(
-              "inline-flex h-9 items-center gap-2 rounded-full border px-3.5 text-[12.5px] font-medium transition-all duration-150",
+              "inline-flex h-9 shrink-0 items-center gap-2 rounded-full border px-3.5 text-[12.5px] font-medium transition-all duration-150",
               platform === "all"
                 ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white shadow-[0_10px_24px_-14px_var(--brand)]"
                 : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
@@ -355,7 +507,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
                 onClick={() => setPlatform(id)}
                 aria-pressed={active}
                 className={cn(
-                  "inline-flex h-9 items-center gap-2 rounded-full border px-3.5 text-[12.5px] font-medium transition-all duration-150",
+                  "inline-flex h-9 shrink-0 items-center gap-2 rounded-full border px-3.5 text-[12.5px] font-medium transition-all duration-150",
                   active
                     ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white shadow-[0_10px_24px_-14px_var(--brand)]"
                     : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
@@ -482,6 +634,27 @@ export function GameBrowser({ stats }: GameBrowserProps) {
           </div>
         </div>
       </details>
+
+      {activeChips.length > 0 ? (
+        <div
+          aria-label="当前筛选条件"
+          className="mt-4 flex flex-wrap items-center gap-1.5"
+        >
+          <span className="text-[11px] text-muted-foreground">已筛选</span>
+          {activeChips.map((chip) => (
+            <button
+              key={chip.id}
+              type="button"
+              onClick={chip.clear}
+              aria-label={`移除筛选：${chip.label}`}
+              className="group inline-flex h-7 items-center gap-1 rounded-full border border-brand/25 bg-brand/[0.07] px-2.5 text-[11px] font-medium text-brand transition-colors hover:bg-brand/15 focus-visible:ring-2 focus-visible:ring-brand/40 focus-visible:outline-none"
+            >
+              {chip.label}
+              <X className="size-3 opacity-60 transition-opacity group-hover:opacity-100" />
+            </button>
+          ))}
+        </div>
+      ) : null}
 
       <div className="mt-4 flex flex-col gap-3 border-t border-border pt-4 lg:flex-row lg:items-center lg:justify-between">
         <p aria-live="polite" className="text-[13px] leading-6 text-muted-foreground">

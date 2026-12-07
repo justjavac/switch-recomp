@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { BackToTop } from "@/components/back-to-top";
 import { ThemeProvider } from "@/components/theme-provider";
 import { featuredGame } from "@/lib/games";
 import { siteConfig } from "@/lib/site";
@@ -134,6 +135,7 @@ export default function RootLayout({
             </main>
             <SiteFooter />
           </div>
+          <BackToTop />
         </ThemeProvider>
       </body>
     </html>
