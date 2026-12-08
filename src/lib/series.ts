@@ -1366,6 +1366,60 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "改编自同名剧集的动作系列，围绕桑尼代尔的吸血鬼与恶魔狩猎展开。",
   },
+  {
+    slug: "gradius",
+    name: "宇宙巡航机",
+    description:
+      "科乐美的经典横版射击系列，以能量胶囊升级与多路线关卡为核心。",
+  },
+  {
+    slug: "world-driver-championship",
+    name: "世界车手锦标赛",
+    description:
+      "N64 时代的写实竞速作品，以高细节赛道与拟真驾驶手感为特色。",
+  },
+  {
+    slug: "dragon-valor",
+    name: "龙之勇者",
+    description:
+      "南梦宫的动作 RPG 系列，以龙骑士家族与多结局叙事为特色。",
+  },
+  {
+    slug: "shinobido",
+    name: "忍道",
+    description:
+      "Acquire 的忍者潜行动作系列，以高自由度任务与三方势力委托为核心。",
+  },
+  {
+    slug: "inazuma-eleven",
+    name: "闪电十一人",
+    description:
+      "Level-5 的足球收集养成 RPG 系列，以超必杀技与队伍养成为特色。",
+  },
+  {
+    slug: "tiger-woods",
+    name: "泰格伍兹",
+    description:
+      "EA 的高尔夫模拟系列，以职业球手、真实球场与生涯模式为核心。",
+  },
+  {
+    slug: "destroy-all-humans",
+    name: "毁灭全人类",
+    description:
+      "以 1950 年代外星人入侵为背景的动作系列，强调念力、飞碟与黑色幽默。",
+  },
+  {
+    slug: "hogs-of-war",
+    name: "猪战",
+    description:
+      "以一战为背景的回合制战术系列，用猪猡小队与搞笑武器展开战场对决。",
+  },
+  {
+    slug: "muppet",
+    name: "布偶",
+    description:
+      "以布偶家族为角色的游戏系列，涵盖竞速与派对玩法。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

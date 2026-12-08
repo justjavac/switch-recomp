@@ -801,4 +801,24 @@ export const projectNotes: Record<string, string> = {
   "halo-2-recomp": "Windows，60 FPS + Insignia",
   // 耀西岛
   "sma3-recomp": "Android，幽灵回放",
+  // 宇宙巡航机 ReBirth
+  "gradius-rebirth-recomp": "Win / Linux，WiiWare 重编译",
+  // 世界车手锦标赛
+  "wdc-recomp": "Windows，实验性",
+  // 龙之勇者
+  "dragon-valor-recomp": "Windows，无需 BIOS",
+  // 忍道：戒
+  "shinobido-recomp": "Win / Linux，可通关",
+  // 瑞奇与叮当
+  "ratchet-recomp": "Windows，安装器",
+  // 闪电十一人 3
+  "ie3-ogre-recomp": "Windows，NDS 重编译",
+  // 泰格伍兹 2004
+  "tiger-woods-2004-recomp": "Windows，宽屏 + 键鼠",
+  // 毁灭全人类
+  "destroy-all-humans-recomp": "Windows，开发中",
+  // 猪战
+  "hogs-of-war-recomp": "Windows，可通关",
+  // 布偶赛车狂热
+  "muppet-racemania-recomp": "Win / Linux，16:9 60 FPS",
 };
