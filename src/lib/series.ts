@@ -1342,6 +1342,30 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "Criterion 的街机竞速系列，以危险驾驶、撞车演出与高速冲刺为核心。",
   },
+  {
+    slug: "sunset-riders",
+    name: "落日骑士",
+    description:
+      "科乐美的西部跑射系列，以赏金猎人、多人合作与夸张演出为特色。",
+  },
+  {
+    slug: "nightmare-creatures",
+    name: "噩梦鬼魅",
+    description:
+      "维多利亚哥特风的动作恐怖系列，以连招战斗与变异怪物为特色。",
+  },
+  {
+    slug: "vampire-night",
+    name: "吸血鬼之夜",
+    description:
+      "世嘉与南梦宫合作的光枪射击系列，以哥特场景与吸血鬼狩猎为核心。",
+  },
+  {
+    slug: "buffy",
+    name: "吸血鬼猎人巴菲",
+    description:
+      "改编自同名剧集的动作系列，围绕桑尼代尔的吸血鬼与恶魔狩猎展开。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

@@ -783,4 +783,22 @@ export const projectNotes: Record<string, string> = {
   "bf2-mc-recomp": "Windows，离线单人 beta",
   // 烈火战车 1–4
   "twisted-metal-1234-recomp": "Windows，四作统一启动器",
+  // 落日骑士
+  "sunset-riders-recomp": "Windows，本地四人 + 实验联机",
+  // 哈利·波特与阿兹卡班的囚徒
+  "hp-poa-recomp": "Windows，D3D12 可通关",
+  // 噩梦鬼魅 II
+  "nightmare-creatures-2-recomp": "全平台，psxrecomp",
+  // 魂斗罗 ReBirth
+  "contra-rebirth-recomp": "Win / Linux，WiiWare 重编译",
+  // 吸血鬼之夜
+  "vampire-night-recomp": "Windows，System 246 街机版",
+  // 吸血鬼猎人巴菲
+  "buffy-recomp": "macOS，内置 28 个成就",
+  // 古惑狼赛车：团队竞速
+  "cttr-recomp": "Windows，ps2-native-recomp",
+  // 光环 2
+  "halo-2-recomp": "Windows，60 FPS + Insignia",
+  // 耀西岛
+  "sma3-recomp": "Android，幽灵回放",
 };
