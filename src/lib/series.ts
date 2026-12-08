@@ -1312,6 +1312,36 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "马力欧世界观下的网球系列，以蓄力击球、角色属性与多样化场地为特色。",
   },
+  {
+    slug: "super-monkey-ball",
+    name: "超级猴子球",
+    description:
+      "世嘉的滚球动作系列，通过倾斜赛道让猴子球抵达终点，兼具派对小游戏。",
+  },
+  {
+    slug: "g-police",
+    name: "G-Police",
+    description:
+      "以未来殖民地都市为舞台的飞行射击系列，围绕武装悬浮艇与警察行动展开。",
+  },
+  {
+    slug: "mechassault",
+    name: "机甲先锋",
+    description:
+      "Xbox 时代的机甲动作系列，以夺取机甲、载具支援与多人对战为特色。",
+  },
+  {
+    slug: "max-payne",
+    name: "马克思佩恩",
+    description:
+      "以子弹时间与黑色电影叙事闻名的第三人称射击系列。",
+  },
+  {
+    slug: "burnout",
+    name: "Burnout",
+    description:
+      "Criterion 的街机竞速系列，以危险驾驶、撞车演出与高速冲刺为核心。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

@@ -763,4 +763,24 @@ export const projectNotes: Record<string, string> = {
   "sims-recomp": "Win / Linux，D3D12 / Vulkan",
   // 马力欧网球
   "mario-tennis-recomp": "Windows，RT64",
+  // 超级猴子球 豪华版
+  "smbd-recomp": "Win / Linux，1.0.0 已发布",
+  // G-Police
+  "g-police-recomp": "Windows，双光盘运行时",
+  // 机甲先锋 2
+  "mechassault-2-recomp": "Windows，离线机器人对战",
+  // 恐龙猎人：狂怒之战
+  "turok-rage-wars-recomp": "Win / Linux，RT64",
+  // 骷髅骑士 II
+  "medievil-2-recomp": "全平台，psxrecomp",
+  // 马克思佩恩
+  "max-payne-recomp": "Win / macOS，可玩",
+  // 生化危机 3
+  "re3-recomp": "全平台，v0.1.4",
+  // Burnout
+  "burnout-recomp": "Windows，0.1.0 早期版",
+  // 战地 2：现代战争
+  "bf2-mc-recomp": "Windows，离线单人 beta",
+  // 烈火战车 1–4
+  "twisted-metal-1234-recomp": "Windows，四作统一启动器",
 };
