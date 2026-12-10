@@ -10,6 +10,15 @@ export const metadata: Metadata = {
   title: "平台支持",
   description:
     "查看每个目标平台可用游戏与移植项目数量，并进入 Windows、Linux、macOS、Android 与 iOS / iPadOS 的平台聚合页。",
+  keywords: [
+    "Switch Windows 移植",
+    "Switch Linux 移植",
+    "Switch macOS 移植",
+    "Switch Android 移植",
+    "Switch iOS 移植",
+    "跨平台 游戏移植",
+    "原生移植 平台支持",
+  ],
   alternates: {
     canonical: "/platforms",
   },

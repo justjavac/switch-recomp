@@ -11,6 +11,16 @@ export const metadata: Metadata = {
   title: "游戏系列",
   description:
     "按系列浏览 Switch 游戏的原生移植项目：塞尔达传说、宝可梦、超级马力欧、密特罗德、异度神剑、火焰纹章等。",
+  keywords: [
+    "Switch 游戏系列",
+    "Switch 系列移植",
+    "Switch recomp 系列",
+    "塞尔达传说 移植",
+    "宝可梦 移植",
+    "马力欧 移植",
+    "密特罗德 移植",
+    "异度神剑 移植",
+  ],
   alternates: {
     canonical: "/series",
   },

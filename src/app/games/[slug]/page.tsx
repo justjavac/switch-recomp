@@ -54,10 +54,12 @@ export async function generateMetadata({
       game.titleZh,
       game.titleEn,
       game.series,
+      game.console,
       game.genre,
       "Switch 重编译",
       "Switch 移植",
       "PC 移植",
+      "原生移植",
       ...game.platforms.map(
         (id) =>
           platforms.find((platform) => platform.id === id)?.label ?? id,

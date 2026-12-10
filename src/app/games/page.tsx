@@ -11,6 +11,15 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "游戏库",
   description: `浏览全部 ${games.length} 款游戏，支持按原作主机、目标平台、类型、状态筛选与分页排序，共 ${projects.length} 个原生移植项目。`,
+  keywords: [
+    "Switch 游戏移植",
+    "Switch 原生移植",
+    "Switch recomp",
+    "Switch 重编译",
+    "游戏移植库",
+    "静态重编译项目",
+    "原生移植项目",
+  ],
   alternates: {
     canonical: "/games",
   },
