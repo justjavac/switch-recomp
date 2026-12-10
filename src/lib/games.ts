@@ -456,6 +456,12 @@ const recentlyAdded: Record<string, string> = {
   "destroy-all-humans": "2026-12-08",
   "hogs-of-war": "2026-12-08",
   "muppet-racemania": "2026-12-08",
+  "viewtiful-joe": "2026-12-10",
+  "illbleed": "2026-12-10",
+  "metropolis-street-racer": "2026-12-10",
+  "ssx-on-tour": "2026-12-10",
+  "project-diva-extend": "2026-12-10",
+  "star-wars-battlefront-elite-squadron": "2026-12-10",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -3535,7 +3541,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#1a1a1a] via-[#0d0d0d] to-[#050505]",
     blurb:
       "Criterion 打造的枪战 FPS，以可破坏场景与电影化演出著称。",
-    projectIds: ["black-xbe-recomp"],
+    projectIds: ["black-xbe-recomp", "black-win-recomp"],
   },
   {
     slug: "mario-kart-ds",
@@ -5789,7 +5795,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#1a1a1a] via-[#0d0d0d] to-[#050505]",
     blurb:
       "《GTA III》的前传，以自由城黑帮火并为背景，首次加入摩托车与更完整的任务结构。",
-    projectIds: ["gta-lcs-recomp"],
+    projectIds: ["gta-lcs-recomp", "gta-lcs-win-recomp"],
   },
   {
     slug: "dark-cloud",
@@ -6378,6 +6384,90 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "以布偶家族为角色的卡丁车竞速，穿梭电影片场赛道，收集道具并解锁隐藏角色。",
     projectIds: ["muppet-racemania-recomp"],
+  },
+  {
+    slug: "viewtiful-joe",
+    titleZh: "红侠乔伊",
+    titleEn: "Viewtiful Joe",
+    series: "红侠乔伊",
+    year: 2003,
+    console: "Nintendo GameCube",
+    category: "action",
+    icon: WandSparkles,
+    cover: "from-[#1a0e0e] via-[#0f0707] to-[#050202]",
+    blurb:
+      "四叶草工作室打造的风格化横版动作，电影感的 VFX 技能让普通玩家拥有成为超级英雄的体验。",
+    projectIds: ["viewtiful-joe-recomp"],
+  },
+  {
+    slug: "illbleed",
+    titleZh: "Illbleed",
+    titleEn: "Illbleed",
+    series: "Illbleed",
+    year: 2001,
+    console: "Dreamcast",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#1a1418] via-[#0e0a10] to-[#050306]",
+    blurb:
+      "恐怖电影主题的生存冒险，玩家需要在废弃游乐园中面对各种惊悚场景并找出恐怖电影的导演。",
+    projectIds: ["illbleed-recomp"],
+  },
+  {
+    slug: "metropolis-street-racer",
+    titleZh: "Metropolis Street Racer",
+    titleEn: "Metropolis Street Racer",
+    series: "Metropolis Street Racer",
+    year: 2000,
+    console: "Dreamcast",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#0e141a] via-[#070a0e] to-[#020305]",
+    blurb:
+      "Bizarre Creations 打造的 Dreamcast 竞速大作，以旧金山、东京和伦敦三大都市为赛道的街机赛车经典。",
+    projectIds: ["metropolis-street-racer-recomp"],
+  },
+  {
+    slug: "ssx-on-tour",
+    titleZh: "SSX On Tour",
+    titleEn: "SSX On Tour",
+    series: "SSX",
+    year: 2005,
+    console: "PlayStation Portable",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#101a1e] via-[#090f12] to-[#030506]",
+    blurb:
+      "EA 的极限滑雪系列 PSP 专属作品，融入滑板与单板两种玩法，挑战险峻赛道与惊人特技。",
+    projectIds: ["ssx-on-tour-recomp"],
+  },
+  {
+    slug: "project-diva-extend",
+    titleZh: "初音未来：歌姬计划 extend",
+    titleEn: "Hatsune Miku: Project DIVA extend",
+    series: "初音未来 Project DIVA",
+    year: 2011,
+    console: "PlayStation Portable",
+    category: "rhythm",
+    icon: Music,
+    cover: "from-[#10141a] via-[#090b10] to-[#030406]",
+    blurb:
+      "SEGA 发行的初音未来节奏游戏 PSP 增强版，收录多首人气乐曲、编辑模式与额外 DLC 内容。",
+    projectIds: ["diva-extend-recomp"],
+  },
+  {
+    slug: "star-wars-battlefront-elite-squadron",
+    titleZh: "星球大战：精英中队",
+    titleEn: "Star Wars Battlefront: Elite Squadron",
+    series: "星球大战",
+    year: 2009,
+    console: "PlayStation Portable",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a140e] via-[#0e0a07] to-[#050302]",
+    blurb:
+      "Rebellion 开发的 PSP 专属星球大战射击，结合地面与太空战斗，玩家可在陆地载具和战斗机之间切换。",
+    projectIds: ["swbes-recomp"],
   },
 ];
 

@@ -821,4 +821,20 @@ export const projectNotes: Record<string, string> = {
   "hogs-of-war-recomp": "Windows，可通关",
   // 布偶赛车狂热
   "muppet-racemania-recomp": "Win / Linux，16:9 60 FPS",
+  // 红侠乔伊
+  "viewtiful-joe-recomp": "Windows，GameCube 重编译",
+  // Illbleed
+  "illbleed-recomp": "Windows，Dreamcast 重编译，预发布",
+  // Metropolis Street Racer
+  "metropolis-street-racer-recomp": "Win / Linux / macOS，Vulkan 1-8x 分辨率",
+  // SSX On Tour
+  "ssx-on-tour-recomp": "Win / Linux，PSP 重编译",
+  // 初音未来 Project DIVA extend
+  "diva-extend-recomp": "Windows，日/英/西三语，30/60 FPS",
+  // 星球大战：精英中队
+  "swbes-recomp": "Windows，原生键鼠，支持 Mod",
+  // GTA 自由城故事（Windows）
+  "gta-lcs-win-recomp": "Windows，PS2 重编译，公测阶段",
+  // BLACK（Windows）
+  "black-win-recomp": "Windows，Xbox 原版重编译",
 };

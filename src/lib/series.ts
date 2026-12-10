@@ -1420,6 +1420,30 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "以布偶家族为角色的游戏系列，涵盖竞速与派对玩法。",
   },
+  {
+    slug: "viewtiful-joe",
+    name: "红侠乔伊",
+    description:
+      "四叶草工作室打造的风格化横版动作系列，以电影感的 VFX 技能著称。",
+  },
+  {
+    slug: "illbleed",
+    name: "Illbleed",
+    description:
+      "恐怖电影主题的生存冒险系列，以惊悚氛围和电影导演对抗为核心玩法。",
+  },
+  {
+    slug: "metropolis-street-racer",
+    name: "Metropolis Street Racer",
+    description:
+      "Dreamcast 平台的都市街机赛车系列，以三大真实都市为赛道。",
+  },
+  {
+    slug: "project-diva",
+    name: "初音未来 Project DIVA",
+    description:
+      "SEGA 发行的初音未来节奏游戏系列，以 Vocaloid 乐曲和可爱演出为特色。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
