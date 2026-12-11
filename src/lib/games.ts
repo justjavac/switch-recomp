@@ -50,7 +50,8 @@ export type GameConsole =
   | "Xbox 360"
   | "Xbox"
   | "iOS / Android"
-  | "Windows / Mac";
+  | "Windows / Mac"
+  | "Steam";
 
 export type Game = {
   slug: string;
@@ -84,6 +85,8 @@ const genres: Record<CategoryId, string> = {
   racing: "竞速",
   rhythm: "音乐节奏",
   simulation: "生活模拟",
+  sports: "体育",
+  party: "派对",
 };
 
 const statusRank: Record<StatusId, number> = {
@@ -462,6 +465,15 @@ const recentlyAdded: Record<string, string> = {
   "ssx-on-tour": "2026-12-10",
   "project-diva-extend": "2026-12-10",
   "star-wars-battlefront-elite-squadron": "2026-12-10",
+  "fifa-street": "2026-12-11",
+  "draconus": "2026-12-11",
+  "toy-commander": "2026-12-11",
+  "ecco-the-dolphin-defender-of-the-future": "2026-12-11",
+  "sonic-shuffle": "2026-12-11",
+  "sf-rush-2049": "2026-12-11",
+  "final-fantasy-xiii": "2026-12-11",
+  "despiria": "2026-12-11",
+  "army-men-sarges-heroes": "2026-12-11",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -6468,6 +6480,132 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "Rebellion 开发的 PSP 专属星球大战射击，结合地面与太空战斗，玩家可在陆地载具和战斗机之间切换。",
     projectIds: ["swbes-recomp"],
+  },
+  {
+    slug: "fifa-street",
+    titleZh: "FIFA Street",
+    titleEn: "FIFA Street",
+    series: "EA Sports FIFA",
+    year: 2012,
+    console: "Xbox 360",
+    category: "sports",
+    icon: Crosshair,
+    cover: "from-[#1a140e] via-[#0e0a07] to-[#050302]",
+    blurb:
+      "EA 发行的街头足球系列第四作，主打花式技巧与 5v5 小型场地对战。",
+    projectIds: ["fifa-street-recomp"],
+  },
+  {
+    slug: "draconus",
+    titleZh: "Draconus：龙血",
+    titleEn: "Draconus: Cult of the Wyrm",
+    series: "Draconus",
+    year: 2000,
+    console: "Dreamcast",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#1a1010] via-[#0e0808] to-[#050202]",
+    blurb:
+      "Treyarch 开发的 Dreamcast 动作冒险，以龙族传说和凯尔特神话为背景的奇幻砍杀。",
+    projectIds: ["draconus-recomp"],
+  },
+  {
+    slug: "toy-commander",
+    titleZh: "Toy Commander",
+    titleEn: "Toy Commander",
+    series: "Toy Commander",
+    year: 1999,
+    console: "Dreamcast",
+    category: "action",
+    icon: Sparkles,
+    cover: "from-[#1a1a0e] via-[#0e0e07] to-[#050502]",
+    blurb:
+      "No Cliché / Sega 打造的 Dreamcast 玩具兵团动作游戏，操控各式玩具载具对抗熊孩子们。",
+    projectIds: ["toy-commander-recomp"],
+  },
+  {
+    slug: "ecco-the-dolphin-defender-of-the-future",
+    titleZh: "Ecco 海豚：守护者",
+    titleEn: "Ecco the Dolphin: Defender of the Future",
+    series: "Ecco",
+    year: 2000,
+    console: "Dreamcast",
+    category: "action",
+    icon: CircleDot,
+    cover: "from-[#0e1a1a] via-[#070e0e] to-[#020505]",
+    blurb:
+      "Appaloosa Interactive 为 Dreamcast 打造的海豚冒险，跨越五大关探索时间与海洋的奥秘。",
+    projectIds: ["ecco-dolphin-recomp"],
+  },
+  {
+    slug: "sonic-shuffle",
+    titleZh: "Sonic Shuffle",
+    titleEn: "Sonic Shuffle",
+    series: "刺猬索尼克",
+    year: 2000,
+    console: "Dreamcast",
+    category: "party",
+    icon: Sparkles,
+    cover: "from-[#0e101a] via-[#07080e] to-[#020305]",
+    blurb:
+      "SEGA 为 Dreamcast 推出的索尼克派对游戏，4 人同玩棋盘 + 迷你游戏，由 Hudson Soft 开发。",
+    projectIds: ["sonic-shuffle-recomp"],
+  },
+  {
+    slug: "sf-rush-2049",
+    titleZh: "旧金山 Rush 2049",
+    titleEn: "San Francisco Rush 2049",
+    series: "Rush",
+    year: 1999,
+    console: "Dreamcast",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#14141a] via-[#0a0a0e] to-[#030305]",
+    blurb:
+      "Midway 发行的街机赛车系列 Dreamcast 移植版，以后现代 SF 赛道和空中特技著称。",
+    projectIds: ["sf-rush-2049-recomp"],
+  },
+  {
+    slug: "final-fantasy-xiii",
+    titleZh: "最终幻想 XIII",
+    titleEn: "FINAL FANTASY XIII",
+    series: "最终幻想",
+    year: 2009,
+    console: "Steam",
+    category: "rpg",
+    icon: Sparkles,
+    cover: "from-[#0e0e1a] via-[#07070e] to-[#020205]",
+    blurb:
+      "Square Enix 的科幻 JRPG 大作，以 Cocoon / Pulse 双世界为舞台的线性叙事巨制。",
+    projectIds: ["ffxiii-recomp"],
+  },
+  {
+    slug: "despiria",
+    titleZh: "deSPIRIA",
+    titleEn: "deSPIRIA",
+    series: "deSPIRIA",
+    year: 2000,
+    console: "Dreamcast",
+    category: "rpg",
+    icon: CircleDot,
+    cover: "from-[#140e1a] via-[#0a070e] to-[#030205]",
+    blurb:
+      "Atlus 为 Dreamcast 打造的暗黑幻想 RPG，以灵魂与身体分离为核心设定的独特作品。",
+    projectIds: ["despiria-recomp"],
+  },
+  {
+    slug: "army-men-sarges-heroes",
+    titleZh: "玩具兵大战：Sarge's Heroes",
+    titleEn: "Army Men: Sarge's Heroes",
+    series: "玩具兵大战",
+    year: 1999,
+    console: "Dreamcast",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#10140e] via-[#090a07] to-[#030402]",
+    blurb:
+      "3DO 发行的玩具兵人系列 Dreamcast 移植，在真人世界中指挥塑料士兵展开一场奇妙的战争。",
+    projectIds: ["army-men-recomp"],
   },
 ];
 

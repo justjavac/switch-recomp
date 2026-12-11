@@ -1444,6 +1444,48 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "SEGA 发行的初音未来节奏游戏系列，以 Vocaloid 乐曲和可爱演出为特色。",
   },
+  {
+    slug: "ea-sports-fifa",
+    name: "EA Sports FIFA",
+    description:
+      "EA Sports 发行的 FIFA 足球系列，涵盖主线作品、街头版本与各种衍生。",
+  },
+  {
+    slug: "draconus",
+    name: "Draconus",
+    description:
+      "以龙族传说和凯尔特神话为背景的奇幻动作冒险系列。",
+  },
+  {
+    slug: "toy-commander",
+    name: "Toy Commander",
+    description:
+      "No Cliché 打造的 Dreamcast 玩具兵团动作系列。",
+  },
+  {
+    slug: "ecco",
+    name: "Ecco",
+    description:
+      "Appaloosa Interactive 开发的海豚冒险系列，跨越多代主机。",
+  },
+  {
+    slug: "hedgehog-sonic",
+    name: "刺猬索尼克",
+    description:
+      "SEGA 标志性的蓝色刺猬索尼克系列，涵盖横版、竞速、派对等多种玩法。",
+  },
+  {
+    slug: "despiria",
+    name: "deSPIRIA",
+    description:
+      "Atlus Dreamcast 平台发行的暗黑幻想 RPG，以灵魂与身体分离为核心。",
+  },
+  {
+    slug: "army-men",
+    name: "玩具兵大战",
+    description:
+      "3DO 发行的玩具兵人系列，玩家在真人世界中指挥塑料士兵作战。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

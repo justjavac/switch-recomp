@@ -837,4 +837,22 @@ export const projectNotes: Record<string, string> = {
   "gta-lcs-win-recomp": "Windows，PS2 重编译，公测阶段",
   // BLACK（Windows）
   "black-win-recomp": "Windows，Xbox 原版重编译",
+  // FIFA Street
+  "fifa-street-recomp": "Windows，Xbox 360 重编译，支持在线",
+  // Draconus
+  "draconus-recomp": "Windows，Dreamcast 重编译，Vulkan",
+  // Toy Commander
+  "toy-commander-recomp": "Win / Linux / macOS / iOS，Dreamcast 重编译",
+  // Ecco 海豚
+  "ecco-dolphin-recomp": "Linux / Windows，Dreamcast 重编译",
+  // Sonic Shuffle
+  "sonic-shuffle-recomp": "Win / macOS / Android，Dreamcast 重编译",
+  // SF Rush 2049
+  "sf-rush-2049-recomp": "Win / Android，Dreamcast 重编译",
+  // 最终幻想 XIII
+  "ffxiii-recomp": "Win / Linux / macOS / Android，Steam 版重编译",
+  // deSPIRIA
+  "despiria-recomp": "Windows，Dreamcast 重编译，内置英化",
+  // 玩具兵大战
+  "army-men-recomp": "Win / Linux，Dreamcast 重编译",
 };

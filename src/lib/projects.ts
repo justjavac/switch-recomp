@@ -35,7 +35,9 @@ export type CategoryId =
   | "donkey-kong"
   | "racing"
   | "rhythm"
-  | "simulation";
+  | "simulation"
+  | "sports"
+  | "party";
 
 export type CategoryFilterId = "all" | CategoryId;
 export type PlatformId = "windows" | "linux" | "macos" | "android" | "ios";
@@ -7832,6 +7834,141 @@ export const projects: Project[] = [
     description:
       "Xbox 原版静态重编译，Direct3D 11 渲染，键鼠 + 手柄支持，内置视频设置与 PC 启动器，需自备 Xbox 原版镜像或 default.xbe。",
     aliases: ["black", "black 2006", "xbox", "fps"],
+  },
+  {
+    id: "fifa-street-recomp",
+    titleZh: "FIFA Street（PC 移植）",
+    game: "FIFA Street",
+    repo: "samuelit0davila/fifa-street-pc-port",
+    host: "github",
+    stars: 544,
+    category: "sports",
+    platforms: ["windows"],
+    status: "beta",
+    icon: Crosshair,
+    description:
+      "Xbox 360 版静态重编译，Direct3D 12 与 Vulkan 双渲染器，支持在线多人对战，400+ FPS，需自备 Xbox 360 原版 ISO。",
+    aliases: ["fifa street", "fifa street 2012", "足球", "街头足球", "xbox 360"],
+  },
+  {
+    id: "draconus-recomp",
+    titleZh: "Draconus：龙血（PC 移植）",
+    game: "Draconus: Cult of the Wyrm",
+    repo: "GnomeChimpsky/Draconus-Recomp",
+    host: "github",
+    stars: 6,
+    category: "action",
+    platforms: ["windows"],
+    status: "beta",
+    icon: Sword,
+    description:
+      "Dreamcast 动作冒险游戏静态重编译，SH-4 代码转 C++20，Vulkan 渲染，支持 1-6x 分辨率、超宽屏、现代双摇杆布局，已通关前 6 关。",
+    aliases: ["draconus", "cult of the wyrm", "dragon's blood", "龙血", "dreamcast"],
+  },
+  {
+    id: "toy-commander-recomp",
+    titleZh: "Toy Commander（PC 移植）",
+    game: "Toy Commander",
+    repo: "Qilin1066/ToyCommander--QilinRecomp",
+    host: "github",
+    stars: 6,
+    category: "action",
+    platforms: ["windows", "linux", "macos", "ios"],
+    status: "experimental",
+    icon: Sparkles,
+    description:
+      "Dreamcast 动作游戏静态重编译，Vulkan 1.3 渲染，支持 1-8x 分辨率、MSAA/SMAA/FSR、纹理包与最多 4 人同玩，可在 Windows/Linux/macOS/iOS 运行。",
+    aliases: ["toy commander", "玩具指挥官", "dreamcast"],
+  },
+  {
+    id: "ecco-dolphin-recomp",
+    titleZh: "Ecco 海豚：守护者（PC 移植）",
+    game: "Ecco the Dolphin: Defender of the Future",
+    repo: "cherryduck/ecco-the-dolphin-defender-of-the-future-recomp",
+    host: "github",
+    stars: 3,
+    category: "action",
+    platforms: ["linux", "windows"],
+    status: "playable",
+    icon: CircleDot,
+    description:
+      "Dreamcast 版静态重编译，SH-4 代码转 C++，Vulkan 渲染，支持超宽屏（无拉伸）、8x 分辨率、高刷新率，Linux 已完整通关。",
+    aliases: ["ecco the dolphin", "ecco 海豚", "守护者", "dreamcast"],
+  },
+  {
+    id: "sonic-shuffle-recomp",
+    titleZh: "Sonic Shuffle（PC 移植）",
+    game: "Sonic Shuffle",
+    repo: "ch1ppyone/shuffle-recomp",
+    host: "github",
+    stars: 5,
+    category: "party",
+    platforms: ["windows", "macos", "android"],
+    status: "playable",
+    icon: Sparkles,
+    description:
+      "Dreamcast 索尼克派对游戏静态重编译，SDL3 + Vulkan 运行时，支持 Windows x64、macOS Apple Silicon、Android arm64，Linux 计划中。",
+    aliases: ["sonic shuffle", "索尼克派对", "dreamcast", "sega"],
+  },
+  {
+    id: "sf-rush-2049-recomp",
+    titleZh: "旧金山 Rush 2049（PC 移植）",
+    game: "San Francisco Rush 2049",
+    repo: "Cris9870/rush2049-recomp",
+    host: "github",
+    stars: 5,
+    category: "racing",
+    platforms: ["windows", "android"],
+    status: "beta",
+    icon: Car,
+    description:
+      "Dreamcast 街机赛车静态重编译，SH-4 代码转 C++，原生 Windows 与 Android（含 TV Box）运行，支持超宽屏与高分辨率，需自备欧版 Redump 镜像。",
+    aliases: ["rush 2049", "sf rush", "san francisco rush", "旧金山", "dreamcast", "赛车"],
+  },
+  {
+    id: "ffxiii-recomp",
+    titleZh: "最终幻想 XIII（PC 重编译）",
+    game: "FINAL FANTASY XIII",
+    repo: "ps4star/WhiteRecomp",
+    host: "github",
+    stars: 265,
+    category: "rpg",
+    platforms: ["windows", "linux", "macos", "android"],
+    status: "playable",
+    icon: Sparkles,
+    description:
+      "FINAL FANTASY XIII x86 代码静态重编译为多平台原生程序，从你的 Steam 版本构建，支持 Windows（含 Steam Deck）、Linux、macOS、Android，性能优于原版。",
+    aliases: ["ff13", "ffxiii", "最终幻想13", "最终幻想 XIII", "final fantasy xiii"],
+  },
+  {
+    id: "despiria-recomp",
+    titleZh: "deSPIRIA（PC 移植）",
+    game: "deSPIRIA",
+    repo: "goodshepherd23/deSPIRIA-DreamRecomp",
+    host: "github",
+    stars: 7,
+    category: "rpg",
+    platforms: ["windows"],
+    status: "beta",
+    icon: CircleDot,
+    description:
+      "Atlus Dreamcast RPG 静态重编译，基于 dream-recomp，内置英文 fan translation，支持 Windows 原生运行、键盘与 SDL 手柄。",
+    aliases: ["despiria", "despiria", "dreamcast", "atlus"],
+  },
+  {
+    id: "army-men-recomp",
+    titleZh: "玩具兵大战：Sarge's Heroes（PC 移植）",
+    game: "Army Men: Sarge's Heroes",
+    repo: "theurbanninja1993-sketch/army-men-sarges-heroes-recomp",
+    host: "github",
+    stars: 6,
+    category: "action",
+    platforms: ["windows", "linux"],
+    status: "beta",
+    icon: Crosshair,
+    description:
+      "Dreamcast 版静态重编译，modern 键鼠控制 + 鼠标视角 + 宽屏，支持 Windows 与 Linux，多关卡已验证，需自备欧版或美版镜像。",
+    aliases: ["army men", "sarge's heroes", "玩具兵大战", "dreamcast"],
   },
 ];
 
