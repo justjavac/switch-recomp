@@ -487,6 +487,13 @@ const recentlyAdded: Record<string, string> = {
   "xc1de-switch2": "2026-12-11",
   "shining-force-neo": "2026-12-11",
   "harvest-moon-animal-parade": "2026-12-11",
+  "dead-rising-2-case-west": "2026-12-11",
+  "battlefield-1943": "2026-12-11",
+  "fifa-world-cup-2014-brazil": "2026-12-11",
+  "fear": "2026-12-11",
+  "cod-modern-warfare-3": "2026-12-11",
+  "guardian-heroes": "2026-12-11",
+  "devils-third": "2026-12-11",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -896,7 +903,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#1b2a45] via-[#0d1522] to-[#05080b]",
     blurb:
       "两个敌对国家的六名少年少女并肩冒险，围绕「生命」与「送行」展开的宏大 JRPG。",
-    projectIds: ["xc3-recomp", "xc3-android"],
+    projectIds: ["xc3-recomp", "xc3-android", "xc3-ns2-recomp"],
   },
   {
     slug: "diablo-ii-resurrected",
@@ -2460,7 +2467,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#2c2418] via-[#16120c] to-[#070605]",
     blurb:
       "战地系列单人战役的转折点：B 连队四人在战火中插科打诨，可破坏场景与载具作战是招牌。",
-    projectIds: ["battlefield-bad-company-recomp"],
+    projectIds: ["battlefield-bad-company-recomp", "bf1943-bc-recomp"],
   },
   {
     slug: "wario-world",
@@ -6787,6 +6794,104 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "Wii 上的 Harvest Moon 作品，玩家经营牧场、照顾动物并与小镇居民建立关系。",
     projectIds: ["harvest-moon-animal-parade-recomp"],
+  },
+  {
+    slug: "dead-rising-2-case-west",
+    titleZh: "丧尸围城 2：Case West",
+    titleEn: "Dead Rising 2: Case West",
+    series: "丧尸围城",
+    year: 2010,
+    console: "Xbox 360",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#2a1c14] via-[#150e0a] to-[#070504]",
+    blurb:
+      "《丧尸围城 2》Xbox 360 独占后传：Chuck 与 Frank West 联手突袭 Phenotrans 研究所，支持双人在线合作。",
+    projectIds: ["dead-rising-2-case-west-recomp"],
+  },
+  {
+    slug: "battlefield-1943",
+    titleZh: "战地 1943",
+    titleEn: "Battlefield 1943",
+    series: "战地",
+    year: 2009,
+    console: "Xbox 360",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#2c2418] via-[#16120c] to-[#070605]",
+    blurb:
+      "战地系列的二战小型化尝试，三张经典地图（威克岛、珊瑚海、硫磺岛）支持 24 人对战。",
+    projectIds: ["bf1943-bc-recomp"],
+  },
+  {
+    slug: "fifa-world-cup-2014-brazil",
+    titleZh: "2014 FIFA 世界杯：巴西",
+    titleEn: "2014 FIFA World Cup Brazil",
+    series: "EA Sports FIFA",
+    year: 2014,
+    console: "Xbox 360",
+    category: "sports",
+    icon: Car,
+    cover: "from-[#141a14] via-[#0a0e08] to-[#030504]",
+    blurb:
+      "EA Sports 为 2014 巴西世界杯打造的官方足球游戏，完整预选赛与决赛圈队伍。",
+    projectIds: ["fifa-world-cup-2014-recomp"],
+  },
+  {
+    slug: "fear",
+    titleZh: "F.E.A.R.",
+    titleEn: "F.E.A.R.",
+    series: "F.E.A.R.",
+    year: 2005,
+    console: "Xbox 360",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#0e1014] via-[#07080a] to-[#020304]",
+    blurb:
+      "Monolith 的超自然 FPS 神作，Xbox 360 版比 PC 原版多 Instant Action 模式与额外关卡。",
+    projectIds: ["fear360-recomp"],
+  },
+  {
+    slug: "cod-modern-warfare-3",
+    titleZh: "使命召唤：现代战争 3",
+    titleEn: "Call of Duty: Modern Warfare 3",
+    series: "使命召唤",
+    year: 2011,
+    console: "Xbox 360",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1814] via-[#0d0c09] to-[#040302]",
+    blurb:
+      "Infinity Ward 与 Sledgehammer 联合开发的 MW 三部曲终章，全球规模的现代战争叙事。",
+    projectIds: ["mw3-recomp"],
+  },
+  {
+    slug: "guardian-heroes",
+    titleZh: "守护英雄",
+    titleEn: "Guardian Heroes",
+    series: "守护英雄",
+    year: 2011,
+    console: "Xbox 360",
+    category: "action",
+    icon: Swords,
+    cover: "from-[#140e1a] via-[#0a070e] to-[#030205]",
+    blurb:
+      "Treasure 的横版动作经典 XBLA 移植版，原版是世嘉 Saturn 名作，2011 年重制上线。",
+    projectIds: ["guardian-heroes-recomp"],
+  },
+  {
+    slug: "devils-third",
+    titleZh: "恶魔第三",
+    titleEn: "Devil's Third",
+    series: "Devil's Third",
+    year: 2015,
+    console: "Nintendo Wii U",
+    category: "action",
+    icon: Swords,
+    cover: "from-[#1a0e0e] via-[#0e0707] to-[#050303]",
+    blurb:
+      "Valhalla Game Studios 打造的 Wii U 独占动作射击游戏，由《忍者龙剑传》制作人板垣伴信领军。",
+    projectIds: ["devils-third-recomp"],
   },
 ];
 
