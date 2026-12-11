@@ -1498,6 +1498,12 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "Sony 创造的软萌平台系列，玩家通过倾斜场景引导 LocoRoco 球体穿越奇幻世界。",
   },
+  {
+    slug: "anarchy-reigns",
+    name: "狂乱国度",
+    description:
+      "Platinum Games 打造的多人竞技场动作系列，Mad World 的精神续作，快节奏对战与独特视觉风格。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

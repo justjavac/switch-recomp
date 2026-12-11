@@ -869,4 +869,20 @@ export const projectNotes: Record<string, string> = {
   "naruto-clash-of-ninja-recomp": "Win / macOS / Linux，GameCube 重编译，6-9.5x 帧率",
   // 潜龙谍影
   "mgsone-recomp": "Windows，PS1 重编译，Vulkan 渲染，实验性",
+  // 黑暗之魂 2：原罪学者
+  "ds2-sotfs-recomp": "Android，Xbox 360 重编译，原生 arm64，Beta 可玩",
+  // 天诛 Z
+  "tenchu-z-pc-recomp": "Win / Linux，Xbox 360 重编译，D3D11 + 现代特性",
+  // 战神 II（第二个项目）
+  "god-of-war-2-recomp": "Windows，PS2 PAL 重编译，Vulkan 1.3，open beta",
+  // 狂乱国度
+  "anarchy-reigns-recomp": "Windows，Xbox 360 重编译，D3D12，Platinum 神作",
+  // 生化危机：黑暗编年史
+  "re-darkside-chronicles-recomp": "Win / Linux，Wii 重编译，光枪控制，Chapter 1 可玩",
+  // 异度神剑 1 DE Switch 2
+  "xc1de-switch2-recomp": "Windows，Switch 2 重编译，Vulkan 1.3，experimental",
+  // 光明力量 Neo
+  "shining-force-neo-recomp": "Windows，PS2 重编译，21:9 宽屏，60 FPS",
+  // 牧场物语：动物大游行
+  "harvest-moon-animal-parade-recomp": "Windows，Wii 重编译，experimental",
 };

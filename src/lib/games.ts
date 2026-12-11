@@ -481,6 +481,12 @@ const recentlyAdded: Record<string, string> = {
   "loco-roco": "2026-12-11",
   "fire-emblem-path-of-radiance": "2026-12-11",
   "naruto-clash-of-ninja": "2026-12-11",
+  "dark-souls-ii-scholar": "2026-12-11",
+  "anarchy-reigns": "2026-12-11",
+  "re-darkside-chronicles": "2026-12-11",
+  "xc1de-switch2": "2026-12-11",
+  "shining-force-neo": "2026-12-11",
+  "harvest-moon-animal-parade": "2026-12-11",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -3238,7 +3244,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#331a10] via-[#1a0d08] to-[#080604]",
     blurb:
       "奎托斯成为战神后遭宙斯背叛，踏上复仇之路，系列规模与演出全面升级。",
-    projectIds: ["gow2-hd-recomp"],
+    projectIds: ["gow2-hd-recomp", "god-of-war-2-recomp"],
   },
   {
     slug: "baroque",
@@ -4988,7 +4994,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#1a1010] via-[#0d0808] to-[#050404]",
     blurb:
       "忍者潜入暗杀经典系列的 Xbox 360 作品，开放任务与潜行暗杀。",
-    projectIds: ["tenchu-z-recomp"],
+    projectIds: ["tenchu-z-recomp", "tenchu-z-pc-recomp"],
   },
   {
     slug: "blood-wake",
@@ -6697,6 +6703,90 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "Tomy 发行的 GameCube 独占火影忍者格斗游戏，支持双人对战与剧情模式。",
     projectIds: ["naruto-clash-of-ninja-recomp"],
+  },
+  {
+    slug: "dark-souls-ii-scholar",
+    titleZh: "黑暗之魂 2：原罪学者",
+    titleEn: "Dark Souls II: Scholar of the First Sin",
+    series: "黑暗之魂",
+    year: 2015,
+    console: "Xbox 360",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#141210] via-[#0a0908] to-[#040302]",
+    blurb:
+      "FromSoftware 的经典受苦 RPG，原罪学者整合原版 DLC 并平衡难度，首次登上 Android 掌机。",
+    projectIds: ["ds2-sotfs-recomp"],
+  },
+  {
+    slug: "anarchy-reigns",
+    titleZh: "狂乱国度",
+    titleEn: "Anarchy Reigns",
+    series: "狂乱国度",
+    year: 2012,
+    console: "Xbox 360",
+    category: "action",
+    icon: Swords,
+    cover: "from-[#140e1a] via-[#0a070e] to-[#030205]",
+    blurb:
+      "Platinum Games 2012 年打造的多人竞技场动作游戏，Mad World 精神续作，节奏火爆但被市场遗忘。",
+    projectIds: ["anarchy-reigns-recomp"],
+  },
+  {
+    slug: "re-darkside-chronicles",
+    titleZh: "生化危机：黑暗编年史",
+    titleEn: "Resident Evil: The Darkside Chronicles",
+    series: "生化危机",
+    year: 2009,
+    console: "Nintendo Wii",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a0e0e] via-[#0e0707] to-[#040303]",
+    blurb:
+      "Wii 光枪射击作品，补完浣熊市事件与威斯克/吉尔剧情，由 Cavia 协助开发。",
+    projectIds: ["re-darkside-chronicles-recomp"],
+  },
+  {
+    slug: "xc1de-switch2",
+    titleZh: "异度神剑 1 决定版（Switch 2）",
+    titleEn: "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition",
+    series: "异度神剑",
+    year: 2025,
+    console: "Nintendo Switch 2",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#0e141a] via-[#070a0e] to-[#020305]",
+    blurb:
+      "Monolith Soft 2025 年发售的 Switch 2 增强版异度神剑 1 决定版，新硬件助力下原生移植 PC。",
+    projectIds: ["xc1de-switch2-recomp"],
+  },
+  {
+    slug: "shining-force-neo",
+    titleZh: "光明力量 Neo",
+    titleEn: "Shining Force Neo",
+    series: "光明力量",
+    year: 2005,
+    console: "PlayStation 2",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#14141a] via-[#0a0a0e] to-[#030305]",
+    blurb:
+      "SEGA 的光明力量系列 PS2 新作，继承 SRPG 传统并加入实时战斗元素。",
+    projectIds: ["shining-force-neo-recomp"],
+  },
+  {
+    slug: "harvest-moon-animal-parade",
+    titleZh: "牧场物语：动物大游行",
+    titleEn: "Harvest Moon: Animal Parade",
+    series: "牧场物语",
+    year: 2009,
+    console: "Nintendo Wii",
+    category: "rpg",
+    icon: Sprout,
+    cover: "from-[#0e1a10] via-[#070e08] to-[#020403]",
+    blurb:
+      "Wii 上的 Harvest Moon 作品，玩家经营牧场、照顾动物并与小镇居民建立关系。",
+    projectIds: ["harvest-moon-animal-parade-recomp"],
   },
 ];
 
