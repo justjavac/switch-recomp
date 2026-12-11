@@ -494,6 +494,9 @@ const recentlyAdded: Record<string, string> = {
   "cod-modern-warfare-3": "2026-12-11",
   "guardian-heroes": "2026-12-11",
   "devils-third": "2026-12-11",
+  "silent-hill-3": "2026-12-11",
+  "silent-hill-4": "2026-12-11",
+  "dark-souls-iii": "2026-12-11",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -5253,7 +5256,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#1a1a14] via-[#0d0d0a] to-[#050504]",
     blurb:
       "小岛秀夫的战术谍报经典，以无线电对话、心理战与电影化演出重新定义了潜入游戏。",
-    projectIds: ["mgs-recomp", "mgsone-recomp"],
+    projectIds: ["mgs-recomp", "mgsone-recomp", "metal-gear-solid-spanish-recomp"],
   },
   {
     slug: "a-link-to-the-past",
@@ -6892,6 +6895,48 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "Valhalla Game Studios 打造的 Wii U 独占动作射击游戏，由《忍者龙剑传》制作人板垣伴信领军。",
     projectIds: ["devils-third-recomp"],
+  },
+  {
+    slug: "silent-hill-3",
+    titleZh: "寂静岭 3",
+    titleEn: "Silent Hill 3",
+    series: "寂静岭",
+    year: 2003,
+    console: "PlayStation 2",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#140e0e] via-[#0a0707] to-[#030202]",
+    blurb:
+      "Konami 恐怖生存神作第三部，Heather Mason 在另一场噩梦醒来，PC / Switch 原版静态重编译。",
+    projectIds: ["sh3-pc-recomp"],
+  },
+  {
+    slug: "silent-hill-4",
+    titleZh: "寂静岭 4：房间",
+    titleEn: "Silent Hill 4: The Room",
+    series: "寂静岭",
+    year: 2004,
+    console: "Xbox",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#10100e] via-[#080807] to-[#030302]",
+    blurb:
+      "Konami 寂静岭系列的大胆作品：主角 Henry 困在 302 房，房间成了通往不同噩梦的传送门。",
+    projectIds: ["sh4-xbox-recomp"],
+  },
+  {
+    slug: "dark-souls-iii",
+    titleZh: "黑暗之魂 3",
+    titleEn: "Dark Souls III",
+    series: "黑暗之魂",
+    year: 2016,
+    console: "PlayStation 4",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb:
+      "FromSoftware 受苦 RPG 三部曲终章，PS4 版原生移植至 Android 掌机，Turnip Vulkan 驱动。",
+    projectIds: ["ds3-android-recomp"],
   },
 ];
 

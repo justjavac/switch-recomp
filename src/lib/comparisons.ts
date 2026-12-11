@@ -885,4 +885,12 @@ export const projectNotes: Record<string, string> = {
   "shining-force-neo-recomp": "Windows，PS2 重编译，21:9 宽屏，60 FPS",
   // 牧场物语：动物大游行
   "harvest-moon-animal-parade-recomp": "Windows，Wii 重编译，experimental",
+  // MGS 西语追加项目
+  "metal-gear-solid-spanish-recomp": "Windows，西语配音，4K 60 FPS，LLVM",
+  // 寂静岭 3
+  "sh3-pc-recomp": "Win / Linux / Switch，原版 PC 重编译，v1.15.0",
+  // 寂静岭 4
+  "sh4-xbox-recomp": "Windows，Xbox 重编译，D3D12",
+  // DS3 Android
+  "ds3-android-recomp": "Android，PS4 重编译，v0.4 playable",
 };
