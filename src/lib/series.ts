@@ -1486,6 +1486,18 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "3DO 发行的玩具兵人系列，玩家在真人世界中指挥塑料士兵作战。",
   },
+  {
+    slug: "dc-comics",
+    name: "DC Comics",
+    description:
+      "华纳旗下 DC 漫画改编的动作系列，以超级英雄与正义联盟为核心。",
+  },
+  {
+    slug: "loco-roco",
+    name: "LocoRoco",
+    description:
+      "Sony 创造的软萌平台系列，玩家通过倾斜场景引导 LocoRoco 球体穿越奇幻世界。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

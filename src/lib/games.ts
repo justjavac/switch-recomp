@@ -51,7 +51,8 @@ export type GameConsole =
   | "Xbox"
   | "iOS / Android"
   | "Windows / Mac"
-  | "Steam";
+  | "Steam"
+  | "J2ME Mobile";
 
 export type Game = {
   slug: string;
@@ -474,6 +475,12 @@ const recentlyAdded: Record<string, string> = {
   "final-fantasy-xiii": "2026-12-11",
   "despiria": "2026-12-11",
   "army-men-sarges-heroes": "2026-12-11",
+  "persona-2": "2026-12-11",
+  "justice-league-heroes": "2026-12-11",
+  "silent-hill-orphan": "2026-12-11",
+  "loco-roco": "2026-12-11",
+  "fire-emblem-path-of-radiance": "2026-12-11",
+  "naruto-clash-of-ninja": "2026-12-11",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -5233,7 +5240,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#1a1a14] via-[#0d0d0a] to-[#050504]",
     blurb:
       "小岛秀夫的战术谍报经典，以无线电对话、心理战与电影化演出重新定义了潜入游戏。",
-    projectIds: ["mgs-recomp"],
+    projectIds: ["mgs-recomp", "mgsone-recomp"],
   },
   {
     slug: "a-link-to-the-past",
@@ -6606,6 +6613,90 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "3DO 发行的玩具兵人系列 Dreamcast 移植，在真人世界中指挥塑料士兵展开一场奇妙的战争。",
     projectIds: ["army-men-recomp"],
+  },
+  {
+    slug: "persona-2",
+    titleZh: "女神异闻录 2",
+    titleEn: "Persona 2",
+    series: "女神异闻录",
+    year: 2000,
+    console: "PlayStation Portable",
+    category: "rpg",
+    icon: CircleDot,
+    cover: "from-[#14101a] via-[#0a080e] to-[#030205]",
+    blurb:
+      "Atlus 经典都市传说 RPG，Innocent Sin 与 Eternal Punishment 两款 PSP 移植版的原生重编译。",
+    projectIds: ["persona2-recomp"],
+  },
+  {
+    slug: "justice-league-heroes",
+    titleZh: "正义联盟英雄",
+    titleEn: "Justice League Heroes",
+    series: "DC Comics",
+    year: 2006,
+    console: "Xbox",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#0e141a] via-[#070a0e] to-[#020305]",
+    blurb:
+      "WB Games 发行的 DC 正义联盟动作冒险，Xbox 原版静态重编译，内置 PSP 版独家内容与章节选择。",
+    projectIds: ["justice-league-heroes-recomp"],
+  },
+  {
+    slug: "silent-hill-orphan",
+    titleZh: "寂静岭：孤儿",
+    titleEn: "Silent Hill: Orphan",
+    series: "寂静岭",
+    year: 2007,
+    console: "J2ME Mobile",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#0e100e] via-[#070807] to-[#020302]",
+    blurb:
+      "Konami 为 J2ME 手机平台打造的寂静岭衍生作，2007 年发行的孤儿故事首次获得 PC 原生重编译。",
+    projectIds: ["silent-hill-orphan-recomp"],
+  },
+  {
+    slug: "loco-roco",
+    titleZh: "乐克乐克",
+    titleEn: "LocoRoco",
+    series: "LocoRoco",
+    year: 2006,
+    console: "PlayStation Portable",
+    category: "action",
+    icon: CircleDot,
+    cover: "from-[#101a14] via-[#080e0a] to-[#030504]",
+    blurb:
+      "Sony 的软萌平台游戏，PSP 时代最受欢迎的新 IP 之一，玩家控制 LocoRoco 球体穿越奇幻世界。",
+    projectIds: ["loco-roco-recomp"],
+  },
+  {
+    slug: "fire-emblem-path-of-radiance",
+    titleZh: "火焰纹章：圣魔之光石",
+    titleEn: "Fire Emblem: Path of Radiance",
+    series: "火焰纹章",
+    year: 2005,
+    console: "Nintendo GameCube",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0e0a08] to-[#050302]",
+    blurb:
+      "Intelligent Systems 与 Nintendo 合作开发的 GameCube 策略 RPG 新作，系列首次加入武器三角与技能系统。",
+    projectIds: ["fepor-recomp"],
+  },
+  {
+    slug: "naruto-clash-of-ninja",
+    titleZh: "火影忍者：激斗忍者大战",
+    titleEn: "Naruto: Clash of Ninja",
+    series: "火影忍者",
+    year: 2003,
+    console: "Nintendo GameCube",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#1a0e0e] via-[#0e0707] to-[#050303]",
+    blurb:
+      "Tomy 发行的 GameCube 独占火影忍者格斗游戏，支持双人对战与剧情模式。",
+    projectIds: ["naruto-clash-of-ninja-recomp"],
   },
 ];
 

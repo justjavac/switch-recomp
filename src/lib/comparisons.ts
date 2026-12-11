@@ -855,4 +855,18 @@ export const projectNotes: Record<string, string> = {
   "despiria-recomp": "Windows，Dreamcast 重编译，内置英化",
   // 玩具兵大战
   "army-men-recomp": "Win / Linux，Dreamcast 重编译",
+  // 女神异闻录 2
+  "persona2-recomp": "Win / Android，PSP 双作重编译",
+  // 正义联盟英雄
+  "justice-league-heroes-recomp": "Windows，Xbox 重编译，D3D11 + 240 Hz 帧生成",
+  // 寂静岭：孤儿
+  "silent-hill-orphan-recomp": "Windows，J2ME 手机版重编译",
+  // 乐克乐克
+  "loco-roco-recomp": "Windows，PSP 重编译 v0.1.3 预览",
+  // 火焰纹章：圣魔之光石
+  "fepor-recomp": "Win / Linux / macOS，GameCube 重编译，三版本已验证",
+  // 火影忍者：激斗忍者大战
+  "naruto-clash-of-ninja-recomp": "Win / macOS / Linux，GameCube 重编译，6-9.5x 帧率",
+  // 潜龙谍影
+  "mgsone-recomp": "Windows，PS1 重编译，Vulkan 渲染，实验性",
 };
