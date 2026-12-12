@@ -509,6 +509,14 @@ const recentlyAdded: Record<string, string> = {
   "super-mario-world": "2026-12-12",
   "pokemon-legends-arceus": "2026-12-12",
   "legendary-legacy-zone-a": "2026-12-12",
+  "final-fantasy-xiii-2": "2026-12-12",
+  "lightning-returns": "2026-12-12",
+  "final-fantasy-resonance": "2026-12-12",
+  "fight-night-round-3": "2026-12-12",
+  "fight-night-round-2": "2026-12-12",
+  "onimusha-warlords": "2026-12-12",
+  "need-for-speed-hot-pursuit-2": "2026-12-12",
+  "rawdanger": "2026-12-12",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -2734,7 +2742,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#2a1010] via-[#150808] to-[#070404]",
     blurb:
       "以暗影为主角的射击动作外传：在英雄、中立与黑暗三条路线间选择，枪械与混沌能力并用。",
-    projectIds: ["shadow-the-hedgehog-recomp"],
+    projectIds: ["shadow-the-hedgehog-recomp", "shadow-ps2-recomp"],
   },
   {
     slug: "drakengard-3",
@@ -4190,7 +4198,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#1c1c24] via-[#0f0f14] to-[#050507]",
     blurb:
       "以嘻哈明星与街头帮派为背景的摔角格斗，强调环境互动。",
-    projectIds: ["def-jam-ffny-recomp"],
+    projectIds: ["def-jam-ffny-recomp", "defjam-ffny-android"],
   },
   {
     slug: "marvel-ultimate-alliance",
@@ -4736,7 +4744,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#101c3a] via-[#08101d] to-[#05070a]",
     blurb:
       "小岛秀夫监制的机甲动作游戏，以高速空战、轨道兵器与电影化演出闻名。",
-    projectIds: ["zoe-recomp"],
+    projectIds: ["zoe-recomp", "zoe-ps2-recomp"],
   },
   {
     slug: "forza-motorsport",
@@ -4862,7 +4870,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#10222a] via-[#08131a] to-[#05080a]",
     blurb:
       "回归系列古典奇幻风格的一作，以吉坦与嘉妮特的旅途、戏剧化演出与 ATE 系统著称。",
-    projectIds: ["ff9-recomp-android"],
+    projectIds: ["ff9-recomp-android", "ff9-ps1-recomp"],
   },
   {
     slug: "dragon-quest-iv",
@@ -7099,6 +7107,126 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "SNES 首发旗舰横版平台跳跃，SNESRecomp 框架静态重编译 PC，自适应宽屏 + 同时双人 + MSU-1。",
     projectIds: ["super-mario-world-recomp"],
+  },
+  // FF XIII-2
+  {
+    slug: "final-fantasy-xiii-2",
+    titleZh: "最终幻想 XIII-2",
+    titleEn: "FINAL FANTASY XIII-2",
+    series: "最终幻想",
+    year: 2011,
+    console: "Steam",
+    category: "rpg",
+    icon: Sparkles,
+    cover: "from-[#0e1422] via-[#070a12] to-[#03050a]",
+    blurb:
+      "ps4star 三部曲之二，Serah 穿越时间寻找姐姐 Lightning，AlbaRecomp 静态重编译 Win/macOS/Linux。",
+    projectIds: ["ff13-2-recomp"],
+  },
+  // Lightning Returns
+  {
+    slug: "lightning-returns",
+    titleZh: "雷光归来：最终幻想 XIII",
+    titleEn: "LIGHTNING RETURNS: FINAL FANTASY XIII",
+    series: "最终幻想",
+    year: 2013,
+    console: "Xbox 360",
+    category: "rpg",
+    icon: Sparkles,
+    cover: "from-[#141022] via-[#0a0815] to-[#040308]",
+    blurb:
+      "最终幻想 XIII 三部曲终作，Lightning 以救世主身份归来，WeissRecomp (Steam→PC) + Lazaer-YZY (Xbox 360→Android) 双版本。",
+    projectIds: ["lightning-returns-recomp", "ff13-lr-android"],
+  },
+  // FF Resonance
+  {
+    slug: "final-fantasy-resonance",
+    titleZh: "最终幻想 Resonance",
+    titleEn: "FINAL FANTASY Resonance",
+    series: "最终幻想",
+    year: 2024,
+    console: "iOS / Android",
+    category: "rpg",
+    icon: Sparkles,
+    cover: "from-[#0a1822] via-[#050c12] to-[#020508]",
+    blurb:
+      "IamWilmar（mhrise-recomp 作者）移植至 Android arm64，Retroid Pocket 5/Flip 2 专用，Console 版本静态重编译。",
+    projectIds: ["ff-resonance-android"],
+  },
+  // Fight Night Round 3
+  {
+    slug: "fight-night-round-3",
+    titleZh: "Fight Night Round 3",
+    titleEn: "Fight Night Round 3",
+    series: "Fight Night",
+    year: 2006,
+    console: "Xbox 360",
+    category: "fighting",
+    icon: Crosshair,
+    cover: "from-[#1c0a0a] via-[#0e0505] to-[#050202]",
+    blurb:
+      "EA Sports 拳击模拟第三部，Xbox 360→PC 静态重编译，ReXGlue + Xenos Vulkan，原生 60 FPS。",
+    projectIds: ["fnr3-recomp"],
+  },
+  // Fight Night Round 2
+  {
+    slug: "fight-night-round-2",
+    titleZh: "Fight Night Round 2",
+    titleEn: "Fight Night Round 2",
+    series: "Fight Night",
+    year: 2005,
+    console: "Xbox",
+    category: "fighting",
+    icon: Crosshair,
+    cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
+    blurb:
+      "EA 拳击系列第二部，Xbox→Win 静态重编译，D3D12 + D3D11 双渲染。",
+    projectIds: ["fnr2-recomp"],
+  },
+  // Onimusha Warlords
+  {
+    slug: "onimusha-warlords",
+    titleZh: "鬼武者",
+    titleEn: "Onimusha: Warlords",
+    series: "鬼武者",
+    year: 2001,
+    console: "PlayStation 2",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#1a0808] via-[#0c0404] to-[#040202]",
+    blurb:
+      "Capcom PS2 初代生存动作，日本战国背景，The Bozos BozoEngine EE→C++ 静态重编译 Win/Linux。",
+    projectIds: ["onimusha-recomp"],
+  },
+  // NFS Hot Pursuit 2
+  {
+    slug: "need-for-speed-hot-pursuit-2",
+    titleZh: "极品飞车：热力追踪 2",
+    titleEn: "Need for Speed: Hot Pursuit 2",
+    series: "极品飞车",
+    year: 2002,
+    console: "PlayStation 2",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#14140a] via-[#0a0a05] to-[#030302]",
+    blurb:
+      "EA NFS 系列巅峰作之一，PS2 SLUS_203.62，ps2-native-recomp 框架→Linux x86_64。",
+    projectIds: ["nfshp2-recomp"],
+  },
+  // Raw Danger!
+  {
+    slug: "rawdanger",
+    titleZh: "Raw Danger!",
+    titleEn: "Raw Danger!",
+    series: "绝体绝命都市",
+    year: 2006,
+    console: "PlayStation 2",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#141814] via-[#0a0e0a] to-[#030503]",
+    blurb:
+      "Irem 灾难生存类 PS2 名作，v0.10.17，宽屏 + Enhanced Edition 日语音轨 + orbit camera + 成就。",
+    projectIds: ["rawdanger-recomp"],
   },
 ];
 

@@ -8551,6 +8551,214 @@ export const projects: Project[] = [
       "基于 GitLab mr.wifi1143/LZA-Recomp，Linux AppImage 单文件，launcher 重编译自己的 base/1.1.1 update + cheats。",
     aliases: ["pla linux", "pokemon legends arceus"],
   },
+  // FF XIII-2 AlbaRecomp
+  {
+    id: "ff13-2-recomp",
+    titleZh: "AlbaRecomp — 最终幻想 XIII-2 原生重编译",
+    game: "final-fantasy-xiii-2",
+    repo: "ps4star/AlbaRecomp",
+    host: "github",
+    stars: 91,
+    category: "rpg",
+    platforms: ["windows", "linux", "macos"],
+    status: "beta",
+    icon: Sparkles,
+    description:
+      "ps4star 出品，Steam 版 FF XIII-2 x86→C 静态重编译，Win/macOS/Linux (含 ARM64)，姐妹项目 WhiteRecomp (FF XIII)。",
+    aliases: ["ff13-2", "albarecomp", "最终幻想13-2"],
+  },
+  // Lightning Returns WeissRecomp
+  {
+    id: "lightning-returns-recomp",
+    titleZh: "WeissRecomp — 雷光归来 FF XIII 原生重编译",
+    game: "lightning-returns",
+    repo: "ps4star/WeissRecomp",
+    host: "github",
+    stars: 33,
+    category: "rpg",
+    platforms: ["windows", "linux", "macos"],
+    status: "beta",
+    icon: Sparkles,
+    description:
+      "ps4star 出品三部曲终作，Steam 版 LR FF XIII 静态重编译，XRC translator，Win/macOS/Linux (ARM64)。",
+    aliases: ["lightning returns", "weissrecomp", "ff13 lr"],
+  },
+  // LR FF XIII Android
+  {
+    id: "ff13-lr-android",
+    titleZh: "雷光归来 — Xbox 360 版 Android 原生移植",
+    game: "lightning-returns",
+    repo: "Lazaer-YZY/ff13-lr-recomp",
+    host: "github",
+    stars: 36,
+    category: "rpg",
+    platforms: ["android"],
+    status: "beta",
+    icon: Sparkles,
+    description:
+      "Xbox 360 PowerPC→C++ 静态重编译至 Android arm64，ReXGlue SDK + Vulkan，双屏战斗 HUD，AYN Thor 实测 60 FPS。",
+    aliases: ["ff13 lr android", "雷光归来 android"],
+  },
+  // FF Resonance Android
+  {
+    id: "ff-resonance-android",
+    titleZh: "最终幻想 Resonance — Android 原生移植",
+    game: "final-fantasy-resonance",
+    repo: "IamWilmar/resonance-recomp",
+    host: "github",
+    stars: 7,
+    category: "rpg",
+    platforms: ["android"],
+    status: "experimental",
+    icon: Sparkles,
+    description:
+      "IamWilmar（mhrise-recomp 作者）打造，适配 Retroid Pocket 5/Flip 2 (Adreno 650)，Console→Android arm64 原生。",
+    aliases: ["ff resonance", "最终幻想共振"],
+  },
+  // Fight Night Round 3
+  {
+    id: "fnr3-recomp",
+    titleZh: "Fight Night Round 3 — Xbox 360 原生重编译",
+    game: "fight-night-round-3",
+    repo: "djultra64/Fight-Night-Round-3-Recomp",
+    host: "github",
+    stars: 25,
+    category: "fighting",
+    platforms: ["windows", "linux"],
+    status: "beta",
+    icon: Crosshair,
+    description:
+      "Xbox 360→PC 静态重编译，ReXGlue + Xenos Vulkan 渲染，原生 60 FPS，v1.0.5，Linux 测试版。",
+    aliases: ["fight night 3", "fnr3"],
+  },
+  // Fight Night Round 2
+  {
+    id: "fnr2-recomp",
+    titleZh: "Fight Night Round 2 — Xbox 原生重编译",
+    game: "fight-night-round-2",
+    repo: "hk21x/fightnight2-recomp",
+    host: "github",
+    stars: 12,
+    category: "fighting",
+    platforms: ["windows"],
+    status: "beta",
+    icon: Crosshair,
+    description:
+      "Xbox→Win 静态重编译，D3D12 + D3D11 双渲染，原生移植。",
+    aliases: ["fight night 2", "fnr2"],
+  },
+  // Def Jam FFNY Android (追加)
+  {
+    id: "defjam-ffny-android",
+    titleZh: "Def Jam：为纽约而战 — Xbox→Android arm64 移植",
+    game: "def-jam-fight-for-ny",
+    repo: "PotatoRecomp/DefJam-FFNY-Android",
+    host: "github",
+    stars: 20,
+    category: "fighting",
+    platforms: ["android"],
+    status: "beta",
+    icon: Swords,
+    description:
+      "XboxXBE-Recomp SDK，default.xbe x86→C++ 静态重编译至 Android arm64，Vulkan 渲染，SDL3 输入/音频。",
+    aliases: ["def jam android", "ffny arm64"],
+  },
+  // Onimusha Warlords
+  {
+    id: "onimusha-recomp",
+    titleZh: "鬼武者 — PS2 原生重编译",
+    game: "onimusha-warlords",
+    repo: "TheBozos/Onimusha_Recomp",
+    host: "github",
+    stars: 10,
+    category: "action",
+    platforms: ["windows", "linux"],
+    status: "beta",
+    icon: Sword,
+    description:
+      "PS2 SLUS-20018，BozoEngine EE→C++ 静态重编译，Win/Linux，无 GS/VU/VIF/DMA/HAL 模拟层。",
+    aliases: ["onimusha warlords", "鬼武者 ps2"],
+  },
+  // NFS Hot Pursuit 2
+  {
+    id: "nfshp2-recomp",
+    titleZh: "极品飞车：热力追踪 2 — PS2 原生重编译",
+    game: "need-for-speed-hot-pursuit-2",
+    repo: "gabegm/nfshp2-recomp",
+    host: "github",
+    stars: 9,
+    category: "racing",
+    platforms: ["linux"],
+    status: "experimental",
+    icon: Car,
+    description:
+      "PS2 SLUS_203.62，ps2-native-recomp 框架，Linux x86_64 runner，RetroAchievements 集成。",
+    aliases: ["nfs hp2", "hot pursuit 2 ps2", "热力追踪2"],
+  },
+  // Shadow the Hedgehog PS2 (追加)
+  {
+    id: "shadow-ps2-recomp",
+    titleZh: "Shadow the Hedgehog — PS2 原生重编译",
+    game: "shadow-the-hedgehog",
+    repo: "nicolasserpa/shadow-the-hedgehog-recomp",
+    host: "github",
+    stars: 8,
+    category: "action",
+    platforms: ["windows"],
+    status: "experimental",
+    icon: Crosshair,
+    description:
+      "PS2 SLUS-212.61，EE→x86_64 C++ 静态重编译，ps2xRuntime HLE HAL，原生 PC。",
+    aliases: ["shadow ps2", "暗影刺猬"],
+  },
+  // Raw Danger
+  {
+    id: "rawdanger-recomp",
+    titleZh: "Raw Danger! — PS2 原生重编译",
+    game: "rawdanger",
+    repo: "rams95blue/rawdanger-recomp",
+    host: "github",
+    stars: 8,
+    category: "action",
+    platforms: ["windows"],
+    status: "beta",
+    icon: Ghost,
+    description:
+      "PS2 灾难生存，v0.10.17，宽屏 + 高分辨率 + Enhanced Edition 日语音轨 + orbit camera + 成就。",
+    aliases: ["raw danger", "rawdanger ps2", "绝体绝命都市"],
+  },
+  // Zone of the Enders PS2 (追加, 已有 zoe-recomp)
+  {
+    id: "zoe-ps2-recomp",
+    titleZh: "终极地带 — PS2 原生重编译",
+    game: "zone-of-the-enders",
+    repo: "almost-drowned-rat/ZoneOfTheEnders-Recompiled",
+    host: "github",
+    stars: 4,
+    category: "action",
+    platforms: ["windows"],
+    status: "beta",
+    icon: WandSparkles,
+    description:
+      "PS2 USA 版，启动时从用户自己的光盘翻译编译，Vulkan 渲染，已有 release。",
+    aliases: ["zoe ps2", "终极地带 ps2"],
+  },
+  // FF IX PS1 (追加)
+  {
+    id: "ff9-ps1-recomp",
+    titleZh: "最终幻想 IX — PS1 PSXRecomp 原生重编译",
+    game: "final-fantasy-ix",
+    repo: "alexbeavs-ps1-ports/final-fantasy-ix-recomp",
+    host: "github",
+    stars: 25,
+    category: "rpg",
+    platforms: ["windows"],
+    status: "beta",
+    icon: Sparkles,
+    description:
+      "PS1 SLUS-01251，PSXRecomp + recomp-ui launcher，SCPH-1001 BIOS。",
+    aliases: ["ff9 ps1", "ff9 pc", "最终幻想9"],
+  },
 ];
 
 export function repoUrl(project: Project) {

@@ -915,4 +915,30 @@ export const projectNotes: Record<string, string> = {
   "super-mario-world-recomp": "Windows，SNES 重编译，宽屏+双人+MSU-1",
   // PLA
   "pla-recomp": "Linux AppImage，Switch 重编译，cheats+FSR",
+  // FF XIII-2 AlbaRecomp
+  "ff13-2-recomp": "Win/macOS/Linux，Steam 重编译，XRC translator，ARM64",
+  // Lightning Returns WeissRecomp
+  "lightning-returns-recomp": "Win/macOS/Linux，Steam 重编译，WeissRecomp",
+  // LR FF XIII Android
+  "ff13-lr-android": "Android，Xbox 360 重编译，ReXGlue，双屏 HUD",
+  // FF Resonance
+  "ff-resonance-android": "Android arm64，Retroid Pocket 5/Flip 2 专用",
+  // Fight Night Round 3
+  "fnr3-recomp": "Win/Linux，Xbox 360 重编译，ReXGlue+Vulkan，v1.0.5",
+  // Fight Night Round 2
+  "fnr2-recomp": "Windows，Xbox 重编译，D3D12+11",
+  // Def Jam Android
+  "defjam-ffny-android": "Android arm64，Xbox 重编译，Vulkan+SDL3",
+  // Onimusha
+  "onimusha-recomp": "Win/Linux，PS2 重编译，BozoEngine EE→C++",
+  // NFS HP2
+  "nfshp2-recomp": "Linux，PS2 重编译，ps2-native-recomp",
+  // Shadow PS2
+  "shadow-ps2-recomp": "Windows，PS2 重编译，ps2xRuntime HLE",
+  // Raw Danger
+  "rawdanger-recomp": "Windows，PS2 重编译，v0.10.17，宽屏+日语音轨",
+  // ZOE PS2
+  "zoe-ps2-recomp": "Windows，PS2 重编译，Vulkan，启动时自建",
+  // FF IX PS1
+  "ff9-ps1-recomp": "Windows，PS1 重编译，PSXRecomp",
 };
