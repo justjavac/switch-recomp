@@ -893,4 +893,26 @@ export const projectNotes: Record<string, string> = {
   "sh4-xbox-recomp": "Windows，Xbox 重编译，D3D12",
   // DS3 Android
   "ds3-android-recomp": "Android，PS4 重编译，v0.4 playable",
+  // Sonic 06
+  "sonic06-recomp": "Windows，PS3 重编译，v0.4.0，launcher 自建",
+  // RE6 Android
+  "re6-recomp": "Android，Switch 重编译，NVN→Vulkan，arm64",
+  // RE Gaiden
+  "regaiden-recomp": "Win/Android/Linux，GBC 重编译，真宽屏+手电+HD纹理",
+  // RE1 HD Apple Silicon
+  "re1-remake-recomp": "macOS，D3D9→Metal，arm64 原生，无 Rosetta",
+  // Umbrella Chronicles Wii
+  "umbrella-chronicles-recomp": "Win/Linux，Wii 重编译，光枪指针，60 FPS",
+  // Sonic Advance
+  "sonic-advance-recomp": "Win/Linux/macOS/Android，GBA 重编译，GBARecomp",
+  // Pokemon Emerald
+  "emerald-recomp": "Windows，GBA 重编译，GBARecomp 框架验证",
+  // Pokemon FR/LG
+  "fire-red-leaf-green-recomp": "Windows，GBA 重编译，双变体 CMake",
+  // Pokemon SV
+  "tera-recomp": "Windows，Switch 重编译，Vulkan，自托管联机",
+  // SMW
+  "super-mario-world-recomp": "Windows，SNES 重编译，宽屏+双人+MSU-1",
+  // PLA
+  "pla-recomp": "Linux AppImage，Switch 重编译，cheats+FSR",
 };

@@ -497,6 +497,18 @@ const recentlyAdded: Record<string, string> = {
   "silent-hill-3": "2026-12-11",
   "silent-hill-4": "2026-12-11",
   "dark-souls-iii": "2026-12-11",
+  "sonic-the-hedgehog-2006": "2026-12-12",
+  "resident-evil-6": "2026-12-12",
+  "resident-evil-gaiden": "2026-12-12",
+  "resident-evil-1-hd": "2026-12-12",
+  "umbrella-chronicles": "2026-12-12",
+  "sonic-advance": "2026-12-12",
+  "pokemon-emerald": "2026-12-12",
+  "fire-red-leaf-green": "2026-12-12",
+  "pokemon-scarlet-violet": "2026-12-12",
+  "super-mario-world": "2026-12-12",
+  "pokemon-legends-arceus": "2026-12-12",
+  "legendary-legacy-zone-a": "2026-12-12",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -589,7 +601,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#2c3a12] via-[#141c0a] to-[#070805]",
     blurb:
       "以古代洗翠地区为舞台的开放世界实验作：在野外直接投球捕捉宝可梦，用「刚猛 / 迅疾」招式调整战斗节奏。",
-    projectIds: ["pla-pc-recomp"],
+    projectIds: ["pla-pc-recomp", "pla-recomp"],
   },
   {
     slug: "pokemon-brilliant-diamond",
@@ -6937,6 +6949,156 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "FromSoftware 受苦 RPG 三部曲终章，PS4 版原生移植至 Android 掌机，Turnip Vulkan 驱动。",
     projectIds: ["ds3-android-recomp"],
+  },
+  // Sonic 2006 PS3
+  {
+    slug: "sonic-the-hedgehog-2006",
+    titleZh: "索尼克 06",
+    titleEn: "Sonic the Hedgehog (2006)",
+    series: "索尼克",
+    year: 2006,
+    console: "PlayStation 3",
+    category: "action",
+    icon: Sparkles,
+    cover: "from-[#0a1838] via-[#050e24] to-[#020818]",
+    blurb:
+      "Sonic 2006 争议之作的 PS3 版静态重编译 PC 移植，项目代号 Soleanna，launcher 从用户重建游戏。",
+    projectIds: ["sonic06-recomp"],
+  },
+  // RE6
+  {
+    slug: "resident-evil-6",
+    titleZh: "生化危机 6",
+    titleEn: "Resident Evil 6",
+    series: "生化危机",
+    year: 2012,
+    console: "PlayStation 3",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#180a0a] via-[#0c0505] to-[#040202]",
+    blurb:
+      "Capcom 生化危机六线交织，Switch 版通过 NVN→Vulkan 静态重编译原生移植 Android。",
+    projectIds: ["re6-recomp"],
+  },
+  // RE Gaiden GBC
+  {
+    slug: "resident-evil-gaiden",
+    titleZh: "生化危机 Gaiden",
+    titleEn: "Resident Evil Gaiden",
+    series: "生化危机",
+    year: 2001,
+    console: "Game Boy",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#141a12] via-[#0a0e08] to-[#040603]",
+    blurb:
+      "GBC 上唯一的生化危机，原生重编译 Win/Android，真宽屏 + 2D 手电 + HD 纹理包。",
+    projectIds: ["regaiden-recomp"],
+  },
+  // RE1 HD Remaster
+  {
+    slug: "resident-evil-1-hd",
+    titleZh: "生化危机 HD 重制版",
+    titleEn: "Resident Evil HD Remaster",
+    series: "生化危机",
+    year: 2015,
+    console: "PlayStation 3",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#1a140a] via-[#0c0804] to-[#040301]",
+    blurb:
+      "原版 Windows 32-bit RE1 HD Remaster 静态重编译至 Apple Silicon arm64，D3D9→Metal。",
+    projectIds: ["re1-remake-recomp"],
+  },
+  // Umbrella Chronicles Wii
+  {
+    slug: "umbrella-chronicles",
+    titleZh: "生化危机 安布雷拉历代记",
+    titleEn: "Resident Evil: The Umbrella Chronicles",
+    series: "生化危机",
+    year: 2007,
+    console: "Nintendo Wii",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#1a0e0a] via-[#0e0704] to-[#050302]",
+    blurb:
+      "Wii 光枪射击外传，PowerPC→C++ 静态重编译至 Win/Linux，optional 60 FPS，chapter 1 可玩。",
+    projectIds: ["umbrella-chronicles-recomp"],
+  },
+  // Sonic Advance GBA
+  {
+    slug: "sonic-advance",
+    titleZh: "索尼克 Advance",
+    titleEn: "Sonic Advance",
+    series: "索尼克",
+    year: 2001,
+    console: "Game Boy Advance",
+    category: "mario",
+    icon: Sparkles,
+    cover: "from-[#0a1a10] via-[#050f08] to-[#020603]",
+    blurb:
+      "GBA 上第一款 2D 索尼克，GBARecomp 框架静态重编译，SDL2 跨平台 Win/Linux/macOS/Android。",
+    projectIds: ["sonic-advance-recomp"],
+  },
+  // Pokemon Emerald
+  {
+    slug: "pokemon-emerald",
+    titleZh: "宝可梦 绿宝石",
+    titleEn: "Pokémon Emerald",
+    series: "宝可梦",
+    year: 2004,
+    console: "Game Boy Advance",
+    category: "rpg",
+    icon: Sparkles,
+    cover: "from-[#0a1a14] via-[#050e0a] to-[#020604]",
+    blurb:
+      "GBA 宝可梦第三世代强化版，GBARecomp 框架验证项目，静态重编译至 Windows。",
+    projectIds: ["emerald-recomp"],
+  },
+  // FireRed / LeafGreen
+  {
+    slug: "fire-red-leaf-green",
+    titleZh: "宝可梦 火红 / 叶绿",
+    titleEn: "Pokémon FireRed & LeafGreen",
+    series: "宝可梦",
+    year: 2004,
+    console: "Game Boy Advance",
+    category: "rpg",
+    icon: Sparkles,
+    cover: "from-[#1a0a0a] via-[#0e0505] to-[#060202]",
+    blurb:
+      "GBA 红/绿初代复刻，同一 repo 内 FireRed + LeafGreen 双变体通过 add_gba_variant CMake 函数生成。",
+    projectIds: ["fire-red-leaf-green-recomp"],
+  },
+  // Pokemon Scarlet/Violet
+  {
+    slug: "pokemon-scarlet-violet",
+    titleZh: "宝可梦 朱 / 紫",
+    titleEn: "Pokémon Scarlet & Violet",
+    series: "宝可梦",
+    year: 2022,
+    console: "Nintendo Switch",
+    category: "rpg",
+    icon: Sparkles,
+    cover: "from-[#1a0e0e] via-[#0e0707] to-[#050303]",
+    blurb:
+      "Switch 第九世代，Tera Recomp 静态重编译至 Windows x86-64 Vulkan，附带自托管 trade/battle/Union Circle。",
+    projectIds: ["tera-recomp"],
+  },
+  // Super Mario World
+  {
+    slug: "super-mario-world",
+    titleZh: "超级马力欧世界",
+    titleEn: "Super Mario World",
+    series: "超级马力欧",
+    year: 1990,
+    console: "Super Nintendo",
+    category: "mario",
+    icon: Star,
+    cover: "from-[#0a1818] via-[#051010] to-[#020808]",
+    blurb:
+      "SNES 首发旗舰横版平台跳跃，SNESRecomp 框架静态重编译 PC，自适应宽屏 + 同时双人 + MSU-1。",
+    projectIds: ["super-mario-world-recomp"],
   },
 ];
 

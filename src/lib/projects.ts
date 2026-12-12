@@ -8375,6 +8375,182 @@ export const projects: Project[] = [
       "PS4 版静态重编译至 Android arm64，Vulkan + Turnip，双屏掌机 HUD 分离，Snapdragon/Adreno，v0.4 playable，需自备 PS4 CUSA07439。",
     aliases: ["dark souls 3 android", "ds3 recomp", "黑暗之魂 3"],
   },
+  // Sonic the Hedgehog 2006
+  {
+    id: "sonic06-recomp",
+    titleZh: "Soleanna — Sonic 2006 原生重编译",
+    game: "sonic-the-hedgehog-2006",
+    repo: "DrummingBird1/sonic06-recomp",
+    host: "github",
+    stars: 29,
+    category: "action",
+    platforms: ["windows"],
+    status: "beta",
+    icon: Sparkles,
+    description:
+      "PS3 版《索尼克 06》静态重编译至 Windows，launcher 从用户 PS3 光盘重建游戏，v0.4.0。",
+    aliases: ["sonic 2006", "sonic06", "soleanna"],
+  },
+  // RE6 Android
+  {
+    id: "re6-recomp",
+    titleZh: "生化危机 6 — Switch 原生移植 Android",
+    game: "resident-evil-6",
+    repo: "MithrandirTheBrave/re6-recomp",
+    host: "github",
+    stars: 74,
+    category: "action",
+    platforms: ["android"],
+    status: "beta",
+    icon: Ghost,
+    description:
+      "基于 mhrise-recomp 改的 RE6 Switch→Android 移植，NVN→Vulkan，arm64 原生，需用户 dump exefs/romfs。",
+    aliases: ["RE6 android", "resident evil 6 mobile"],
+  },
+  // RE Gaiden
+  {
+    id: "regaiden-recomp",
+    titleZh: "生化危机 Gaiden — GBC 原生重编译",
+    game: "resident-evil-gaiden",
+    repo: "sergiomanzur/regaiden-recomp",
+    host: "github",
+    stars: 68,
+    category: "action",
+    platforms: ["windows", "android", "linux"],
+    status: "beta",
+    icon: Ghost,
+    description:
+      "GBC《生化危机 Gaiden》静态重编译至 Win/Android，真宽屏 + 2D 动态手电 + HD 纹理包 + cheats engine，v0.4.2。",
+    aliases: ["resident evil gaiden pc", "re gaiden"],
+  },
+  // RE1 HD Apple Silicon
+  {
+    id: "re1-remake-recomp",
+    titleZh: "生化危机 HD 重制版 — Apple Silicon 原生重编译",
+    game: "resident-evil-1-hd",
+    repo: "NightSightProductions/RE1-Remake-Recomp",
+    host: "github",
+    stars: 18,
+    category: "action",
+    platforms: ["macos"],
+    status: "beta",
+    icon: Ghost,
+    description:
+      "原版 32-bit Windows 版 RE1 HD Remaster 静态重编译至 arm64 macOS，D3D9→Metal，无 Rosetta/Wine。",
+    aliases: ["re1 mac", "resident evil hd remaster apple silicon"],
+  },
+  // Umbrella Chronicles Wii
+  {
+    id: "umbrella-chronicles-recomp",
+    titleZh: "生化危机 安布雷拉历代记 — Wii 原生重编译",
+    game: "umbrella-chronicles",
+    repo: "darkuni/resident-evil-umbrella-chronicles-recomp",
+    host: "github",
+    stars: 5,
+    category: "action",
+    platforms: ["windows", "linux"],
+    status: "beta",
+    icon: Ghost,
+    description:
+      "Wii PowerPC→C++ 静态重编译，Win/Linux 原版支持，optional 60 FPS，光枪指针映射，chapter 1 playable。",
+    aliases: ["umbrella chronicles wii recomp", "安布雷拉历代记"],
+  },
+  // Sonic Advance GBA
+  {
+    id: "sonic-advance-recomp",
+    titleZh: "Sonic Advance — GBA 原生重编译",
+    game: "sonic-advance",
+    repo: "smiluredev/SonicAdvanceRecomp",
+    host: "github",
+    stars: 23,
+    category: "mario",
+    platforms: ["windows", "linux", "macos", "android"],
+    status: "beta",
+    icon: Sparkles,
+    description:
+      "GBA 原生重编译，GBARecomp 框架，SDL2 跨平台 x86_64/arm64，CRT 着色器 + sinc 插值音频。",
+    aliases: ["sonic advance gba", "sonic advance pc"],
+  },
+  // Pokemon Emerald
+  {
+    id: "emerald-recomp",
+    titleZh: "Pokémon 绿宝石 — GBA 原生重编译",
+    game: "pokemon-emerald",
+    repo: "mstan/EmeraldRecomp",
+    host: "github",
+    stars: 69,
+    category: "rpg",
+    platforms: ["windows"],
+    status: "experimental",
+    icon: Sparkles,
+    description:
+      "GBARecomp 框架验证项目，静态重编译，同时推出 FireRedLeafGreenRecomp / RubySapphireRecomp 兄弟 repo。",
+    aliases: ["pokemon emerald gbarc", "emerald recomp"],
+  },
+  // Pokemon FR/LG
+  {
+    id: "fire-red-leaf-green-recomp",
+    titleZh: "Pokémon 火红 / 叶绿 — GBA 原生重编译",
+    game: "fire-red-leaf-green",
+    repo: "mstan/FireRedLeafGreenRecomp",
+    host: "github",
+    stars: 44,
+    category: "rpg",
+    platforms: ["windows"],
+    status: "experimental",
+    icon: Sparkles,
+    description:
+      "同一 repo 内 FireRed + LeafGreen 双变体，GBARecomp，add_gba_variant CMake 函数生成两个可执行文件。",
+    aliases: ["pokemon fr lg gbarc"],
+  },
+  // Pokemon SV
+  {
+    id: "tera-recomp",
+    titleZh: "Tera Recomp — 宝可梦 朱 / 紫 Switch 原生移植",
+    game: "pokemon-scarlet-violet",
+    repo: "tukidev-lgtm/Tera-recomp",
+    host: "github",
+    stars: 97,
+    category: "rpg",
+    platforms: ["windows"],
+    status: "beta",
+    icon: Sparkles,
+    description:
+      "Switch 静态重编译至 Windows x86-64，Vulkan 渲染 + 自托管联机服务（trade/battle/Union Circle）。",
+    aliases: ["scarlet violet pc", "tera recomp", "宝可梦朱紫"],
+  },
+  // SMW SNES
+  {
+    id: "super-mario-world-recomp",
+    titleZh: "Super Mario World — SNES 原生重编译",
+    game: "super-mario-world",
+    repo: "mstan/SuperMarioWorldRecomp",
+    host: "github",
+    stars: 211,
+    category: "mario",
+    platforms: ["windows"],
+    status: "beta",
+    icon: Sparkles,
+    description:
+      "SNESRecomp 框架，自适应宽屏、原生同时双人、MSU-1 音乐 + Captain Falcon Mod（通过 Smash 资源）。",
+    aliases: ["smw pc", "super mario world snes recomp"],
+  },
+  // PLA
+  {
+    id: "pla-recomp",
+    titleZh: "PL:A Recomp — 宝可梦 传说 阿尔宙斯 Linux AppImage",
+    game: "pokemon-legends-arceus",
+    repo: "linuxopt/pla-recomp",
+    host: "github",
+    stars: 33,
+    category: "rpg",
+    platforms: ["linux"],
+    status: "beta",
+    icon: Sparkles,
+    description:
+      "基于 GitLab mr.wifi1143/LZA-Recomp，Linux AppImage 单文件，launcher 重编译自己的 base/1.1.1 update + cheats。",
+    aliases: ["pla linux", "pokemon legends arceus"],
+  },
 ];
 
 export function repoUrl(project: Project) {
