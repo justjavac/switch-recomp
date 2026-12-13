@@ -941,4 +941,22 @@ export const projectNotes: Record<string, string> = {
   "zoe-ps2-recomp": "Windows，PS2 重编译，Vulkan，启动时自建",
   // FF IX PS1
   "ff9-ps1-recomp": "Windows，PS1 重编译，PSXRecomp",
+  // COD 全家桶
+  "cod4-recomp": "Android arm64，Xbox 360 重编译，yassinsolim",
+  "mw2-recomp": "Android arm64，Xbox 360 重编译，yassinsolim",
+  "cod-aw-recomp": "Android arm64，Xbox 360 重编译，yassinsolim",
+  "cod-waw-recomp": "Android arm64，Xbox 360 重编译，yassinsolim",
+  "top-spin-4-recomp": "Windows，Xbox 360 重编译，57★",
+  "halo3-recomp": "Android，Xbox 360 重编译",
+  "gta-iv-recomp": "Windows，Xbox 360 重编译",
+  "tekken6-xex-recomp": "Windows，PotatoRecomp，Xbox 360 XEX 重编译",
+  "bl2-android-recomp": "Android arm64，Xbox 360 重编译",
+  "dao-android-recomp": "Android arm64，Xbox 360 重编译，AYN Thor",
+  "castlevania-rebirth-recomp": "Win/Linux，WiiWare 重编译，darkuni",
+  "conker-live-recomp": "Win/Linux，Xbox 重编译，43★",
+  "rayman-origins-recomp": "Windows，Xbox 360 重编译",
+  "burnout-dominator-recomp": "Windows，PS2 重编译，fully playable",
+  "afro-samurai-recomp": "Windows，Xbox 360 重编译",
+  "viva-pinata-recomp": "Windows，Xbox 360 重编译，ReXGlue",
+  "afterburner-climax-recomp": "Win/Linux，Xbox 360 重编译，darkuni",
 };

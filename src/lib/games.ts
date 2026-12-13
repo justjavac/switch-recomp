@@ -517,6 +517,21 @@ const recentlyAdded: Record<string, string> = {
   "onimusha-warlords": "2026-12-12",
   "need-for-speed-hot-pursuit-2": "2026-12-12",
   "rawdanger": "2026-12-12",
+  "call-of-duty-4": "2026-12-13",
+  "call-of-duty-modern-warfare-2": "2026-12-13",
+  "call-of-duty-advanced-warfare": "2026-12-13",
+  "call-of-duty-world-at-war": "2026-12-13",
+  "top-spin-4": "2026-12-13",
+  "halo-3": "2026-12-13",
+  "gta-iv": "2026-12-13",
+  "borderlands-2": "2026-12-13",
+  "castlevania-rebirth": "2026-12-13",
+  "conker-live-reloaded": "2026-12-13",
+  "rayman-origins": "2026-12-13",
+  "burnout-dominator": "2026-12-13",
+  "afro-samurai": "2026-12-13",
+  "viva-pinata": "2026-12-13",
+  "afterburner-climax": "2026-12-13",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -2322,7 +2337,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#2c1c12] via-[#160e09] to-[#070504]",
     blurb:
       "Bioware 的黑暗奇幻 CRPG：选择出身、招募同伴、在法环与贵族间周旋，结局随抉择分化。",
-    projectIds: ["dragon-age-origins-recomp"],
+    projectIds: ["dragon-age-origins-recomp", "dao-android-recomp"],
   },
   {
     slug: "resident-evil-4",
@@ -2434,7 +2449,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#33130f] via-[#1a0a08] to-[#080504]",
     blurb:
       "铁拳系列第六作：风间仁引发世界大战，新增场景破坏与「Rage」系统，角色阵容为系列之最。",
-    projectIds: ["tekken-6-recomp"],
+    projectIds: ["tekken-6-recomp", "tekken6-xex-recomp"],
   },
   {
     slug: "rayman-3-hd",
@@ -7227,6 +7242,228 @@ const gameDefinitions: GameDefinition[] = [
     blurb:
       "Irem 灾难生存类 PS2 名作，v0.10.17，宽屏 + Enhanced Edition 日语音轨 + orbit camera + 成就。",
     projectIds: ["rawdanger-recomp"],
+  },
+  // COD 全家桶
+  {
+    slug: "call-of-duty-4",
+    titleZh: "使命召唤 4：现代战争",
+    titleEn: "Call of Duty 4: Modern Warfare",
+    series: "使命召唤",
+    year: 2007,
+    console: "Xbox 360",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#18100a] via-[#0c0804] to-[#040302]",
+    blurb:
+      "IW 重启 COD 现代战争线，Xbox 360→Android arm64 静态重编译。",
+    projectIds: ["cod4-recomp"],
+  },
+  {
+    slug: "call-of-duty-modern-warfare-2",
+    titleZh: "使命召唤：现代战争 2",
+    titleEn: "Call of Duty: Modern Warfare 2",
+    series: "使命召唤",
+    year: 2009,
+    console: "Xbox 360",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0e0a06] to-[#040302]",
+    blurb:
+      "IW 现代战争续作，Xbox 360→Android arm64 静态重编译。",
+    projectIds: ["mw2-recomp"],
+  },
+  {
+    slug: "call-of-duty-advanced-warfare",
+    titleZh: "使命召唤：高级战争",
+    titleEn: "Call of Duty: Advanced Warfare",
+    series: "使命召唤",
+    year: 2014,
+    console: "Xbox 360",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#14181c] via-[#0a0c10] to-[#030405]",
+    blurb:
+      "Sledgehammer 首部 COD，外骨骼未来战争，Xbox 360→Android arm64。",
+    projectIds: ["cod-aw-recomp"],
+  },
+  {
+    slug: "call-of-duty-world-at-war",
+    titleZh: "使命召唤：战火世界",
+    titleEn: "Call of Duty: World at War",
+    series: "使命召唤",
+    year: 2008,
+    console: "Xbox 360",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a120a] via-[#0c0a04] to-[#040302]",
+    blurb:
+      "Treyarch 接手的 COD，二战太平洋战场，Xbox 360→Android arm64。",
+    projectIds: ["cod-waw-recomp"],
+  },
+  // Top Spin 4
+  {
+    slug: "top-spin-4",
+    titleZh: "Top Spin 4",
+    titleEn: "Top Spin 4",
+    series: "Top Spin",
+    year: 2011,
+    console: "Xbox 360",
+    category: "sports",
+    icon: Star,
+    cover: "from-[#141418] via-[#0a0a0e] to-[#040405]",
+    blurb:
+      "2K Sports 网球模拟巅峰作，Xbox 360→PC x86 静态重编译。",
+    projectIds: ["top-spin-4-recomp"],
+  },
+  // Halo 3
+  {
+    slug: "halo-3",
+    titleZh: "Halo 3",
+    titleEn: "Halo 3",
+    series: "Halo",
+    year: 2007,
+    console: "Xbox 360",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#0a1418] via-[#050a0e] to-[#020405]",
+    blurb:
+      "Bungie 士官长三部曲终作，Xbox 360→Android arm64 静态重编译。",
+    projectIds: ["halo3-recomp"],
+  },
+  // GTA IV
+  {
+    slug: "gta-iv",
+    titleZh: "侠盗猎车手 IV",
+    titleEn: "Grand Theft Auto IV",
+    series: "侠盗猎车手",
+    year: 2008,
+    console: "Xbox 360",
+    category: "action",
+    icon: Car,
+    cover: "from-[#101820] via-[#080e14] to-[#03050a]",
+    blurb:
+      "Rockstar HD 时代自由城，Niko Bellic 东欧移民故事，Xbox 360→PC 静态重编译。",
+    projectIds: ["gta-iv-recomp"],
+  },
+  // Borderlands 2
+  {
+    slug: "borderlands-2",
+    titleZh: "无主之地 2",
+    titleEn: "Borderlands 2",
+    series: "无主之地",
+    year: 2012,
+    console: "Xbox 360",
+    category: "action",
+    icon: Sparkles,
+    cover: "from-[#14140a] via-[#0a0a05] to-[#030302]",
+    blurb:
+      "Gearbox 刷宝射击 RPG 神作，Xbox 360→Android arm64。",
+    projectIds: ["bl2-android-recomp"],
+  },
+  // Castlevania Rebirth
+  {
+    slug: "castlevania-rebirth",
+    titleZh: "恶魔城 重生",
+    titleEn: "Castlevania: Rebirth",
+    series: "恶魔城",
+    year: 2009,
+    console: "Nintendo Wii",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#1a0e0a] via-[#0c0704] to-[#040302]",
+    blurb:
+      "Konami WiiWare 平台射击，darkuni 出品 PowerPC→C++ Win/Linux 静态重编译。",
+    projectIds: ["castlevania-rebirth-recomp"],
+  },
+  // Conker Live & Reloaded
+  {
+    slug: "conker-live-reloaded",
+    titleZh: "Conker：Live & Reloaded",
+    titleEn: "Conker: Live & Reloaded",
+    series: "Rare",
+    year: 2005,
+    console: "Xbox",
+    category: "action",
+    icon: WandSparkles,
+    cover: "from-[#101a0e] via-[#070e05] to-[#030502]",
+    blurb:
+      "Rare 2005 Xbox 重制版，Win/Linux 原生移植。",
+    projectIds: ["conker-live-recomp"],
+  },
+  // Rayman Origins
+  {
+    slug: "rayman-origins",
+    titleZh: "雷曼 起源",
+    titleEn: "Rayman Origins",
+    series: "雷曼",
+    year: 2011,
+    console: "Xbox 360",
+    category: "action",
+    icon: Sparkles,
+    cover: "from-[#0e1810] via-[#070d08] to-[#030503]",
+    blurb:
+      "Ubisoft 4 人合作横版平台跳跃，Xbox 360→PC，也有 Switch 端口。",
+    projectIds: ["rayman-origins-recomp"],
+  },
+  // Burnout Dominator
+  {
+    slug: "burnout-dominator",
+    titleZh: "火爆狂飙 统治者",
+    titleEn: "Burnout Dominator",
+    series: "火爆狂飙",
+    year: 2007,
+    console: "PlayStation 2",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
+    blurb:
+      "Criterion PS2 赛车，fully playable，WIP。",
+    projectIds: ["burnout-dominator-recomp"],
+  },
+  // Afro Samurai
+  {
+    slug: "afro-samurai",
+    titleZh: "武士阿非",
+    titleEn: "Afro Samurai",
+    series: "武士阿非",
+    year: 2009,
+    console: "Xbox 360",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#141010] via-[#0a0707] to-[#030202]",
+    blurb:
+      "Samuel L. Jackson 配音的动画改编，Xbox 360→Win x64 静态重编译。",
+    projectIds: ["afro-samurai-recomp"],
+  },
+  // Viva Piñata
+  {
+    slug: "viva-pinata",
+    titleZh: "Viva Piñata",
+    titleEn: "Viva Piñata",
+    series: "Viva Piñata",
+    year: 2006,
+    console: "Xbox 360",
+    category: "simulation",
+    icon: WandSparkles,
+    cover: "from-[#18140a] via-[#0c0a05] to-[#040302]",
+    blurb:
+      "Rare 2006 模拟经营，ReXGlue 框架 Xbox 360→PC。",
+    projectIds: ["viva-pinata-recomp"],
+  },
+  // After Burner Climax
+  {
+    slug: "afterburner-climax",
+    titleZh: "冲破火网：Climax",
+    titleEn: "After Burner Climax",
+    series: "冲破火网",
+    year: 2010,
+    console: "Xbox 360",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#180e0a] via-[#0c0704] to-[#040302]",
+    blurb:
+      "Sega 飞行射击经典续作，Xbox 360→Win/Linux，darkuni 出品。",
+    projectIds: ["afterburner-climax-recomp"],
   },
 ];
 
