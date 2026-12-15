@@ -1519,6 +1519,26 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "战士",
     description: "Rockstar 电影改编街头帮派动作系列。",
   },
+  {
+    slug: "riddick",
+    name: "超世纪战警",
+    description: "《星际传奇》电影改编的动作游戏系列。",
+  },
+  {
+    slug: "maximo",
+    name: "马克西莫",
+    description: "卡普空《魔界村》衍生的 3D 动作系列。",
+  },
+  {
+    slug: "gunvalkyrie",
+    name: "枪之女武神",
+    description: "世嘉 Smilebit 在 Xbox 上的科幻动作射击。",
+  },
+  {
+    slug: "nba",
+    name: "NBA",
+    description: "Midway 街机篮球与后续授权 NBA 游戏系列。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
