@@ -1504,6 +1504,21 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "Platinum Games 打造的多人竞技场动作系列，Mad World 的精神续作，快节奏对战与独特视觉风格。",
   },
+  {
+    slug: "steambot",
+    name: "蒸汽机器人",
+    description: "Irem 蒸汽朋克机甲冒险系列。",
+  },
+  {
+    slug: "harry-potter",
+    name: "哈利波特",
+    description: "EA Potter 官方授权游戏系列，覆盖各主机世代。",
+  },
+  {
+    slug: "the-warriors",
+    name: "战士",
+    description: "Rockstar 电影改编街头帮派动作系列。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

@@ -973,4 +973,11 @@ export const projectNotes: Record<string, string> = {
   "ico-recomp": "PS2 retail US→PC",
   "conan2007-recomp": "Windows，原生 D3D12",
   "svr2011-recomp": "Windows，Xbox 360 重编译",
+  "tlotr-tta-recomp": "Win/Linux/macOS，TheBozos BozoEngine，PS2 重编译",
+  "mksm-recomp": "Win/Linux/macOS，lagando，PS2Recomp",
+  "steambot-chronicles-recomp": "Win/Linux/macOS，TheBozos BozoEngine，PS2 重编译",
+  "bofdq-recomp": "Win/Linux，TheBozos BozoEngine，PS2 重编译",
+  "azkaban-recomp": "macOS/iOS，chaikosh，PS2 重编译",
+  "tekken4-recomp": "Windows，PS2recomp-swiss-team，PS2 重编译",
+  "tw-recomp": "Win/Linux，MateoEscobar，PS2Recomp",
 };

@@ -543,6 +543,12 @@ const recentlyAdded: Record<string, string> = {
   "ico": "2026-12-15",
   "conan-2007": "2026-12-15",
   "wwe-smackdown-vs-raw-2011": "2026-12-15",
+  "lord-of-the-rings-third-age": "2026-12-15",
+  "steambot-chronicles": "2026-12-15",
+  "breath-of-fire-dragon-quarter": "2026-12-15",
+  "harry-potter-azkaban": "2026-12-15",
+  "tekken-4": "2026-12-15",
+  "the-warriors": "2026-12-15",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -4630,7 +4636,7 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#2a1010] via-[#150808] to-[#070505]",
     blurb:
       "刘康与空佬的横版动作外传，以连招、环境处决与双人合作闯关为特色。",
-    projectIds: ["shaolin-monks-android"],
+    projectIds: ["shaolin-monks-android", "mksm-recomp"],
   },
   {
     slug: "resident-evil-umbrella-chronicles",
@@ -7618,6 +7624,90 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#141418] via-[#0a0a0e] to-[#040405]",
     blurb: "THQ 摔角模拟，Xbox 360→Windows 原生重编译。",
     projectIds: ["svr2011-recomp"],
+  },
+  {
+    slug: "lord-of-the-rings-third-age",
+    titleZh: "指环王：第三纪元",
+    titleEn: "The Lord of the Rings: The Third Age",
+    series: "指环王",
+    year: 2004,
+    console: "PlayStation 2",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb:
+      "EA 指环王角色扮演，原创角色在魔戒世界观中参与索隆之战，TheBozos BozoEngine PS2→PC。",
+    projectIds: ["tlotr-tta-recomp"],
+  },
+  {
+    slug: "steambot-chronicles",
+    titleZh: "蒸汽机器人编年史",
+    titleEn: "Steambot Chronicles",
+    series: "蒸汽机器人",
+    year: 2005,
+    console: "PlayStation 2",
+    category: "action",
+    icon: Blocks,
+    cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
+    blurb:
+      "Irem 蒸汽朋克沙盒，驾驶巨型 Steambot 闯荡世界，TheBozos BozoEngine PS2→PC。",
+    projectIds: ["steambot-chronicles-recomp"],
+  },
+  {
+    slug: "breath-of-fire-dragon-quarter",
+    titleZh: "龙战士：龙影",
+    titleEn: "Breath of Fire: Dragon Quarter",
+    series: "龙战士",
+    year: 2002,
+    console: "PlayStation 2",
+    category: "rpg",
+    icon: Star,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb:
+      "Capcom 龙战士系列第五作，龙化值系统改变回合制战斗，TheBozos BozoEngine PS2→PC。",
+    projectIds: ["bofdq-recomp"],
+  },
+  {
+    slug: "harry-potter-azkaban",
+    titleZh: "哈利波特：阿兹卡班的囚徒",
+    titleEn: "Harry Potter and the Prisoner of Azkaban",
+    series: "哈利波特",
+    year: 2004,
+    console: "PlayStation 2",
+    category: "action",
+    icon: WandSparkles,
+    cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
+    blurb:
+      "EA Potter 系列第三作，引入小天狼星与摄魂怪，chaikosh PS2→macOS/iOS 原生重编译。",
+    projectIds: ["azkaban-recomp"],
+  },
+  {
+    slug: "tekken-4",
+    titleZh: "铁拳 4",
+    titleEn: "Tekken 4",
+    series: "铁拳",
+    year: 2001,
+    console: "PlayStation 2",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#1a0e0a] via-[#0c0704] to-[#040302]",
+    blurb:
+      "Namco 3D 格斗第四作，首次引入 3D 地形与移动，PS2recomp-swiss-team PS2→Windows 原生。",
+    projectIds: ["tekken4-recomp"],
+  },
+  {
+    slug: "the-warriors",
+    titleZh: "战士",
+    titleEn: "The Warriors",
+    series: "战士",
+    year: 2005,
+    console: "PlayStation 2",
+    category: "action",
+    icon: Swords,
+    cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
+    blurb:
+      "Rockstar 电影改编动作冒险，纽约街头帮派斗殴，MateoEscobar PS2Recomp→PC 原生。",
+    projectIds: ["tw-recomp"],
   },
 ];
 
