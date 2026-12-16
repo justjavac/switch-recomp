@@ -18,12 +18,12 @@ export function NewGamesRail({ games }: { games: Game[] }) {
         <div>
           <h2
             id="new-games-heading"
-            className="flex items-center gap-2 text-[17px] font-bold tracking-tight"
+            className="flex items-center gap-2 text-[22px] font-bold tracking-tight sm:text-[24px]"
           >
-            <Sparkles className="size-4 text-brand" />
+            <Sparkles className="size-[18px] text-brand" />
             最近收录
           </h2>
-          <p className="mt-1 text-[12.5px] text-muted-foreground">
+          <p className="mt-1.5 text-[13px] leading-6 text-muted-foreground">
             刚加入游戏库的 {games.length} 款作品，以及它们的移植项目。
           </p>
         </div>
@@ -43,7 +43,7 @@ export function NewGamesRail({ games }: { games: Game[] }) {
             <Link
               key={game.slug}
               href={`/games/${game.slug}`}
-              className="group w-[210px] shrink-0 overflow-hidden rounded-xl border border-border bg-card transition-colors hover:border-brand/40"
+              className="group w-[220px] shrink-0 overflow-hidden rounded-xl border border-border bg-card transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/40"
             >
               <GameArt game={game} sizes="210px" className="aspect-[16/9]" />
               <div className="p-3">

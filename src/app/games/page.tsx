@@ -50,7 +50,7 @@ export default function GamesPage() {
           <Layers className="size-3.5" />
           游戏库
         </span>
-        <h1 className="mt-3 text-[2rem] font-bold tracking-[-0.01em] sm:text-[2.4rem]">
+        <h1 className="mt-3 text-[2rem] font-bold tracking-[-0.02em] sm:text-[2.5rem]">
           全部游戏
         </h1>
         <p className="mt-2.5 max-w-2xl text-[14px] leading-7 text-muted-foreground">
@@ -77,7 +77,7 @@ export default function GamesPage() {
                 {Array.from({ length: 8 }).map((_, index) => (
                   <div
                     key={index}
-                    className="aspect-[3/4] animate-pulse rounded-xl border border-border bg-card/40"
+                    className="aspect-[16/11] animate-pulse rounded-2xl border border-border bg-card/40"
                   />
                 ))}
               </div>

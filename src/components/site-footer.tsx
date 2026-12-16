@@ -8,7 +8,7 @@ export function SiteFooter() {
     <footer className="border-t border-border/80 bg-background">
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-3 px-4 py-6 text-[12px] text-muted-foreground sm:flex-row sm:justify-between sm:px-6">
         <div className="flex items-center gap-2">
-          <span className="grid size-6 place-items-center rounded-md bg-gradient-to-br from-brand to-brand-2 text-white">
+          <span className="grid size-6 place-items-center rounded-md brand-gradient text-white">
             <Gamepad2 className="size-3.5" />
           </span>
           <span className="font-semibold text-foreground">{siteConfig.name}</span>

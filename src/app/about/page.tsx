@@ -75,7 +75,7 @@ export default function AboutPage() {
             className="border-t border-border pt-7"
           >
             <div className="flex items-baseline gap-3">
-              <span className="grid size-6 shrink-0 place-items-center rounded-md bg-gradient-to-br from-brand to-brand-2 text-[10px] font-semibold text-white tabular-nums">
+              <span className="grid size-6 shrink-0 place-items-center rounded-md brand-gradient text-[10px] font-semibold text-white tabular-nums">
                 {section.index}
               </span>
               <h2 className="text-[20px] font-bold tracking-tight">
@@ -98,7 +98,7 @@ export default function AboutPage() {
 
       <section className="mt-10 border-t border-border pt-7">
         <div className="flex items-baseline gap-3">
-          <span className="grid size-6 shrink-0 place-items-center rounded-md bg-gradient-to-br from-brand to-brand-2 text-[10px] font-semibold text-white tabular-nums">
+          <span className="grid size-6 shrink-0 place-items-center rounded-md brand-gradient text-[10px] font-semibold text-white tabular-nums">
             05
           </span>
           <h2 className="text-[20px] font-bold tracking-tight">状态与平台</h2>

@@ -105,7 +105,7 @@ export default async function GoPage({ params }: GoPageProps) {
   return (
     <div className="mx-auto max-w-2xl px-4 py-12 sm:px-6 sm:py-16">
       <div className="overflow-hidden rounded-3xl border border-border bg-card">
-        <div className="h-1 w-full bg-gradient-to-r from-brand to-brand-2" />
+        <div className="h-1 w-full brand-gradient" />
         <div className="p-6 sm:p-8">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 text-[11px] font-semibold text-amber-600 dark:text-amber-400">
             <ShieldAlert className="size-3.5" />
@@ -162,7 +162,7 @@ export default async function GoPage({ params }: GoPageProps) {
               href={target}
               target="_blank"
               rel="nofollow noopener noreferrer"
-              className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand to-brand-2 px-4 py-3 text-[13px] font-semibold text-white shadow-[0_10px_24px_-12px_var(--brand)] outline-none transition-transform duration-150 hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-brand/50"
+              className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl brand-gradient px-4 py-3 text-[13px] font-semibold text-white shadow-[0_10px_24px_-12px_var(--brand)] outline-none transition-transform duration-150 hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-brand/50"
             >
               继续访问 {host}
               <ArrowUpRight className="size-4" />

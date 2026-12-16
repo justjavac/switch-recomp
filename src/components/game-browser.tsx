@@ -7,7 +7,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Filter,
-  Flame,
   Gamepad2,
   Layers,
   MonitorSmartphone,
@@ -138,6 +137,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
     key: toFilterKey(initial),
     page: initial.page,
   });
+  const [showAllConsoles, setShowAllConsoles] = useState(false);
   const deferredQuery = useDeferredValue(query);
   const searchRef = useRef<HTMLInputElement>(null);
 
@@ -243,6 +243,10 @@ export function GameBrowser({ stats }: GameBrowserProps) {
   const playableGameCount = results.filter(
     (game) => (stats[game.slug]?.playable ?? 0) > 0,
   ).length;
+  const visibleConsoles = showAllConsoles
+    ? consoleCoverage
+    : consoleCoverage.slice(0, 8);
+  const hiddenConsoleCount = consoleCoverage.length - visibleConsoles.length;
 
   // 把筛选、排序与页码同步到地址栏，便于分享与刷新后保持状态
   useEffect(() => {
@@ -366,8 +370,9 @@ export function GameBrowser({ stats }: GameBrowserProps) {
 
   return (
     <>
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <div className="relative w-full sm:max-w-md">
+      <div className="rounded-2xl border border-border bg-card/60 p-3 sm:p-4">
+        <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center">
+          <div className="relative w-full lg:max-w-md">
           <div className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-muted-foreground">
             <Search className="size-4" />
           </div>
@@ -377,7 +382,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
             onChange={(event) => setQuery(event.target.value)}
             aria-label="搜索游戏"
             placeholder="搜索游戏、系列或仓库名…"
-            className="h-11 rounded-xl border-border bg-card pr-14 pl-11 text-sm shadow-none transition-shadow focus-visible:border-brand/50 focus-visible:ring-2 focus-visible:ring-brand/20"
+            className="h-11 rounded-xl border-border bg-background pr-14 pl-11 text-sm shadow-none transition-shadow focus-visible:border-brand/50 focus-visible:ring-2 focus-visible:ring-brand/20"
           />
           {query ? (
             <button
@@ -397,19 +402,74 @@ export function GameBrowser({ stats }: GameBrowserProps) {
             </kbd>
           )}
         </div>
-        <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-[11.5px] text-muted-foreground">
-          <Flame className="size-3.5 text-orange-400" />
-          按{sortLabel}排序
-        </span>
+
+        <div className="flex flex-wrap items-center gap-2 lg:ml-auto">
+          <div
+            role="group"
+            aria-label="排序方式"
+            className="inline-flex items-center gap-0.5 rounded-full border border-border bg-background p-0.5"
+          >
+            {sortOptions.map((option) => (
+              <button
+                key={option.id}
+                type="button"
+                onClick={() => setSort(option.id)}
+                aria-pressed={sort === option.id}
+                className={cn(
+                  "h-7 rounded-full px-2.5 text-[11.5px] font-medium transition-colors",
+                  sort === option.id
+                    ? "bg-foreground/90 text-background"
+                    : "text-muted-foreground hover:text-foreground",
+                )}
+              >
+                {option.label}
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            onClick={() => setPlayableOnly((value) => !value)}
+            aria-pressed={playableOnly}
+            className={cn(
+              "inline-flex h-8 items-center gap-1.5 rounded-full border px-3 text-[11.5px] font-medium transition-colors",
+              playableOnly
+                ? "border-transparent brand-gradient text-white"
+                : "border-border bg-background text-muted-foreground hover:border-brand/40 hover:text-foreground",
+            )}
+          >
+            <Gamepad2 className="size-3" />
+            只看可玩
+            <span
+              className={cn(
+                "tabular-nums",
+                playableOnly ? "text-white/75" : "text-muted-foreground",
+              )}
+            >
+              {playableGameCount}
+            </span>
+          </button>
+          {filtersActive ? (
+            <button
+              type="button"
+              onClick={resetFilters}
+              className="inline-flex h-8 items-center gap-1.5 rounded-full px-2.5 text-[11.5px] font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+            >
+              <RotateCcw className="size-3.5" />
+              清除筛选
+            </button>
+          ) : null}
+        </div>
+      </div>
       </div>
 
-      <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:items-start">
-        <span className="inline-flex items-center gap-1.5 text-[12px] font-medium text-muted-foreground sm:mr-1 sm:pt-1.5">
+      <div className="mt-3 space-y-3 rounded-2xl border border-border bg-card/40 p-3 sm:p-4">
+        <div className="flex flex-col gap-2.5 sm:flex-row sm:items-start">
+        <span className="inline-flex shrink-0 items-center gap-1.5 text-[12px] font-medium whitespace-nowrap text-muted-foreground sm:mr-1 sm:pt-1.5">
           <Layers className="size-3.5" />
           原作主机
         </span>
         <div
-          className="-mx-4 flex items-center gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0 [&::-webkit-scrollbar]:hidden"
+          className="flex items-center gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] sm:flex-wrap sm:overflow-visible sm:pb-0 [&::-webkit-scrollbar]:hidden"
           role="group"
           aria-label="按原作主机筛选"
         >
@@ -420,7 +480,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
             className={cn(
               "inline-flex h-8 shrink-0 items-center gap-2 rounded-full border px-3 text-[11.5px] font-medium transition-all duration-150",
               gameConsole === "all"
-                ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white"
+                ? "border-transparent brand-gradient text-white"
                 : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
             )}
           >
@@ -436,7 +496,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
               {results.length}
             </span>
           </button>
-          {consoleCoverage.map(({ id, count }) => {
+          {visibleConsoles.map(({ id, count }) => {
             const active = gameConsole === id;
             return (
               <button
@@ -447,7 +507,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
                 className={cn(
                   "inline-flex h-8 shrink-0 items-center gap-1.5 rounded-full border px-3 text-[11.5px] font-medium transition-all duration-150",
                   active
-                    ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white"
+                    ? "border-transparent brand-gradient text-white"
                     : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
                 )}
               >
@@ -463,16 +523,34 @@ export function GameBrowser({ stats }: GameBrowserProps) {
               </button>
             );
           })}
+          {hiddenConsoleCount > 0 || showAllConsoles ? (
+            <button
+              type="button"
+              onClick={() => setShowAllConsoles((value) => !value)}
+              aria-expanded={showAllConsoles}
+              className="inline-flex h-8 shrink-0 items-center gap-1 rounded-full border border-dashed border-border px-3 text-[11.5px] font-medium text-muted-foreground transition-colors hover:border-brand/40 hover:text-foreground"
+            >
+              {showAllConsoles ? "收起" : `更多 ${hiddenConsoleCount}`}
+              <ChevronDown
+                className={cn(
+                  "size-3.5 transition-transform duration-200",
+                  showAllConsoles && "rotate-180",
+                )}
+              />
+            </button>
+          ) : null}
         </div>
       </div>
 
-      <div className="mt-3 flex flex-col gap-2.5 sm:flex-row sm:items-center">
-        <span className="inline-flex items-center gap-1.5 text-[12px] font-medium text-muted-foreground sm:mr-1">
+      <div className="h-px bg-border/70" />
+
+      <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+        <span className="inline-flex shrink-0 items-center gap-1.5 text-[12px] font-medium whitespace-nowrap text-muted-foreground sm:mr-1">
           <MonitorSmartphone className="size-3.5" />
           目标平台
         </span>
         <div
-          className="-mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0 [&::-webkit-scrollbar]:hidden"
+          className="flex items-center gap-2 overflow-x-auto pb-1 [scrollbar-width:none] sm:flex-wrap sm:overflow-visible sm:pb-0 [&::-webkit-scrollbar]:hidden"
           role="group"
           aria-label="按目标平台筛选"
         >
@@ -481,16 +559,16 @@ export function GameBrowser({ stats }: GameBrowserProps) {
             onClick={() => setPlatform("all")}
             aria-pressed={platform === "all"}
             className={cn(
-              "inline-flex h-9 shrink-0 items-center gap-2 rounded-full border px-3.5 text-[12.5px] font-medium transition-all duration-150",
+              "inline-flex h-8 shrink-0 items-center gap-2 rounded-full border px-3 text-[11.5px] font-medium transition-all duration-150",
               platform === "all"
-                ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white shadow-[0_10px_24px_-14px_var(--brand)]"
+                ? "border-transparent brand-gradient text-white shadow-[0_10px_24px_-14px_var(--brand)]"
                 : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
             )}
           >
             全部平台
             <span
               className={cn(
-                "text-[10.5px] tabular-nums",
+                "text-[10px] tabular-nums",
                 platform === "all" ? "text-white/75" : "text-muted-foreground",
               )}
             >
@@ -507,17 +585,17 @@ export function GameBrowser({ stats }: GameBrowserProps) {
                 onClick={() => setPlatform(id)}
                 aria-pressed={active}
                 className={cn(
-                  "inline-flex h-9 shrink-0 items-center gap-2 rounded-full border px-3.5 text-[12.5px] font-medium transition-all duration-150",
+                  "inline-flex h-8 shrink-0 items-center gap-2 rounded-full border px-3 text-[11.5px] font-medium transition-all duration-150",
                   active
-                    ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white shadow-[0_10px_24px_-14px_var(--brand)]"
+                    ? "border-transparent brand-gradient text-white shadow-[0_10px_24px_-14px_var(--brand)]"
                     : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
                 )}
               >
-                <PlatformIcon className="size-3.5" />
+                <PlatformIcon className="size-3" />
                 {label}
                 <span
                   className={cn(
-                    "text-[10.5px] tabular-nums",
+                    "text-[10px] tabular-nums",
                     active ? "text-white/75" : "text-muted-foreground",
                   )}
                 >
@@ -529,7 +607,9 @@ export function GameBrowser({ stats }: GameBrowserProps) {
         </div>
       </div>
 
-      <details className="group mt-3 rounded-xl border border-border bg-card/40 px-3 py-2">
+      <div className="h-px bg-border/70" />
+
+      <details className="group rounded-xl bg-background/50 px-3 py-2">
         <summary className="flex cursor-pointer list-none items-center justify-between gap-2 text-[12px] font-medium text-muted-foreground [&::-webkit-details-marker]:hidden">
           <span className="inline-flex items-center gap-1.5">
             <Filter className="size-3.5" />
@@ -634,6 +714,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
           </div>
         </div>
       </details>
+      </div>
 
       {activeChips.length > 0 ? (
         <div
@@ -656,7 +737,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
         </div>
       ) : null}
 
-      <div className="mt-4 flex flex-col gap-3 border-t border-border pt-4 lg:flex-row lg:items-center lg:justify-between">
+      <div className="mt-5 flex flex-wrap items-baseline justify-between gap-2">
         <p aria-live="polite" className="text-[13px] leading-6 text-muted-foreground">
           共{" "}
           <span className="font-semibold text-foreground tabular-nums">
@@ -678,63 +759,9 @@ export function GameBrowser({ stats }: GameBrowserProps) {
             </>
           )}
         </p>
-        <div className="flex flex-wrap items-center gap-2">
-          <div
-            role="group"
-            aria-label="排序方式"
-            className="inline-flex items-center gap-0.5 rounded-full border border-border bg-card p-0.5"
-          >
-            {sortOptions.map((option) => (
-              <button
-                key={option.id}
-                type="button"
-                onClick={() => setSort(option.id)}
-                aria-pressed={sort === option.id}
-                className={cn(
-                  "h-7 rounded-full px-2.5 text-[11.5px] font-medium transition-colors",
-                  sort === option.id
-                    ? "bg-foreground/90 text-background"
-                    : "text-muted-foreground hover:text-foreground",
-                )}
-              >
-                {option.label}
-              </button>
-            ))}
-          </div>
-          <button
-            type="button"
-            onClick={() => setPlayableOnly((value) => !value)}
-            aria-pressed={playableOnly}
-            className={cn(
-              "inline-flex h-8 items-center gap-1.5 rounded-full border px-3 text-[11.5px] font-medium transition-colors",
-              playableOnly
-                ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white"
-                : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
-            )}
-          >
-            <Gamepad2 className="size-3" />
-            只看可玩
-            <span
-              className={cn(
-                "tabular-nums",
-                playableOnly ? "text-white/75" : "text-muted-foreground",
-              )}
-            >
-              {playableGameCount}
-            </span>
-          </button>
-          {filtersActive && (
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={resetFilters}
-              className="h-8 w-fit gap-1.5 rounded-full px-2.5 text-[12px] text-muted-foreground"
-            >
-              <RotateCcw className="size-3.5" />
-              清除筛选
-            </Button>
-          )}
-        </div>
+        <span className="text-[11.5px] text-muted-foreground">
+          按{sortLabel}排序 · 每页 {PAGE_SIZE} 款
+        </span>
       </div>
 
       <div id="games-list" className="scroll-mt-24">
@@ -788,7 +815,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
                       className={cn(
                         "inline-flex size-8 items-center justify-center rounded-full border text-[12px] font-medium tabular-nums transition-colors",
                         item === currentPage
-                          ? "border-transparent bg-gradient-to-r from-brand to-brand-2 text-white"
+                          ? "border-transparent brand-gradient text-white"
                           : "border-border bg-card text-muted-foreground hover:border-brand/40 hover:text-foreground",
                       )}
                     >

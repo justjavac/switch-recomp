@@ -29,11 +29,11 @@ export function GameArt({
       />
       <div
         aria-hidden
-        className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"
+        className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-black/20"
       />
 
       <div className="absolute inset-x-3.5 top-3 flex items-center justify-between gap-2 sm:inset-x-4">
-        <span className="rounded-full bg-black/55 px-2.5 py-1 text-[10px] font-medium text-white/90 backdrop-blur-sm">
+        <span className="rounded-full bg-black/55 px-2.5 py-1 text-[10.5px] font-medium text-white/90 backdrop-blur-sm">
           {game.series} · {game.year}
         </span>
         <div className="flex items-center gap-2 rounded-full bg-black/55 px-2.5 py-1.5 backdrop-blur-sm">

@@ -353,7 +353,7 @@ export default async function GamePage({ params }: GamePageProps) {
             <div className="mt-5 flex flex-wrap items-center gap-2">
               <Link
                 href={`/go/${recommended.id}`}
-                className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-gradient-to-r from-brand to-brand-2 px-4 text-[12.5px] font-semibold text-white shadow-[0_8px_20px_-12px_var(--brand)] outline-none transition-transform duration-150 hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-brand/50"
+                className="inline-flex h-10 items-center gap-1.5 rounded-lg brand-gradient px-4 text-[12.5px] font-semibold text-white shadow-[0_8px_20px_-12px_var(--brand)] outline-none transition-transform duration-150 hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-brand/50"
               >
                 下载推荐项目
                 <ArrowUpRight className="size-3.5" />
@@ -761,7 +761,7 @@ export default async function GamePage({ params }: GamePageProps) {
         <div className="mx-auto flex max-w-7xl items-center gap-2">
           <Link
             href={`/go/${recommended.id}`}
-            className="inline-flex h-11 flex-1 items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-brand to-brand-2 px-4 text-[13px] font-semibold text-white shadow-[0_10px_24px_-12px_var(--brand)] outline-none transition-transform duration-150 active:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-brand/50"
+            className="inline-flex h-11 flex-1 items-center justify-center gap-1.5 rounded-xl brand-gradient px-4 text-[13px] font-semibold text-white shadow-[0_10px_24px_-12px_var(--brand)] outline-none transition-transform duration-150 active:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-brand/50"
           >
             下载推荐项目
             <ArrowUpRight className="size-3.5" />

@@ -285,7 +285,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
               aria-current={active ? "page" : undefined}
               className={
                 active
-                  ? "inline-flex items-center gap-1.5 rounded-full border border-transparent bg-gradient-to-r from-brand to-brand-2 px-3 py-1.5 text-[11.5px] font-semibold text-white"
+                  ? "inline-flex items-center gap-1.5 rounded-full border border-transparent brand-gradient px-3 py-1.5 text-[11.5px] font-semibold text-white"
                   : "inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-[11.5px] text-muted-foreground transition-colors hover:border-brand/40 hover:text-foreground"
               }
             >

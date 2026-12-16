@@ -5,9 +5,9 @@ import Link from "@/components/app-link";
 import {
   ArrowUpRight,
   Flame,
-  Gamepad2,
   Search,
   ShieldCheck,
+  Sparkles,
   Star,
 } from "lucide-react";
 import { GameArt } from "@/components/game-art";
@@ -41,37 +41,29 @@ const topSeries = [...seriesList]
 
 export function Directory({ stats }: { stats: Record<string, GameStats> }) {
   const featuredStatus = statuses[featuredGame.status];
-  const playableGameCount = games.filter(
-    (game) => (stats[game.slug]?.playable ?? 0) > 0,
-  ).length;
+  const playableProjectCount = games.reduce(
+    (total, game) => total + (stats[game.slug]?.playable ?? 0),
+    0,
+  );
 
   return (
     <>
-      <section className="mx-auto max-w-7xl px-4 pt-5 sm:px-6 sm:pt-6">
-        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
-          <div>
-            <h1 className="flex items-center gap-2.5 text-[26px] leading-tight font-bold tracking-tight sm:text-[30px]">
-              <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-brand to-brand-2 text-white">
-                <Gamepad2 className="size-5" />
+      <section className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 sm:pt-11">
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div className="max-w-2xl">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-brand/25 bg-brand/[0.08] px-3 py-1 text-[11.5px] font-semibold text-brand">
+              <Sparkles className="size-3.5" />
+              {games.length} 款游戏 · {projects.length} 个开源项目
+            </span>
+            <h1 className="mt-4 text-[32px] leading-[1.12] font-bold tracking-[-0.02em] sm:text-[42px]">
+              Switch 游戏
+              <span className="brand-gradient bg-clip-text text-transparent">
+                原生移植
               </span>
-              Switch 游戏移植库
+              库
             </h1>
-            <p className="mt-2 max-w-2xl text-[14px] leading-6 text-foreground/90">
+            <p className="mt-3 max-w-xl text-[14.5px] leading-7 text-foreground/80 sm:text-[15px]">
               找到能让 Switch 游戏在 PC、Mac、Linux 与手机上原生运行的开源项目。
-            </p>
-            <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
-              <span className="font-semibold text-foreground tabular-nums">
-                {games.length}
-              </span>{" "}
-              款游戏 ·{" "}
-              <span className="font-semibold text-foreground tabular-nums">
-                {projects.length}
-              </span>{" "}
-              个静态重编译项目 ·{" "}
-              <span className="font-semibold text-foreground tabular-nums">
-                {playableGameCount}
-              </span>{" "}
-              款有可玩项目
             </p>
           </div>
 
@@ -87,19 +79,36 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
               name="q"
               aria-label="搜索游戏"
               placeholder="搜索游戏、系列或仓库名…"
-              className="h-11 rounded-xl border-border bg-card pr-12 pl-11 text-sm shadow-none transition-shadow focus-visible:border-brand/50 focus-visible:ring-2 focus-visible:ring-brand/20"
+              className="h-12 rounded-2xl border-border bg-card pr-24 pl-11 text-[14px] shadow-none transition-shadow placeholder:text-muted-foreground/80 focus-visible:border-brand/50 focus-visible:ring-2 focus-visible:ring-brand/20"
             />
             <button
               type="submit"
-              aria-label="搜索"
-              className="absolute top-1/2 right-2 grid size-8 -translate-y-1/2 place-items-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              className="brand-gradient absolute top-1/2 right-2 inline-flex h-8 -translate-y-1/2 items-center gap-1 rounded-xl px-3 text-[12.5px] font-semibold text-white shadow-[0_8px_20px_-12px_var(--brand)] transition-transform duration-150 hover:-translate-y-px focus-visible:ring-2 focus-visible:ring-brand/40 focus-visible:outline-none"
             >
-              <ArrowUpRight className="size-4" />
+              搜索
+              <ArrowUpRight className="size-3.5" />
             </button>
           </form>
         </div>
 
-        <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-border/70 pt-3 text-[11.5px] leading-5 text-muted-foreground">
+        <dl className="mt-7 grid grid-cols-3 divide-x divide-border overflow-hidden rounded-2xl border border-border bg-card">
+          {[
+            { label: "收录游戏", value: games.length },
+            { label: "静态重编译项目", value: projects.length },
+            { label: "标注可玩项目", value: playableProjectCount },
+          ].map((item) => (
+            <div key={item.label} className="px-4 py-3.5 sm:px-5 sm:py-4">
+              <dd className="text-[22px] leading-none font-bold tracking-tight tabular-nums sm:text-[26px]">
+                {item.value}
+              </dd>
+              <dt className="mt-1.5 text-[11.5px] text-muted-foreground">
+                {item.label}
+              </dt>
+            </div>
+          ))}
+        </dl>
+
+        <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[12px] leading-5 text-muted-foreground">
           <span className="inline-flex items-center gap-1.5">
             <ShieldCheck className="size-3.5 text-emerald-500" />
             仅索引公开仓库
@@ -119,39 +128,39 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 pt-5 sm:px-6">
+      <section className="mx-auto max-w-7xl px-4 pt-7 sm:px-6">
         <Link
           href={`/games/${featuredGame.slug}`}
           prefetch={false}
-          className="group grid overflow-hidden rounded-2xl border border-border bg-card transition-all duration-300 hover:border-brand/40 hover:shadow-[0_28px_60px_-38px_rgba(0,0,0,0.9)] lg:grid-cols-[1.3fr_1fr]"
+          className="group grid overflow-hidden rounded-3xl border border-border bg-card transition-all duration-300 hover:border-brand/40 hover:shadow-[0_36px_80px_-48px_var(--brand)] lg:grid-cols-[1.15fr_1fr]"
         >
           <GameArt
             game={featuredGame}
             preload
-            className="aspect-[16/9] lg:aspect-auto lg:min-h-[260px]"
+            className="aspect-[16/9] lg:aspect-auto lg:min-h-[300px]"
             sizes="(max-width: 1024px) 100vw, 720px"
           />
-          <div className="flex flex-col justify-between gap-5 p-5 sm:p-7">
+          <div className="flex flex-col justify-between gap-6 p-5 sm:p-8">
             <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-brand to-brand-2 px-3 py-1 text-[11px] font-semibold text-white">
+              <span className="brand-gradient inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-semibold text-white shadow-[0_8px_20px_-12px_var(--brand)]">
                 <Flame className="size-3.5" />
                 热度推荐
               </span>
-              <h2 className="mt-3.5 text-[22px] leading-tight font-bold tracking-tight sm:text-[26px]">
+              <h2 className="mt-4 text-[26px] leading-[1.15] font-bold tracking-tight sm:text-[32px]">
                 {featuredGame.titleZh}
               </h2>
-              <p className="mt-1.5 truncate text-[10.5px] font-medium tracking-[0.12em] text-muted-foreground uppercase">
+              <p className="mt-2 truncate text-[11px] font-medium tracking-[0.14em] text-muted-foreground uppercase">
                 {featuredGame.titleEn}
               </p>
-              <p className="mt-3 text-[14px] leading-7 text-foreground/90">
+              <p className="mt-3.5 text-[14px] leading-7 text-foreground/85">
                 {featuredGame.blurb}
               </p>
-              <div className="mt-3 flex flex-wrap gap-1.5">
+              <div className="mt-4 flex flex-wrap gap-1.5">
                 {[featuredGame.series, featuredGame.genre, `${featuredGame.year}`].map(
                   (tag) => (
                     <span
                       key={tag}
-                      className="rounded-full border border-border bg-muted/40 px-2.5 py-0.5 text-[11px] text-muted-foreground"
+                      className="rounded-full border border-border bg-muted/40 px-2.5 py-0.5 text-[11.5px] text-muted-foreground"
                     >
                       {tag}
                     </span>
@@ -160,7 +169,7 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
               </div>
             </div>
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="flex items-center gap-3 text-[11.5px] text-muted-foreground">
+              <div className="flex items-center gap-3 text-[12px] text-muted-foreground">
                 <span className="inline-flex items-center gap-1.5">
                   <span className={cn("size-1.5 rounded-full", featuredStatus.dot)} />
                   {featuredStatus.label}
@@ -171,7 +180,7 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
                 </span>
                 <span>{featuredGame.projects.length} 个项目</span>
               </div>
-              <span className="inline-flex h-9 items-center gap-1.5 rounded-full bg-gradient-to-r from-brand to-brand-2 px-4 text-[12.5px] font-semibold text-white shadow-[0_10px_26px_-14px_var(--brand)] transition-transform duration-200 group-hover:translate-x-0.5">
+              <span className="brand-gradient inline-flex h-10 items-center gap-1.5 rounded-full px-5 text-[13px] font-semibold text-white shadow-[0_10px_26px_-14px_var(--brand)] transition-transform duration-200 group-hover:translate-x-0.5">
                 查看游戏
                 <ArrowUpRight className="size-3.5" />
               </span>
@@ -212,7 +221,7 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
                 key={series.slug}
                 href={`/series/${series.slug}`}
                 prefetch={false}
-                className="group flex w-56 shrink-0 items-center gap-3 rounded-xl border border-border bg-card/70 p-2.5 transition-colors hover:border-brand/40"
+                className="group flex w-60 shrink-0 items-center gap-3 rounded-xl border border-border bg-card/70 p-3 transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/40 hover:bg-card"
               >
                 {lead ? (
                   <span className="relative aspect-[16/10] w-16 shrink-0 overflow-hidden rounded-lg">
@@ -227,13 +236,13 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
                   </span>
                 ) : null}
                 <span className="min-w-0">
-                  <span className="block truncate text-[12.5px] font-semibold transition-colors group-hover:text-brand">
+                  <span className="block truncate text-[13px] font-semibold transition-colors group-hover:text-brand">
                     {series.name}
                   </span>
-                  <span className="mt-0.5 block text-[10.5px] text-muted-foreground">
+                  <span className="mt-0.5 block text-[11.5px] text-muted-foreground">
                     {series.games.length} 款 · {series.projects.length} 个项目
                   </span>
-                  <span className="mt-0.5 flex items-center gap-1 text-[10.5px] text-muted-foreground">
+                  <span className="mt-0.5 flex items-center gap-1 text-[11.5px] text-muted-foreground">
                     <Star className="size-3 fill-amber-400 text-amber-400" />
                     {formatStars(series.stars)}
                   </span>
@@ -277,10 +286,10 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
               className="group rounded-xl border border-border bg-card/70 p-3 text-left transition-colors hover:border-brand/40"
             >
               <span className="flex items-baseline justify-between gap-2">
-                <span className="text-[12.5px] font-semibold">
+                <span className="text-[13px] font-semibold">
                   {shortConsole(id)}
                 </span>
-                <span className="text-[10.5px] text-muted-foreground tabular-nums">
+                <span className="text-[11.5px] text-muted-foreground tabular-nums">
                   {count} 款
                 </span>
               </span>
@@ -301,7 +310,7 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
                   </span>
                 ))}
               </span>
-              <span className="mt-2 inline-flex items-center gap-1 text-[10.5px] font-medium text-brand opacity-70 transition-opacity group-hover:opacity-100">
+              <span className="mt-2 inline-flex items-center gap-1 text-[11.5px] font-medium text-brand opacity-80 transition-opacity group-hover:opacity-100">
                 查看 {shortConsole(id)} 游戏
                 <ArrowUpRight className="size-3" />
               </span>
@@ -314,17 +323,17 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
         <Link
           href="/games"
           prefetch={false}
-          className="group flex flex-col items-start justify-between gap-4 rounded-2xl border border-border bg-gradient-to-r from-card to-card/40 p-6 transition-colors hover:border-brand/40 sm:flex-row sm:items-center sm:p-7"
+          className="group flex flex-col items-start justify-between gap-4 rounded-3xl border border-brand/20 bg-gradient-to-br from-brand/[0.09] via-card to-brand-2/[0.07] p-6 transition-colors hover:border-brand/40 sm:flex-row sm:items-center sm:p-8"
         >
           <div>
-            <h2 className="text-[20px] font-bold tracking-tight">
+            <h2 className="text-[20px] font-bold tracking-tight sm:text-[22px]">
               浏览完整游戏库
             </h2>
             <p className="mt-1.5 text-[13px] leading-6 text-muted-foreground">
               共 {games.length} 款游戏，支持按原作主机、目标平台、类型与状态筛选，并可分页与排序。
             </p>
           </div>
-          <span className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full bg-gradient-to-r from-brand to-brand-2 px-5 text-[13px] font-semibold text-white shadow-[0_10px_26px_-14px_var(--brand)] transition-transform duration-200 group-hover:translate-x-0.5">
+          <span className="brand-gradient inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full px-5 text-[13px] font-semibold text-white shadow-[0_10px_26px_-14px_var(--brand)] transition-transform duration-200 group-hover:translate-x-0.5">
             进入游戏库
             <ArrowUpRight className="size-3.5" />
           </span>

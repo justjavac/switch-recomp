@@ -44,9 +44,9 @@ function NavLinks({
             aria-current={active ? "page" : undefined}
             className={cn(
               "inline-flex items-center gap-1.5 rounded-full font-medium outline-none transition-all duration-150 focus-visible:ring-2 focus-visible:ring-brand/50",
-              compact ? "px-3 py-1.5 text-[13.5px]" : "px-3.5 py-2 text-[15px]",
+              compact ? "px-3 py-1.5 text-[13.5px]" : "px-3.5 py-2 text-[14px]",
               active
-                ? "bg-gradient-to-r from-brand to-brand-2 text-white shadow-[0_8px_22px_-12px_var(--brand)]"
+                ? "brand-gradient text-white shadow-[0_8px_22px_-12px_var(--brand)]"
                 : "text-muted-foreground hover:bg-muted/70 hover:text-foreground",
             )}
           >
@@ -69,14 +69,14 @@ export function SiteHeader() {
           href="/"
           className="group flex shrink-0 items-center gap-2.5 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-brand/50"
         >
-          <span className="grid size-9 place-items-center rounded-xl bg-gradient-to-br from-brand to-brand-2 text-white shadow-[0_8px_20px_-10px_var(--brand)]">
+          <span className="grid size-9 place-items-center rounded-xl brand-gradient text-white shadow-[0_8px_20px_-10px_var(--brand)]">
             <Gamepad2 className="size-[18px]" />
           </span>
           <span className="flex flex-col leading-none">
             <span className="text-[16px] font-bold tracking-tight">
               {siteConfig.name}
             </span>
-            <span className="mt-1 text-[10.5px] font-medium text-muted-foreground">
+            <span className="mt-1 text-[11px] font-medium text-muted-foreground">
               Switch 游戏移植库
             </span>
           </span>

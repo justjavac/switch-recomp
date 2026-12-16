@@ -137,7 +137,7 @@ export default function PlatformsPage() {
               className="rounded-2xl border border-border bg-card p-5 transition-colors duration-200 hover:border-brand/30 sm:p-6"
             >
               <div className="flex flex-wrap items-center gap-4">
-                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-brand to-brand-2 text-white shadow-[0_10px_24px_-14px_var(--brand)]">
+                <span className="grid size-11 shrink-0 place-items-center rounded-xl brand-gradient text-white shadow-[0_10px_24px_-14px_var(--brand)]">
                   <PlatformIcon className="size-5" />
                 </span>
                 <div className="min-w-0 flex-1">
