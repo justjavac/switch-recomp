@@ -992,4 +992,36 @@ export const projectNotes: Record<string, string> = {
   "maximo-recomp": "Windows，PS2Native 研究构建，PAL 版实验",
   "tsfp-recomp": "Windows，XBE Recomp，System Link 与恢复内容",
   "nba-hangtime-recomp": "Win/Linux，N64 重编译，可从开场打到结算",
+  // Super Metroid
+  "super-metroid-snes": "Win/Linux/macOS，SNES 重编译，snesrecomp 框架",
+  // Mega Man X2
+  "mmx2-snes": "Windows，SNES 重编译，v0.1.5 全程宽屏",
+  // Sonic Free Riders
+  "sonic-free-riders-recomp": "Win/Linux/Android，Xbox 360 重编译，Kinect 体感可选",
+  // Burnout 2
+  "burnout2-recomp": "Win/Linux/macOS，Xbox 重编译，6 倍分辨率与 CRT 滤镜",
+  // Time Crisis 4
+  "tc4-recomp": "Windows，System 256 街机重编译，双机台与 LAN 联机",
+  // The Bigs 2
+  "bigs2-recomp": "Win/Linux/macOS，Xbox 360 重编译，ReXGlue",
+  // Batman Arkham Origins
+  "arkham-origins-android": "Android arm64，Steam 重编译，DXVK on Vulkan",
+  // Ghosts'n Goblins
+  "gng-recomp": "Win/Linux/macOS，街机 6809 重编译，内存对齐 MAME",
+  // Fighting Vipers
+  "fighting-vipers-recomp": "Win/Linux/macOS，Saturn 重编译，训练模式与帧数据",
+  // Prince of Persia Two Thrones
+  "two-thrones-recomp": "Win/Linux，Xbox XBE 重编译，启动时本机构建",
+  // Fire Emblem Engage
+  "engage-recomp": "Win/Linux，Switch 重编译，面向 Steam Deck",
+  // Skylanders Trap Team
+  "trapteam-recomp": "Windows，Xbox 360 重编译，实体手办可选",
+  // UNO 2006
+  "uno-2006-recomp": "Win/Linux/Android，XBLA 重编译，跨平台联机",
+  // FF XII Zodiac Age
+  "ff12-recomp": "Windows，Steam 重编译，35183 个函数全量翻译",
+  // Daytona USA XBLA
+  "daytona-xbla-recomp": "Win/Linux/macOS，Xbox 360 重编译，ReXGlue",
+  // GTA Vice City Stories
+  "miami-stories-recompiled": "Win/Linux，PS2 重编译，60 帧以上与 8 倍分辨率",
 };

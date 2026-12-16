@@ -1539,6 +1539,41 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "NBA",
     description: "Midway 街机篮球与后续授权 NBA 游戏系列。",
   },
+  {
+    slug: "time-crisis",
+    name: "时间危机",
+    description: "Namco 街机光枪系列，掩体射击与踏板换弹是招牌机制。",
+  },
+  {
+    slug: "the-bigs",
+    name: "The Bigs",
+    description: "2K Sports 的街机风格棒球系列，强调夸张特技与快节奏。",
+  },
+  {
+    slug: "ghosts-n-goblins",
+    name: "魔界村",
+    description: "Capcom 街机硬核平台动作系列，以亚瑟与极高难度闻名。",
+  },
+  {
+    slug: "fighting-vipers",
+    name: "格斗之蛇",
+    description: "世嘉 AM2 的装甲格斗系列，护甲破坏是核心机制。",
+  },
+  {
+    slug: "prince-of-persia",
+    name: "波斯王子",
+    description: "育碧的跑酷动作系列，时之沙三部曲以时间倒流机制著称。",
+  },
+  {
+    slug: "skylanders",
+    name: "小龙斯派罗",
+    description: "动视的玩具互动系列，手办放到能量门上即可生成角色。",
+  },
+  {
+    slug: "uno",
+    name: "UNO",
+    description: "经典纸牌游戏 UNO 的电子化版本。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
