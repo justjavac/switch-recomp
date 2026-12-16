@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "@/components/app-link";
-import { Layers } from "lucide-react";
 import { GameBrowser } from "@/components/game-browser";
 import { gameStats } from "@/lib/game-stats";
 import { games } from "@/lib/games";
@@ -46,11 +45,7 @@ export default function GamesPage() {
       </nav>
 
       <header className="mt-5">
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-brand/30 bg-brand/10 px-3 py-1 text-[11px] font-semibold text-brand">
-          <Layers className="size-3.5" />
-          游戏库
-        </span>
-        <h1 className="mt-3 text-[2rem] font-bold tracking-[-0.02em] sm:text-[2.5rem]">
+        <h1 className="text-[2rem] font-bold tracking-[-0.02em] sm:text-[2.5rem]">
           全部游戏
         </h1>
         <p className="mt-2.5 max-w-2xl text-[14px] leading-7 text-muted-foreground">
@@ -62,7 +57,7 @@ export default function GamesPage() {
           <span className="font-semibold text-foreground tabular-nums">
             {projects.length}
           </span>{" "}
-          个社区原生移植项目。可按原作主机、目标平台、类型与状态筛选，并按热度、更新时间或评分排序。
+          个社区原生移植项目，可按主机、平台、类型与状态筛选。
         </p>
       </header>
 

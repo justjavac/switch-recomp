@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "@/components/app-link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, ChevronDown, Layers, Star } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Layers, Star } from "lucide-react";
 import { GameArt } from "@/components/game-art";
 import { GameCard } from "@/components/game-card";
 import { JsonLd } from "@/components/json-ld";
@@ -68,12 +68,6 @@ export default async function SeriesPage({ params }: SeriesPageProps) {
     notFound();
   }
 
-  const topGame = series.games[0];
-  const platformLabels = series.platforms
-    .map((id) => platforms.find((platform) => platform.id === id)?.label)
-    .filter(Boolean)
-    .join("、");
-  const gameTitles = series.games.map((game) => game.titleZh).join("、");
   const topProjects = [...series.projects]
     .sort((a, b) => b.stars - a.stars)
     .slice(0, 6);
@@ -91,21 +85,6 @@ export default async function SeriesPage({ params }: SeriesPageProps) {
         b.series.stars - a.series.stars,
     )
     .slice(0, 3);
-
-  const faqs = [
-    {
-      q: `${series.name}系列有哪些游戏有移植？`,
-      a: `本站收录 ${series.games.length} 款：${gameTitles}，共 ${series.projects.length} 个项目。`,
-    },
-    {
-      q: `${series.name}系列支持哪些平台？`,
-      a: `当前项目覆盖 ${platformLabels}。不同项目支持范围不同，具体以仓库 README 为准。`,
-    },
-    {
-      q: `从哪款${series.name}游戏开始？`,
-      a: `可以优先看《${topGame.titleZh}》：${topGame.projects.length} 个项目，${formatStars(topGame.stars)} Star。`,
-    },
-  ];
 
   const collectionLd = {
     "@context": "https://schema.org",
@@ -151,22 +130,9 @@ export default async function SeriesPage({ params }: SeriesPageProps) {
     ],
   };
 
-  const faqLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.a,
-      },
-    })),
-  };
-
   return (
     <div className="mx-auto max-w-6xl px-4 pt-6 pb-20 sm:px-6">
-      <JsonLd data={[collectionLd, breadcrumbLd, faqLd]} />
+      <JsonLd data={[collectionLd, breadcrumbLd]} />
 
       <nav
         aria-label="面包屑"
@@ -357,39 +323,6 @@ export default async function SeriesPage({ params }: SeriesPageProps) {
               </Link>
             );
           })}
-        </div>
-      </section>
-
-      <section
-        aria-labelledby="series-faq-heading"
-        className="mt-10 border-t border-border pt-8"
-      >
-        <h2
-          id="series-faq-heading"
-          className="text-[22px] font-bold tracking-tight sm:text-[24px]"
-        >
-          常见问题
-        </h2>
-        <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
-          基于站内数据自动生成，最后更新 {siteConfig.snapshotDate}。
-        </p>
-
-        <div className="mt-5 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
-          {faqs.map((faq, index) => (
-            <details
-              key={faq.q}
-              open={index === 0}
-              className="group px-4 sm:px-5"
-            >
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-lg py-4 text-[13.5px] font-semibold outline-none focus-visible:ring-2 focus-visible:ring-brand/50 [&::-webkit-details-marker]:hidden">
-                <span>{faq.q}</span>
-                <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 group-open:rotate-180" />
-              </summary>
-              <p className="pb-4 text-[13px] leading-7 text-muted-foreground">
-                {faq.a}
-              </p>
-            </details>
-          ))}
         </div>
       </section>
 

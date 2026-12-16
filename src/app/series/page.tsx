@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/components/app-link";
-import { ArrowUpRight, ChevronDown, Layers } from "lucide-react";
+import { ArrowUpRight, Layers } from "lucide-react";
 import { GameArt } from "@/components/game-art";
 import { JsonLd } from "@/components/json-ld";
 import { formatStars, platforms } from "@/lib/projects";
@@ -40,21 +40,6 @@ export default function SeriesIndexPage() {
     0,
   );
 
-  const faqs = [
-    {
-      q: "系列聚合页和游戏库有什么区别？",
-      a: "游戏库以单款游戏为单位展示移植项目；系列页把同一系列的多款游戏与项目聚合在一起，适合按作品线连续浏览。",
-    },
-    {
-      q: "为什么有些系列只收录了一款游戏？",
-      a: `本站只收录目前存在公开移植项目的游戏，系列范围会随收录增加而扩展。目前共 ${seriesList.length} 个系列、${totalGames} 款游戏。`,
-    },
-    {
-      q: "系列页的项目状态是怎么判断的？",
-      a: "站内把项目标注为可玩、测试版或实验性，依据是项目公开说明。状态不代表当前构建一定可用，安装前请查看仓库 README。",
-    },
-  ];
-
   const listLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -75,22 +60,9 @@ export default function SeriesIndexPage() {
     },
   };
 
-  const faqLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.a,
-      },
-    })),
-  };
-
   return (
     <div className="mx-auto max-w-6xl px-4 pt-6 pb-20 sm:px-6">
-      <JsonLd data={[listLd, faqLd]} />
+      <JsonLd data={listLd} />
 
       <nav
         aria-label="面包屑"
@@ -220,39 +192,6 @@ export default function SeriesIndexPage() {
           <ArrowUpRight className="size-3.5" />
         </Link>
       </div>
-
-      <section
-        aria-labelledby="series-index-faq-heading"
-        className="mt-10 border-t border-border pt-8"
-      >
-        <h2
-          id="series-index-faq-heading"
-          className="text-[22px] font-bold tracking-tight sm:text-[24px]"
-        >
-          常见问题
-        </h2>
-        <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
-          基于站内数据自动生成，最后更新 {siteConfig.snapshotDate}。
-        </p>
-
-        <div className="mt-5 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
-          {faqs.map((faq, index) => (
-            <details
-              key={faq.q}
-              open={index === 0}
-              className="group px-4 sm:px-5"
-            >
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-lg py-4 text-[13.5px] font-semibold outline-none focus-visible:ring-2 focus-visible:ring-brand/50 [&::-webkit-details-marker]:hidden">
-                <span>{faq.q}</span>
-                <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 group-open:rotate-180" />
-              </summary>
-              <p className="pb-4 text-[13px] leading-7 text-muted-foreground">
-                {faq.a}
-              </p>
-            </details>
-          ))}
-        </div>
-      </section>
     </div>
   );
 }

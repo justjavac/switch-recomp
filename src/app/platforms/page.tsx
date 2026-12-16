@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/components/app-link";
-import { ArrowUpRight, ChevronDown, MonitorSmartphone } from "lucide-react";
+import { ArrowUpRight, MonitorSmartphone } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
 import { games } from "@/lib/games";
 import { platforms, projects } from "@/lib/projects";
@@ -29,21 +29,6 @@ export default function PlatformsPage() {
     (project) => project.status === "playable",
   ).length;
 
-  const faqs = [
-    {
-      q: "平台覆盖率是怎么计算的？",
-      a: `按游戏维度统计：至少有一个项目声明支持该平台的游戏数，除以本站收录的 ${games.length} 款游戏。同一个游戏支持多个平台时，会分别计入各平台。`,
-    },
-    {
-      q: "同一个游戏可以同时支持多个平台吗？",
-      a: "可以。不同项目可能覆盖不同的平台组合。游戏页会列出该游戏的全部可用平台，平台页则列出该平台下的游戏与项目，两边都可以互相跳转。",
-    },
-    {
-      q: "iOS / iPadOS 移植项目怎么安装？",
-      a: "通常需要 Xcode 自签或侧载，具体步骤以仓库 README 为准。本站只索引开源仓库，不提供游戏本体、签名文件或安装包。",
-    },
-  ];
-
   const listLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -64,22 +49,9 @@ export default function PlatformsPage() {
     },
   };
 
-  const faqLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.a,
-      },
-    })),
-  };
-
   return (
     <div className="mx-auto max-w-5xl px-4 pt-8 pb-20 sm:px-6 sm:pt-12">
-      <JsonLd data={[listLd, faqLd]} />
+      <JsonLd data={listLd} />
       <span className="inline-flex items-center gap-1.5 rounded-full border border-brand/30 bg-brand/10 px-3 py-1 text-[11px] font-semibold text-brand">
         <MonitorSmartphone className="size-3.5" />
         平台支持
@@ -171,7 +143,7 @@ export default function PlatformsPage() {
               </div>
 
               <div className="mt-4 flex flex-wrap gap-1.5 border-t border-border pt-4">
-                {platformGames.map((game) => (
+                {platformGames.slice(0, 8).map((game) => (
                   <Link
                     key={game.slug}
                     href={`/games/${game.slug}`}
@@ -181,6 +153,15 @@ export default function PlatformsPage() {
                     <ArrowUpRight className="size-2.5" />
                   </Link>
                 ))}
+                {platformGames.length > 8 ? (
+                  <Link
+                    href={`/games?platform=${platform.id}`}
+                    className="inline-flex items-center gap-1 rounded-full border border-dashed border-border px-3 py-1 text-[11.5px] font-medium text-muted-foreground transition-colors hover:border-brand/40 hover:text-foreground"
+                  >
+                    全部 {platformGames.length} 款
+                    <ArrowUpRight className="size-2.5" />
+                  </Link>
+                ) : null}
               </div>
             </section>
           );
@@ -203,39 +184,6 @@ export default function PlatformsPage() {
       <div className="mt-4 rounded-2xl border border-dashed border-border bg-card/30 px-5 py-4 text-[12.5px] leading-6 text-muted-foreground">
         平台支持来自项目自述或发布说明，可能与最新构建存在差异；实际运行版本请以仓库发布为准。
       </div>
-
-      <section
-        aria-labelledby="platforms-faq-heading"
-        className="mt-10 border-t border-border pt-8"
-      >
-        <h2
-          id="platforms-faq-heading"
-          className="text-[22px] font-bold tracking-tight sm:text-[24px]"
-        >
-          常见问题
-        </h2>
-        <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
-          基于站内数据自动生成，最后更新 {siteConfig.snapshotDate}。
-        </p>
-
-        <div className="mt-5 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
-          {faqs.map((faq, index) => (
-            <details
-              key={faq.q}
-              open={index === 0}
-              className="group px-4 sm:px-5"
-            >
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-lg py-4 text-[13.5px] font-semibold outline-none focus-visible:ring-2 focus-visible:ring-brand/50 [&::-webkit-details-marker]:hidden">
-                <span>{faq.q}</span>
-                <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 group-open:rotate-180" />
-              </summary>
-              <p className="pb-4 text-[13px] leading-7 text-muted-foreground">
-                {faq.a}
-              </p>
-            </details>
-          ))}
-        </div>
-      </section>
     </div>
   );
 }

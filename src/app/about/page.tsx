@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ArrowUpRight, Info } from "lucide-react";
+import { Info } from "lucide-react";
 import { GithubIcon } from "@/components/brand-icons";
 import { platforms, statuses } from "@/lib/projects";
 import { siteConfig } from "@/lib/site";
@@ -142,30 +142,6 @@ export default function AboutPage() {
                 );
               })}
             </ul>
-          </div>
-        </div>
-      </section>
-
-      <section className="mt-10 rounded-2xl border border-border bg-card p-5 sm:p-6">
-        <div className="flex items-start gap-3">
-          <GithubIcon className="mt-0.5 size-4 shrink-0 text-muted-foreground" />
-          <div>
-            <h2 className="text-[16px] font-bold">提交或更正收录</h2>
-            <p className="mt-2 text-[13px] leading-7 text-muted-foreground">
-              发现新项目、仓库迁移、Star 数过期，或希望更正 / 移除收录，请在 GitHub
-              上联系维护者。项目数据来自 GitHub 与 GitLab 的公开 API，Star 数为
-              {siteConfig.snapshotDate} 快照。
-            </p>
-            <a
-              href={siteConfig.repository}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`在新窗口打开 ${siteConfig.repositoryLabel} 仓库`}
-              className="mt-3 inline-flex items-center gap-1.5 text-[12px] font-semibold text-foreground transition-colors hover:text-brand"
-            >
-              {siteConfig.repositoryLabel}
-              <ArrowUpRight className="size-3" />
-            </a>
           </div>
         </div>
       </section>

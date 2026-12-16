@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "@/components/app-link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, Check, ChevronDown, Layers, Star, Wrench } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, Star, Wrench } from "lucide-react";
 import { AdSlot } from "@/components/ad-slot";
 import { GameArt } from "@/components/game-art";
 import { GameCard } from "@/components/game-card";
@@ -10,7 +10,6 @@ import {
   RecordRecentView,
   ShareButton,
 } from "@/components/game-actions";
-import { FixedSidebar } from "@/components/fixed-sidebar";
 import { GameReviews } from "@/components/game-reviews";
 import { InPageNav } from "@/components/in-page-nav";
 import { JsonLd } from "@/components/json-ld";
@@ -129,21 +128,6 @@ export default async function GamePage({ params }: GamePageProps) {
       ? `《${game.titleZh}》已有 ${playableCount} 个可玩项目，覆盖 ${platformLabels}。`
       : `《${game.titleZh}》目前有 ${game.projects.length} 个社区项目，尚未标注为完全可玩。`;
 
-  const faqs = [
-    {
-      q: `${game.titleZh}现在有可用的原生移植吗？`,
-      a: `有。本站目前收录 ${game.projects.length} 个社区项目，覆盖 ${platformLabels}；其中 ${statusSummary || "暂未标注项目状态"}。`,
-    },
-    {
-      q: `玩${game.titleZh}的移植项目需要购买正版游戏吗？`,
-      a: "需要。本站只索引 GitHub / GitLab 仓库，不提供游戏本体、ROM、密钥或固件。请自行合法购买游戏并完成转储，并遵守当地法律与游戏许可协议。",
-    },
-    {
-      q: `${game.titleZh}应该先试哪个项目？`,
-      a: `优先推荐「${recommended.titleZh}」：${formatStars(recommended.stars)} Star，状态为${recommendedStatus}，支持 ${recommendedPlatforms}。如果设备或版本不匹配，可以在上方的项目列表中按平台和状态选择。`,
-    },
-  ];
-
   const relatedGames = games
     .filter((item) => item.slug !== game.slug)
     .map((item) => {
@@ -163,19 +147,6 @@ export default async function GamePage({ params }: GamePageProps) {
     .map((item) => item.game);
 
   const guide = getGameGuide(game.slug);
-
-  const platformCounts = platforms
-    .map((platform) => ({
-      platform,
-      count: game.projects.filter((project) =>
-        project.platforms.includes(platform.id),
-      ).length,
-    }))
-    .filter((item) => item.count > 0);
-  const maxPlatformCount = Math.max(
-    1,
-    ...platformCounts.map((item) => item.count),
-  );
 
   const videoGameLd = {
     "@context": "https://schema.org",
@@ -233,25 +204,10 @@ export default async function GamePage({ params }: GamePageProps) {
     })),
   };
 
-  const faqLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.a,
-      },
-    })),
-  };
-
   return (
-    <div className="mx-auto max-w-7xl px-4 pt-6 pb-32 sm:px-6 lg:pb-20">
+    <div className="mx-auto max-w-6xl px-4 pt-6 pb-32 sm:px-6 lg:pb-20">
       <RecordRecentView slug={game.slug} />
-      <JsonLd data={[videoGameLd, breadcrumbLd, projectsLd, faqLd]} />
-      <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_320px] xl:items-start xl:gap-10">
-      <div className="min-w-0">
+      <JsonLd data={[videoGameLd, breadcrumbLd, projectsLd]} />
       <nav aria-label="面包屑" className="text-[12px] leading-6 text-muted-foreground">
         <Link href="/games" className="transition-colors hover:text-foreground">
           游戏库
@@ -278,7 +234,6 @@ export default async function GamePage({ params }: GamePageProps) {
             ? [{ href: "#reviews", label: "AI 口碑" }]
             : []),
           ...(guide ? [{ href: "#guide", label: "上手须知" }] : []),
-          { href: "#faq", label: "常见问题" },
         ]}
       />
 
@@ -618,50 +573,6 @@ export default async function GamePage({ params }: GamePageProps) {
         </section>
       ) : null}
 
-      <section
-        id="faq"
-        aria-labelledby="faq-heading"
-        className="mt-8 scroll-mt-24 border-t border-border pt-7"
-      >
-        <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <h2
-              id="faq-heading"
-              className="text-[22px] font-bold tracking-tight sm:text-[24px]"
-            >
-              常见问题
-            </h2>
-            <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
-              基于站内项目数据自动生成，最后更新 {siteConfig.snapshotDate}。
-            </p>
-          </div>
-          <Link
-            href="/about#status"
-            className="text-[11.5px] font-medium text-muted-foreground transition-colors hover:text-foreground"
-          >
-            查看状态定义
-          </Link>
-        </div>
-
-        <div className="mt-5 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
-          {faqs.map((faq, index) => (
-            <details
-              key={faq.q}
-              open={index === 0}
-              className="group px-4 sm:px-5"
-            >
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-lg py-4 text-[13.5px] font-semibold outline-none focus-visible:ring-2 focus-visible:ring-brand/50 [&::-webkit-details-marker]:hidden">
-                <span>{faq.q}</span>
-                <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 group-open:rotate-180" />
-              </summary>
-              <p className="pb-4 text-[13px] leading-7 text-muted-foreground">
-                {faq.a}
-              </p>
-            </details>
-          ))}
-        </div>
-      </section>
-
       {relatedGames.length > 0 ? (
         <section
           aria-labelledby="related-heading"
@@ -699,51 +610,6 @@ export default async function GamePage({ params }: GamePageProps) {
           </div>
         </section>
       ) : null}
-
-      </div>
-
-      <aside className="mt-8 hidden xl:mt-0 xl:block">
-        <FixedSidebar>
-          <div className="rounded-xl border border-border bg-card p-4">
-            <h2 className="flex items-center gap-2 text-[11px] font-semibold tracking-wide text-muted-foreground uppercase">
-              <Layers className="size-3.5 text-brand" />
-              平台分布
-            </h2>
-            <p className="mt-1 text-[10.5px] text-muted-foreground">
-              按支持该平台的项目数统计
-            </p>
-            <ul className="mt-3 space-y-2">
-              {platformCounts.map(({ platform, count }) => {
-                const PlatformIcon = platform.icon;
-                return (
-                  <li key={platform.id} className="flex items-center gap-2">
-                    <PlatformIcon className="size-3.5 shrink-0 text-muted-foreground" />
-                    <span className="text-[11.5px]">{platform.label}</span>
-                    <span
-                      aria-hidden
-                      className="ml-auto h-1 w-14 overflow-hidden rounded-full bg-border/70"
-                    >
-                      <span
-                        className="block h-full rounded-full bg-brand/70"
-                        style={{ width: `${(count / maxPlatformCount) * 100}%` }}
-                      />
-                    </span>
-                    <span className="w-4 text-right text-[11px] text-muted-foreground tabular-nums">
-                      {count}
-                    </span>
-                  </li>
-                );
-              })}
-            </ul>
-            <div className="mt-3 border-t border-border pt-2.5 text-[10.5px] text-muted-foreground">
-              共 {game.projects.length} 个项目 · {statusSummary}
-            </div>
-          </div>
-
-          <AdSlot slot={adSlots.gameSidebar} format="vertical" minHeight={200} />
-        </FixedSidebar>
-      </aside>
-      </div>
 
       <Link
         href="/games"

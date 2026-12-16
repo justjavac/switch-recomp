@@ -3,8 +3,6 @@ import Link from "@/components/app-link";
 import { notFound } from "next/navigation";
 import {
   ArrowLeft,
-  ArrowUpRight,
-  ChevronDown,
   Clock,
   Layers,
   Star,
@@ -18,7 +16,6 @@ import {
   formatStars,
   platforms,
   projects,
-  statuses,
 } from "@/lib/projects";
 import { seriesList } from "@/lib/series";
 import { siteConfig } from "@/lib/site";
@@ -98,17 +95,6 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
     (project) => project.status === "playable",
   ).length;
   const stars = platformGames.reduce((total, game) => total + game.stars, 0);
-  const gameTitles = platformGames.map((game) => game.titleZh);
-  const gameTitleSummary = `${gameTitles.slice(0, 6).join("、")}${
-    gameTitles.length > 6 ? ` 等 ${gameTitles.length} 款` : ""
-  }`;
-  const topProject = platformProjects[0];
-  const topProjectGame = topProject
-    ? games.find((game) =>
-        game.projects.some((project) => project.id === topProject.id),
-      )
-    : undefined;
-  const topProjectStatus = topProject ? statuses[topProject.status] : null;
   const platformSeries = seriesList
     .map((series) => ({
       series,
@@ -123,25 +109,6 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
     )
     .slice(0, 8);
   const platformUpdates = getRecentUpdatesFor(platformProjects, 4);
-
-  const faqs = [
-    {
-      q: `${platform.label}能玩哪些 Switch 游戏？`,
-      a: `本站目前收录 ${platformGames.length} 款：${gameTitleSummary}。`,
-    },
-    {
-      q: `${platform.label}移植项目需要准备什么？`,
-      a: "需要自备合法购买并转储的游戏文件，并按项目 README 准备运行时依赖。本站不提供游戏本体、ROM、密钥或固件。",
-    },
-    {
-      q: `${platform.label}上哪个项目最活跃？`,
-      a: topProject
-        ? `按 Star 数看是《${topProject.titleZh}》${
-            topProjectGame ? `（${topProjectGame.titleZh}）` : ""
-          }：${formatStars(topProject.stars)} Star，状态为${topProjectStatus?.label ?? "未知"}。`
-        : `目前还没有收录支持 ${platform.label} 的项目。`,
-    },
-  ];
 
   const collectionLd = {
     "@context": "https://schema.org",
@@ -187,22 +154,9 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
     ],
   };
 
-  const faqLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.a,
-      },
-    })),
-  };
-
   return (
     <div className="mx-auto max-w-6xl px-4 pt-6 pb-20 sm:px-6">
-      <JsonLd data={[collectionLd, breadcrumbLd, faqLd]} />
+      <JsonLd data={[collectionLd, breadcrumbLd]} />
 
       <nav
         aria-label="面包屑"
@@ -354,55 +308,6 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
         </div>
       </section>
 
-      <section
-        aria-labelledby="platform-projects-heading"
-        className="mt-10 border-t border-border pt-8"
-      >
-        <h2
-          id="platform-projects-heading"
-          className="text-[22px] font-bold tracking-tight sm:text-[24px]"
-        >
-          热门项目
-        </h2>
-        <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
-          按 Star 数排序，点击项目会先进入外链提示页。
-        </p>
-
-        <div className="mt-5 grid gap-2.5 sm:grid-cols-2">
-          {platformProjects.slice(0, 6).map((project) => {
-            const game = games.find((item) =>
-              item.projects.some((entry) => entry.id === project.id),
-            );
-            const projectStatus = statuses[project.status];
-
-            return (
-              <Link
-                key={project.id}
-                href={`/go/${project.id}`}
-                className="group flex items-center gap-3 rounded-xl border border-border bg-card px-4 py-3 transition-colors hover:border-brand/40"
-              >
-                <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-muted/60 text-muted-foreground">
-                  <PlatformIcon className="size-4" />
-                </span>
-                <div className="min-w-0 flex-1">
-                  <p className="truncate text-[12.5px] font-semibold">
-                    {project.titleZh}
-                  </p>
-                  <p className="mt-0.5 truncate text-[10.5px] text-muted-foreground">
-                    {game?.titleZh} · {projectStatus.label}
-                  </p>
-                </div>
-                <span className="inline-flex shrink-0 items-center gap-1 text-[10.5px] text-muted-foreground tabular-nums">
-                  <Star className="size-3 fill-amber-400 text-amber-400" />
-                  {formatStars(project.stars)}
-                </span>
-                <ArrowUpRight className="size-3.5 shrink-0 text-muted-foreground transition-colors group-hover:text-brand" />
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
       {platformUpdates.length > 0 ? (
         <section
           aria-labelledby="platform-updates-heading"
@@ -433,39 +338,6 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
           </div>
         </section>
       ) : null}
-
-      <section
-        aria-labelledby="platform-faq-heading"
-        className="mt-10 border-t border-border pt-8"
-      >
-        <h2
-          id="platform-faq-heading"
-          className="text-[22px] font-bold tracking-tight sm:text-[24px]"
-        >
-          常见问题
-        </h2>
-        <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
-          基于站内数据自动生成，最后更新 {siteConfig.snapshotDate}。
-        </p>
-
-        <div className="mt-5 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
-          {faqs.map((faq, index) => (
-            <details
-              key={faq.q}
-              open={index === 0}
-              className="group px-4 sm:px-5"
-            >
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-lg py-4 text-[13.5px] font-semibold outline-none focus-visible:ring-2 focus-visible:ring-brand/50 [&::-webkit-details-marker]:hidden">
-                <span>{faq.q}</span>
-                <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 group-open:rotate-180" />
-              </summary>
-              <p className="pb-4 text-[13px] leading-7 text-muted-foreground">
-                {faq.a}
-              </p>
-            </details>
-          ))}
-        </div>
-      </section>
 
       <div className="mt-8 flex flex-wrap items-center gap-4">
         <Link
