@@ -1062,4 +1062,34 @@ export const projectNotes: Record<string, string> = {
   "ascension-ps3": "Windows，PS3 重编译，ps3recomp 实验版",
   // Bully Android
   "bully-android": "Android arm64，PC 版重编译，GLES 3.2",
+  // Dinosaur Planet
+  "dino-recomp": "Windows，N64 原型重编译",
+  // Condemned 2
+  "condemned2-recomp": "Windows，Xbox 360 重编译，ReXGlue",
+  // Donkey Kong Country
+  "dkc1-recomp": "Win/macOS，SNES 重编译，原生宽屏",
+  // Castlevania Grimoire
+  "cv-grimoire-recomp": "Windows，Apple Arcade 版重编译",
+  // Ridge Racer 7
+  "rr7-recomp": "Win/Linux/macOS/iOS，PS3 重编译，120 帧",
+  // Billy Hatcher
+  "billy-hatcher-recomp": "Win/Linux/macOS，GameCube 重编译",
+  // Simpsons Road Rage
+  "road-rage-recomp": "Win/Linux/macOS，Xbox 重编译",
+  // Grabbed by the Ghoulies
+  "ghoulies-recomp": "Win/Linux/macOS，Xbox 重编译",
+  // Rhythm Heaven Fever
+  "rhythm-fever-recomp": "Win/Linux/macOS/Android，Wii 重编译，8 倍分辨率",
+  // Punch-Out Wii
+  "punch-out-wii-recomp": "Win/Linux/macOS，Wii 重编译",
+  // Perfect Dark Zero
+  "pd0-recomp": "Win/Linux，Xbox 360 重编译，ReXGlue",
+  // MK8 Deluxe online
+  "mk8-online": "Windows，Switch 重编译，联机实验版",
+  // Silent Hill 3 Definitive
+  "sh3-definitive": "Windows x64，D3D12，高清材质",
+  // Auto Modellista Xbox
+  "automodellista-xbox": "Windows，Xbox 重编译",
+  // Diablo III NSD3
+  "diablo3-nsd3": "Windows，源码重建，实验阶段",
 };

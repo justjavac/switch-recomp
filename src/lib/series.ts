@@ -1599,6 +1599,31 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "虫姬",
     description: "Cave 的弹幕射击系列，以虫与少女的世界观与高难度著称。",
   },
+  {
+    slug: "condemned",
+    name: "死刑犯",
+    description: "世嘉的惊悚动作系列，以近战格斗与犯罪现场取证为核心。",
+  },
+  {
+    slug: "billy-hatcher",
+    name: "比利哈彻",
+    description: "Sonic Team 的滚蛋平台动作系列。",
+  },
+  {
+    slug: "ghoulies",
+    name: "抓鬼",
+    description: "Rare 的卡通恐怖动作系列。",
+  },
+  {
+    slug: "rhythm-heaven",
+    name: "节奏天国",
+    description: "任天堂的节奏游戏系列，以荒诞演出与极简操作著称。",
+  },
+  {
+    slug: "punch-out",
+    name: "拳无虚发",
+    description: "任天堂的拳击游戏系列，读招与时机判定是核心。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
