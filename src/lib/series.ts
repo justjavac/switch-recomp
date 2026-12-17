@@ -1643,7 +1643,207 @@ export const seriesDefinitions: SeriesDefinition[] = [
     slug: "geometry-wars",
     name: "几何战争",
     description: "Bizarre Creations 的双摇杆射击系列，霓虹粒子与高分挑战。",
+  },  {
+    slug: "quest-64",
+    name: "魔法骑士",
+    description: "Hiro 的 N64 魔法 RPG。",
   },
+  {
+    slug: "viva-pinata",
+    name: "宝贝万岁",
+    description: "Rare 的花园模拟系列。",
+  },
+  {
+    slug: "command-and-conquer",
+    name: "命令与征服",
+    description: "Westwood 的即时战略系列。",
+  },
+  {
+    slug: "asuras-wrath",
+    name: "阿修罗之怒",
+    description: "以演出为核心的 QTE 动作游戏。",
+  },
+  {
+    slug: "initial-d",
+    name: "头文字D",
+    description: "街机赛车系列，山路漂移是核心。",
+  },
+  {
+    slug: "half-life",
+    name: "半条命",
+    description: "Valve 的科幻射击系列。",
+  },
+  {
+    slug: "pro-evolution-soccer",
+    name: "实况足球",
+    description: "科乐美的足球系列。",
+  },
+  {
+    slug: "mario-and-luigi",
+    name: "马力欧与路易吉",
+    description: "马力欧的回合制 RPG 分支。",
+  },
+  {
+    slug: "space-station-silicon-valley",
+    name: "太空站硅谷",
+    description: "DMA Design 的奇想平台动作。",
+  },
+  {
+    slug: "fifa",
+    name: "FIFA",
+    description: "EA 的足球年货系列，覆盖各世代主机。",
+  },
+  {
+    slug: "xeno",
+    name: "异度",
+    description: "Square 的科幻 RPG。",
+  },
+  {
+    slug: "house-of-the-dead",
+    name: "死亡之屋",
+    description: "世嘉的光枪射击系列，街机时代的代表作。",
+  },
+  {
+    slug: "x-men",
+    name: "X 战警",
+    description: "漫威变种人改编的动作游戏系列。",
+  },
+  {
+    slug: "futurama",
+    name: "飞出个未来",
+    description: "动画改编的动作冒险。",
+  },
+  {
+    slug: "virtua-cop",
+    name: "VR 战警",
+    description: "世嘉的光枪射击系列。",
+  },
+  {
+    slug: "outrun",
+    name: "OutRun",
+    description: "世嘉的街机竞速系列。",
+  },
+  {
+    slug: "resogun",
+    name: "光电战机",
+    description: "Housemarque 的射击系列。",
+  },
+  {
+    slug: "infinite-undiscovery",
+    name: "无尽未知",
+    description: "tri-Ace 的 Xbox 360 RPG。",
+  },
+  {
+    slug: "bourne",
+    name: "谍影重重",
+    description: "电影改编的动作系列。",
+  },
+  {
+    slug: "dead-nation",
+    name: "死亡国度",
+    description: "Housemarque 的丧尸射击。",
+  },
+  {
+    slug: "hot-shots",
+    name: "大众网球",
+    description: "索尼的休闲体育系列。",
+  },
+  {
+    slug: "chaves",
+    name: "八号频道",
+    description: "墨西哥动画改编的卡丁车游戏。",
+  },
+  {
+    slug: "ecstatica",
+    name: "魔幻狂想曲",
+    description: "90 年代的怪诞生存冒险。",
+  },
+  {
+    slug: "strider",
+    name: "出击飞龙",
+    description: "Capcom 的忍者动作系列。",
+  },
+  {
+    slug: "gundam",
+    name: "高达无双",
+    description: "高达与无双的联动系列。",
+  },
+  {
+    slug: "cave-shooter",
+    name: "首领蜂",
+    description: "Cave 的弹幕射击前身。",
+  },
+  {
+    slug: "screamer",
+    name: "尖叫拉力",
+    description: "90 年代的拉力竞速。",
+  },
+  {
+    slug: "pirates",
+    name: "加勒比海盗",
+    description: "电影改编的动作冒险。",
+  },
+  {
+    slug: "ninja-blade",
+    name: "忍者之刃",
+    description: "FromSoftware 的忍者动作游戏。",
+  },
+  {
+    slug: "bleach",
+    name: "死神",
+    description: "改编自漫画的动作游戏。",
+  },
+  {
+    slug: "rumble-roses",
+    name: "摔角玫瑰",
+    description: "科乐美的女子摔角系列。",
+  },
+  {
+    slug: "real-steel",
+    name: "铁甲钢拳",
+    description: "电影改编的机器人拳击。",
+  },
+  {
+    slug: "enchanted-arms",
+    name: "赋法战争",
+    description: "FromSoftware 的 RPG。",
+  },
+  {
+    slug: "white-knight-chronicles",
+    name: "白骑士物语",
+    description: "Level-5 的 PS3 RPG 系列。",
+  },
+  {
+    slug: "superman",
+    name: "超人",
+    description: "电影改编的飞行动作。",
+  },
+  {
+    slug: "streets-of-rage",
+    name: "怒之铁拳",
+    description: "世嘉的清版动作系列。",
+  },
+  {
+    slug: "imsa-racing",
+    name: "世界冠军赛车",
+    description: "90 年代的拟真竞速。",
+  },
+  {
+    slug: "theme-park",
+    name: "主题公园",
+    description: "Bullfrog 的经营模拟。",
+  },
+  {
+    slug: "actraiser",
+    name: "创世封魔录",
+    description: "Quintet 的模拟 + 动作混合。",
+  },
+  {
+    slug: "nhl",
+    name: "NHL",
+    description: "EA 的冰球年货系列。",
+  },
+
 ];
 
 export const seriesList: Series[] = seriesDefinitions
