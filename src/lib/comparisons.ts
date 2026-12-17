@@ -1024,4 +1024,42 @@ export const projectNotes: Record<string, string> = {
   "daytona-xbla-recomp": "Win/Linux/macOS，Xbox 360 重编译，ReXGlue",
   // GTA Vice City Stories
   "miami-stories-recompiled": "Win/Linux，PS2 重编译，60 帧以上与 8 倍分辨率",
+  // Forza Horizon
+  "pinyon-shift": "Win/Linux/macOS/Android，Xbox 360 重编译，最高 4K",
+  // Blue Dragon
+  "reblue": "Win/Linux/macOS，Xbox 360 重编译，高帧率与模组",
+  // Skyrim Android
+  "skyrim-android": "Android arm64，PC 版重编译，Vulkan 1.1",
+  // Animal Crossing New Horizons
+  "project-dodo": "Win/Linux/macOS/Android，Switch 重编译",
+  // Super Mario Strikers
+  "strikers-pc": "Win/Linux/macOS，GameCube 反编译移植，回滚联机",
+  // Monster Hunter Portable 3rd HD
+  "yakumo": "Win/Linux/macOS/Android，PSP 重编译，帧插值",
+  // Super Mario RPG
+  "smrpg-recomp": "Win/Linux，Switch 重编译，LASRecomp 运行时",
+  // Knuckles' Chaotix
+  "chaotix-recomp": "Win/Linux/macOS，32X 重编译，SDL3",
+  // Batman Arkham City Android
+  "arkham-city-android": "Android arm64，Steam 重编译，DXVK on Vulkan",
+  // Duke Nukem Time to Kill
+  "duke-ttk-recomp": "Win/Linux，PS1 重编译，第一人称视角可选",
+  // Army of Two 40th Day
+  "40th-day-recomp": "Windows，Xbox 360 重编译，ReXGlue + D3D12",
+  // Mushihimesama Futari
+  "futari-recomp": "Win/macOS，Xbox 360 重编译，ReXGlue",
+  // Burnout Revenge
+  "xerenge": "Win/Linux/Android，Xbox 360 重编译，ReXGlue + Plume",
+  // Midnight Club LA
+  "larecomp": "Win/Linux，Xbox 360 重编译，D3D12 / Vulkan",
+  // MK Shaolin Monks
+  "openshao": "Windows，Xbox 重编译，宽屏与双人",
+  // inFAMOUS 2
+  "infamous2-port": "Win/Linux，PS3 重编译，4K + DLSS/FSR",
+  // NFS Underground 2 Mac
+  "nfsu2-mac": "macOS arm64，PC 版重编译，Metal 原生",
+  // God of War Ascension
+  "ascension-ps3": "Windows，PS3 重编译，ps3recomp 实验版",
+  // Bully Android
+  "bully-android": "Android arm64，PC 版重编译，GLES 3.2",
 };

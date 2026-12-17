@@ -1574,6 +1574,31 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "UNO",
     description: "经典纸牌游戏 UNO 的电子化版本。",
   },
+  {
+    slug: "blue-dragon",
+    name: "蓝龙",
+    description: "坂口博信与鸟山明合作的 Xbox 360 独占 RPG 系列。",
+  },
+  {
+    slug: "elder-scrolls",
+    name: "上古卷轴",
+    description: "Bethesda 的开放世界 RPG 系列，以自由度与模组生态著称。",
+  },
+  {
+    slug: "mario-rpg",
+    name: "马力欧RPG",
+    description: "马力欧与史克威尔艾尼克斯合作的回合制 RPG 分支。",
+  },
+  {
+    slug: "duke-nukem",
+    name: "毁灭公爵",
+    description: "3D Realms 的动作射击系列，以硬汉台词与重火力闻名。",
+  },
+  {
+    slug: "mushihimesama",
+    name: "虫姬",
+    description: "Cave 的弹幕射击系列，以虫与少女的世界观与高难度著称。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
