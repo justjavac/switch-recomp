@@ -1624,6 +1624,26 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "拳无虚发",
     description: "任天堂的拳击游戏系列，读招与时机判定是核心。",
   },
+  {
+    slug: "earthworm-jim",
+    name: "蚯蚓吉姆",
+    description: "Shiny 的荒诞平台动作系列，以夸张演出与怪诞关卡著称。",
+  },
+  {
+    slug: "einhander",
+    name: "独臂战机",
+    description: "Square 的横版射击系列，机械臂抓取武器是核心机制。",
+  },
+  {
+    slug: "tmnt",
+    name: "忍者神龟",
+    description: "忍者神龟改编的清版动作系列，四人合作是招牌。",
+  },
+  {
+    slug: "geometry-wars",
+    name: "几何战争",
+    description: "Bizarre Creations 的双摇杆射击系列，霓虹粒子与高分挑战。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

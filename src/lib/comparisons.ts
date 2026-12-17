@@ -1092,4 +1092,26 @@ export const projectNotes: Record<string, string> = {
   "automodellista-xbox": "Windows，Xbox 重编译",
   // Diablo III NSD3
   "diablo3-nsd3": "Windows，源码重建，实验阶段",
+  // Pokemon Gen 2
+  "gen2-recomp": "Win/Linux/macOS/Android，GBC 重编译，LÖVE 框架",
+  // GTA San Andreas
+  "gta-sa-ps2": "全平台，PS2 重编译，支持模组",
+  // Mega Man 64
+  "mega-man-64-recomp": "Windows，N64 重编译",
+  // Earthworm Jim HD
+  "earthworm-jim-hd-recomp": "Win/Linux，XBLA 重编译",
+  // DBZ Burst Limit
+  "dbz-burst-limit-recomp": "Windows x64，Xbox 360 重编译",
+  // SSF2T HD Remix
+  "ssf2t-hd-recomp": "Windows，XBLA 重编译，高清素材",
+  // NFS Underground
+  "nfsu1-recomp": "Android，PC 版重编译",
+  // Road Rash 64
+  "road-rash-64-recomp": "Windows，N64 重编译，60 帧宽屏",
+  // Einhander
+  "einhander-recomp": "Windows，PS1 重编译",
+  // TMNT Re-Shelled
+  "tmnt-reshelled-recomp": "Windows，XBLA 重编译，四人合作",
+  // Geometry Wars RE2
+  "geometry-wars-re2": "Windows，XBLA 重编译",
 };
