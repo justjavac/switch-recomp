@@ -1843,6 +1843,306 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "NHL",
     description: "EA 的冰球年货系列。",
   },
+  {
+    slug: "spikeout",
+    name: "街头格斗",
+    description: "世嘉的街机 3D 清版动作。",
+  },
+  {
+    slug: "izuna",
+    name: "伊祖纳",
+    description: "NDS 上的迷宫 RPG 系列。",
+  },
+  {
+    slug: "hulk",
+    name: "绿巨人",
+    description: "漫威改编的开放都市动作。",
+  },
+  {
+    slug: ".hack",
+    name: "‥hack",
+    description: "以网络世界为舞台的 RPG 系列。",
+  },
+  {
+    slug: "chameleon-twist",
+    name: "变色龙小子",
+    description: "N64 上的舌头抓取平台动作。",
+  },
+  {
+    slug: "jurassic-park",
+    name: "侏罗纪公园",
+    description: "电影改编的生存冒险。",
+  },
+  {
+    slug: "haze",
+    name: "战火防线",
+    description: "PS3 独占的科幻射击。",
+  },
+  {
+    slug: "illusion-of-gaia",
+    name: "盖亚幻想纪",
+    description: "Quintet 的 SNES 动作 RPG。",
+  },
+  {
+    slug: "darkstalkers",
+    name: "恶魔战士",
+    description: "Capcom 的怪物格斗系列。",
+  },
+  {
+    slug: "warioware",
+    name: "瓦力欧制造",
+    description: "五秒小游戏合集系列。",
+  },
+  {
+    slug: "deception",
+    name: "影牢",
+    description: "以陷阱虐杀为核心的动作策略。",
+  },
+  {
+    slug: "james-pond",
+    name: "詹姆斯庞德",
+    description: "90 年代的海洋特工平台动作。",
+  },
+  {
+    slug: "juiced",
+    name: "街头狂飙",
+    description: "街头改装竞速。",
+  },
+  {
+    slug: "god-eater",
+    name: "噬神者",
+    description: "万代的狩猎动作系列。",
+  },
+  {
+    slug: "bioshock",
+    name: "生化奇兵",
+    description: "浮空城市中的第一人称叙事射击。",
+  },
+  {
+    slug: "ben-10",
+    name: "少年骇客",
+    description: "改编自动画的变身动作。",
+  },
+  {
+    slug: "trials",
+    name: "特技摩托",
+    description: "物理摩托特技系列。",
+  },
+  {
+    slug: "dirt",
+    name: "尘埃",
+    description: "Codemasters 的拉力系列。",
+  },
+  {
+    slug: "die-hard",
+    name: "虎胆龙威",
+    description: "电影改编的三合一动作合集。",
+  },
+  {
+    slug: "wolfenstein",
+    name: "德军总部",
+    description: "MachineGames 的架空历史射击。",
+  },
+  {
+    slug: "legend-of-legaia",
+    name: "雷盖亚传说",
+    description: "PS1 的武术指令 RPG。",
+  },
+  {
+    slug: "quarantine",
+    name: "隔离区",
+    description: "90 年代的赛博出租车动作。",
+  },
+  {
+    slug: "paper-mario",
+    name: "纸片马力欧",
+    description: "纸片风格的马力欧 RPG。",
+  },
+  {
+    slug: "vocaloid",
+    name: "初音未来",
+    description: "以初音为题材的音乐节奏。",
+  },
+  {
+    slug: "fuse",
+    name: "Fuse",
+    description: "四人合作的科幻射击。",
+  },
+  {
+    slug: "iron-man",
+    name: "钢铁侠",
+    description: "电影改编的飞行格斗。",
+  },
+  {
+    slug: "nfl",
+    name: "NFL",
+    description: "EA 的美式足球教练模拟。",
+  },
+  {
+    slug: "mvp-baseball",
+    name: "MVP 棒球",
+    description: "EA 的棒球模拟系列。",
+  },
+  {
+    slug: "kof",
+    name: "拳皇",
+    description: "SNK 的组队格斗系列。",
+  },
+  {
+    slug: "top-gear",
+    name: "Top Gear",
+    description: "SNES 上的经典赛车。",
+  },
+  {
+    slug: "toshinden",
+    name: "斗神传",
+    description: "PS1 首发 3D 格斗。",
+  },
+  {
+    slug: "cartoon-network-racing",
+    name: "卡通频道赛车",
+    description: "动画角色卡丁车竞速。",
+  },
+  {
+    slug: "metal-gear",
+    name: "合金装备",
+    description: "PSP 上的卡牌潜入。",
+  },
+  {
+    slug: "pac-man",
+    name: "吃豆人",
+    description: "Namco 的经典重制。",
+  },
+  {
+    slug: "saw",
+    name: "电锯惊魂",
+    description: "电影改编的恐怖解谜。",
+  },
+  {
+    slug: "the-witcher",
+    name: "巫师",
+    description: "CDPR 的成人向奇幻 RPG。",
+  },
+  {
+    slug: "1nsane",
+    name: "1NSANE",
+    description: "Codemasters 的越野竞速。",
+  },
+  {
+    slug: "ddr",
+    name: "热舞革命",
+    description: "Bemani 的跳舞机系列。",
+  },
+  {
+    slug: "stonekeep",
+    name: "石堡",
+    description: "90 年代的第一人称地牢 RPG。",
+  },
+  {
+    slug: "muscle-march",
+    name: "肌肉进行曲",
+    description: "WiiWare 的搞怪节奏游戏。",
+  },
+  {
+    slug: "splosion-man",
+    name: "爆破人",
+    description: "Twisted Pixel 的平台动作。",
+  },
+  {
+    slug: "sega-rally",
+    name: "世嘉拉力",
+    description: "Model 2 街机拉力名作。",
+  },
+  {
+    slug: "emergency-call-ambulance",
+    name: "紧急救护车",
+    description: "世嘉 Model 3 街机驾驶。",
+  },
+  {
+    slug: "roll-away",
+    name: "滚球大冒险",
+    description: "PS1 的滚球解谜平台。",
+  },
+  {
+    slug: "kojima",
+    name: "小岛秀夫",
+    description: "小岛的赛博朋克文字冒险。",
+  },
+  {
+    slug: "marvel-vs-capcom",
+    name: "漫威对卡普空",
+    description: "Capcom 的跨界组队格斗。",
+  },
+  {
+    slug: "guardians-of-heroes",
+    name: "守护者英雄",
+    description: "XBLA 的塔防动作。",
+  },
+  {
+    slug: "alundra",
+    name: "亚兰多拉",
+    description: "Matrix 的 PS1 动作 RPG。",
+  },
+  {
+    slug: "snoopy",
+    name: "史努比",
+    description: "XBLA 的空战射击。",
+  },
+  {
+    slug: "mashed",
+    name: "Mashed",
+    description: "俯视角车辆格斗竞速。",
+  },
+  {
+    slug: "south-park",
+    name: "南方公园",
+    description: "动画改编的 XBLA 平台动作。",
+  },
+  {
+    slug: "marvel-ultimate-alliance",
+    name: "漫威终极联盟",
+    description: "漫威群像动作 RPG。",
+  },
+  {
+    slug: "alone-in-the-dark",
+    name: "鬼屋魔影",
+    description: "生存恐怖系列。",
+  },
+  {
+    slug: "monopoly",
+    name: "大富翁",
+    description: "经典桌游改编。",
+  },
+  {
+    slug: "rock-band",
+    name: "摇滚乐队",
+    description: "Harmonix 的乐队节奏系列。",
+  },
+  {
+    slug: "sega-gt",
+    name: "世嘉 GT",
+    description: "Xbox 的拟真竞速。",
+  },
+  {
+    slug: "nba-jam",
+    name: "NBA Jam",
+    description: "街机篮球经典。",
+  },
+  {
+    slug: "ys",
+    name: "伊苏",
+    description: "Falcom 的动作 RPG 系列。",
+  },
+  {
+    slug: "fatal-frame",
+    name: "零",
+    description: "日式恐怖摄影系列。",
+  },
+  {
+    slug: "mirrors-edge",
+    name: "镜之边缘",
+    description: "第一人称跑酷。",
+  },
 
 ];
 
