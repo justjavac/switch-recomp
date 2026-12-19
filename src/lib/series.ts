@@ -2508,6 +2508,246 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "合金弹头",
     description: "Nazca 打造的横版射击系列。",
   },
+  {
+    slug: "test-drive",
+    name: "无限试驾",
+    description: "以开放世界驾驶与车辆收集为核心的竞速系列。",
+  },
+  {
+    slug: "serial-experiments-lain",
+    name: "玲音",
+    description: "改编自同名动画的心理恐怖冒险。",
+  },
+  {
+    slug: "grandia",
+    name: "格兰蒂亚",
+    description: "以成长与冒险为主题的日式 RPG 系列。",
+  },
+  {
+    slug: "stuntman",
+    name: "特技人",
+    description: "以电影特技拍摄为核心的驾驶系列。",
+  },
+  {
+    slug: "madden-nfl",
+    name: "麦登橄榄球",
+    description: "长期连载的美式橄榄球模拟系列。",
+  },
+  {
+    slug: "tetris",
+    name: "俄罗斯方块",
+    description: "方块下落解谜的开山系列。",
+  },
+  {
+    slug: "gauntlet",
+    name: "圣铠传说",
+    description: "四人合作的奇幻地牢动作系列。",
+  },
+  {
+    slug: "splashdown",
+    name: "激流",
+    description: "水上摩托竞速系列。",
+  },
+  {
+    slug: "cars",
+    name: "汽车总动员",
+    description: "迪士尼皮克斯动画改编的赛车系列。",
+  },
+  {
+    slug: "majin",
+    name: "魔神王国",
+    description: "以双人解谜为核心的奇幻动作游戏。",
+  },
+  {
+    slug: "excitebike",
+    name: "越野摩托",
+    description: "任天堂的越野摩托竞速系列。",
+  },
+  {
+    slug: "virtual-pro-wrestling",
+    name: "虚拟职业摔角",
+    description: "全日本职业摔角授权的 N64 摔角系列。",
+  },
+  {
+    slug: "mario-golf",
+    name: "马力欧高尔夫",
+    description: "马力欧角色登场的高尔夫运动系列。",
+  },
+  {
+    slug: "aegis-wing",
+    name: "神盾之翼",
+    description: "四人合作的横版射击游戏。",
+  },
+  {
+    slug: "metropolismania",
+    name: "我的城市",
+    description: "以城市规划与居民交流为核心的模拟系列。",
+  },
+  {
+    slug: "lollipop-chainsaw",
+    name: "电锯甜心",
+    description: "僵尸题材的动作砍杀游戏。",
+  },
+  {
+    slug: "worms",
+    name: "百战天虫",
+    description: "回合制炮击战术系列。",
+  },
+  {
+    slug: "donald-duck",
+    name: "唐老鸭",
+    description: "迪士尼角色改编的平台动作系列。",
+  },
+  {
+    slug: "wayne-gretzky",
+    name: "格雷茨基冰球",
+    description: "以冰球名宿冠名的街机冰球系列。",
+  },
+  {
+    slug: "espgaluda",
+    name: "圣战之翼",
+    description: "Cave 出品的弹幕射击系列。",
+  },
+  {
+    slug: "freekstyle",
+    name: "自由式越野",
+    description: "极限越野摩托竞速游戏。",
+  },
+  {
+    slug: "college-hoops",
+    name: "大学篮球",
+    description: "2K 出品的大学篮球模拟系列。",
+  },
+  {
+    slug: "battlezone",
+    name: "战争地带",
+    description: "坦克对战与战略指挥结合的动作系列。",
+  },
+  {
+    slug: "robotron",
+    name: "机械暴动",
+    description: "双摇杆射击的现代演绎。",
+  },
+  {
+    slug: "sakura-wars",
+    name: "樱花大战",
+    description: "融合恋爱养成与战术战斗的系列。",
+  },
+  {
+    slug: "naughty-bear",
+    name: "顽皮熊",
+    description: "以恶作剧屠杀为主题的黑色幽默动作游戏。",
+  },
+  {
+    slug: "mma",
+    name: "综合格斗",
+    description: "EA 出品的综合格斗模拟系列。",
+  },
+  {
+    slug: "captain-america",
+    name: "美国队长",
+    description: "改编自漫威电影的动作系列。",
+  },
+  {
+    slug: "kingdom-under-fire",
+    name: "炽焰帝国",
+    description: "融合动作与战略的韩式奇幻系列。",
+  },
+  {
+    slug: "rc-revenge",
+    name: "遥控赛车",
+    description: "遥控车竞速系列。",
+  },
+  {
+    slug: "ratatouille",
+    name: "料理鼠王",
+    description: "迪士尼皮克斯电影改编的平台动作游戏。",
+  },
+  {
+    slug: "shrek",
+    name: "怪物史莱克",
+    description: "梦工厂动画改编的卡丁车竞速系列。",
+  },
+  {
+    slug: "samurai-warriors",
+    name: "战国无双",
+    description: "光荣的无双割草动作系列。",
+  },
+  {
+    slug: "fatal-fury",
+    name: "饿狼传说",
+    description: "SNK 的格斗系列。",
+  },
+  {
+    slug: "evergrace",
+    name: "永恒恩典",
+    description: "FromSoftware 早期的动作 RPG。",
+  },
+  {
+    slug: "galaxy-angel",
+    name: "银河天使",
+    description: "融合恋爱养成与太空战斗的系列。",
+  },
+  {
+    slug: "formula-one",
+    name: "一级方程式",
+    description: "官方 F1 授权的竞速系列。",
+  },
+  {
+    slug: "kamaitachi-no-yoru",
+    name: "镰鼬之夜",
+    description: "以分支叙事闻名的日式音响小说系列。",
+  },
+  {
+    slug: "scars",
+    name: "S.C.A.R.S.",
+    description: "未来风格车辆战斗竞速。",
+  },
+  {
+    slug: "ghost-rider",
+    name: "幽灵骑士",
+    description: "改编自漫威漫画的动作游戏。",
+  },
+  {
+    slug: "lifeline",
+    name: "生命线",
+    description: "语音指令操作的科幻冒险游戏。",
+  },
+  {
+    slug: "xena",
+    name: "女战士",
+    description: "改编自同名奇幻剧集的动作游戏。",
+  },
+  {
+    slug: "wonder-project-j",
+    name: "奇迹计划 J",
+    description: "Enix 的养成冒险系列。",
+  },
+  {
+    slug: "motogp",
+    name: "摩托 GP",
+    description: "官方摩托赛事授权的竞速系列。",
+  },
+  {
+    slug: "fight-night",
+    name: "Fight Night",
+    description: "EA 的拳击模拟系列。",
+  },
+  {
+    slug: "sky-odyssey",
+    name: "天空冒险",
+    description: "以飞行冒险为主题的模拟游戏。",
+  },
+  {
+    slug: "gex",
+    name: "Gex",
+    description: "以壁虎为主角的平台动作系列。",
+  },
+  {
+    slug: "dr-mario",
+    name: "马力欧医生",
+    description: "马力欧角色登场的方块解谜系列。",
+  },
 
 ];
 
