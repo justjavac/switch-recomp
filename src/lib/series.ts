@@ -2748,6 +2748,271 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "马力欧医生",
     description: "马力欧角色登场的方块解谜系列。",
   },
+  {
+    slug: "bloodborne",
+    name: "血源诅咒",
+    description: "FromSoftware 打造的哥特猎奇动作 RPG。",
+  },
+  {
+    slug: "mafia",
+    name: "黑手党",
+    description: "以黑帮史诗叙事为核心的开放世界动作系列。",
+  },
+  {
+    slug: "3d-dot-game-heroes",
+    name: "3D 点阵英雄",
+    description: "以像素方块美术致敬经典动作冒险的单作。",
+  },
+  {
+    slug: "pandora-tower",
+    name: "潘多拉之塔",
+    description: "融合动作与恋爱养成的 Wii 末期作品。",
+  },
+  {
+    slug: "predator",
+    name: "铁血战士",
+    description: "改编自电影系列的科幻狩猎动作游戏。",
+  },
+  {
+    slug: "hang-on",
+    name: "攀爬摩托",
+    description: "世嘉街机摩托竞速的经典系列。",
+  },
+  {
+    slug: "eternal-champions",
+    name: "永恒斗士",
+    description: "世嘉打造的 2D 格斗作品。",
+  },
+  {
+    slug: "dungeons-and-dragons",
+    name: "龙与地下城",
+    description: "改编自桌面规则的街机动作系列。",
+  },
+  {
+    slug: "flatout",
+    name: "极速狂飙",
+    description: "以车辆损毁物理为特色的竞速系列。",
+  },
+  {
+    slug: "3-on-3",
+    name: "三对三",
+    description: "以街头三对三为规则的街机篮球系列。",
+  },
+  {
+    slug: "jade-empire",
+    name: "翡翠帝国",
+    description: "以东方武侠为背景的动作 RPG。",
+  },
+  {
+    slug: "oddworld",
+    name: "奇异世界",
+    description: "以救助同伴为核心的解谜平台系列。",
+  },
+  {
+    slug: "guardians",
+    name: "守护者",
+    description: "Seta 出品的科幻清版动作系列。",
+  },
+  {
+    slug: "mario-sluggers",
+    name: "马力欧棒球",
+    description: "马力欧角色登场的棒球运动系列。",
+  },
+  {
+    slug: "aleste",
+    name: "阿莱斯特",
+    description: "M2 打造的纵版弹幕射击系列。",
+  },
+  {
+    slug: "littlebigplanet",
+    name: "小小大星球",
+    description: "以自制关卡为核心的创意平台系列。",
+  },
+  {
+    slug: "virtual-on",
+    name: "电脑战机",
+    description: "世嘉出品的机甲对战格斗系列。",
+  },
+  {
+    slug: "mlb-power-pros",
+    name: "MLB 强力职业棒球",
+    description: "以卡通风格呈现的棒球模拟系列。",
+  },
+  {
+    slug: "hexic",
+    name: "六边形方块",
+    description: "以六边形拼块消除为核心的益智游戏。",
+  },
+  {
+    slug: "f-117a",
+    name: "夜鹰",
+    description: "MicroProse 出品的经典飞行模拟系列。",
+  },
+  {
+    slug: "outtrigger",
+    name: "终极触发",
+    description: "世嘉街机风格的光枪与对战射击。",
+  },
+  {
+    slug: "monster-rancher",
+    name: "怪兽农场",
+    description: "以培育与对战怪兽为核心的养成系列。",
+  },
+  {
+    slug: "nhl-hitz",
+    name: "NHL 重击",
+    description: "以夸张冲撞为特色的街机冰球系列。",
+  },
+  {
+    slug: "buzz",
+    name: "问答大挑战",
+    description: "配合 buzzer 手柄的家庭问答游戏系列。",
+  },
+  {
+    slug: "parodius",
+    name: "疯狂大射击",
+    description: "以恶搞与合作为特色的横版射击系列。",
+  },
+  {
+    slug: "armored-warriors",
+    name: "装甲战士",
+    description: "Capcom 出品的机甲题材清版动作。",
+  },
+  {
+    slug: "outpost-kaloki",
+    name: "卡洛基前哨站",
+    description: "以太空站经营为核心的管理模拟。",
+  },
+  {
+    slug: "winning-eleven",
+    name: "胜利十一人",
+    description: "科乐美出品的足球模拟系列日版。",
+  },
+  {
+    slug: "mechwarrior",
+    name: "机甲战士",
+    description: "以机甲改装与战术对抗为核心的模拟系列。",
+  },
+  {
+    slug: "primal-rage",
+    name: "原始狂怒",
+    description: "以巨型怪兽对战为题材的格斗游戏。",
+  },
+  {
+    slug: "brave-fencer-musashi",
+    name: "武藏",
+    description: "史克威尔出品的动作 RPG。",
+  },
+  {
+    slug: "igi",
+    name: "I.G.I.",
+    description: "以潜行狙击为核心的战术射击系列。",
+  },
+  {
+    slug: "heavenly-sword",
+    name: "天剑",
+    description: "以电影化演出为卖点的动作游戏。",
+  },
+  {
+    slug: "tales",
+    name: "传说",
+    description: "万代南梦宫的动作 RPG 长线系列。",
+  },
+  {
+    slug: "spongebob",
+    name: "海绵宝宝",
+    description: "改编自动画电影的平台动作系列。",
+  },
+  {
+    slug: "target-terror",
+    name: "恐怖目标",
+    description: "以反恐为题材的光枪射击街机作品。",
+  },
+  {
+    slug: "warriors-of-the-eternal-sun",
+    name: "永恒太阳武士",
+    description: "基于龙与地下城规则的 MD 角色扮演。",
+  },
+  {
+    slug: "sarpbc",
+    name: "火箭战车",
+    description: "以车辆足球为玩法的竞技系列，火箭联盟前身。",
+  },
+  {
+    slug: "aggressive-inline",
+    name: "极限轮滑",
+    description: "以花式轮滑为核心的极限运动游戏。",
+  },
+  {
+    slug: "fighting-force",
+    name: "格斗力量",
+    description: "可四人合作的清版动作游戏。",
+  },
+  {
+    slug: "disgaea",
+    name: "魔界战记",
+    description: "以夸张数值与战棋玩法闻名的 SRPG 系列。",
+  },
+  {
+    slug: "mlb-the-show",
+    name: "MLB The Show",
+    description: "索尼出品的写实棒球模拟系列。",
+  },
+  {
+    slug: "kamen-rider",
+    name: "假面骑士",
+    description: "集结历代假面骑士的动作系列。",
+  },
+  {
+    slug: "k-on",
+    name: "轻音少女",
+    description: "改编自同名动画的音乐节奏游戏。",
+  },
+  {
+    slug: "esprade",
+    name: "超能力大作战",
+    description: "Cave 出品的纵版弹幕射击。",
+  },
+  {
+    slug: "night-slashers",
+    name: "暗夜屠夫",
+    description: "Data East 出品的恐怖题材清版动作。",
+  },
+  {
+    slug: "project-sylpheed",
+    name: "塞菲德计划",
+    description: "以太空战机战斗为核心的动作射击。",
+  },
+  {
+    slug: "jetpack-joyride",
+    name: "疯狂喷气机",
+    description: "以喷气背包躲避障碍的跑酷手游。",
+  },
+  {
+    slug: "animaniacs",
+    name: "动画疯",
+    description: "改编自同名动画的平台动作游戏。",
+  },
+  {
+    slug: "golgo-13",
+    name: "骷髅 13",
+    description: "改编自同名漫画的狙击题材作品。",
+  },
+  {
+    slug: "legend-of-hero-tonma",
+    name: "英雄托玛",
+    description: "Irem 出品的横版动作游戏。",
+  },
+  {
+    slug: "ketsui",
+    name: "决意",
+    description: "Cave 出品的高难度纵版弹幕射击。",
+  },
+  {
+    slug: "motor-raid",
+    name: "摩托突袭",
+    description: "世嘉 Model 2 平台的摩托竞速。",
+  },
 
 ];
 
