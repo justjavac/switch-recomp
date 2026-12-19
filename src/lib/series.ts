@@ -2143,6 +2143,246 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "镜之边缘",
     description: "第一人称跑酷。",
   },
+  {
+    slug: "elden-ring",
+    name: "艾尔登法环",
+    description: "FromSoftware 的开放世界魂系。",
+  },
+  {
+    slug: "sengoku-basara",
+    name: "战国BASARA",
+    description: "卡普空的无双式动作系列。",
+  },
+  {
+    slug: "heroes-of-might-and-magic",
+    name: "英雄无敌",
+    description: "回合制奇幻策略系列。",
+  },
+  {
+    slug: "scooby-doo",
+    name: "史酷比",
+    description: "动画改编的平台冒险。",
+  },
+  {
+    slug: "deadpool",
+    name: "死侍",
+    description: "漫威反英雄改编的动作游戏。",
+  },
+  {
+    slug: "mass-effect",
+    name: "质量效应",
+    description: "Bioware 的太空歌剧 RPG。",
+  },
+  {
+    slug: "sleeping-dogs",
+    name: "热血无赖",
+    description: "香港背景的开放世界动作。",
+  },
+  {
+    slug: "road-trip",
+    name: "公路冒险",
+    description: "Choro Q 风格的车辆冒险。",
+  },
+  {
+    slug: "alice",
+    name: "爱丽丝",
+    description: "暗黑童话风格的动作冒险。",
+  },
+  {
+    slug: "the-last-story",
+    name: "最后的故事",
+    description: "坂口博信的 Wii RPG。",
+  },
+  {
+    slug: "dragons-crown",
+    name: "龙之王冠",
+    description: "香草社的横版动作 RPG。",
+  },
+  {
+    slug: "the-last-guardian",
+    name: "最后的守护者",
+    description: "上田文人的巨鹰冒险。",
+  },
+  {
+    slug: "downhill-domination",
+    name: "极限山地速降",
+    description: "PS2 的山地自行车竞速。",
+  },
+  {
+    slug: "odin-sphere",
+    name: "奥丁领域",
+    description: "香草社的横版动作 RPG。",
+  },
+  {
+    slug: "red-dead",
+    name: "荒野大镖客",
+    description: "Rockstar 的西部开放世界。",
+  },
+  {
+    slug: "deadly-premonition",
+    name: "致命预感",
+    description: "末弘秀孝的怪异开放世界。",
+  },
+  {
+    slug: "gravity-rush",
+    name: "重力异想世界",
+    description: "操控重力的都市冒险。",
+  },
+  {
+    slug: "virtua-racing",
+    name: "VR 赛车",
+    description: "世嘉的 3D 竞速开山作。",
+  },
+  {
+    slug: "saints-row",
+    name: "黑道圣徒",
+    description: "开放都市犯罪动作。",
+  },
+  {
+    slug: "mdk",
+    name: "MDK",
+    description: "Shiny 的第三人称射击。",
+  },
+  {
+    slug: "master-of-magic",
+    name: "魔法门之主",
+    description: "90 年代的奇幻 4X。",
+  },
+  {
+    slug: "plants-vs-zombies",
+    name: "植物大战僵尸",
+    description: "塔防系列。",
+  },
+  {
+    slug: "alienation",
+    name: "异化国度",
+    description: "Housemarque 的俯视角射击。",
+  },
+  {
+    slug: "jak-and-daxter",
+    name: "杰克与达斯特",
+    description: "顽皮狗的 3D 平台系列。",
+  },
+  {
+    slug: "catherine",
+    name: "凯瑟琳",
+    description: "Atlus 的成人向解谜冒险。",
+  },
+  {
+    slug: "rocksmith",
+    name: "摇滚史密斯",
+    description: "吉他教学节奏游戏。",
+  },
+  {
+    slug: "uncharted",
+    name: "神秘海域",
+    description: "顽皮狗系列的前传。",
+  },
+  {
+    slug: "prototype",
+    name: "虐杀原形",
+    description: "开放都市变异动作。",
+  },
+  {
+    slug: "shadow-of-the-colossus",
+    name: "旺达与巨像",
+    description: "上田文人的巨像挑战。",
+  },
+  {
+    slug: "fist-of-the-north-star",
+    name: "北斗神拳",
+    description: "如龙引擎改编的北斗动作。",
+  },
+  {
+    slug: "deltarune",
+    name: "三角符文",
+    description: "Toby Fox 的 RPG 续作。",
+  },
+  {
+    slug: "ufc",
+    name: "UFC",
+    description: "THQ 的综合格斗。",
+  },
+  {
+    slug: "asphalt",
+    name: "狂野飙车",
+    description: "Gameloft 的移动竞速。",
+  },
+  {
+    slug: "civilization",
+    name: "文明",
+    description: "回合制策略的简化主机版。",
+  },
+  {
+    slug: "socom",
+    name: "SOCOM",
+    description: "PS2 的战术射击。",
+  },
+  {
+    slug: "xenosaga",
+    name: "异度传说",
+    description: "Monolith 的科幻 RPG 三部曲。",
+  },
+  {
+    slug: "dead-space",
+    name: "死亡空间",
+    description: "EA 的太空恐怖射击。",
+  },
+  {
+    slug: "quake",
+    name: "雷神之锤",
+    description: "id Tech 4 的科幻射击。",
+  },
+  {
+    slug: "samurai-shodown",
+    name: "侍魂",
+    description: "SNK 的刀剑格斗系列。",
+  },
+  {
+    slug: "left-4-dead",
+    name: "求生之路",
+    description: "Valve 的四人合作丧尸射击。",
+  },
+  {
+    slug: "portal",
+    name: "传送门",
+    description: "Valve 的解谜名作。",
+  },
+  {
+    slug: "dishonored",
+    name: "羞辱",
+    description: "Arkane 的潜入刺杀。",
+  },
+  {
+    slug: "kameo",
+    name: "卡美奥",
+    description: "Rare 的变身动作冒险。",
+  },
+  {
+    slug: "guilty-gear",
+    name: "罪恶装备",
+    description: "Arc 的摇滚格斗开山作。",
+  },
+  {
+    slug: "second-sight",
+    name: "超能力特工",
+    description: "Free Radical 的超能力潜入。",
+  },
+  {
+    slug: "crazy-taxi",
+    name: "疯狂出租车",
+    description: "世嘉的街机出租车竞速。",
+  },
+  {
+    slug: "nba-street",
+    name: "NBA 街头",
+    description: "EA 的街头篮球。",
+  },
+  {
+    slug: "lost-planet",
+    name: "失落的星球",
+    description: "卡普空的科幻射击。",
+  },
 
 ];
 
