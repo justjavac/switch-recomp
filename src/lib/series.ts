@@ -2383,6 +2383,131 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "失落的星球",
     description: "卡普空的科幻射击。",
   },
+  {
+    slug: "nier",
+    name: "尼尔",
+    description: "横尾太郎主理的末世剧情系列。",
+  },
+  {
+    slug: "the-last-of-us",
+    name: "最后生还者",
+    description: "顽皮狗的末世生存叙事系列。",
+  },
+  {
+    slug: "the-order",
+    name: "教团",
+    description: "维多利亚时代的蒸汽朋克射击。",
+  },
+  {
+    slug: "unicorn-overlord",
+    name: "圣兽之王",
+    description: "香草社的编队战术 RPG。",
+  },
+  {
+    slug: "chrono",
+    name: "时空之轮",
+    description: "穿越时空的日式 RPG 经典。",
+  },
+  {
+    slug: "wangan-midnight",
+    name: "湾岸午夜",
+    description: "首都高夜战的街机竞速系列。",
+  },
+  {
+    slug: "pinball",
+    name: "弹球",
+    description: "Windows 附带的经典桌面弹球。",
+  },
+  {
+    slug: "suikoden",
+    name: "幻想水浒传",
+    description: "以 108 星宿为核心的日式 RPG 系列。",
+  },
+  {
+    slug: "assassins-creed",
+    name: "刺客信条",
+    description: "跨越历史城市的开放世界潜行系列。",
+  },
+  {
+    slug: "sly-cooper",
+    name: "狡狐大冒险",
+    description: "卡通风格的潜行盗窃平台系列。",
+  },
+  {
+    slug: "heart-of-darkness",
+    name: "黑暗之心",
+    description: "电影化叙事的平台冒险。",
+  },
+  {
+    slug: "kingdom",
+    name: "王国",
+    description: "横版王国经营与防守系列。",
+  },
+  {
+    slug: "stunts",
+    name: "特技车手",
+    description: "1990 年代的驾驶模拟经典。",
+  },
+  {
+    slug: "pikmin",
+    name: "皮克敏",
+    description: "宫本茂打造的微观生态策略系列。",
+  },
+  {
+    slug: "kingdom-hearts",
+    name: "王国之心",
+    description: "迪士尼与最终幻想联动的动作 RPG 系列。",
+  },
+  {
+    slug: "men-in-black",
+    name: "黑衣人",
+    description: "改编自科幻喜剧电影的动作系列。",
+  },
+  {
+    slug: "tsukihime",
+    name: "月姬",
+    description: "Type-Moon 的吸血鬼题材视觉小说。",
+  },
+  {
+    slug: "oneshot",
+    name: "Oneshot",
+    description: "打破第四面墙的解谜叙事游戏。",
+  },
+  {
+    slug: "geometry-dash",
+    name: "几何冲刺",
+    description: "跟着节奏跳跃的硬核平台游戏。",
+  },
+  {
+    slug: "counter-strike",
+    name: "反恐精英",
+    description: "团队战术射击的经典分支。",
+  },
+  {
+    slug: "way-of-the-samurai",
+    name: "侍道",
+    description: "幕末题材的多分支动作冒险系列。",
+  },
+  {
+    slug: "megami-tensei",
+    name: "女神转生",
+    description: "恶魔交涉与末世设定的 RPG 系列。",
+  },
+  {
+    slug: "alien-vs-predator",
+    name: "异形大战铁血战士",
+    description: "异形与铁血战士对战的跨界系列。",
+  },
+  {
+    slug: "minecraft",
+    name: "我的世界",
+    description: "方块沙盒建造与生存的开放世界。",
+  },
+  {
+    slug: "metal-slug",
+    name: "合金弹头",
+    description: "Nazca 打造的横版射击系列。",
+  },
 
 ];
 
