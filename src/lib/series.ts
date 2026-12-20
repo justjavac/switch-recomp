@@ -4694,6 +4694,354 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "《半分钟英雄》相关的原生重编译、反编译与移植项目合集。",
   },
+  {
+    slug: "beast-busters-second-nightmare",
+    name: "野兽破坏者：第二噩梦",
+    description:
+      "《野兽破坏者：第二噩梦》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "wing-commander-ii",
+    name: "银河飞将 II：基拉西的复仇",
+    description:
+      "《银河飞将 II：基拉西的复仇》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "the-x-files-game",
+    name: "X 档案：游戏版",
+    description:
+      "《X 档案：游戏版》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "neon-genesis-evangelion",
+    name: "新世纪福音战士",
+    description:
+      "《新世纪福音战士》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "buriki-one",
+    name: "武力 ONE",
+    description:
+      "《武力 ONE》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "boogerman",
+    name: "布格人",
+    description:
+      "《布格人》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "atlantis-the-lost-tales",
+    name: "亚特兰蒂斯：失落的传说",
+    description:
+      "《亚特兰蒂斯：失落的传说》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "tiny-toon-adventures-busters-hidden-treasure",
+    name: "兔八哥冒险：巴斯特的隐藏宝藏",
+    description:
+      "《兔八哥冒险：巴斯特的隐藏宝藏》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "total-annihilation-kingdoms",
+    name: "横扫千军：王国",
+    description:
+      "《横扫千军：王国》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "warcraft",
+    name: "魔兽争霸",
+    description:
+      "暴雪即时战略系列，从兽人与人类到亡灵天灾的史诗战役合集。",
+  },
+  {
+    slug: "aidyn-chronicles-the-first-mage",
+    name: "艾登编年史：第一位法师",
+    description:
+      "《艾登编年史：第一位法师》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "doshin-the-giant",
+    name: "巨人多辛",
+    description:
+      "《巨人多辛》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "azure-dreams",
+    name: "蔚蓝之梦",
+    description:
+      "《蔚蓝之梦》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "darkened-skye",
+    name: "黑暗天空",
+    description:
+      "《黑暗天空》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "d",
+    name: "D之食卓",
+    description:
+      "《D之食卓》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "advanced-daisenryaku",
+    name: "大战略 加强版",
+    description:
+      "《大战略 加强版》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "vampire-rain",
+    name: "吸血鬼之雨",
+    description:
+      "《吸血鬼之雨》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "nascar-the-game-inside-line",
+    name: "NASCAR：内线",
+    description:
+      "《NASCAR：内线》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "van-helsing",
+    name: "范海辛",
+    description:
+      "《范海辛》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "in-extremis",
+    name: "绝境",
+    description:
+      "《绝境》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "split-second",
+    name: "分裂/第二秒",
+    description:
+      "《分裂/第二秒》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "amped-3",
+    name: "极限滑雪 3",
+    description:
+      "《极限滑雪 3》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "dune-2000",
+    name: "沙丘 2000",
+    description:
+      "《沙丘 2000》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "eat-lead-the-return-of-matt-hazard",
+    name: "吃子弹：马特·哈扎德的回归",
+    description:
+      "《吃子弹：马特·哈扎德的回归》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "carnage-heart-exa",
+    name: "杀戮之心 EXA",
+    description:
+      "《杀戮之心 EXA》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "tak-2-the-staff-of-dreams",
+    name: "塔克 2：梦境之杖",
+    description:
+      "《塔克 2：梦境之杖》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "n2o-nitrous-oxide",
+    name: "N2O：笑气",
+    description:
+      "《N2O：笑气》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "no-more-heroes-heroes-paradise",
+    name: "英雄不再：英雄乐园",
+    description:
+      "《英雄不再：英雄乐园》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "wonder-boy-in-monster-world",
+    name: "神奇男孩：怪物世界",
+    description:
+      "《神奇男孩：怪物世界》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "spawn-armageddon",
+    name: "再生侠：末日之战",
+    description:
+      "《再生侠：末日之战》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "killer-is-dead",
+    name: "杀手已死",
+    description:
+      "《杀手已死》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "american-pool",
+    name: "美式台球",
+    description:
+      "《美式台球》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "air-hockey",
+    name: "气垫球",
+    description:
+      "《气垫球》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "sorcerers-maze",
+    name: "巫师的迷宫",
+    description:
+      "《巫师的迷宫》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "double-dragon",
+    name: "双截龙",
+    description:
+      "《双截龙》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "maplestory-ds",
+    name: "冒险岛 DS",
+    description:
+      "《冒险岛 DS》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "progear",
+    name: "侧翼战机",
+    description:
+      "《侧翼战机》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "1944-the-loop-master",
+    name: "1944：循环大师",
+    description:
+      "《1944：循环大师》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "river-raid",
+    name: "河流突袭",
+    description:
+      "《河流突袭》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "comanche",
+    name: "科曼奇",
+    description:
+      "《科曼奇》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "hexen",
+    name: "异教徒",
+    description:
+      "《异教徒》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "heretic",
+    name: "异端",
+    description:
+      "《异端》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "alien-soldier",
+    name: "异形战士",
+    description:
+      "《异形战士》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "lumines-ii",
+    name: "音乐方块 II",
+    description:
+      "《音乐方块 II》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "secret-of-evermore",
+    name: "永无岛的秘密",
+    description:
+      "《永无岛的秘密》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "commander-keen",
+    name: "指挥官基恩",
+    description:
+      "《指挥官基恩》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "mine-bombers",
+    name: "矿工炸弹",
+    description:
+      "《矿工炸弹》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "pararena-2",
+    name: "帕拉竞技场 2",
+    description:
+      "《帕拉竞技场 2》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "umineko-no-naku-koro-ni-saku",
+    name: "海猫鸣泣之时 咲",
+    description:
+      "《海猫鸣泣之时 咲》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "paperboy",
+    name: "送报童",
+    description:
+      "《送报童》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "thousand-arms",
+    name: "千剑物语",
+    description:
+      "《千剑物语》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "saka-tsuku-pro-soccer-club",
+    name: "创造足球俱乐部！",
+    description:
+      "《创造足球俱乐部！》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "injustice-gods-among-us",
+    name: "不义联盟：人间之神",
+    description:
+      "《不义联盟：人间之神》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "the-world-ends-with-you-final-remix",
+    name: "美丽新世界：最终混音",
+    description:
+      "《美丽新世界：最终混音》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "snipperclips",
+    name: "剪纸小搭档",
+    description:
+      "《剪纸小搭档》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "zero-tolerance",
+    name: "零容忍",
+    description:
+      "《零容忍》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "akuji-the-demon",
+    name: "恶魔阿库吉",
+    description:
+      "《恶魔阿库吉》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "michael-jacksons-moonwalker",
+    name: "迈克尔·杰克逊 月球漫步者",
+    description:
+      "《迈克尔·杰克逊 月球漫步者》相关的原生重编译、反编译与移植项目合集。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
