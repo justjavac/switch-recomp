@@ -1,8 +1,0 @@
-{
-  "caches": [
-    { "source": "/games/*", "cacheTtl": 86400 },
-    { "source": "/series/*", "cacheTtl": 86400 },
-    { "source": "/platforms/*", "cacheTtl": 86400 },
-    { "source": "/go/*", "cacheTtl": 86400 }
-  ]
-}
