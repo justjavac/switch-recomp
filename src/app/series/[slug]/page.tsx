@@ -6,7 +6,12 @@ import { GameArt } from "@/components/game-art";
 import { GameCard } from "@/components/game-card";
 import { JsonLd } from "@/components/json-ld";
 import { gameStats } from "@/lib/game-stats";
-import { formatStars, platforms, statuses } from "@/lib/projects";
+import {
+  compareProjects,
+  formatStars,
+  platforms,
+  statuses,
+} from "@/lib/projects";
 import { getSeries, seriesList } from "@/lib/series";
 import { siteConfig } from "@/lib/site";
 
@@ -69,7 +74,7 @@ export default async function SeriesPage({ params }: SeriesPageProps) {
   }
 
   const topProjects = [...series.projects]
-    .sort((a, b) => b.stars - a.stars)
+    .sort(compareProjects)
     .slice(0, 6);
   const relatedSeries = seriesList
     .filter((item) => item.slug !== series.slug)

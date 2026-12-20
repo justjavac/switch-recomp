@@ -5,10 +5,12 @@ import { ArrowLeft, ArrowUpRight, ShieldAlert, Star } from "lucide-react";
 import { GithubIcon, GitlabIcon } from "@/components/brand-icons";
 import { games } from "@/lib/games";
 import {
+  compareProjects,
   formatStars,
   platforms,
   projects,
   repoAddress,
+  repoStates,
   repoUrl,
   statuses,
   type Project,
@@ -98,7 +100,7 @@ export default async function GoPage({ params }: GoPageProps) {
     game && project
       ? game.projects
           .filter((entry) => entry.id !== project.id)
-          .sort((a, b) => b.stars - a.stars)
+          .sort(compareProjects)
           .slice(0, 2)
       : [];
 
@@ -150,6 +152,15 @@ export default async function GoPage({ params }: GoPageProps) {
               </div>
             </div>
           </div>
+
+          {project?.repoState ? (
+            <p className="mt-4 rounded-xl border border-border bg-muted/40 px-3.5 py-2.5 text-[12px] leading-6 text-muted-foreground">
+              <span className="font-semibold text-foreground">
+                {repoStates[project.repoState].label}
+              </span>
+              ：{repoStates[project.repoState].hint}。
+            </p>
+          ) : null}
 
           <ul className="mt-5 space-y-1.5 text-[12px] leading-6 text-muted-foreground">
             <li>· 本站只索引项目，不托管游戏文件、密钥或预编译游戏。</li>

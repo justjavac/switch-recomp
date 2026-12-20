@@ -19,6 +19,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import {
+  compareProjects,
   platforms,
   projects,
   type CategoryId,
@@ -16960,7 +16961,8 @@ export const games: Game[] = gameDefinitions
   .map(({ projectIds, ...definition }) => {
     const gameProjects = projectIds
       .map((id) => projects.find((project) => project.id === id))
-      .filter((project): project is Project => Boolean(project));
+      .filter((project): project is Project => Boolean(project))
+      .sort(compareProjects);
 
     const platformSet = new Set<PlatformId>();
     for (const project of gameProjects) {

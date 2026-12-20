@@ -19,7 +19,14 @@ import { games, getGame } from "@/lib/games";
 import { getGameGuide } from "@/lib/guides";
 import { adSlots } from "@/lib/ads";
 import { projectNotes } from "@/lib/comparisons";
-import { formatStars, platforms, repoUrl, statuses } from "@/lib/projects";
+import {
+  compareProjects,
+  formatStars,
+  platforms,
+  repoStates,
+  repoUrl,
+  statuses,
+} from "@/lib/projects";
 import { getGameReviews, summarizeReviews } from "@/lib/reviews";
 import { getSeriesSlug } from "@/lib/series";
 import { siteConfig } from "@/lib/site";
@@ -94,9 +101,10 @@ export default async function GamePage({ params }: GamePageProps) {
   const seriesSlug = getSeriesSlug(game.series);
   const reviews = getGameReviews(game.slug);
   const reviewSummary = summarizeReviews(reviews);
-  const sortedProjects = [...game.projects].sort((a, b) => b.stars - a.stars);
+  const sortedProjects = [...game.projects].sort(compareProjects);
   const statusOrder = { playable: 0, beta: 1, experimental: 2 } as const;
-  const recommended = [...game.projects].sort(
+  const activeProjects = game.projects.filter((project) => !project.repoState);
+  const recommended = [...(activeProjects.length ? activeProjects : game.projects)].sort(
     (a, b) =>
       statusOrder[a.status] - statusOrder[b.status] || b.stars - a.stars,
   )[0];
@@ -373,6 +381,7 @@ export default async function GamePage({ params }: GamePageProps) {
                   className={cn(
                     "px-4 py-3",
                     project.id === recommended.id && "bg-brand/[0.04]",
+                    project.repoState && "opacity-55 saturate-0",
                   )}
                 >
                   <div className="flex items-start justify-between gap-3">
@@ -386,6 +395,11 @@ export default async function GamePage({ params }: GamePageProps) {
                       {project.id === recommended.id ? (
                         <span className="shrink-0 rounded-full bg-brand/10 px-1.5 py-0.5 text-[10px] font-medium text-brand">
                           推荐
+                        </span>
+                      ) : null}
+                      {project.repoState ? (
+                        <span className="shrink-0 rounded-full border border-border bg-muted/60 px-1.5 py-0.5 text-[10px] font-medium text-muted-foreground">
+                          {repoStates[project.repoState].label}
                         </span>
                       ) : null}
                     </div>
@@ -438,6 +452,7 @@ export default async function GamePage({ params }: GamePageProps) {
                       className={cn(
                         "border-t border-border/50",
                         project.id === recommended.id && "bg-brand/[0.04]",
+                        project.repoState && "opacity-55 saturate-0",
                       )}
                     >
                       <td className="px-4 py-2.5 font-medium">
@@ -451,6 +466,14 @@ export default async function GamePage({ params }: GamePageProps) {
                           {project.id === recommended.id ? (
                             <span className="rounded-full bg-brand/10 px-1.5 py-0.5 text-[10px] font-medium text-brand">
                               推荐
+                            </span>
+                          ) : null}
+                          {project.repoState ? (
+                            <span
+                              title={repoStates[project.repoState].hint}
+                              className="rounded-full border border-border bg-muted/60 px-1.5 py-0.5 text-[10px] font-medium text-muted-foreground"
+                            >
+                              {repoStates[project.repoState].label}
                             </span>
                           ) : null}
                         </div>

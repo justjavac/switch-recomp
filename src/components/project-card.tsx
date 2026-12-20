@@ -1,11 +1,12 @@
 import Link from "@/components/app-link";
-import { ArrowUpRight, Star } from "lucide-react";
+import { ArrowUpRight, Archive, Star, Unplug } from "lucide-react";
 import { GithubIcon, GitlabIcon } from "@/components/brand-icons";
 import { Card, CardContent } from "@/components/ui/card";
 import {
   formatStars,
   platforms,
   repoAddress,
+  repoStates,
   statuses,
   type Project,
 } from "@/lib/projects";
@@ -19,6 +20,8 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
   const status = statuses[project.status];
   const GameIcon = project.icon;
   const HostIcon = project.host === "github" ? GithubIcon : GitlabIcon;
+  const repoState = project.repoState ? repoStates[project.repoState] : null;
+  const RepoStateIcon = project.repoState === "missing" ? Unplug : Archive;
 
   return (
     <Link
@@ -27,7 +30,11 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
       className="group animate-card-in block h-full rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-brand/50"
       style={{ animationDelay: `${Math.min(index, 12) * 24}ms` }}
     >
-      <Card className="relative h-full gap-0 overflow-hidden rounded-2xl border border-border bg-card py-0 shadow-none transition-all duration-200 group-hover:-translate-y-0.5 group-hover:border-brand/40">
+      <Card
+        className={`relative h-full gap-0 overflow-hidden rounded-2xl border border-border bg-card py-0 shadow-none transition-all duration-200 group-hover:-translate-y-0.5 group-hover:border-brand/40 ${
+          repoState ? "opacity-55 saturate-0 hover:opacity-80" : ""
+        }`}
+      >
         <CardContent className="flex h-full flex-col gap-3 p-4">
           <div className="flex items-start gap-3">
             <span className="grid size-10 shrink-0 place-items-center rounded-lg border border-border bg-muted/40 text-foreground transition-colors group-hover:border-brand/30 group-hover:text-brand">
@@ -41,8 +48,19 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                 {project.game}
               </p>
             </div>
+            {repoState ? (
+              <span
+                title={repoState.hint}
+                className="inline-flex shrink-0 items-center gap-1 rounded-full border border-border bg-muted/60 px-2 py-0.5 text-[10px] font-medium text-muted-foreground"
+              >
+                <RepoStateIcon className="size-2.5" />
+                {repoState.label}
+              </span>
+            ) : null}
             <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-muted/60 px-2 py-0.5 text-[10px] font-medium tabular-nums text-muted-foreground">
-              <Star className="size-2.5 fill-amber-400 text-amber-400" />
+              <Star
+                className={`size-2.5 ${repoState ? "text-muted-foreground" : "fill-amber-400 text-amber-400"}`}
+              />
               {formatStars(project.stars)}
             </span>
           </div>

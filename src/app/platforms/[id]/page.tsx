@@ -13,6 +13,7 @@ import { ProjectUpdateRow } from "@/components/project-update-row";
 import { gameStats } from "@/lib/game-stats";
 import { games } from "@/lib/games";
 import {
+  compareProjects,
   formatStars,
   platforms,
   projects,
@@ -90,7 +91,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
     .sort((a, b) => b.stars - a.stars);
   const platformProjects = projects
     .filter((project) => project.platforms.includes(platform.id))
-    .sort((a, b) => b.stars - a.stars);
+    .sort(compareProjects);
   const playableCount = platformProjects.filter(
     (project) => project.status === "playable",
   ).length;

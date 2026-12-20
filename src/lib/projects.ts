@@ -44,6 +44,7 @@ export type PlatformId = "windows" | "linux" | "macos" | "android" | "ios";
 export type PlatformFilterId = "all" | PlatformId;
 export type HostId = "github" | "gitlab";
 export type StatusId = "playable" | "beta" | "experimental";
+export type RepoStateId = "archived" | "missing";
 
 export type Project = {
   id: string;
@@ -58,6 +59,7 @@ export type Project = {
   icon: LucideIcon;
   description: string;
   aliases?: string[];
+  repoState?: RepoStateId;
 };
 
 export const categories: {
@@ -94,6 +96,11 @@ export const statuses: Record<StatusId, { label: string; dot: string }> = {
   playable: { label: "可玩", dot: "bg-emerald-500" },
   beta: { label: "测试版", dot: "bg-amber-500" },
   experimental: { label: "实验性", dot: "bg-sky-500" },
+};
+
+export const repoStates: Record<RepoStateId, { label: string; hint: string }> = {
+  archived: { label: "已归档", hint: "上游仓库已归档，仍可构建但不再维护" },
+  missing: { label: "仓库失效", hint: "上游仓库当前无法访问，可能已删除或转为私有" },
 };
 
 export const projects: Project[] = [
@@ -497,6 +504,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "experimental",
+    repoState: "archived",
     icon: Crosshair,
     description:
       "把 Switch 重制版静态重编译为 Windows x64 原生程序，需自备游戏转储。",
@@ -827,6 +835,7 @@ export const projects: Project[] = [
     category: "rpg",
     platforms: ["windows"],
     status: "beta",
+    repoState: "missing",
     icon: Crown,
     description:
       "Switch 2 新作的 Windows 原生移植，通过静态重编译构建，需自备游戏转储，发布包不含游戏文件。",
@@ -1157,6 +1166,7 @@ export const projects: Project[] = [
     category: "zelda",
     platforms: ["macos", "ios"],
     status: "experimental",
+    repoState: "archived",
     icon: Sword,
     description:
       "《王国之泪》在 macOS 与 iOS 上的实验性原生移植，需自备游戏文件。",
@@ -1262,6 +1272,7 @@ export const projects: Project[] = [
     category: "zelda",
     platforms: ["windows", "linux"],
     status: "beta",
+    repoState: "missing",
     icon: Sword,
     description:
       "Switch 2《时之笛》重制版的原生重编译，带游戏内菜单、帧生成与分辨率升频，需自备游戏副本。",
@@ -1470,6 +1481,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "experimental",
+    repoState: "missing",
     icon: Sparkles,
     description:
       "基于修改版 ScarletNX 的《斯普拉遁 3》原生 PC 移植，早期实验阶段。",
@@ -2310,6 +2322,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["linux"],
     status: "experimental",
+    repoState: "archived",
     icon: Ghost,
     description:
       "《黄昏血族》的静态重编译原生移植，Linux 优先、Windows 规划中，需自备游戏文件。",
@@ -2745,6 +2758,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "playable",
+    repoState: "missing",
     icon: Crosshair,
     description:
       "一次收录《战争机器》1–4 的 Xbox 360 原生重编译，支持 5K、48:9 超宽屏与 180 帧上限。",
@@ -3030,6 +3044,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "experimental",
+    repoState: "archived",
     icon: Crosshair,
     description:
       "PS2 版《杀戮地带》的 Windows 原生移植，键鼠瞄准、高帧率、更高分辨率与超宽屏，需自备光盘镜像。",
@@ -3090,6 +3105,7 @@ export const projects: Project[] = [
     category: "fighting",
     platforms: ["windows"],
     status: "beta",
+    repoState: "missing",
     icon: Swords,
     description:
       "Xbox 360《铁拳 6》的重编译基础与 Windows 构建器，可自行编译游玩，后续项目已衍生出联机版本。",
@@ -3540,6 +3556,7 @@ export const projects: Project[] = [
     category: "pokemon",
     platforms: ["windows"],
     status: "beta",
+    repoState: "archived",
     icon: CircleDot,
     description:
       "N64 版美版 1.0 原生重编译，0.4.7-beta 支持对战杯赛与迷你游戏，需自备 ROM。",
@@ -3570,6 +3587,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "beta",
+    repoState: "archived",
     icon: Sparkles,
     description:
       "PS3 版原生重编译，v0.1.47 提供启动器与 Windows 构建，从自备游戏文件安装。",
@@ -4020,6 +4038,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "experimental",
+    repoState: "archived",
     icon: Star,
     description:
       "Switch 版 v1.0.0 静态重编译，提供 Windows 原生构建，需自备提取的游戏文件。",
@@ -5745,6 +5764,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "beta",
+    repoState: "archived",
     icon: Blocks,
     description:
       "Xbox 360 版静态重编译，可读取 Toy Pad、存档与 DLC，终版提供原生 GPU 0.2.0。",
@@ -5790,6 +5810,7 @@ export const projects: Project[] = [
     category: "zelda",
     platforms: ["windows", "android"],
     status: "beta",
+    repoState: "archived",
     icon: Sword,
     description:
       "DS 版 ARM9 全量静态重编译，单屏 16:9 / 21:9 显示、小地图叠加与高清文字，需自备 ROM。",
@@ -6030,6 +6051,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "beta",
+    repoState: "archived",
     icon: Blocks,
     description:
       "Xbox 360 版《古惑狼：泰坦》静态重编译，统一启动器管理，0.2.0-alpha 已可通关。",
@@ -6960,6 +6982,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "beta",
+    repoState: "archived",
     icon: Ghost,
     description:
       "Xbox 版原生重编译，D3D12 / XAudio2，追加双人分屏合作战役、4K 与键鼠支持，需自备光盘。",
@@ -8706,6 +8729,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "experimental",
+    repoState: "archived",
     icon: Crosshair,
     description:
       "PS2 SLUS-212.61，EE→x86_64 C++ 静态重编译，ps2xRuntime HLE HAL，原生 PC。",
@@ -9204,6 +9228,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "experimental",
+    repoState: "archived",
     icon: Sparkles,
     description: "PS2 retail US→PC 原生重编译。",
     aliases: ["ico pc"],
@@ -10524,6 +10549,7 @@ export const projects: Project[] = [
     category: "racing",
     platforms: ["windows"],
     status: "beta",
+    repoState: "missing",
     icon: Car,
     description: "NAOMI 街机版静态重编译，原生漂移手感。",
     aliases: ["initial d arcade stage 3"],
@@ -10776,6 +10802,7 @@ export const projects: Project[] = [
     category: "sports",
     platforms: ["windows"],
     status: "beta",
+    repoState: "missing",
     icon: CircleDot,
     description: "度假排球衍生作，ReXGlue 重编译。",
     aliases: ["dead or alive xtreme 2"],
@@ -10860,6 +10887,7 @@ export const projects: Project[] = [
     category: "rpg",
     platforms: ["windows"],
     status: "beta",
+    repoState: "archived",
     icon: Sword,
     description: "PS1 名作重编译，原生分辨率提升。",
     aliases: ["xenogears"],
@@ -11168,6 +11196,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "beta",
+    repoState: "archived",
     icon: Crosshair,
     description: "俯视角丧尸射击，PS3/PS4 版重编译。",
     aliases: ["dead nation"],
@@ -11364,6 +11393,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "beta",
+    repoState: "missing",
     icon: Swords,
     description: "Xbox 360 版重编译，舰船与剑斗完整。",
     aliases: ["pirates of the caribbean: at world's end"],
@@ -11378,6 +11408,7 @@ export const projects: Project[] = [
     category: "rhythm",
     platforms: ["windows"],
     status: "beta",
+    repoState: "missing",
     icon: Music,
     description: "Xbox 360 版重编译，支持手柄与键盘。",
     aliases: ["guitar hero iii: legends of rock"],
@@ -12232,6 +12263,7 @@ export const projects: Project[] = [
     category: "action",
     platforms: ["windows"],
     status: "beta",
+    repoState: "archived",
     icon: Swords,
     description: "PS4 版重编译，陷阱组合系统完整。",
     aliases: ["deception iv: the nightmare princess"],
@@ -14892,6 +14924,7 @@ export const projects: Project[] = [
     category: "racing",
     platforms: ["windows", "linux", "macos", "android"],
     status: "beta",
+    repoState: "archived",
     icon: Car,
     description: "PS2 版重编译，三城街区与改装系统保留。",
     aliases: ["midnight club 3: dub edition"],
@@ -15410,6 +15443,7 @@ export const projects: Project[] = [
     category: "racing",
     platforms: ["windows"],
     status: "experimental",
+    repoState: "archived",
     icon: Car,
     description: "PS3 版实验性重编译，赛道与车辆数据可读。",
     aliases: ["gran turismo 6"],
@@ -20442,6 +20476,16 @@ export const projects: Project[] = [
   },
 
 ];
+
+export function isRepoInactive(project: Project) {
+  return project.repoState !== undefined;
+}
+
+/** 失效/归档仓库排在最后，其余按 star 降序 */
+export function compareProjects(a: Project, b: Project) {
+  const inactive = Number(isRepoInactive(a)) - Number(isRepoInactive(b));
+  return inactive || b.stars - a.stars;
+}
 
 export function repoUrl(project: Project) {
   return `https://${project.host}.com/${project.repo}`;
