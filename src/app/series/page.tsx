@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/components/app-link";
 import { ArrowUpRight, Layers } from "lucide-react";
-import { GameArt } from "@/components/game-art";
 import { JsonLd } from "@/components/json-ld";
 import { formatStars, platforms } from "@/lib/projects";
 import { seriesList } from "@/lib/series";
@@ -117,8 +116,6 @@ export default function SeriesIndexPage() {
 
       <div className="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {seriesList.map((series) => {
-          const topGame = series.games[0];
-
           return (
             <Link
               key={series.slug}
@@ -126,12 +123,6 @@ export default function SeriesIndexPage() {
               aria-label={`${series.name}系列，${series.games.length} 款游戏`}
               className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card outline-none transition-all duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-[0_24px_50px_-30px_rgba(0,0,0,0.9)] focus-visible:ring-2 focus-visible:ring-brand/50"
             >
-              <GameArt
-                game={topGame}
-                className="aspect-[16/9]"
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 360px"
-              />
-
               <div className="flex flex-1 flex-col p-4">
                 <div className="flex items-start justify-between gap-2">
                   <div className="min-w-0">
