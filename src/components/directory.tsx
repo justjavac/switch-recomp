@@ -10,6 +10,7 @@ import {
   Star,
 } from "lucide-react";
 import { GameArt } from "@/components/game-art";
+import { GameRail } from "@/components/game-rail";
 import { LibraryShelf } from "@/components/library-shelf";
 import { NewGamesRail } from "@/components/new-games-rail";
 import { Input } from "@/components/ui/input";
@@ -20,7 +21,13 @@ import {
   newGames,
 } from "@/lib/games";
 import type { GameStats } from "@/lib/game-stats";
-import { formatStars, projects, statuses } from "@/lib/projects";
+import {
+  categories,
+  formatStars,
+  platforms,
+  projects,
+  statuses,
+} from "@/lib/projects";
 import { seriesList } from "@/lib/series";
 import { cn } from "@/lib/utils";
 
@@ -29,12 +36,38 @@ const topSeries = [...seriesList]
   .sort((a, b) => b.stars - a.stars)
   .slice(0, 10);
 
+const categoryTotals = categories
+  .map((category) => ({
+    ...category,
+    count: games.filter((game) => game.category === category.id).length,
+  }))
+  .filter((category) => category.count > 0);
+
+const platformTotals = platforms
+  .map((platform) => ({
+    ...platform,
+    count: games.filter((game) => game.platforms.includes(platform.id)).length,
+  }))
+  .filter((platform) => platform.count > 0);
+
+const projectTop = [...games]
+  .sort((a, b) => b.projects.length - a.projects.length || b.stars - a.stars)
+  .slice(0, 12);
+
 export function Directory({ stats }: { stats: Record<string, GameStats> }) {
   const featuredStatus = statuses[featuredGame.status];
   const playableProjectCount = games.reduce(
     (total, game) => total + (stats[game.slug]?.playable ?? 0),
     0,
   );
+  const playableTop = games
+    .map((game) => ({ game, playable: stats[game.slug]?.playable ?? 0 }))
+    .filter((item) => item.playable > 0)
+    .sort(
+      (a, b) => b.playable - a.playable || b.game.stars - a.game.stars,
+    )
+    .slice(0, 12)
+    .map((item) => item.game);
 
   return (
     <>
@@ -83,18 +116,28 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
 
         <dl className="mt-7 grid grid-cols-3 divide-x divide-border overflow-hidden rounded-2xl border border-border bg-card">
           {[
-            { label: "收录游戏", value: games.length },
-            { label: "静态重编译项目", value: projects.length },
-            { label: "标注可玩项目", value: playableProjectCount },
+            { label: "收录游戏", value: games.length, href: "/games" },
+            { label: "静态重编译项目", value: projects.length, href: "/games?sort=projects" },
+            {
+              label: "标注可玩项目",
+              value: playableProjectCount,
+              href: "/games?playable=1",
+            },
           ].map((item) => (
-            <div key={item.label} className="px-4 py-3.5 sm:px-5 sm:py-4">
-              <dd className="text-[22px] leading-none font-bold tracking-tight tabular-nums sm:text-[26px]">
+            <Link
+              key={item.label}
+              href={item.href}
+              prefetch={false}
+              className="group px-4 py-3.5 outline-none transition-colors hover:bg-muted/40 focus-visible:ring-2 focus-visible:ring-brand/40 sm:px-5 sm:py-4"
+            >
+              <dd className="flex items-baseline gap-1 text-[22px] leading-none font-bold tracking-tight tabular-nums sm:text-[26px]">
                 {item.value}
+                <ArrowUpRight className="size-3.5 text-muted-foreground transition-colors group-hover:text-brand" />
               </dd>
               <dt className="mt-1.5 text-[11.5px] text-muted-foreground">
                 {item.label}
               </dt>
-            </div>
+            </Link>
           ))}
         </dl>
       </section>
@@ -159,6 +202,94 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
           </div>
         </Link>
       </section>
+
+      <section
+        aria-labelledby="browse-category"
+        className="mx-auto max-w-7xl px-4 pt-7 sm:px-6"
+      >
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h2
+              id="browse-category"
+              className="flex items-center gap-2.5 text-[19px] font-bold tracking-tight sm:text-[21px]"
+            >
+              <span className="h-4 w-1.5 rounded-full bg-gradient-to-b from-brand to-brand-2" />
+              按类型浏览
+            </h2>
+            <p className="mt-1.5 text-[12.5px] leading-6 text-muted-foreground">
+              共 {categoryTotals.length} 个分类，点进去直接看该类型的全部游戏。
+            </p>
+          </div>
+          <Link
+            href="/games"
+            prefetch={false}
+            className="text-[11.5px] font-medium text-muted-foreground transition-colors hover:text-foreground"
+          >
+            全部游戏
+          </Link>
+        </div>
+
+        <div className="mt-3.5 grid grid-cols-3 gap-2 sm:grid-cols-4 lg:grid-cols-6">
+          {categoryTotals.map(({ id, label, icon: Icon, count }) => (
+            <Link
+              key={id}
+              href={`/games?genre=${id}`}
+              prefetch={false}
+              className="group flex items-center gap-2.5 rounded-xl border border-border bg-card/70 px-3 py-2.5 outline-none transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/40 hover:bg-card focus-visible:ring-2 focus-visible:ring-brand/50"
+            >
+              <span className="grid size-8 shrink-0 place-items-center rounded-lg border border-border bg-muted/40 text-foreground transition-colors group-hover:border-brand/30 group-hover:text-brand">
+                <Icon className="size-4" />
+              </span>
+              <span className="min-w-0">
+                <span className="block truncate text-[12.5px] font-semibold">
+                  {label}
+                </span>
+                <span className="block text-[10.5px] text-muted-foreground tabular-nums">
+                  {count} 款
+                </span>
+              </span>
+            </Link>
+          ))}
+        </div>
+
+        <div className="mt-2.5 flex flex-wrap items-center gap-2">
+          <span className="text-[11px] font-medium text-muted-foreground">
+            目标平台
+          </span>
+          {platformTotals.map(({ id, label, icon: Icon, count }) => (
+            <Link
+              key={id}
+              href={`/platforms/${id}`}
+              prefetch={false}
+              className="group inline-flex items-center gap-1.5 rounded-full border border-border bg-card/70 px-2.5 py-1 text-[11.5px] font-medium text-muted-foreground transition-colors hover:border-brand/40 hover:text-foreground"
+            >
+              <Icon className="size-3.5 transition-colors group-hover:text-brand" />
+              {label}
+              <span className="tabular-nums opacity-70">{count}</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <GameRail
+        id="rail-playable"
+        title="可玩优先"
+        hint="社区已验证能跑通的实现，按可玩项目数排序。"
+        href="/games?status=playable"
+        moreLabel="更多可玩游戏"
+        games={playableTop}
+        className="mx-auto max-w-7xl px-4 pt-7 sm:px-6"
+      />
+
+      <GameRail
+        id="rail-projects"
+        title="实现最多的游戏"
+        hint="同一款游戏有多个移植版本，适合横向对比挑选。"
+        href="/games?sort=projects"
+        moreLabel="按项目数浏览"
+        games={projectTop}
+        className="mx-auto max-w-7xl px-4 pt-7 sm:px-6"
+      />
 
       <NewGamesRail games={newGames} />
 

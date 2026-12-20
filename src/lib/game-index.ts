@@ -6,7 +6,7 @@ import {
   type StatusId,
 } from "@/lib/projects";
 
-export type SortId = "stars" | "updated" | "reviews";
+export type SortId = "stars" | "updated" | "reviews" | "projects";
 
 export const PAGE_SIZE = 24;
 
@@ -14,6 +14,7 @@ export const sortOptions: { id: SortId; label: string }[] = [
   { id: "stars", label: "热度" },
   { id: "updated", label: "最近更新" },
   { id: "reviews", label: "AI 评分" },
+  { id: "projects", label: "项目数" },
 ];
 
 export function shortConsole(console: GameConsole) {

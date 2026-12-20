@@ -14,12 +14,13 @@ import {
   Search,
   X,
 } from "lucide-react";
+import Link from "@/components/app-link";
 import { AdSlot } from "@/components/ad-slot";
 import { GameCard } from "@/components/game-card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { adSlots } from "@/lib/ads";
-import { type GameConsole } from "@/lib/games";
+import { games, type GameConsole } from "@/lib/games";
 import {
   PAGE_SIZE,
   consoleCoverage,
@@ -52,6 +53,20 @@ function normalizeConsole(value: string | null): "all" | GameConsole {
     : "all";
 }
 
+type QuickId = "all" | "multi" | "hot" | "fresh";
+
+const quickOptions: { id: Exclude<QuickId, "all">; label: string; hint: string }[] = [
+  { id: "multi", label: "多项目", hint: "至少 3 个移植实现" },
+  { id: "hot", label: "高星", hint: "项目总 star 达到 1000 以上" },
+  { id: "fresh", label: "新收录", hint: "近 90 天新加入的作品" },
+];
+
+const FRESH_CUTOFF = Date.now() - 90 * 24 * 60 * 60 * 1000;
+
+const popularPicks = [...games]
+  .sort((a, b) => b.stars - a.stars)
+  .slice(0, 3);
+
 type ParsedFilters = {
   query: string;
   platform: PlatformFilterId;
@@ -59,6 +74,7 @@ type ParsedFilters = {
   genre: "all" | CategoryId;
   status: "all" | StatusId;
   playableOnly: boolean;
+  quick: QuickId;
   sort: SortId;
   page: number;
 };
@@ -70,6 +86,7 @@ function parseFilters(params: {
   const genreValue = params.get("genre");
   const statusValue = params.get("status");
   const sortValue = params.get("sort");
+  const quickValue = params.get("quick");
   const parsedPage = Number(params.get("page"));
 
   return {
@@ -85,6 +102,9 @@ function parseFilters(params: {
       ? (statusValue as StatusId)
       : "all",
     playableOnly: params.get("playable") === "1",
+    quick: quickOptions.some((entry) => entry.id === quickValue)
+      ? (quickValue as QuickId)
+      : "all",
     sort: sortOptions.some((option) => option.id === sortValue)
       ? (sortValue as SortId)
       : "stars",
@@ -100,6 +120,7 @@ function toFilterKey(filters: Omit<ParsedFilters, "page">): string {
     filters.genre,
     filters.status,
     filters.playableOnly ? "playable" : "all",
+    filters.quick,
     filters.sort,
   ].join("|");
 }
@@ -132,6 +153,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
   const [genre, setGenre] = useState<"all" | CategoryId>(initial.genre);
   const [status, setStatus] = useState<"all" | StatusId>(initial.status);
   const [playableOnly, setPlayableOnly] = useState(initial.playableOnly);
+  const [quick, setQuick] = useState<QuickId>(initial.quick);
   const [sort, setSort] = useState<SortId>(initial.sort);
   const [pagination, setPagination] = useState({
     key: toFilterKey(initial),
@@ -187,6 +209,18 @@ export function GameBrowser({ stats }: GameBrowserProps) {
         if (playableOnly && !(stats[game.slug]?.playable > 0)) {
           return false;
         }
+        if (quick === "multi" && game.projects.length < 3) {
+          return false;
+        }
+        if (quick === "hot" && game.stars < 1000) {
+          return false;
+        }
+        if (quick === "fresh") {
+          const addedAt = game.addedAt ? Date.parse(game.addedAt) : Number.NaN;
+          if (!Number.isFinite(addedAt) || addedAt < FRESH_CUTOFF) {
+            return false;
+          }
+        }
         return terms.every((term) => haystack.includes(term));
       })
       .map(({ game }) => game);
@@ -209,9 +243,23 @@ export function GameBrowser({ stats }: GameBrowserProps) {
         );
       }
 
+      if (sort === "projects") {
+        return b.projects.length - a.projects.length || b.stars - a.stars;
+      }
+
       return b.stars - a.stars;
     });
-  }, [deferredQuery, platform, gameConsole, genre, status, playableOnly, sort, stats]);
+  }, [
+    deferredQuery,
+    platform,
+    gameConsole,
+    genre,
+    status,
+    playableOnly,
+    quick,
+    sort,
+    stats,
+  ]);
 
   const filterKey = [
     deferredQuery,
@@ -237,7 +285,8 @@ export function GameBrowser({ stats }: GameBrowserProps) {
     gameConsole !== "all" ||
     genre !== "all" ||
     status !== "all" ||
-    playableOnly;
+    playableOnly ||
+    quick !== "all";
   const sortLabel =
     sortOptions.find((option) => option.id === sort)?.label ?? "热度";
   const playableGameCount = results.filter(
@@ -257,6 +306,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
     if (genre !== "all") params.set("genre", genre);
     if (status !== "all") params.set("status", status);
     if (playableOnly) params.set("playable", "1");
+    if (quick !== "all") params.set("quick", quick);
     if (sort !== "stars") params.set("sort", sort);
     if (currentPage > 1) params.set("page", String(currentPage));
 
@@ -274,6 +324,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
     genre,
     status,
     playableOnly,
+    quick,
     sort,
     currentPage,
   ]);
@@ -291,6 +342,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
       setGenre(next.genre);
       setStatus(next.status);
       setPlayableOnly(next.playableOnly);
+      setQuick(next.quick);
       setSort(next.sort);
       setPagination({ key: toFilterKey(next), page: next.page });
     };
@@ -350,6 +402,14 @@ export function GameBrowser({ stats }: GameBrowserProps) {
       clear: () => setPlayableOnly(false),
     });
   }
+  if (quick !== "all") {
+    const current = quickOptions.find((entry) => entry.id === quick);
+    activeChips.push({
+      id: "quick",
+      label: `快捷：${current?.label ?? quick}`,
+      clear: () => setQuick("all"),
+    });
+  }
 
   function resetFilters() {
     setQuery("");
@@ -358,6 +418,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
     setGenre("all");
     setStatus("all");
     setPlayableOnly(false);
+    setQuick("all");
     setPagination({ key: "", page: 1 });
   }
 
@@ -418,6 +479,33 @@ export function GameBrowser({ stats }: GameBrowserProps) {
                 className={cn(
                   "h-7 rounded-full px-2.5 text-[11.5px] font-medium transition-colors",
                   sort === option.id
+                    ? "bg-foreground/90 text-background"
+                    : "text-muted-foreground hover:text-foreground",
+                )}
+              >
+                {option.label}
+              </button>
+            ))}
+          </div>
+          <div
+            role="group"
+            aria-label="快捷筛选"
+            className="inline-flex items-center gap-0.5 rounded-full border border-border bg-background p-0.5"
+          >
+            {quickOptions.map((option) => (
+              <button
+                key={option.id}
+                type="button"
+                title={option.hint}
+                onClick={() =>
+                  setQuick((current) =>
+                    current === option.id ? "all" : option.id,
+                  )
+                }
+                aria-pressed={quick === option.id}
+                className={cn(
+                  "h-7 rounded-full px-2.5 text-[11.5px] font-medium transition-colors",
+                  quick === option.id
                     ? "bg-foreground/90 text-background"
                     : "text-muted-foreground hover:text-foreground",
                 )}
@@ -853,6 +941,28 @@ export function GameBrowser({ stats }: GameBrowserProps) {
               <RotateCcw className="size-3.5" />
               重置筛选
             </Button>
+
+            <div className="mx-auto mt-8 max-w-sm border-t border-border/60 pt-5 text-left">
+              <p className="text-[11.5px] font-medium text-muted-foreground">
+                也可以先看看这些热门移植
+              </p>
+              <div className="mt-2 grid gap-1.5">
+                {popularPicks.map((game) => (
+                  <Link
+                    key={game.slug}
+                    href={`/games/${game.slug}`}
+                    className="group flex items-center gap-2.5 rounded-lg border border-border bg-card px-3 py-2 transition-colors hover:border-brand/40"
+                  >
+                    <span className="min-w-0 flex-1 truncate text-[12.5px] font-medium transition-colors group-hover:text-brand">
+                      {game.titleZh}
+                    </span>
+                    <span className="shrink-0 text-[10.5px] text-muted-foreground tabular-nums">
+                      {game.projects.length} 个项目
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         )}
       </div>

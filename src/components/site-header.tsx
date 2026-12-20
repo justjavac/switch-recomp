@@ -8,6 +8,7 @@ import {
   Layers,
   LayoutGrid,
   MonitorSmartphone,
+  Search,
 } from "lucide-react";
 import { GithubIcon } from "@/components/brand-icons";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -84,7 +85,31 @@ export function SiteHeader() {
 
         <NavLinks pathname={pathname} className="hidden md:flex" />
 
+        <form
+          action="/games"
+          method="get"
+          role="search"
+          className="relative hidden w-56 shrink-0 xl:block"
+        >
+          <Search className="pointer-events-none absolute top-1/2 left-3 size-3.5 -translate-y-1/2 text-muted-foreground" />
+          <input
+            type="search"
+            name="q"
+            aria-label="搜索游戏"
+            placeholder="搜索游戏 / 系列"
+            className="h-9 w-full rounded-full border border-border bg-card pr-3 pl-8 text-[12.5px] outline-none transition-colors placeholder:text-muted-foreground/80 focus-visible:border-brand/50 focus-visible:ring-2 focus-visible:ring-brand/20"
+          />
+        </form>
+
         <div className="ml-auto flex items-center gap-2">
+          <Link
+            href="/games"
+            prefetch={false}
+            aria-label="搜索游戏"
+            className="grid size-8 place-items-center rounded-md border border-border bg-card text-muted-foreground transition-colors hover:border-foreground/30 hover:text-foreground focus-visible:ring-2 focus-visible:ring-brand/50 focus-visible:outline-none xl:hidden"
+          >
+            <Search className="size-3.5" />
+          </Link>
           <a
             href={siteConfig.repository}
             target="_blank"

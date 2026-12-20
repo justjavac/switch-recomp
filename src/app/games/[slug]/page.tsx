@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Check, Star, Wrench } from "lucide-react";
 import { AdSlot } from "@/components/ad-slot";
 import { GameArt } from "@/components/game-art";
-import { GameCard } from "@/components/game-card";
+import { GameRail } from "@/components/game-rail";
 import {
   FavoriteButton,
   RecordRecentView,
@@ -14,7 +14,6 @@ import { GameReviews } from "@/components/game-reviews";
 import { InPageNav } from "@/components/in-page-nav";
 import { JsonLd } from "@/components/json-ld";
 import { ProjectCard } from "@/components/project-card";
-import { gameStats } from "@/lib/game-stats";
 import { games, getGame } from "@/lib/games";
 import { getGameGuide } from "@/lib/guides";
 import { adSlots } from "@/lib/ads";
@@ -136,23 +135,29 @@ export default async function GamePage({ params }: GamePageProps) {
       ? `《${game.titleZh}》已有 ${playableCount} 个可玩项目，覆盖 ${platformLabels}。`
       : `《${game.titleZh}》目前有 ${game.projects.length} 个社区项目，尚未标注为完全可玩。`;
 
-  const relatedGames = games
-    .filter((item) => item.slug !== game.slug)
-    .map((item) => {
-      const sharedPlatforms = item.platforms.filter((platform) =>
-        game.platforms.includes(platform),
-      ).length;
-      return {
-        game: item,
-        score:
-          (item.series === game.series ? 4 : 0) +
-          (item.category === game.category ? 2 : 0) +
-          Math.min(sharedPlatforms, 2),
-      };
-    })
-    .sort((a, b) => b.score - a.score || b.game.stars - a.game.stars)
-    .slice(0, 4)
-    .map((item) => item.game);
+  const otherGames = games.filter((item) => item.slug !== game.slug);
+  const sameSeriesGames = otherGames
+    .filter((item) => item.series === game.series)
+    .sort((a, b) => b.stars - a.stars)
+    .slice(0, 12);
+  const seriesSlugs = new Set(sameSeriesGames.map((item) => item.slug));
+  const sameCategoryGames = otherGames
+    .filter(
+      (item) => item.category === game.category && !seriesSlugs.has(item.slug),
+    )
+    .sort((a, b) => b.stars - a.stars)
+    .slice(0, 12);
+  const pickedSlugs = new Set([
+    ...seriesSlugs,
+    ...sameCategoryGames.map((item) => item.slug),
+  ]);
+  const sameConsoleGames = otherGames
+    .filter(
+      (item) => item.console === game.console && !pickedSlugs.has(item.slug),
+    )
+    .sort((a, b) => b.stars - a.stars)
+    .slice(0, 12);
+
 
   const guide = getGameGuide(game.slug);
 
@@ -596,43 +601,49 @@ export default async function GamePage({ params }: GamePageProps) {
         </section>
       ) : null}
 
-      {relatedGames.length > 0 ? (
-        <section
-          aria-labelledby="related-heading"
-          className="mt-8 border-t border-border pt-7"
-        >
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <h2
-                id="related-heading"
-                className="text-[22px] font-bold tracking-tight sm:text-[24px]"
-              >
-                相关游戏
-              </h2>
-              <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
-                同系列、同类型或同平台的热门移植项目，继续逛逛。
-              </p>
-            </div>
-            <Link
-              href={seriesSlug ? `/series/${seriesSlug}` : "/"}
-              className="text-[11.5px] font-medium text-muted-foreground transition-colors hover:text-foreground"
-            >
-              {seriesSlug ? `查看${game.series}系列` : "全部游戏"}
-            </Link>
-          </div>
+      <section
+        aria-labelledby="related-heading"
+        className="mt-8 space-y-7 border-t border-border pt-7"
+      >
+        <div>
+          <h2
+            id="related-heading"
+            className="text-[22px] font-bold tracking-tight sm:text-[24px]"
+          >
+            继续探索
+          </h2>
+          <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
+            按系列、类型与主机三个维度，找到下一个想玩的移植。
+          </p>
+        </div>
 
-          <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {relatedGames.map((related, index) => (
-              <GameCard
-                key={related.slug}
-                game={related}
-                stats={gameStats[related.slug]}
-                index={index}
-              />
-            ))}
-          </div>
-        </section>
-      ) : null}
+        <GameRail
+          id="rail-same-series"
+          title={`《${game.series}》系列`}
+          hint={`同系列共 ${sameSeriesGames.length} 款作品`}
+          href={seriesSlug ? `/series/${seriesSlug}` : "/series"}
+          moreLabel="查看系列"
+          games={sameSeriesGames}
+        />
+
+        <GameRail
+          id="rail-same-genre"
+          title={`同类型：${game.genre}`}
+          hint="按热度排序，含跨系列作品"
+          href={`/games?genre=${game.category}`}
+          moreLabel="按类型浏览"
+          games={sameCategoryGames}
+        />
+
+        <GameRail
+          id="rail-same-console"
+          title="同主机作品"
+          hint={`同样来自 ${game.console}`}
+          href={`/games?console=${encodeURIComponent(game.console)}`}
+          moreLabel="按主机浏览"
+          games={sameConsoleGames}
+        />
+      </section>
 
       <Link
         href="/games"
