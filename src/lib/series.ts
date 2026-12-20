@@ -4352,6 +4352,348 @@ export const seriesDefinitions: SeriesDefinition[] = [
     description:
       "《梦游美国 2》相关的原生重编译、反编译与移植项目合集。",
   },
+  {
+    slug: "settlers-ii",
+    name: "工人物语 II",
+    description:
+      "《工人物语 II》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "simcity-4",
+    name: "模拟城市 4",
+    description:
+      "《模拟城市 4》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "pod-gold",
+    name: "POD 黄金版",
+    description:
+      "《POD 黄金版》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "strike-gunner-stg",
+    name: "打击炮手 STG",
+    description:
+      "《打击炮手 STG》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "rise-of-legends",
+    name: "国家的崛起：传奇延续",
+    description:
+      "《国家的崛起：传奇延续》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "gt-racing-motor-academy",
+    name: "GT 赛车：摩托学院",
+    description:
+      "《GT 赛车：摩托学院》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "unreal-ii-the-awakening",
+    name: "虚幻 II：觉醒",
+    description:
+      "《虚幻 II：觉醒》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "pica-pau",
+    name: "啄木鸟伍迪",
+    description:
+      "《啄木鸟伍迪》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "fury3",
+    name: "狂怒 3",
+    description:
+      "《狂怒 3》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "recoil",
+    name: "后坐力",
+    description:
+      "《后坐力》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "simcity-2000",
+    name: "模拟城市 2000",
+    description:
+      "《模拟城市 2000》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "doom-snes",
+    name: "毁灭战士（SFC）",
+    description:
+      "《毁灭战士（SFC）》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "hayarigami",
+    name: "流行之神",
+    description:
+      "《流行之神》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "looney-tunes-b-ball",
+    name: "乐一通篮球",
+    description:
+      "《乐一通篮球》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "incredible-crash-dummies",
+    name: "不可思议的撞车假人",
+    description:
+      "《不可思议的撞车假人》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "alisia-dragoon",
+    name: "阿莉西亚龙骑士",
+    description:
+      "《阿莉西亚龙骑士》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "nocturne",
+    name: "夜曲",
+    description:
+      "《夜曲》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "shufflepuck-cafe",
+    name: "沙狐球咖啡馆",
+    description:
+      "《沙狐球咖啡馆》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "nitemare-3d",
+    name: "噩梦 3D",
+    description:
+      "《噩梦 3D》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "kiss-psycho-circus",
+    name: "KISS 精神病马戏团",
+    description:
+      "《KISS 精神病马戏团》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "black-and-white-2",
+    name: "黑与白 2",
+    description:
+      "《黑与白 2》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "look-outside",
+    name: "看看外面",
+    description:
+      "《看看外面》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "prinny-1-2",
+    name: "普利尼 1•2：爆炸重载版",
+    description:
+      "《普利尼 1•2：爆炸重载版》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "urban-strike",
+    name: "城市突袭",
+    description:
+      "《城市突袭》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "evo-search-for-eden",
+    name: "E.V.O.：寻找伊甸园",
+    description:
+      "《E.V.O.：寻找伊甸园》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "beavis-and-butt-head",
+    name: "瘪四与大头蛋",
+    description:
+      "《瘪四与大头蛋》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "mmpr-the-movie",
+    name: "恐龙战队：电影版",
+    description:
+      "《恐龙战队：电影版》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "ghost-squad-evolution",
+    name: "幽灵小队 进化",
+    description:
+      "《幽灵小队 进化》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "tribes-2",
+    name: "部落 2",
+    description:
+      "《部落 2》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "hellbender",
+    name: "地狱使者",
+    description:
+      "《地狱使者》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "simant",
+    name: "模拟蚂蚁",
+    description:
+      "《模拟蚂蚁》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "brutal-legend",
+    name: "野兽传奇",
+    description:
+      "《野兽传奇》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "catz",
+    name: "猫咪",
+    description:
+      "《猫咪》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "soldier-of-fortune",
+    name: "命运战士",
+    description:
+      "《命运战士》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "deep-fear",
+    name: "深海恐惧",
+    description:
+      "《深海恐惧》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "the-evil-within",
+    name: "恶灵附身",
+    description:
+      "《恶灵附身》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "pangya-fantasy-golf",
+    name: "魔法飞球",
+    description:
+      "《魔法飞球》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "blackthorne",
+    name: "黑荆棘",
+    description:
+      "《黑荆棘》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "golden-sun",
+    name: "黄金太阳",
+    description:
+      "Camelot 开发的 GBA 回合制 RPG 双子作及其重编译项目合集。",
+  },
+  {
+    slug: "micro-maniacs",
+    name: "微型狂人",
+    description:
+      "《微型狂人》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "destrega",
+    name: "德斯崔加",
+    description:
+      "《德斯崔加》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "championship-manager-01-02",
+    name: "冠军足球经理 01/02",
+    description:
+      "《冠军足球经理 01/02》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "lets-go-jungle",
+    name: "丛林探险！",
+    description:
+      "《丛林探险！》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "uniracers",
+    name: "独轮赛车",
+    description:
+      "《独轮赛车》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "in-the-hunt",
+    name: "海底大战争",
+    description:
+      "《海底大战争》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "mechcommander-2",
+    name: "机甲指挥官 2",
+    description:
+      "《机甲指挥官 2》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "stronghold-2",
+    name: "要塞 2",
+    description:
+      "《要塞 2》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "mikie",
+    name: "米奇",
+    description:
+      "《米奇》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "one-must-fall-battlegrounds",
+    name: "一击必杀：战场",
+    description:
+      "《一击必杀：战场》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "rugrats-in-paris-the-movie",
+    name: "小淘气巴黎历险记",
+    description:
+      "《小淘气巴黎历险记》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "dinopark-tycoon",
+    name: "恐龙公园大亨",
+    description:
+      "《恐龙公园大亨》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "coaster",
+    name: "过山车",
+    description:
+      "《过山车》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "operation-neptune",
+    name: "海王星行动",
+    description:
+      "《海王星行动》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "apb",
+    name: "警车追逐",
+    description:
+      "《警车追逐》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "sekiro-shadows-die-twice",
+    name: "只狼：影逝二度",
+    description:
+      "《只狼：影逝二度》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "the-punisher",
+    name: "惩罚者",
+    description:
+      "《惩罚者》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "half-minute-hero",
+    name: "半分钟英雄",
+    description:
+      "《半分钟英雄》相关的原生重编译、反编译与移植项目合集。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
