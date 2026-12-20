@@ -35,8 +35,6 @@ type GamePageProps = {
   params: Promise<{ slug: string }>;
 };
 
-export const instant = false;
-
 export async function generateMetadata({
   params,
 }: GamePageProps): Promise<Metadata> {
@@ -79,11 +77,20 @@ export async function generateMetadata({
       url: `/games/${game.slug}`,
       type: "website",
       locale: "zh_CN",
+      images: [
+        {
+          url: game.image,
+          width: 1024,
+          height: 576,
+          alt: `${game.titleZh} 游戏封面`,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: `${game.titleZh} · ${siteConfig.name}`,
       description: `${game.blurb} 收录 ${game.projects.length} 个社区重编译项目。`,
+      images: [game.image],
     },
   };
 }

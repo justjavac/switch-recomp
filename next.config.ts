@@ -1,9 +1,11 @@
 import type { NextConfig } from "next";
 
+// 详情页数据随构建更新，按路径在 EdgeOne CDN 边缘缓存，避免每次请求都执行云函数
+const PAGE_CACHE_CONTROL =
+  "public, max-age=600, s-maxage=86400, stale-while-revalidate=604800";
+
 const nextConfig: NextConfig = {
   experimental: { serverSourceMaps: false },
-  cacheComponents: true,
-  partialPrefetching: false,
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],
@@ -23,10 +25,15 @@ const nextConfig: NextConfig = {
           },
         ],
       },
-      {
-        source: "/go/:path*",
-        headers: [{ key: "Cache-Control", value: "no-store, max-age=0" }],
-      },
+      ...[
+        "/games/:slug",
+        "/series/:slug",
+        "/platforms/:id",
+        "/go/:id",
+      ].map((source) => ({
+        source,
+        headers: [{ key: "Cache-Control", value: PAGE_CACHE_CONTROL }],
+      })),
       {
         source: "/covers/:path*",
         headers: [

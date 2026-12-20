@@ -18,8 +18,6 @@ import {
 import { siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
-export const instant = false;
-
 type GoPageProps = {
   params: Promise<{ id: string }>;
 };

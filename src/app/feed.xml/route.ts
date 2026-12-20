@@ -12,8 +12,9 @@ function escapeXml(value: string) {
     .replaceAll("'", "&apos;");
 }
 
+export const dynamic = "force-static";
+
 async function buildFeed() {
-  "use cache";
   const items = games
     .flatMap((game) =>
       game.projects.flatMap((project) => {

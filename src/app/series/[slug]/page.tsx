@@ -19,8 +19,6 @@ type SeriesPageProps = {
   params: Promise<{ slug: string }>;
 };
 
-export const instant = false;
-
 export async function generateMetadata({
   params,
 }: SeriesPageProps): Promise<Metadata> {
