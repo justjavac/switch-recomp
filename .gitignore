@@ -40,3 +40,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local helper files
+/.trae/skills/add-recomp-games-queue/
+/repo-details.txt
