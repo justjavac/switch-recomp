@@ -1,32 +1,13 @@
 {
+  "rewrites": [
+    { "source": "/games/*", "destination": "/games-static/:splat.html" },
+    { "source": "/series/*", "destination": "/series-static/:splat.html" }
+  ],
   "caches": [
-    { "source": "/games/*", "cacheTtl": 86400 },
-    { "source": "/series/*", "cacheTtl": 86400 },
+    { "source": "/games-static/*", "cacheTtl": 86400 },
+    { "source": "/series-static/*", "cacheTtl": 86400 },
     { "source": "/platforms/*", "cacheTtl": 86400 },
     { "source": "/covers/*", "cacheTtl": 2592000 },
     { "source": "/_next/static/*", "cacheTtl": 2592000 }
-  ],
-  "headers": [
-    {
-      "source": "/games/*",
-      "headers": [
-        { "key": "Eo-Cdn-Cache-Control", "value": "s-maxage=86400, stale-while-revalidate=31536000, durable" },
-        { "key": "Cache-Control", "value": "public, max-age=600, s-maxage=86400, stale-while-revalidate=604800" }
-      ]
-    },
-    {
-      "source": "/series/*",
-      "headers": [
-        { "key": "Eo-Cdn-Cache-Control", "value": "s-maxage=86400, stale-while-revalidate=31536000, durable" },
-        { "key": "Cache-Control", "value": "public, max-age=600, s-maxage=86400, stale-while-revalidate=604800" }
-      ]
-    },
-    {
-      "source": "/platforms/*",
-      "headers": [
-        { "key": "Eo-Cdn-Cache-Control", "value": "s-maxage=86400, stale-while-revalidate=31536000, durable" },
-        { "key": "Cache-Control", "value": "public, max-age=600, s-maxage=86400, stale-while-revalidate=604800" }
-      ]
-    }
   ]
 }

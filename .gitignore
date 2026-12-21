@@ -17,6 +17,10 @@
 /.next/
 /out/
 
+# generated static detail pages
+/public/games-static/
+/public/series-static/
+
 # production
 /build
 
