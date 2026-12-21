@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Directory } from "@/components/directory";
+import { HomeEditorial } from "@/components/home-editorial";
 import { JsonLd } from "@/components/json-ld";
 import { gameStats } from "@/lib/game-stats";
 import { featuredGame, games } from "@/lib/games";
@@ -101,6 +102,7 @@ export default function Home() {
     <>
       <JsonLd data={[websiteLd, orgLd, listLd]} />
       <Directory stats={gameStats} />
+      <HomeEditorial />
     </>
   );
 }

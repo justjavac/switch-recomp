@@ -112,26 +112,16 @@ export default function RootLayout({
     >
       <body className="min-h-dvh antialiased">
         <Script
+          id="sr-consent-mode"
+          src="/consent.js"
+          strategy="beforeInteractive"
+        />
+        <Script
           id="google-adsense"
           async
           strategy="afterInteractive"
           crossOrigin="anonymous"
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5061364613986259"
-        />
-        <Script
-          id="baidu-analytics-init"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-var _hmt = _hmt || [];
-(function() {
-  var hm = document.createElement("script");
-  hm.src = "https://hm.baidu.com/hm.js?e6f7459b4813cf43e6e3cfa3c22c81e3";
-  var s = document.getElementsByTagName("script")[0];
-  s.parentNode.insertBefore(hm, s);
-})();
-`,
-          }}
         />
         <a
           href="#main-content"

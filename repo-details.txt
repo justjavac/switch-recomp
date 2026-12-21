@@ -1,0 +1,264 @@
+=== DrummingBird1/sonic06-recomp ===
+stars: 29 | pushed: 12/05/2026 21:39:57
+desc: Soleanna (sonic06-recomp): an unofficial PC port of Sonic the Hedgehog (2006), PS3 version, by static recompilation. No game files included: the launcher builds it from your own disc.
+  <p align="center">
+    <img src="docs/images/banner.png" alt="Soleanna (sonic06-recomp): Sonic the Hedgehog (2006), PS3, recompiled to native PC" width="100%">
+  </p>
+  
+  <p align="center">
+    <a href="https://github.com/DrummingBird1/sonic06-recomp/releases/tag/v0.4.0"><img alt="Version 0.4.0" src="https://img.shields.io/badge/version-0.4.0-e8641e"></a>
+    <img alt="Status: work in progress" src="https://img.shields.io/badge/status-work%20in%20progress-f59e0b">
+    <img alt="Windows 10 and 11" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-2c3e8f">
+    <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2f9e6e"></a>
+  </p>
+  
+  <p align="center">
+    <b>Soleanna</b> (sonic06-recomp) is an unofficial PC port of the PlayStation 3 version of <b>Sonic the Hedgehog (2006)</b>, made by static recompilation.<br>
+    No emulator at runtime, and no game files in this repository: the launcher builds the game on your PC from your own disc.
+  </p>
+  
+  <p align="center">
+    <a href="https://github.com/DrummingBird1/sonic06-recomp/releases/tag/v0.4.0"><b>Download 0.4.0</b></a> ·
+
+=== MithrandirTheBrave/re6-recomp ===
+stars: 74 | pushed: 12/02/2026 12:37:27
+desc: A community-driven Android version of Resident Evil 6, bringing the full survival horror action experience to mobile devices.
+  # Resident Evil 6 for Android (re6-recomp)
+  
+  [简体中文](README.zh-CN.md)
+  
+  The **Nintendo Switch version of Resident Evil 6**, running natively on Android: the game's own ARM64 code runs on the
+  phone's CPU, its graphics (NVN) are translated to Vulkan, and the Switch's system services are answered by an Android
+  implementation. No CPU is emulated, so it runs much faster than an emulator.
+  
+  > This project contains **no game files, game code or keys**. You dump the game you own from your own Switch.
+  
+  Based on [mhrise-recomp](https://github.com/klark231/mhrise-recomp) (IamWilmar's and klark231's Monster Hunter Rise
+  port), changed to run Resident Evil 6.
+  
+  ---
+  
+  ## Quick start
+  
+  1. **Dump the game**: the `exefs` and `romfs` of Resident Evil 6, **base 1.0.0 or the 1.0.2 update** (1.0.2 adds motion
+
+=== sergiomanzur/regaiden-recomp ===
+stars: 68 | pushed: 11/07/2026 14:39:06
+desc: Native static C/C++ recompilation of Resident Evil Gaiden (GBC) for PC with True Widescreen, 2D Dynamic Lighting, Retro Horror Shaders, and HD Texture Pack support
+  # Resident Evil Gaiden: Recompiled (PC / Native)
+  
+  [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Android%20(ARM64)%20%7C%20Linux%20(WIP)-blue.svg)]()
+  [![C++](https://img.shields.io/badge/Language-C11%20%2F%20C%2B%2B20-orange.svg)]()
+  [![Backend](https://img.shields.io/badge/Graphics-SDL2%20%7C%20Dear%20ImGui%20%7C%20GLES3-green.svg)]()
+  [![Release](https://img.shields.io/badge/Release-v0.4.2-red.svg)](https://github.com/sergiomanzur/regaiden-recomp/releases/latest)
+  [![License](https://img.shields.io/badge/License-MIT-purple.svg)]()
+  
+  A native static recompilation of **Resident Evil Gaiden** (Game Boy Color, 2001) for modern PC and Android platforms, built in C/C++ with hardware-accelerated SDL2, OpenGLES 3, and Dear ImGui.
+  
+  Running directly on native hardware without CPU emulation overhead, this project modernizes the classic maritime survival horror experience with **Configurable Dash / Sprint**, **Widescreen**, **Dynamic 2D Flashlight Lighting**, **Atmospheric Horror Shaders**, **Touch Controls**, a **Verified Cheats Engine**, and an **HD Texture Pack Engine**.
+  
+  ---
+  
+  > **Note on defaults:** the game boots looking like an unmodified Game Boy Color - native 10:9 aspect, native GBC colours, no shaders, no flashlight, no HD pack. Every enhancement below is opt-in or configurable from the in-game menu (`F10`), and your choices are saved to `config.ini`.
+  
+  ## Highlights & Features
+  
+
+=== NightSightProductions/RE1-Remake-Recomp ===
+stars: 18 | pushed: 11/25/2026 00:03:06
+desc: Native Apple Silicon port of Resident Evil HD Remaster by static recompilation (Recomp-Framework), rendering on Metal
+  <p align="center"><img src="docs/logo.png" alt="Resident Evil" width="256"></p>
+  
+  # Resident Evil HD Remaster Recomp
+  
+  **Resident Evil HD Remaster Recomp** is a native Apple Silicon port of **Resident Evil HD Remaster** (Capcom, 2015),
+  made by statically recompiling the original Windows release.
+  
+  The HD Remaster never had a Mac version. This project translates the game's own 32-bit Windows executable, function
+  by function, into C and compiles it for arm64, so MT Framework runs natively on macOS with no Wine, no Rosetta and no
+  x86 emulation at run time. The engine and game code run unchanged. The parts that talked to Windows (windows and
+  input, files, threads, audio, video, Steam) are replaced with native implementations, and the game's Direct3D 9
+  renderer is replaced with a native Metal one: no Direct3D is left, not even a translation layer.
+  
+  This is an unofficial community project. It is not affiliated with or endorsed by Capcom. **You need your own copy
+  of the game**: none of the game's code or data files are included in this repository.
+  
+  <p align="center"><img src="docs/screenshot.jpg" alt="Resident Evil HD Remaster running natively on Apple Silicon" width="800"></p>
+  
+
+=== darkuni/resident-evil-umbrella-chronicles-recomp ===
+stars: 5 | pushed: 11/12/2026 23:29:11
+desc: A recompilation of a Wii game.
+  # Resident Evil: The Umbrella Chronicles (Wii, NTSC-U) - native recompilation
+  
+  A static recompilation of **Resident Evil: The Umbrella Chronicles** for Wii (disc, NTSC-U, `RBUE08`, Capcom / Cavia) to
+  native code. The game's PowerPC executable is translated to C++ and runs on Windows and Linux (SteamOS / Steam Deck)
+  with a small runtime that replaces the Wii hardware, IOS and the DSP.
+  
+  **No game data is included.** You need your own copy of the game as a disc image (`.iso`, `.ciso` or `.wbfs`).
+  
+  ## Status
+  
+  Playable: boots through the logos, intro movie, title, saves and menus into the scenarios; chapter 1 (Train
+  Derailment) plays with the light-gun controls (pointer, Nunchuk camera, shake to reload / knife / counterattack).
+  Optional 60 fps gameplay (the original runs at 30). Not every chapter has been played through yet.
+  
+  ## Download
+  
+  [Releases](https://github.com/darkuni/resident-evil-umbrella-chronicles-recomp/releases): Windows zip and Linux tar.gz.
+  Unpack, put your disc image in the same folder and run `umbrellachronicles.exe` (Windows) or `./umbrellachronicles` (Linux /
+
+=== smiluredev/SonicAdvanceRecomp ===
+stars: 23 | pushed: 11/29/2026 23:15:00
+desc: Sonic Advance Recompilation Project
+  # Sonic Advance — Recompilation Project
+  
+  A native, high-performance C/C++ port of **Sonic Advance** (Game Boy Advance) for modern platforms, created via static recompilation using `GBARecomp`.
+  
+  This project translates the original GBA machine code into clean, platform-agnostic C/C++, running natively without CPU emulation overhead, input lag, or reliance on legacy J2ME adaptations.
+  
+  ---
+  
+  [![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/1881-sonic-advance/)
+  
+  ## Features
+  
+  * **100% Native Execution:** Zero CPU emulation. Direct compilation to x86_64 and ARM64 architectures.
+  * **Ultra-Low Latency:** Instantaneous input response powered by an SDL2 backend.
+  * **CRT & Display Shaders:** Crisp subpixel/CRT panel simulation matching the original GBA screen.
+  * **Enhanced Audio:** Per-channel sinc interpolation, soft-clipping, and shadow HLE audio processing.
+  * **Cross-Platform:** Out-of-the-box support for Linux, Windows, macOS, Android, and embedded retro handhelds.
+  
+
+=== mstan/EmeraldRecomp ===
+stars: 69 | pushed: 12/07/2026 07:11:16
+desc: Pokémon Emerald recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community
+  # EmeraldRecomp — Pokémon Emerald, Recompiled
+  
+  > _This recompilation is a **byproduct of developing
+  > [gbarecomp](https://github.com/mstan/gbarecomp)** — the games are the proving ground, the framework is the goal.
+  > **These are in-development previews, not finished ports — expect rough
+  > edges**, and depth will keep landing over months, not days. My time for any
+  > one title is limited, so I ask for your patience. Contributions are welcome —
+  > testing, issues, and PRs to the game or framework all help and will
+  > accelerate this game's polish. More on the why at:
+  > [Recomp + AI: 5 Months Later »](https://1379.tech/recomp-ai-5-months-later/)_
+  
+  Static recompilation of **Pokémon Emerald** (Game Boy Advance) to native PC, built
+  on the [`gbarecomp`](https://github.com/mstan/gbarecomp) framework.
+  
+  Its Gen3 siblings live in
+  [`FireRedLeafGreenRecomp`](https://github.com/mstan/FireRedLeafGreenRecomp) (FireRed + LeafGreen) and
+  [`RubySapphireRecomp`](https://github.com/mstan/RubySapphireRecomp) (Ruby + Sapphire).
+  
+
+=== mstan/FireRedLeafGreenRecomp ===
+stars: 44 | pushed: 12/07/2026 07:11:19
+desc: Pokémon FireRed & LeafGreen recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community
+  # FireRedLeafGreenRecomp — Pokémon FireRed + LeafGreen, Recompiled
+  
+  > _This recompilation is a **byproduct of developing
+  > [gbarecomp](https://github.com/mstan/gbarecomp)** — the games are the proving ground, the framework is the goal.
+  > **These are in-development previews, not finished ports — expect rough
+  > edges**, and depth will keep landing over months, not days. My time for any
+  > one title is limited, so I ask for your patience. Contributions are welcome —
+  > testing, issues, and PRs to the game or framework all help and will
+  > accelerate this game's polish. More on the why at:
+  > [Recomp + AI: 5 Months Later »](https://1379.tech/recomp-ai-5-months-later/)_
+  
+  Static recompilation of **Pokémon FireRed** and **Pokémon LeafGreen** (Game Boy
+  Advance) to native PC, built on the
+  [`gbarecomp`](https://github.com/mstan/gbarecomp) framework.
+  
+  One repo hosts **both** games as separate native targets sharing one source tree
+  and one engine (the [Sonic3AndKnucklesRecomp](https://github.com/mstan/Sonic3AndKnucklesRecomp)
+  multi-variant pattern — an `add_gba_variant()` CMake function emits one executable
+
+=== tukidev-lgtm/Tera-recomp ===
+stars: 97 | pushed: 11/27/2026 02:30:54
+desc: pokemon scarlet native port
+  # Tera Recomp
+  
+  Static recompilation of *Pokémon Scarlet* and *Pokémon Violet* for the Nintendo Switch into a native x86-64 Windows
+  program with a Vulkan renderer, followed by a self-hosted multiplayer server (trades, battles, Union Circle) for many
+  players at once, each on their own save and at their own pace.
+  
+  > **No game files are included.** You need your own legally obtained copy, dumped from your own console, and the keys
+  > of that console. The game is built from your files on your machine. Do not share the result.
+  
+  [![Follow @Tukidev on X for updates](https://img.shields.io/badge/updates-%40Tukidev-000000?style=for-the-badge&logo=x)](https://x.com/Tukidev)
+  [![Download Tera-Setup-Windows-x64.zip](https://img.shields.io/github/v/release/tukidev-lgtm/Tera-recomp?style=for-the-badge&label=download)](https://github.com/tukidev-lgtm/Tera-recomp/releases/latest/download/Tera-Setup-Windows-x64.zip)
+  [![Verified developer on RecompStore](https://recompstore.com/assets/press/verified-dark.svg)](https://recompstore.com/dev/tukidev-lgtm)
+  <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+  
+  By [Tukidev](https://x.com/Tukidev): follow for progress updates · [Download](https://github.com/tukidev-lgtm/Tera-recomp/releases/latest/download/Tera-Setup-Windows-x64.zip) · [Report a bug](https://github.com/tukidev-lgtm/Tera-recomp/issues/new)
+  
+  ## Download and install (Windows)
+  
+
+=== mstan/SuperMarioWorldRecomp ===
+stars: 211 | pushed: 12/09/2026 18:21:20
+desc: Super Mario World recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community
+  # Super Mario World
+  
+  Native Super Mario World with adaptive widescreen, native simultaneous co-op,
+  MSU-1 music, Gameplay Diagnostics and the optional Captain Falcon controller.
+  The engine owns building, the launcher and release packaging.
+  
+  ```
+  python snesrecomp/tools/build_game.py --help
+  python snesrecomp/tools/package_game.py --help
+  ```
+  
+  Build dependencies are declared in `build-requirements.txt`. The shared build
+  bundles the Falcon asset extractor. Select the original supported Super Mario
+  World image in the launcher. For Falcon, select your supported Super Smash Bros.
+  image in Mods; the application extracts its required content automatically.
+  MSU-1 music is selected through its Mods resource picker.
+  
+  Generation runs renderer hooks, native co-op hooks and guarded Falcon overrides,
+
+=== linuxopt/pla-recomp ===
+stars: 33 | pushed: 11/30/2026 02:25:03
+desc: Pokémon Legends: Arceus (1.1.1) for Linux as a self-contained AppImage — LZ&A Recomp's static recompilation, built from your own game files. No game files included.
+  # PL:A Recomp — Pokémon Legends: Arceus for Linux, as an AppImage
+  
+  [![Listed on Decomp Buddy](https://decompbuddy.com/badge.svg)](https://decompbuddy.com/games/pok-mon-legends-arceus-pl-a-recomp-nintendo-switch)
+  [![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/2688-pokemon-legends-arceus/)
+  
+  A native Linux PC port of **Pokémon Legends: Arceus** (update 1.1.1), packaged as a single AppImage. It's built from
+  [LZ&A Recomp](https://gitlab.com/mr.wifi1143/LZA-Recomp) by MrWifi, a **static recompilation**: the game's own code is
+  translated and compiled for your PC, from **your own** game files, on your PC. Not an emulator.
+  
+  > **No game files, game code or keys are in this repository or the AppImage**, and none ever will be. You need your own
+  > dump of the game from your own Switch. Pokémon Legends: Arceus is © Nintendo / Creatures Inc. / GAME FREAK inc. /
+  > The Pokémon Company. This project is not affiliated with or endorsed by them.
+  
+  What this AppImage adds on top of upstream: everything bundled (no compiler, Python or libraries to install), a
+  launcher where you pick your **base game**, **update** and **prod.keys** and press **Recompile**, a **Cheats** tab
+  (with code cheats working in a recompiled game), a **Field of view** slider, **Render scale / Upscaler** options, and
+  fixes (see [The patches](#the-patches)).
+  
+
+=== linuxopt/plza-recomp ===
+stars: 27 | pushed: 11/20/2026 13:09:14
+desc: Pokémon Legends: Z-A for Linux: static recompilation (from LZA-Recomp) as a portable AppImage. Bring your own dump.
+  # PLZA-Recomp: Pokémon Legends: Z-A for Linux (AppImage)
+  
+  A native Linux build of **Pokémon Legends: Z-A** (Nintendo Switch, **version 2.0.2**) by static recompilation, packed
+  as a single **AppImage** that runs on most distributions. It is based on
+  [LZA-Recomp](https://gitlab.com/mr.wifi1143/LZA-Recomp) (branch `LegendsZA`) by MrWifi, with Linux packaging and
+  extra features:
+  
+  - one-file AppImage for any distro with glibc 2.31+ (nothing to install but a GPU driver)
+  - pick your **base game**, **2.0.2 update**, **Mega Dimension DLC** (`.nsp` / `.xci`) and **prod.keys** one by one in
+    the launcher, then **Recompile** - or add the DLC on its own later
+  - **cheats**: Atmosphère cheat codes (EdiZon / Breeze format), the GBAtemp cheat database downloadable from the launcher,
+    toggled live in game (**F2**)
+  - **field of view** slider, **AMD FSR 1** upscaling and **RCAS sharpening**
+  - every frame rate (30 / 60 / 72 / 120 / 144 / Unlimited) without an "experimental" switch: scripted scenes play at 60
+    and battles at up to 144 by themselves
+  - fixes: a freeze right after the name entry on AMD GPUs (RADV), setup from flat extracted dumps
+  
+  > **No game files, keys or game code are included, and none ever will be.** You need your own dump of the game and
+

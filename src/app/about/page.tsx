@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
+import Link from "@/components/app-link";
 import { Info } from "lucide-react";
 import { GithubIcon } from "@/components/brand-icons";
+import { JsonLd } from "@/components/json-ld";
 import { platforms, statuses } from "@/lib/projects";
 import { siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "收录说明",
+  title: "关于我们与收录说明",
   description:
-    "SwitchRecomp 的收录范围、项目状态定义、平台说明、免责声明与参与方式。",
+    "了解 SwitchRecomp 的维护者、网站目标、收录范围、编辑原则、数据来源、免责声明与联系方式。",
   alternates: {
     canonical: "/about",
   },
@@ -16,55 +18,83 @@ export const metadata: Metadata = {
 
 const sections = [
   {
-    id: "scope",
+    id: "who",
     index: "01",
-    title: "收录范围",
+    title: "我们是谁",
     body: [
-      "本站以游戏为单位，收录 Nintendo Switch 游戏的静态重编译（static recompilation）与原生移植项目。项目来源为 GitHub 与 GitLab 的公开仓库，仓库名不必以 recomp 结尾。",
-      "同一款游戏可能有多个社区项目，分别面向不同平台或采用不同的实现路线。本站将它们聚合到一个游戏页面，方便比较 Star 数、状态与平台支持。",
+      "SwitchRecomp 由独立开发者 justjavac 创建与维护，是一个开源、非官方的中文项目索引站。我们的目标是把分散在 GitHub 与 GitLab 上的主机游戏静态重编译、匹配反编译与原生移植项目整理成可检索、可比较的中文资料库。",
+      "本站与任天堂、索尼、微软、GitHub、GitLab 以及任何被收录项目的作者均无隶属、赞助或合作关系。站点的源代码与数据维护流程公开在 GitHub 仓库中，欢迎审查与贡献。",
     ],
   },
   {
-    id: "data",
+    id: "scope",
     index: "02",
-    title: "数据与更新",
+    title: "收录范围",
+    body: [
+      "本站以游戏为单位，收录将主机游戏带到 Windows、Linux、macOS、Android 或 iOS 的社区重编译与原生移植项目。项目来源限于公开可访问的 GitHub 与 GitLab 仓库，仓库名不必以 recomp 结尾。",
+      "同一款游戏可能有多个社区项目，分别面向不同平台或采用不同的实现路线。本站将它们聚合到一个游戏页面，方便比较 Star 数、状态、平台支持与项目说明。",
+      "本站不收录游戏 ROM、密钥、破解工具、盗版下载站或来源不明的整合包，也不托管任何项目源码与预编译二进制。",
+    ],
+  },
+  {
+    id: "editorial",
+    index: "03",
+    title: "编辑原则与数据来源",
     body: [
       `Star 数、项目状态与平台信息来自仓库公开资料，当前为 ${siteConfig.snapshotDate} 的快照。Star 数会随时间变化，请以仓库页面为准。`,
-      "游戏按全部项目的 Star 总数排序；游戏页内的项目按各自 Star 数排序。平台统计基于项目声明，不代表当前构建一定可用。",
-      "游戏封面取自任天堂官方商店页面的宣传图，版权归原权利人所有，仅用于识别与介绍。",
+      "项目状态由编辑依据仓库 README、Release 说明与公开信息归纳为“可玩 / 测试版 / 实验性”，不代表我们逐款完成了全流程测试；已归档或停止维护的仓库会在卡片上单独标注。",
+      "我们不会向被收录项目收取费用，也不接受以提升排名为目的的付费收录。专题文章为编辑原创内容，引用公开资料时会尽量注明来源与边界。",
+      "游戏封面取自任天堂官方商店页面的公开宣传图，版权归原权利人所有，仅用于识别与介绍作品。",
     ],
   },
   {
     id: "disclaimer",
-    index: "03",
+    index: "04",
     title: "免责声明",
     body: [
-      "所有项目均为社区粉丝作品，与任天堂、GitHub 或 GitLab 无关。本站仅做索引，不托管任何项目代码或游戏文件。",
-      "仓库通常不包含游戏本体。使用前需要自行合法购买游戏并完成转储；请遵守当地法律与游戏许可协议。",
+      "所有项目均为社区粉丝作品。本站仅做索引与信息整理，不托管任何项目代码或游戏文件，也不提供获取游戏文件或规避版权保护的方法。",
+      "仓库通常不包含游戏本体。使用前需要自行合法购买游戏并完成转储，同时遵守你所在地区的法律与游戏许可协议。因使用第三方项目或链接产生的风险由使用者自行承担。",
     ],
   },
   {
-    id: "contribute",
-    index: "04",
-    title: "参与贡献",
+    id: "contact",
+    index: "05",
+    title: "纠错、贡献与版权处理",
     body: [
-      "发现遗漏的游戏或新的移植项目，欢迎在 GitHub 提交 Issue，说明游戏名称、仓库地址、支持平台与当前状态。",
+      "发现收录错误、失效链接、状态不准确或新的移植项目，欢迎在 GitHub 提交 Issue，说明游戏名称、仓库地址、支持平台与当前状态。",
+      "如果你认为本站内容或图片侵犯了你的权利，请通过联系页面或 GitHub Issue 提供具体页面地址、权利依据与处理诉求，我们会在核实后尽快移除或调整。",
+      "更多背景与使用说明可阅读本站的专题指南、常见问题、隐私政策与使用条款。",
     ],
   },
 ];
 
 export default function AboutPage() {
+  const aboutLd = {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    name: "关于 SwitchRecomp",
+    url: `${siteConfig.url}/about`,
+    inLanguage: "zh-CN",
+    mainEntity: {
+      "@type": "Organization",
+      name: siteConfig.name,
+      url: siteConfig.url,
+      sameAs: [siteConfig.github, siteConfig.repository],
+    },
+  };
+
   return (
     <div className="mx-auto max-w-3xl px-4 pt-8 pb-20 sm:px-6 sm:pt-12">
+      <JsonLd data={aboutLd} />
       <span className="inline-flex items-center gap-1.5 rounded-full border border-brand/30 bg-brand/10 px-3 py-1 text-[11px] font-semibold text-brand">
         <Info className="size-3.5" />
         关于本站
       </span>
       <h1 className="mt-3.5 text-[2rem] font-bold tracking-[-0.01em] sm:text-[2.5rem]">
-        收录说明
+        关于 SwitchRecomp
       </h1>
       <p className="mt-3 max-w-2xl text-[14.5px] leading-[1.9] text-muted-foreground">
-        {siteConfig.name} 是一个中文的 Switch 游戏原生移植导航站。这里说明我们收录什么、如何标注状态，以及使用这些项目时需要注意的事项。
+        {siteConfig.name} 是一个中文的主机游戏原生移植导航站。我们说明自己是谁、收录什么、如何标注状态，以及使用这些项目时需要注意的事项。
       </p>
 
       <div className="mt-10 space-y-8">
@@ -99,7 +129,7 @@ export default function AboutPage() {
       <section className="mt-10 border-t border-border pt-7">
         <div className="flex items-baseline gap-3">
           <span className="grid size-6 shrink-0 place-items-center rounded-md brand-gradient text-[10px] font-semibold text-white tabular-nums">
-            05
+            06
           </span>
           <h2 className="text-[20px] font-bold tracking-tight">状态与平台</h2>
         </div>
@@ -146,9 +176,27 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-[12.5px] text-muted-foreground">
+        <Link href="/articles" prefetch={false} className="hover:text-brand">
+          专题与指南 →
+        </Link>
+        <Link href="/faq" prefetch={false} className="hover:text-brand">
+          常见问题 →
+        </Link>
+        <Link href="/contact" prefetch={false} className="hover:text-brand">
+          联系我们 →
+        </Link>
+        <Link href="/privacy" prefetch={false} className="hover:text-brand">
+          隐私政策 →
+        </Link>
+        <Link href="/terms" prefetch={false} className="hover:text-brand">
+          使用条款 →
+        </Link>
+      </div>
+
       <p className="mt-8 flex items-center gap-2 text-[11px] text-muted-foreground">
         <GithubIcon className="size-3.5" />
-        {siteConfig.name} · 非官方粉丝项目 · {siteConfig.snapshotDate} 快照
+        {siteConfig.name} · 非官方粉丝项目 · {siteConfig.snapshotDate} 数据快照
       </p>
     </div>
   );

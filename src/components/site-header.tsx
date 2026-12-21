@@ -3,6 +3,7 @@
 import Link from "@/components/app-link";
 import { usePathname } from "next/navigation";
 import {
+  BookOpen,
   Gamepad2,
   Info,
   Layers,
@@ -20,7 +21,8 @@ const navItems = [
   { href: "/games", label: "游戏库", icon: Gamepad2 },
   { href: "/series", label: "系列", icon: Layers },
   { href: "/platforms", label: "平台支持", icon: MonitorSmartphone },
-  { href: "/about", label: "收录说明", icon: Info },
+  { href: "/articles", label: "专题", icon: BookOpen },
+  { href: "/about", label: "关于", icon: Info },
 ];
 
 function NavLinks({

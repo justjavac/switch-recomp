@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { articles } from "@/lib/articles";
 import { games } from "@/lib/games";
 import { platforms } from "@/lib/projects";
 import { seriesList } from "@/lib/series";
@@ -33,10 +34,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${siteConfig.url}/articles`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.7,
+    },
+    {
+      url: `${siteConfig.url}/faq`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
       url: `${siteConfig.url}/about`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.5,
+    },
+    {
+      url: `${siteConfig.url}/contact`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.4,
     },
     {
       url: `${siteConfig.url}/privacy`,
@@ -44,7 +63,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.2,
     },
+    {
+      url: `${siteConfig.url}/terms`,
+      lastModified,
+      changeFrequency: "yearly",
+      priority: 0.2,
+    },
   ];
+
+  const articleEntries: MetadataRoute.Sitemap = articles.map((article) => ({
+    url: `${siteConfig.url}/articles/${article.slug}`,
+    lastModified: new Date(article.updatedAt),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  }));
 
   const gameEntries: MetadataRoute.Sitemap = games.map((game) => ({
     url: `${siteConfig.url}/games/${game.slug}`,
@@ -70,6 +102,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...staticEntries,
+    ...articleEntries,
     ...gameEntries,
     ...seriesEntries,
     ...platformEntries,
