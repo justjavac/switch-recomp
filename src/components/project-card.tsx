@@ -1,4 +1,3 @@
-import Link from "@/components/app-link";
 import { ArrowUpRight, Archive, Star, Unplug } from "lucide-react";
 import { GithubIcon, GitlabIcon } from "@/components/brand-icons";
 import { Card, CardContent } from "@/components/ui/card";
@@ -7,6 +6,7 @@ import {
   platforms,
   repoAddress,
   repoStates,
+  repoUrl,
   statuses,
   type Project,
 } from "@/lib/projects";
@@ -24,9 +24,11 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
   const RepoStateIcon = project.repoState === "missing" ? Unplug : Archive;
 
   return (
-    <Link
-      href={`/go/${project.id}`}
-      aria-label={`${project.titleZh} — ${repoAddress(project)}，查看外部链接提示`}
+    <a
+      href={repoUrl(project)}
+      target="_blank"
+      rel="nofollow noopener noreferrer"
+      aria-label={`${project.titleZh} — ${repoAddress(project)}，前往外部仓库`}
       className="group animate-card-in block h-full rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-brand/50"
       style={{ animationDelay: `${Math.min(index, 12) * 24}ms` }}
     >
@@ -100,6 +102,6 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           </div>
         </CardContent>
       </Card>
-    </Link>
+    </a>
   );
 }

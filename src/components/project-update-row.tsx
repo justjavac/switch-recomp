@@ -1,7 +1,7 @@
 import Link from "@/components/app-link";
 import { ArrowUpRight } from "lucide-react";
 import { GameArt } from "@/components/game-art";
-import { statuses } from "@/lib/projects";
+import { repoUrl, statuses } from "@/lib/projects";
 import { formatUpdateDate, type RecentUpdate } from "@/lib/updates";
 import { cn } from "@/lib/utils";
 
@@ -22,12 +22,14 @@ export function ProjectUpdateRow({ game, project, updatedAt }: RecentUpdate) {
         <p className="truncate text-[10.5px] font-medium text-muted-foreground">
           {game.titleZh}
         </p>
-        <Link
-          href={`/go/${project.id}`}
+        <a
+          href={repoUrl(project)}
+          target="_blank"
+          rel="nofollow noopener noreferrer"
           className="mt-0.5 block line-clamp-2 text-[13px] leading-5 font-semibold outline-none transition-colors hover:text-brand focus-visible:text-brand"
         >
           {project.titleZh}
-        </Link>
+        </a>
         <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[10.5px] text-muted-foreground">
           <span className="inline-flex items-center gap-1">
             <span className={cn("size-1.5 rounded-full", status.dot)} />

@@ -31,6 +31,8 @@ import { getSeriesSlug } from "@/lib/series";
 import { siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
+export const revalidate = 86400;
+
 type GamePageProps = {
   params: Promise<{ slug: string }>;
 };
@@ -295,12 +297,14 @@ export default async function GamePage({ params }: GamePageProps) {
               </p>
               <p className="mt-1 text-[12px] leading-6 text-muted-foreground">
                 推荐先看{" "}
-                <Link
-                  href={`/go/${recommended.id}`}
+                <a
+                  href={repoUrl(recommended)}
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
                   className="font-medium text-brand underline-offset-2 hover:underline"
                 >
                   {recommended.titleZh}
-                </Link>
+                </a>
                 {` · ${formatStars(recommended.stars)} Star · ${recommendedStatus} · ${recommendedPlatforms}`}
               </p>
             </div>
@@ -326,13 +330,15 @@ export default async function GamePage({ params }: GamePageProps) {
             </div>
 
             <div className="mt-5 flex flex-wrap items-center gap-2">
-              <Link
-                href={`/go/${recommended.id}`}
+              <a
+                href={repoUrl(recommended)}
+                target="_blank"
+                rel="nofollow noopener noreferrer"
                 className="inline-flex h-10 items-center gap-1.5 rounded-lg brand-gradient px-4 text-[12.5px] font-semibold text-white shadow-[0_8px_20px_-12px_var(--brand)] outline-none transition-transform duration-150 hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-brand/50"
               >
-                下载推荐项目
+                前往推荐项目
                 <ArrowUpRight className="size-3.5" />
-              </Link>
+              </a>
               {game.projects.length > 1 ? (
                 <a
                   href="#projects"
@@ -398,12 +404,14 @@ export default async function GamePage({ params }: GamePageProps) {
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex min-w-0 items-center gap-1.5">
-                      <Link
-                        href={`/go/${project.id}`}
+                      <a
+                        href={repoUrl(project)}
+                        target="_blank"
+                        rel="nofollow noopener noreferrer"
                         className="min-w-0 text-[13px] leading-5 font-semibold transition-colors hover:text-brand"
                       >
                         {project.titleZh}
-                      </Link>
+                      </a>
                       {project.id === recommended.id ? (
                         <span className="shrink-0 rounded-full bg-brand/10 px-1.5 py-0.5 text-[10px] font-medium text-brand">
                           推荐
@@ -469,12 +477,14 @@ export default async function GamePage({ params }: GamePageProps) {
                     >
                       <td className="px-4 py-2.5 font-medium">
                         <div className="flex items-center gap-1.5">
-                          <Link
-                            href={`/go/${project.id}`}
+                          <a
+                            href={repoUrl(project)}
+                            target="_blank"
+                            rel="nofollow noopener noreferrer"
                             className="transition-colors hover:text-brand"
                           >
                             {project.titleZh}
-                          </Link>
+                          </a>
                           {project.id === recommended.id ? (
                             <span className="rounded-full bg-brand/10 px-1.5 py-0.5 text-[10px] font-medium text-brand">
                               推荐
@@ -666,13 +676,15 @@ export default async function GamePage({ params }: GamePageProps) {
         className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background/95 px-4 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] backdrop-blur-md xl:hidden"
       >
         <div className="mx-auto flex max-w-7xl items-center gap-2">
-          <Link
-            href={`/go/${recommended.id}`}
+          <a
+            href={repoUrl(recommended)}
+            target="_blank"
+            rel="nofollow noopener noreferrer"
             className="inline-flex h-11 flex-1 items-center justify-center gap-1.5 rounded-xl brand-gradient px-4 text-[13px] font-semibold text-white shadow-[0_10px_24px_-12px_var(--brand)] outline-none transition-transform duration-150 active:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-brand/50"
           >
-            下载推荐项目
+            前往推荐项目
             <ArrowUpRight className="size-3.5" />
-          </Link>
+          </a>
           {game.projects.length > 1 ? (
             <a
               href="#projects"

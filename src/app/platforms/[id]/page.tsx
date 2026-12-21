@@ -3,6 +3,7 @@ import Link from "@/components/app-link";
 import { notFound } from "next/navigation";
 import {
   ArrowLeft,
+  ArrowUpRight,
   Clock,
   Layers,
   Star,
@@ -25,6 +26,14 @@ import { getRecentUpdatesFor } from "@/lib/updates";
 type PlatformPageProps = {
   params: Promise<{ id: string }>;
 };
+
+const PLATFORM_GAMES_LIMIT = 60;
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return platforms.map((platform) => ({ id: platform.id }));
+}
 
 export async function generateMetadata({
   params,
@@ -87,6 +96,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
   const platformGames = games
     .filter((game) => game.platforms.includes(platform.id))
     .sort((a, b) => b.stars - a.stars);
+  const visiblePlatformGames = platformGames.slice(0, PLATFORM_GAMES_LIMIT);
   const platformProjects = projects
     .filter((project) => project.platforms.includes(platform.id))
     .sort(compareProjects);
@@ -119,7 +129,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: platformGames.length,
-      itemListElement: platformGames.map((game, index) => ({
+      itemListElement: visiblePlatformGames.map((game, index) => ({
         "@type": "ListItem",
         position: index + 1,
         name: game.titleZh,
@@ -296,7 +306,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
         </div>
 
         <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {platformGames.map((game, index) => (
+          {visiblePlatformGames.map((game, index) => (
             <GameCard
               key={game.slug}
               game={game}
@@ -305,6 +315,18 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
             />
           ))}
         </div>
+
+        {platformGames.length > visiblePlatformGames.length ? (
+          <div className="mt-7 flex justify-center">
+            <Link
+              href={`/games?platform=${platform.id}`}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-border bg-card px-4 py-2.5 text-[12.5px] font-semibold text-foreground transition-colors hover:border-brand/40 hover:text-brand"
+            >
+              在游戏库中查看全部 {platformGames.length} 款 {platform.label} 游戏
+              <ArrowUpRight className="size-3.5" />
+            </Link>
+          </div>
+        ) : null}
       </section>
 
       {platformUpdates.length > 0 ? (

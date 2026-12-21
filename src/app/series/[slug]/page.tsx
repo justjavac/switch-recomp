@@ -10,10 +10,13 @@ import {
   compareProjects,
   formatStars,
   platforms,
+  repoUrl,
   statuses,
 } from "@/lib/projects";
 import { getSeries, seriesList } from "@/lib/series";
 import { siteConfig } from "@/lib/site";
+
+export const revalidate = 86400;
 
 type SeriesPageProps = {
   params: Promise<{ slug: string }>;
@@ -298,9 +301,11 @@ export default async function SeriesPage({ params }: SeriesPageProps) {
             const projectStatus = statuses[project.status];
 
             return (
-              <Link
+              <a
                 key={project.id}
-                href={`/go/${project.id}`}
+                href={repoUrl(project)}
+                target="_blank"
+                rel="nofollow noopener noreferrer"
                 className="group flex items-center gap-3 rounded-xl border border-border bg-card px-3 py-2.5 transition-colors hover:border-brand/40"
               >
                 {game ? (
@@ -323,7 +328,7 @@ export default async function SeriesPage({ params }: SeriesPageProps) {
                   {formatStars(project.stars)}
                 </span>
                 <ArrowUpRight className="size-3.5 shrink-0 text-muted-foreground transition-colors group-hover:text-brand" />
-              </Link>
+              </a>
             );
           })}
         </div>

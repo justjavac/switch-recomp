@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "@/components/app-link";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "隐私政策",
@@ -82,12 +82,14 @@ export default function PrivacyPage() {
 
       <div className="mt-10 rounded-xl border border-border bg-card/40 p-4 text-[13px] leading-7 text-muted-foreground">
         联系方式：
-        <Link
-          href="/go/github"
+        <a
+          href={siteConfig.github}
+          target="_blank"
+          rel="nofollow noopener noreferrer"
           className="font-medium text-foreground underline-offset-4 hover:underline"
         >
           GitHub @justjavac
-        </Link>
+        </a>
       </div>
     </div>
   );
