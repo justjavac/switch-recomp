@@ -10,6 +10,6 @@ export const siteConfig = {
   githubLabel: "github.com/justjavac",
   repository: "https://github.com/justjavac/switch-recomp",
   repositoryLabel: "justjavac/switch-recomp",
-  updatedAt: "2026-12-21",
-  snapshotDate: "2026.11.14",
+  updatedAt: "2026-12-22",
+  snapshotDate: "2026.12.22",
 };

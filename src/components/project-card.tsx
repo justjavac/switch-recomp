@@ -1,4 +1,11 @@
-import { ArrowUpRight, Archive, Star, Unplug } from "lucide-react";
+import {
+  ArrowUpRight,
+  Archive,
+  Ban,
+  History,
+  Star,
+  Unplug,
+} from "lucide-react";
 import { GithubIcon, GitlabIcon } from "@/components/brand-icons";
 import { Card, CardContent } from "@/components/ui/card";
 import {
@@ -21,7 +28,14 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
   const GameIcon = project.icon;
   const HostIcon = project.host === "github" ? GithubIcon : GitlabIcon;
   const repoState = project.repoState ? repoStates[project.repoState] : null;
-  const RepoStateIcon = project.repoState === "missing" ? Unplug : Archive;
+  const RepoStateIcon =
+    project.repoState === "missing"
+      ? Unplug
+      : project.repoState === "unmaintained"
+        ? Ban
+        : project.repoState === "outdated"
+          ? History
+          : Archive;
 
   return (
     <a

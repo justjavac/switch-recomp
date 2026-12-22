@@ -2,7 +2,7 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { projectNotes } from "@/lib/comparisons";
 import { games } from "@/lib/games";
-import { projects } from "@/lib/projects";
+import { projects, repoStates } from "@/lib/projects";
 
 const errors: string[] = [];
 const projectById = new Map(projects.map((p) => [p.id, p]));
@@ -22,6 +22,19 @@ for (const p of projects) {
   repoKeys.add(key);
   if (!Number.isInteger(p.stars) || p.stars < 0) {
     errors.push(`stars 非法: ${p.id}`);
+  }
+  if (
+    typeof p.titleZh !== "string" ||
+    !p.titleZh.trim() ||
+    typeof p.game !== "string" ||
+    !p.game.trim() ||
+    typeof p.description !== "string" ||
+    !p.description.trim()
+  ) {
+    errors.push(`文本字段为空或非法: ${p.id}`);
+  }
+  if (p.repoState && !(p.repoState in repoStates)) {
+    errors.push(`repoState 非法: ${p.id} (${p.repoState})`);
   }
 }
 
