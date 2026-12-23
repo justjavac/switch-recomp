@@ -2546,6 +2546,11 @@ const recentlyAdded: Record<string, string> = {
   "assassins-creed-iii": "2026-12-24",
   "metal-gear-solid-v-the-phantom-pain": "2026-12-24",
   "mass-effect-3": "2026-12-24",
+  "kingdom-hearts-birth-by-sleep": "2026-12-24",
+  "crimson-sea": "2026-12-24",
+  "wanted-weapons-of-fate": "2026-12-24",
+  "omega-boost": "2026-12-24",
+  "paper-mario-color-splash": "2026-12-24",
 };
 
 const gameDefinitions: GameDefinition[] = [
@@ -2768,7 +2773,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Axe,
     cover: "from-[#33200f] via-[#191006] to-[#080604]",
     blurb: "《怪物猎人》系列在 Switch 上的集大成作品，收录大量怪物、狩猎风格与「猎喵」模式。",
-    projectIds: ["mhgu", "mhgu-ios", "mhgu-ipad-recomp", "monster-hunter-gu-smarterrorx", "monster-hunter-gu-apichaicoding", "monster-hunter-gu-jimrofresh", "monster-hunter-gu-nomi30701", "monster-hunter-gu-uriotv", "monster-hunter-gu-chw0239", "monster-hunter-gu-marcvaldz", "monster-hunter-gu-thosikodyana-ai", "monster-hunter-gu-dustin4242"],
+    projectIds: ["mhgu", "mhgu-ios", "mhgu-ipad-recomp", "monster-hunter-gu-smarterrorx", "monster-hunter-gu-apichaicoding", "monster-hunter-gu-jimrofresh", "monster-hunter-gu-nomi30701", "monster-hunter-gu-uriotv", "monster-hunter-gu-chw0239", "monster-hunter-gu-marcvaldz", "monster-hunter-gu-thosikodyana-ai", "monster-hunter-gu-dustin4242", "monster-hunter-gu-mhrelink"],
   },
   {
     slug: "fire-emblem-three-houses",
@@ -2820,7 +2825,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#12304a] via-[#0a1a28] to-[#05080b]",
     blurb: "集合系列赛道与角色的卡丁车竞速，支持本地四人、线上对战与 48 条追加赛道。",
-    projectIds: ["racing-8-dx", "mk8-dougchansan", "mk8-online", "mk8d-ios", "mario-kart-8-deluxe-asterma", "mario-kart-8-deluxe-and7ey", "mario-kart-8-deluxe-phc2020-beast"],
+    projectIds: ["racing-8-dx", "mk8-dougchansan", "mk8-online", "mk8d-ios", "mario-kart-8-deluxe-asterma", "mario-kart-8-deluxe-and7ey", "mario-kart-8-deluxe-phc2020-beast", "mario-kart-8-deluxe-nvd123-yt"],
   },
   {
     slug: "luigis-mansion-3",
@@ -2833,7 +2838,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#1c2b3a] via-[#0e161d] to-[#05080a]",
     blurb: "路易吉带着吸尘器「波基」在豪华酒店捉鬼，层层探索、解谜与 Boss 战充满喜剧感。",
-    projectIds: ["lm3-recomp", "hotel-luigi", "luigis-mansion-3-thebigredder"],
+    projectIds: ["lm3-recomp", "hotel-luigi", "luigis-mansion-3-thebigredder", "luigis-mansion-3-someoneisworking"],
   },
   {
     slug: "metroid-prime-remastered",
@@ -2911,7 +2916,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1b2a12] via-[#0d1509] to-[#050805]",
     blurb: "N64 经典在 Switch 2 上的全新重制：林克拔起大师之剑，穿梭过去与未来，阻止加侬多夫夺取三角力量。",
-    projectIds: ["oot-recomp", "oot-echora", "oot-ios", "oot-greenkid", "oot-pc-recomp", "oot-hookshot", "oot-relink", "oot-jonbdev", "oot-vulkan-pc", "oot-pc-vulkan", "oot-asahi", "ocarina-of-time-harbourmasters", "ocarina-of-time-unkn0wnali4n", "ocarina-of-time-jabroni1kanobi", "ocarina-of-time-jabroni1kanobi-2", "ocarina-of-time-zeldaret", "ocarina-of-time-z2442", "ocarina-of-time-n64dx", "ocarina-of-time-mf0wzi", "ocarina-of-time-asadsi", "ocarina-of-time-sacrappy", "ocarina-of-time-fantatanked", "ocarina-of-time-asadsi-2", "ocarina-of-time-andrewnakas"],
+    projectIds: ["oot-recomp", "oot-echora", "oot-ios", "oot-greenkid", "oot-pc-recomp", "oot-hookshot", "oot-relink", "oot-jonbdev", "oot-vulkan-pc", "oot-pc-vulkan", "oot-asahi", "ocarina-of-time-harbourmasters", "ocarina-of-time-unkn0wnali4n", "ocarina-of-time-jabroni1kanobi", "ocarina-of-time-jabroni1kanobi-2", "ocarina-of-time-zeldaret", "ocarina-of-time-z2442", "ocarina-of-time-n64dx", "ocarina-of-time-mf0wzi", "ocarina-of-time-asadsi", "ocarina-of-time-sacrappy", "ocarina-of-time-fantatanked", "ocarina-of-time-asadsi-2", "ocarina-of-time-andrewnakas", "ocarina-of-time-rebelancap"],
   },
   {
     slug: "echoes-of-wisdom",
@@ -3132,7 +3137,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#12223a] via-[#0a1220] to-[#05080b]",
     blurb: "马力欧足球系列新作：五人制激烈对抗，可用撞击、道具与「超绝必杀」抢断射门。",
-    projectIds: ["strikers-recomp", "mario-strikers-battle-league-yannicksuter"],
+    projectIds: ["strikers-recomp", "mario-strikers-battle-league-yannicksuter", "mario-strikers-battle-league-sirwinstonchurchillthefirst"],
   },
   {
     slug: "dead-or-alive-xtreme-3",
@@ -3522,7 +3527,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#2c1a2c] via-[#170d17] to-[#070507]",
     blurb: "被公认为 N64 上最好的摔角游戏：完整的 WWF  roster、深度创建模式与流畅的擂台操作。",
-    projectIds: ["wwf-no-mercy-recomp", "nomercy-quest3", "wwf-no-mercy-drdoom69gaming", "wwf-no-mercy-seveerj", "wwf-no-mercy-ganley100", "wwf-no-mercy-gadge64"],
+    projectIds: ["wwf-no-mercy-recomp", "nomercy-quest3", "wwf-no-mercy-drdoom69gaming", "wwf-no-mercy-seveerj", "wwf-no-mercy-ganley100", "wwf-no-mercy-gadge64", "wwf-no-mercy-awwilson21", "wwf-no-mercy-destorino5"],
   },
   {
     slug: "star-wars-rogue-squadron",
@@ -3535,7 +3540,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#101a30] via-[#080d18] to-[#05070a]",
     blurb: "驾驶 X 翼、Y 翼等战机执行 16 个任务，结合空战与地面目标打击，是 N64 空战代表作。",
-    projectIds: ["rogue-squadron-recomp", "rs-recomp", "star-wars-rogue-squadron-kramerjeff", "star-wars-rogue-squadron-sp00nznet", "star-wars-rogue-squadron-fyreatwill"],
+    projectIds: ["rogue-squadron-recomp", "rs-recomp", "star-wars-rogue-squadron-kramerjeff", "star-wars-rogue-squadron-sp00nznet", "star-wars-rogue-squadron-fyreatwill", "star-wars-rogue-squadron-lokus77"],
   },
   {
     slug: "jet-force-gemini",
@@ -3730,7 +3735,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#122c3a] via-[#0a181f] to-[#05080a]",
     blurb: "系列第二作，引入 4 人分屏、香蕉皮与龟壳道具，16 条赛道成为派对竞速的起点。",
-    projectIds: ["mk64-recomp", "mk64-reloaded", "mario-kart-64-harbourmasters", "mario-kart-64-estebanpdn", "mario-kart-64-sonicdcer", "mario-kart-64-jnmartin84", "mario-kart-64-arefdsg", "mario-kart-64-pkgforge-dev", "mario-kart-64-sirdiabo", "mario-kart-64-n64decomp", "mario-kart-64-sirdiabo-2", "mario-kart-64-kryptografisch", "mario-kart-64-team-resurgent", "mario-kart-64-sirdankz", "mario-kart-64-nickolasleal001", "mario-kart-64-ricky69gameplays69caballo"],
+    projectIds: ["mk64-recomp", "mk64-reloaded", "mario-kart-64-harbourmasters", "mario-kart-64-estebanpdn", "mario-kart-64-sonicdcer", "mario-kart-64-jnmartin84", "mario-kart-64-arefdsg", "mario-kart-64-pkgforge-dev", "mario-kart-64-sirdiabo", "mario-kart-64-n64decomp", "mario-kart-64-sirdiabo-2", "mario-kart-64-kryptografisch", "mario-kart-64-team-resurgent", "mario-kart-64-sirdankz", "mario-kart-64-nickolasleal001", "mario-kart-64-ricky69gameplays69caballo", "mario-kart-64-gregoryjayuk"],
   },
   {
     slug: "perfect-dark",
@@ -3782,7 +3787,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#2b1a3a] via-[#150d1d] to-[#070508]",
     blurb: "《王国之泪》之前的海拉鲁统一战争：塞尔达公主与贤者们并肩，在无双战场对抗加侬多夫的封印战争。",
-    projectIds: ["hwaoi-recomp", "hwaoi-decomp", "hwaoi-android", "hyrule-warriors-age-of-imprisonment-cloudiny", "hyrule-warriors-age-of-imprisonment-libertyprime27"],
+    projectIds: ["hwaoi-recomp", "hwaoi-decomp", "hwaoi-android", "hyrule-warriors-age-of-imprisonment-cloudiny", "hyrule-warriors-age-of-imprisonment-libertyprime27", "hyrule-warriors-age-of-imprisonment-fgabe"],
   },
   {
     slug: "pokemon-legends-z-a",
@@ -3834,7 +3839,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#33251a] via-[#1a120d] to-[#080605]",
     blurb: "在 Port Carverton 挑战花式动作与团队任务，强调真实物理、摔跤反馈与关卡编辑的滑板游戏。",
-    projectIds: ["skate3-recomp", "skate3-5c8", "skate-3-chasmlol", "skate-3-onlymoisties", "skate-3-buku313", "skate-3-andrewnakas", "skate-3-helmxgaming", "skate-3-parquepatricense", "skate-3-darchap", "skate-3-luisxl15", "skate-3-elripalda", "skate-3-arman-dogru", "skate-3-fermatarest", "skate-3-l-s4m-l", "skate-3-irolup", "skate-3-rubensteezy", "skate-3-tabletop0263", "skate-3-dougieprishpreed", "skate-3-prgmatic", "skate-3-plyght", "skate-3-dekp23", "skate-3-5ame-24"],
+    projectIds: ["skate3-recomp", "skate3-5c8", "skate-3-chasmlol", "skate-3-onlymoisties", "skate-3-buku313", "skate-3-andrewnakas", "skate-3-helmxgaming", "skate-3-parquepatricense", "skate-3-darchap", "skate-3-luisxl15", "skate-3-elripalda", "skate-3-arman-dogru", "skate-3-fermatarest", "skate-3-l-s4m-l", "skate-3-irolup", "skate-3-rubensteezy", "skate-3-tabletop0263", "skate-3-dougieprishpreed", "skate-3-prgmatic", "skate-3-plyght", "skate-3-dekp23", "skate-3-5ame-24", "skate-3-seamuswilkie31-dev"],
   },
   {
     slug: "donkey-kong-64",
@@ -3847,7 +3852,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Banana,
     cover: "from-[#1e3320] via-[#101b11] to-[#060806]",
     blurb: "Rare 的 3D 平台冒险：五名金刚各具能力，在多座岛屿收集香蕉与金香蕉，对抗 K. Rool。",
-    projectIds: ["dk64-recomp", "donkey-kong-64-trinalord777", "donkey-kong-64-deivid22srk", "donkey-kong-64-bownz", "donkey-kong-64-almost-drowned-rat", "donkey-kong-64-pkgforge-dev", "donkey-kong-64-christopher-conley", "donkey-kong-64-yougame-co", "donkey-kong-64-oneup03"],
+    projectIds: ["dk64-recomp", "donkey-kong-64-trinalord777", "donkey-kong-64-deivid22srk", "donkey-kong-64-bownz", "donkey-kong-64-almost-drowned-rat", "donkey-kong-64-pkgforge-dev", "donkey-kong-64-christopher-conley", "donkey-kong-64-yougame-co", "donkey-kong-64-oneup03", "donkey-kong-64-christopher-conley-2"],
   },
   {
     slug: "castlevania-symphony-of-the-night",
@@ -3860,7 +3865,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#251a3a] via-[#120d1e] to-[#060409]",
     blurb: "系列公认巅峰：阿鲁卡多探索倒置城堡，以装备、使魔与地图完成度定义「银河城」玩法。",
-    projectIds: ["sotn-symphony", "sotn-nocturne", "sotn-saturn", "castlevania-symphony-of-the-night-nagaa95", "castlevania-symphony-of-the-night-rashevskyv", "castlevania-symphony-of-the-night-bluesentinelsec", "castlevania-symphony-of-the-night-jv-1054"],
+    projectIds: ["sotn-symphony", "sotn-nocturne", "sotn-saturn", "castlevania-symphony-of-the-night-nagaa95", "castlevania-symphony-of-the-night-rashevskyv", "castlevania-symphony-of-the-night-bluesentinelsec", "castlevania-symphony-of-the-night-jv-1054", "castlevania-symphony-of-the-night-guhclemente"],
   },
   {
     slug: "lost-odyssey",
@@ -3886,7 +3891,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#33130f] via-[#1a0907] to-[#080403]",
     blurb: "以《神曲》为蓝本的黑暗动作游戏：但丁手持死神镰刀穿越九层地狱，救回贝雅特丽齐。",
-    projectIds: ["dantes-inferno-recomp", "dantes-inferno-ios", "dantes-inferno-moralesrenzo31-dot", "dantes-inferno-otavix010", "dantes-inferno-deivid22srk", "dantes-inferno-matt-code-d", "dantes-inferno-thefixinhixon", "dantes-inferno-milnet01", "dantes-inferno-vladector", "dantes-inferno-vagnarok", "dantes-inferno-ral298"],
+    projectIds: ["dantes-inferno-recomp", "dantes-inferno-ios", "dantes-inferno-moralesrenzo31-dot", "dantes-inferno-otavix010", "dantes-inferno-deivid22srk", "dantes-inferno-matt-code-d", "dantes-inferno-thefixinhixon", "dantes-inferno-milnet01", "dantes-inferno-vladector", "dantes-inferno-vagnarok", "dantes-inferno-ral298", "dantes-inferno-armando126"],
   },
   {
     slug: "fable-ii",
@@ -3899,7 +3904,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#332b14] via-[#1a160a] to-[#080704]",
     blurb: "Lionhead 的奇幻 RPG：在阿尔比恩成长、战斗与抉择，每个选择都会改变外貌、声望与结局。",
-    projectIds: ["fable2-recomp", "fable2-mac", "fable-ii-whompay", "fable-ii-gaetanvigner", "fable-ii-soltros", "fable-ii-danielcoffey1", "fable-ii-fenrisskoll", "fable-ii-recon737", "fable-ii-wolfdan", "fable-ii-ben132", "fable-ii-rasty94", "fable-ii-rapidsamphire", "fable-ii-andrew17182", "fable-ii-unfantazio", "fable-ii-lmaths", "fable-ii-darokk", "fable-ii-rexed02", "fable-ii-vynx-velvet", "fable-ii-gitgudscrub"],
+    projectIds: ["fable2-recomp", "fable2-mac", "fable-ii-whompay", "fable-ii-gaetanvigner", "fable-ii-soltros", "fable-ii-danielcoffey1", "fable-ii-fenrisskoll", "fable-ii-recon737", "fable-ii-wolfdan", "fable-ii-ben132", "fable-ii-rasty94", "fable-ii-rapidsamphire", "fable-ii-andrew17182", "fable-ii-unfantazio", "fable-ii-lmaths", "fable-ii-darokk", "fable-ii-rexed02", "fable-ii-vynx-velvet", "fable-ii-gitgudscrub", "fable-ii-matrixelfe"],
   },
   {
     slug: "gta-vice-city-stories",
@@ -4016,7 +4021,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#3a1414] via-[#1d0909] to-[#080404]",
     blurb: "奎托斯为摆脱众神诅咒踏上复仇之路，以链刃、QTE 与宏大 Boss 战定义 PS2 时代动作游戏。",
-    projectIds: ["god-of-war-recomp", "gow-native-pc", "gow-pc-port", "god-of-war-ps2-recomp", "god-of-war-yyozcan", "god-of-war-almost-drowned-rat", "god-of-war-otavix010", "god-of-war-userzeroum", "god-of-war-almost-drowned-rat-2", "god-of-war-deivid-p-apps"],
+    projectIds: ["god-of-war-recomp", "gow-native-pc", "gow-pc-port", "god-of-war-ps2-recomp", "god-of-war-yyozcan", "god-of-war-almost-drowned-rat", "god-of-war-otavix010", "god-of-war-userzeroum", "god-of-war-almost-drowned-rat-2", "god-of-war-deivid-p-apps", "god-of-war-kin137069-lgtm"],
   },
   {
     slug: "star-wars-shadows-of-the-empire",
@@ -4042,7 +4047,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#33150f] via-[#1a0b08] to-[#080504]",
     blurb: "Wii 上的大乱斗：首次加入索尼克、斯内克等第三方斗士与亚空间使者剧情模式，支持四人同乐。",
-    projectIds: ["brawl-recomp", "smash-brawl-jajdp", "smash-brawl-renaetheraven", "smash-brawl-brennainorganic6937"],
+    projectIds: ["brawl-recomp", "smash-brawl-jajdp", "smash-brawl-renaetheraven", "smash-brawl-brennainorganic6937", "smash-brawl-sirwinstonchurchillthefirst"],
   },
   {
     slug: "new-super-mario-bros-wii",
@@ -4055,7 +4060,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#123043] via-[#0a1a24] to-[#05080b]",
     blurb: "2D 马力欧回归多人合作：最多四人同屏闯关，可举起队友、互相干扰，新增企鹅与螺旋桨变身。",
-    projectIds: ["nsmbw-recomp", "nsmbw-compiled", "new-super-mario-bros-timschneeb", "new-super-mario-bros-wii-schuler-ph", "new-super-mario-bros-wii-leleletus", "new-super-mario-bros-wii-nsmbw-community", "new-super-mario-bros-tinaut1986", "new-super-mario-bros-wii-fakerdoeslinux", "new-super-mario-bros-wii-shubhxyt"],
+    projectIds: ["nsmbw-recomp", "nsmbw-compiled", "new-super-mario-bros-timschneeb", "new-super-mario-bros-wii-schuler-ph", "new-super-mario-bros-wii-leleletus", "new-super-mario-bros-wii-nsmbw-community", "new-super-mario-bros-tinaut1986", "new-super-mario-bros-wii-fakerdoeslinux", "new-super-mario-bros-wii-shubhxyt", "new-super-mario-bros-wii-eskatore", "new-super-mario-bros-wii-sirwinstonchurchillthefirst"],
   },
   {
     slug: "gears-of-war",
@@ -4107,7 +4112,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#2a1430] via-[#150a18] to-[#070508]",
     blurb: "开放世界街头竞速：在洛杉矶的夜景中自由巡游、即兴约战，改装车辆并躲避警察追捕。",
-    projectIds: ["midnight-club-la-recomp", "larecomp", "midnight-club-los-angeles-shad0w77-code", "midnight-club-los-angeles-zarif98", "midnight-club-los-angeles-beemercodes", "midnight-club-los-angeles-luisxl15", "midnight-club-los-angeles-swordberry"],
+    projectIds: ["midnight-club-la-recomp", "larecomp", "midnight-club-los-angeles-shad0w77-code", "midnight-club-los-angeles-zarif98", "midnight-club-los-angeles-beemercodes", "midnight-club-los-angeles-luisxl15", "midnight-club-los-angeles-swordberry", "midnight-club-los-angeles-contatg"],
   },
   {
     slug: "ninja-gaiden-2",
@@ -4146,7 +4151,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#3a3010] via-[#1d1808] to-[#080704]",
     blurb: "辛普森一家发现自己身处游戏世界，全家获得超能力，用恶搞关卡吐槽游戏业与流行文化。",
-    projectIds: ["simpsons-game-recomp", "simpsons-game-android", "simpsons-game-pc", "the-simpsons-game-gaetanvigner", "the-simpsons-game-portingpete", "the-simpsons-game-jesujaque", "the-simpsons-game-steph2cx", "the-simpsons-game-fermatarest"],
+    projectIds: ["simpsons-game-recomp", "simpsons-game-android", "simpsons-game-pc", "the-simpsons-game-gaetanvigner", "the-simpsons-game-portingpete", "the-simpsons-game-jesujaque", "the-simpsons-game-steph2cx", "the-simpsons-game-fermatarest", "the-simpsons-game-noisermars"],
   },
   {
     slug: "call-of-duty-3",
@@ -4341,7 +4346,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#3a2410] via-[#1d1208] to-[#080604]",
     blurb: "三上真司参与的硬核格斗动作：用手刀与神之左手痛击恶魔，高难度与恶搞演出并存。",
-    projectIds: ["god-hand-recomp", "godhand-android", "god-hand-native", "god-hand-potatorecomp", "god-hand-ptraaah", "god-hand-lucaspicoli", "god-hand-elguaman", "god-hand-ahkurdev"],
+    projectIds: ["god-hand-recomp", "godhand-android", "god-hand-native", "god-hand-potatorecomp", "god-hand-ptraaah", "god-hand-lucaspicoli", "god-hand-elguaman", "god-hand-ahkurdev", "god-hand-vitornovato007-create"],
   },
   {
     slug: "metroid-other-m",
@@ -4393,7 +4398,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#16283a] via-[#0b141d] to-[#05080a]",
     blurb: "开放世界超级警察：收集球体强化跳跃与力量，在太平洋城清剿帮派，技能成长是核心乐趣。",
-    projectIds: ["crackdown-recomp", "crackdown-gaetanvigner", "crackdown-pacific-city-recompiled", "crackdown-sneedson", "crackdown-staravora"],
+    projectIds: ["crackdown-recomp", "crackdown-gaetanvigner", "crackdown-pacific-city-recompiled", "crackdown-sneedson", "crackdown-staravora", "crackdown-joemoloney"],
   },
   {
     slug: "dead-rising-2-case-zero",
@@ -4419,7 +4424,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#2c2418] via-[#16120c] to-[#070605]",
     blurb: "战地系列单人战役的转折点：B 连队四人在战火中插科打诨，可破坏场景与载具作战是招牌。",
-    projectIds: ["battlefield-bad-company-recomp", "bf1943-bc-recomp", "battlefield-bad-company-crabinacrabic", "battlefield-bad-company-solidussnake95"],
+    projectIds: ["battlefield-bad-company-recomp", "bf1943-bc-recomp", "battlefield-bad-company-crabinacrabic", "battlefield-bad-company-solidussnake95", "battlefield-bad-company-qwenrecomp"],
   },
   {
     slug: "wario-world",
@@ -4497,7 +4502,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a2340] via-[#0d1222] to-[#05070b]",
     blurb: "Level-5 的太空海盗 RPG：工厂合成、虫族战斗与多星球冒险，卡通渲染与过场演出华丽。",
-    projectIds: ["rogue-galaxy-recomp", "rogue-galaxy-dahsidiabdallah", "rogue-galaxy-dorgengoa", "rogue-galaxy-tienlt2406", "rogue-galaxy-notavolleyball-dev"],
+    projectIds: ["rogue-galaxy-recomp", "rogue-galaxy-dahsidiabdallah", "rogue-galaxy-dorgengoa", "rogue-galaxy-tienlt2406", "rogue-galaxy-notavolleyball-dev", "rogue-galaxy-touyoo0"],
   },
   {
     slug: "timesplitters-2",
@@ -4588,7 +4593,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#15303a] via-[#0a181d] to-[#050a0b]",
     blurb: "宝可公园系列第二作：皮卡丘与伙伴在梦境乐园中游玩小游戏、结交宝可梦。",
-    projectIds: ["pokepark-2-recomp", "pokepark-2-thibaudvb"],
+    projectIds: ["pokepark-2-recomp", "pokepark-2-thibaudvb", "pokepark-2-mildrain479"],
   },
   {
     slug: "devil-may-cry",
@@ -4627,7 +4632,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#12303a] via-[#0a1820] to-[#05090b]",
     blurb: "《风之杖》的 Wii U 高清重制：更快的帆船、更顺滑的拍照与明亮卡通渲染，海上冒险依旧自由。",
-    projectIds: ["wind-waker-hd-recomp", "bluewake-recomp", "wwhd-android", "wind-waker-hd-asadsi", "wind-waker-hd-notaranger97", "wind-waker-hd-dvelaren", "wind-waker-hd-qret", "wind-waker-hd-nelsonj1031"],
+    projectIds: ["wind-waker-hd-recomp", "bluewake-recomp", "wwhd-android", "wind-waker-hd-asadsi", "wind-waker-hd-notaranger97", "wind-waker-hd-dvelaren", "wind-waker-hd-qret", "wind-waker-hd-nelsonj1031", "wind-waker-hd-odinong"],
   },
   {
     slug: "driveclub",
@@ -4640,7 +4645,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#2a1a14] via-[#150d0a] to-[#070505]",
     blurb: "强调俱乐部对抗的拟真竞速：动态天气与日夜循环、团队挑战，赛道横跨多国。",
-    projectIds: ["driveclub-recomp", "driveclub-blacklineinteractive", "driveclub-fladnag86", "driveclub-qnfn", "driveclub-igorexa225", "driveclub-hookmanuk", "driveclub-erickmendes22"],
+    projectIds: ["driveclub-recomp", "driveclub-blacklineinteractive", "driveclub-fladnag86", "driveclub-qnfn", "driveclub-igorexa225", "driveclub-hookmanuk", "driveclub-erickmendes22", "driveclub-hellboy017"],
   },
   {
     slug: "shadow-the-hedgehog",
@@ -4718,7 +4723,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#331a10] via-[#1a0d08] to-[#080604]",
     blurb: "系列时间线的前传：奎托斯被复仇女神囚禁，加入多人竞技场与更流畅的链刃连段。",
-    projectIds: ["gow-ascension-recomp", "ascension-ps3", "gow-ascension-otavix010", "gow-ascension-machinegun3", "gow-ascension-miguelpetriv6-crypto", "gow-ascension-ramox666", "gow-ascension-richardfontoura", "gow-ascension-retrogameworld", "gow-ascension-snuri00", "gow-ascension-alanmacias2340"],
+    projectIds: ["gow-ascension-recomp", "ascension-ps3", "gow-ascension-otavix010", "gow-ascension-machinegun3", "gow-ascension-miguelpetriv6-crypto", "gow-ascension-ramox666", "gow-ascension-richardfontoura", "gow-ascension-retrogameworld", "gow-ascension-snuri00", "gow-ascension-alanmacias2340", "gow-ascension-guitaripod", "gow-ascension-lawliet1516", "gow-ascension-cmc292"],
   },
   {
     slug: "ratchet-tod",
@@ -4770,7 +4775,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a2430] via-[#0d1218] to-[#05080a]",
     blurb: "GBA 战棋经典：少年马修被吸入异世界伊瓦利斯，以社团与法则系统展开回合制战斗。",
-    projectIds: ["ffta-recomp", "ffta-pc", "ffta-dragonautmk"],
+    projectIds: ["ffta-recomp", "ffta-pc", "ffta-dragonautmk", "ffta-johnnieb333", "ffta-gusdslara"],
   },
   {
     slug: "infamous-2",
@@ -5043,7 +5048,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#331a10] via-[#1a0d08] to-[#080604]",
     blurb: "PSP 上的战神前传：奎托斯为摆脱噩梦，踏上寻找太阳神赫利俄斯的旅程。",
-    projectIds: ["gow-psp-recomp", "gow-coo-mac", "gow-chains-of-olympus-nyakaspeter", "gow-chains-of-olympus-flavinxs0"],
+    projectIds: ["gow-psp-recomp", "gow-coo-mac", "gow-chains-of-olympus-nyakaspeter", "gow-chains-of-olympus-flavinxs0", "gow-chains-of-olympus-aeolusux"],
   },
   {
     slug: "the-3rd-birthday",
@@ -5186,7 +5191,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#16242a] via-[#0b1317] to-[#05080a]",
     blurb: "《潜龙谍影》初代的重制版，采用《自由之子》的引擎与操作，并加入第一人称瞄准。",
-    projectIds: ["mgs-twin-snakes-recomp", "metal-gear-solid-twin-snakes-codemasterv", "metal-gear-solid-twin-snakes-m1lk4h0l1c"],
+    projectIds: ["mgs-twin-snakes-recomp", "metal-gear-solid-twin-snakes-codemasterv", "metal-gear-solid-twin-snakes-m1lk4h0l1c", "metal-gear-solid-twin-snakes-renan-marcel"],
   },
   {
     slug: "persona-2-eternal-punishment",
@@ -5290,7 +5295,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#2c2210] via-[#161108] to-[#070604]",
     blurb: "改编自原作的卡牌对战 RPG，围绕古埃及千年神器与决斗王国展开。",
-    projectIds: ["ygo-fm-recomp", "ygo-fm-pc", "yu-gi-oh-forbidden-memories-christmasfactorselkup1193", "yu-gi-oh-forbidden-memories-eduardocalafell", "yu-gi-oh-forbidden-memories-techx1320", "yu-gi-oh-forbidden-memories-gabrielbigardi", "yu-gi-oh-forbidden-memories-alanpassos", "yu-gi-oh-forbidden-memories-juliocf", "yu-gi-oh-forbidden-memories-muguiwara23", "yu-gi-oh-forbidden-memories-liemdt1811"],
+    projectIds: ["ygo-fm-recomp", "ygo-fm-pc", "yu-gi-oh-forbidden-memories-christmasfactorselkup1193", "yu-gi-oh-forbidden-memories-eduardocalafell", "yu-gi-oh-forbidden-memories-techx1320", "yu-gi-oh-forbidden-memories-gabrielbigardi", "yu-gi-oh-forbidden-memories-alanpassos", "yu-gi-oh-forbidden-memories-juliocf", "yu-gi-oh-forbidden-memories-muguiwara23", "yu-gi-oh-forbidden-memories-liemdt1811", "yu-gi-oh-forbidden-memories-genissonemilio"],
   },
   {
     slug: "bloody-roar-2",
@@ -5303,7 +5308,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#3a1014] via-[#1d080a] to-[#080505]",
     blurb: "以人兽变身系统为核心的 3D 格斗，角色可在人形与兽形之间切换。",
-    projectIds: ["bloody-roar-2-recomp", "bloody-roar-2-alexbeavs-ps1-ports", "bloody-roar-2-jajdp", "bloody-roar-2-nevertheaxolot"],
+    projectIds: ["bloody-roar-2-recomp", "bloody-roar-2-alexbeavs-ps1-ports", "bloody-roar-2-jajdp", "bloody-roar-2-nevertheaxolot", "bloody-roar-2-tales92"],
   },
   {
     slug: "disneys-hercules",
@@ -5329,7 +5334,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#10203a] via-[#08111d] to-[#04070a]",
     blurb: "X 系列第四作，加入 Zero 作为可操作角色，以动画过场与双主角路线著称。",
-    projectIds: ["mmx4-recomp", "mmx4-decomp", "mega-man-x4-lawtrel", "mega-man-x4-anon-uk", "mega-man-x4-triplesix0209", "mega-man-x4-fermatarest"],
+    projectIds: ["mmx4-recomp", "mmx4-decomp", "mega-man-x4-lawtrel", "mega-man-x4-anon-uk", "mega-man-x4-triplesix0209", "mega-man-x4-fermatarest", "mega-man-x4-mairajborirug"],
   },
   {
     slug: "tekken-3",
@@ -5446,7 +5451,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1a1a] via-[#0d0d0d] to-[#050505]",
     blurb: "Criterion 打造的枪战 FPS，以可破坏场景与电影化演出著称。",
-    projectIds: ["black-xbe-recomp", "black-win-recomp", "black-pc-native", "black-ranggacasper", "black-elpetese", "black-antair267", "black-sirbraga", "black-hshinosa", "black-gerisson1996", "black-jimbon25", "black-datfooldive", "black-beakman123", "black-daza0166", "black-dieguim25", "black-leonardospy", "black-charliemacnamara", "black-fazrigading", "black-irsyadzzz", "black-plasmanizer", "black-raonygamer"],
+    projectIds: ["black-xbe-recomp", "black-win-recomp", "black-pc-native", "black-ranggacasper", "black-elpetese", "black-antair267", "black-sirbraga", "black-hshinosa", "black-gerisson1996", "black-jimbon25", "black-datfooldive", "black-beakman123", "black-daza0166", "black-dieguim25", "black-leonardospy", "black-charliemacnamara", "black-fazrigading", "black-irsyadzzz", "black-plasmanizer", "black-raonygamer", "black-keduzbyte"],
   },
   {
     slug: "mario-kart-ds",
@@ -5459,7 +5464,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#3a1414] via-[#1c0a0a] to-[#080505]",
     blurb: "NDS 上的马力欧卡丁车，首次加入「复古赛道」与网络对战。",
-    projectIds: ["mario-kart-ds-recomp", "mkds-android", "mkds-rust", "mkds-ios", "mario-kart-ds-ronyxdumb", "mario-kart-ds-sylvyrbullyt"],
+    projectIds: ["mario-kart-ds-recomp", "mkds-android", "mkds-rust", "mkds-ios", "mario-kart-ds-ronyxdumb", "mario-kart-ds-sylvyrbullyt", "mario-kart-ds-epieffe"],
   },
   {
     slug: "wario-land-shake-it",
@@ -5472,7 +5477,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#331c10] via-[#1a0e08] to-[#080604]",
     blurb: "Wii 平台的瓦力欧横版动作，用体感摇晃夺取金币与敌人。",
-    projectIds: ["wario-land-shake-recomp", "wario-land-shake-it-swiftshine"],
+    projectIds: ["wario-land-shake-recomp", "wario-land-shake-it-swiftshine", "wario-land-shake-it-nitrosgits", "wario-land-shake-it-andikamaulana", "wario-land-shake-it-lumi-porting-stuff"],
   },
   {
     slug: "twisted-metal-4",
@@ -5628,7 +5633,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#12201c] via-[#081210] to-[#040706]",
     blurb: "山姆·费舍尔潜入恐怖组织内部的双面谍战，原版 Xbox 版本与次世代版内容不同。",
-    projectIds: ["scda-recomp", "scda-360-pc", "splinter-cell-double-agent-wahadinho", "splinter-cell-double-agent-itouchdennis", "splinter-cell-double-agent-r2bir2", "splinter-cell-double-agent-aminerochdi1", "splinter-cell-double-agent-aminerochdi1-2", "splinter-cell-double-agent-mogeldev", "splinter-cell-double-agent-ddavef", "splinter-cell-double-agent-someone7272"],
+    projectIds: ["scda-recomp", "scda-360-pc", "splinter-cell-double-agent-wahadinho", "splinter-cell-double-agent-itouchdennis", "splinter-cell-double-agent-r2bir2", "splinter-cell-double-agent-aminerochdi1", "splinter-cell-double-agent-aminerochdi1-2", "splinter-cell-double-agent-mogeldev", "splinter-cell-double-agent-ddavef", "splinter-cell-double-agent-someone7272", "splinter-cell-double-agent-daemonsnake"],
   },
   {
     slug: "metroid-prime",
@@ -6005,7 +6010,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1c1c24] via-[#0f0f14] to-[#050507]",
     blurb: "以嘻哈明星与街头帮派为背景的摔角格斗，强调环境互动。",
-    projectIds: ["def-jam-ffny-recomp", "defjam-ffny-android", "defjam-android", "defjam-ny-recomp", "def-jam-fight-for-ny-datfooldive", "def-jam-fight-for-ny-comoria08", "def-jam-fight-for-ny-cwf1997", "def-jam-fight-for-ny-wahadinho", "def-jam-fight-for-ny-josealeberto", "def-jam-fight-for-ny-calmand3", "def-jam-fight-for-ny-r-drg", "def-jam-fight-for-ny-thelandy03-boop"],
+    projectIds: ["def-jam-ffny-recomp", "defjam-ffny-android", "defjam-android", "defjam-ny-recomp", "def-jam-fight-for-ny-datfooldive", "def-jam-fight-for-ny-comoria08", "def-jam-fight-for-ny-cwf1997", "def-jam-fight-for-ny-wahadinho", "def-jam-fight-for-ny-josealeberto", "def-jam-fight-for-ny-calmand3", "def-jam-fight-for-ny-r-drg", "def-jam-fight-for-ny-thelandy03-boop", "def-jam-fight-for-ny-keduzbyte", "def-jam-fight-for-ny-rianfi204"],
   },
   {
     slug: "marvel-ultimate-alliance",
@@ -6018,7 +6023,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#2a1014] via-[#15080a] to-[#070505]",
     blurb: "集结漫威英雄组队闯关的动作 RPG，支持四人合作。",
-    projectIds: ["mua-bundle-recomp", "marvel-ultimate-alliance-sp00nznet", "marvel-ultimate-alliance-fleurat"],
+    projectIds: ["mua-bundle-recomp", "marvel-ultimate-alliance-sp00nznet", "marvel-ultimate-alliance-fleurat", "marvel-ultimate-alliance-christopher0309"],
   },
   {
     slug: "lotr-two-towers",
@@ -6031,7 +6036,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1c2016] via-[#0f120b] to-[#050604]",
     blurb: "改编自电影的砍杀动作游戏，操控阿拉贡、莱戈拉斯与金雳。",
-    projectIds: ["lotr-two-towers-recomp", "lotr-two-towers-cgalibar", "lotr-two-towers-volverine-dude"],
+    projectIds: ["lotr-two-towers-recomp", "lotr-two-towers-cgalibar", "lotr-two-towers-volverine-dude", "lotr-two-towers-vracton"],
   },
   {
     slug: "daxter",
@@ -6070,7 +6075,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#101a2a] via-[#080f18] to-[#04060a]",
     blurb: "开放城市改装竞速，以街头赛事与深度车辆定制为核心。",
-    projectIds: ["nfsu2-recomp", "nfsu2-mac", "nfsu2-android-alt", "nfs-underground-2-th0mk", "nfs-underground-2-bastigamer128", "nfs-underground-2-sanyokkua", "nfs-underground-2-leonardo-ferioli", "nfs-underground-2-satriaranggaj", "nfs-underground-2-sasky828373", "nfs-underground-2-chaiwatsuksri2525-png", "nfs-underground-2-skin4ik123", "nfs-underground-2-chaiwatsuksri2525-png-2", "nfs-underground-2-daniiichan", "nfs-underground-2-lelios", "nfs-underground-2-mininxd", "nfs-underground-2-elmnt22", "nfs-underground-2-gangg111", "nfs-underground-2-icleyvin", "nfs-underground-2-haltcortez", "nfs-underground-2-undrgnd2", "nfs-underground-2-tebwritescode"],
+    projectIds: ["nfsu2-recomp", "nfsu2-mac", "nfsu2-android-alt", "nfs-underground-2-th0mk", "nfs-underground-2-bastigamer128", "nfs-underground-2-sanyokkua", "nfs-underground-2-leonardo-ferioli", "nfs-underground-2-satriaranggaj", "nfs-underground-2-sasky828373", "nfs-underground-2-chaiwatsuksri2525-png", "nfs-underground-2-skin4ik123", "nfs-underground-2-chaiwatsuksri2525-png-2", "nfs-underground-2-daniiichan", "nfs-underground-2-lelios", "nfs-underground-2-mininxd", "nfs-underground-2-elmnt22", "nfs-underground-2-gangg111", "nfs-underground-2-icleyvin", "nfs-underground-2-haltcortez", "nfs-underground-2-undrgnd2", "nfs-underground-2-tebwritescode", "nfs-underground-2-keduzbyte", "nfs-underground-2-manuelpllull"],
   },
   {
     slug: "bomberman-64-second-attack",
@@ -6187,7 +6192,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a2414] via-[#0e130b] to-[#050604]",
     blurb: "PSP 上的系列集大成作，追加 G 级任务与随从猫系统。",
-    projectIds: ["mhforever", "mhfu-recomp", "monster-hunter-freedom-unite-kiridor123"],
+    projectIds: ["mhforever", "mhfu-recomp", "monster-hunter-freedom-unite-kiridor123", "monster-hunter-freedom-unite-dwebb-ux"],
   },
   {
     slug: "god-of-war-ghost-of-sparta",
@@ -6226,7 +6231,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1c1c2a] via-[#0f0f18] to-[#05050a]",
     blurb: "Dreamcast 首发格斗名作，以武器对战与 8-way run 闻名。",
-    projectIds: ["voldorium"],
+    projectIds: ["voldorium", "soulcalibur-dreamcast-nagasekouichi"],
   },
   {
     slug: "space-channel-5",
@@ -6265,7 +6270,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a2436] via-[#0e131d] to-[#05070a]",
     blurb: "系列第二作改为迷宫探索与战车养成的玩法。",
-    projectIds: ["dw2-pc", "digimon-world-2-alexbeavs-ps1-ports", "digimon-world-2-emrah1818", "digimon-world-2-reverse-gamer"],
+    projectIds: ["dw2-pc", "digimon-world-2-alexbeavs-ps1-ports", "digimon-world-2-emrah1818", "digimon-world-2-reverse-gamer", "digimon-world-2-jkpet"],
   },
   {
     slug: "driver",
@@ -6343,7 +6348,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Axe,
     cover: "from-[#1a2a1a] via-[#0d150d] to-[#050805]",
     blurb: "系列首次加入地形高低差与乘骑，操虫棍与充能斧登场，并带来 G 级任务与随从猫。",
-    projectIds: ["mh4u-native", "monster-hunter-4-ultimate-klark231", "monster-hunter-4-ultimate-zaxparra22", "monster-hunter-4-ultimate-leofyf"],
+    projectIds: ["mh4u-native", "monster-hunter-4-ultimate-klark231", "monster-hunter-4-ultimate-zaxparra22", "monster-hunter-4-ultimate-leofyf", "monster-hunter-4-ultimate-g30vamv", "monster-hunter-4-ultimate-emcy3233", "monster-hunter-4-ultimate-klark231-2"],
   },
   {
     slug: "daytona-usa",
@@ -6369,7 +6374,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#2a2410] via-[#151208] to-[#070604]",
     blurb: "Pandemic 的开放世界破坏射击：接受阵营委托、呼叫空袭，并活捉朝鲜通缉牌上的目标。",
-    projectIds: ["mercenaries-recomp", "mercenaries-playground-of-destruction-locdown2311", "mercenaries-playground-of-destruction-fahze"],
+    projectIds: ["mercenaries-recomp", "mercenaries-playground-of-destruction-locdown2311", "mercenaries-playground-of-destruction-fahze", "mercenaries-playground-of-destruction-lxcybear"],
   },
   {
     slug: "mortal-kombat-shaolin-monks",
@@ -6382,7 +6387,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#2a1010] via-[#150808] to-[#070505]",
     blurb: "刘康与空佬的横版动作外传，以连招、环境处决与双人合作闯关为特色。",
-    projectIds: ["shaolin-monks-android", "mksm-recomp", "openshao", "mortal-kombat-shaolin-monks-rafli6373", "mortal-kombat-shaolin-monks-darkosxl", "mortal-kombat-shaolin-monks-ogmidway", "mortal-kombat-shaolin-monks-souzapereirad770-alt", "mortal-kombat-shaolin-monks-joaodvalexandre"],
+    projectIds: ["shaolin-monks-android", "mksm-recomp", "openshao", "mortal-kombat-shaolin-monks-rafli6373", "mortal-kombat-shaolin-monks-darkosxl", "mortal-kombat-shaolin-monks-ogmidway", "mortal-kombat-shaolin-monks-souzapereirad770-alt", "mortal-kombat-shaolin-monks-joaodvalexandre", "mortal-kombat-shaolin-monks-zaynnurzeng-rgb"],
   },
   {
     slug: "resident-evil-umbrella-chronicles",
@@ -6395,7 +6400,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#221c14] via-[#110e0a] to-[#060504]",
     blurb: "Wii 光枪轨道射击，从洋馆到安布雷拉总部，重新讲述公司兴衰与系列关键事件。",
-    projectIds: ["reuc-recomp"],
+    projectIds: ["reuc-recomp", "resident-evil-umbrella-chronicles-p01464483-bot"],
   },
   {
     slug: "lego-dimensions",
@@ -6434,7 +6439,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#102a3a] via-[#08151d] to-[#05080a]",
     blurb: "系列首次加入空中与水下赛道、车辆改装与第一人称视角，也是掌机联机竞速的代表作。",
-    projectIds: ["mk7-recomp", "mario-kart-7-sahilkdas", "mario-kart-7-xxxfq"],
+    projectIds: ["mk7-recomp", "mario-kart-7-sahilkdas", "mario-kart-7-xxxfq", "mario-kart-7-manoeast"],
   },
   {
     slug: "spirit-tracks",
@@ -6655,7 +6660,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#2a2010] via-[#151008] to-[#070604]",
     blurb: "古惑狼改用徒手格斗与「吞噬」泰坦巨兽的玩法，在七座岛屿上对抗新反派。",
-    projectIds: ["mojo-recomp", "crashott-pc", "crash-of-the-titans-talesaraujo", "crash-of-the-titans-porterfast96", "crash-of-the-titans-davidstron23"],
+    projectIds: ["mojo-recomp", "crashott-pc", "crash-of-the-titans-talesaraujo", "crash-of-the-titans-porterfast96", "crash-of-the-titans-davidstron23", "crash-of-the-titans-jaylikesbunda"],
   },
   {
     slug: "spider-man-2",
@@ -6720,7 +6725,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a0a1a] via-[#0d050d] to-[#050305]",
     blurb: "死或生系列登陆 Xbox 平台的首作，3D 格斗巅峰，经典对战舞台。",
-    projectIds: ["doa3-recomp", "dead-or-alive-3-parkerallan", "dead-or-alive-3-toniisound", "dead-or-alive-3-wannamingo", "dead-or-alive-3-danimanx"],
+    projectIds: ["doa3-recomp", "dead-or-alive-3-parkerallan", "dead-or-alive-3-toniisound", "dead-or-alive-3-wannamingo", "dead-or-alive-3-danimanx", "dead-or-alive-3-nagasekouichi"],
   },
   {
     slug: "crimson-skies",
@@ -6902,7 +6907,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1a2a] via-[#0d0d15] to-[#050508]",
     blurb: "系列首次以自定义角色与多人联机为核心，围绕堕天使与星之结晶展开冒险。",
-    projectIds: ["dq9-recompiled", "dragon-quest-ix-dqix", "dragon-quest-ix-dq9-remastered"],
+    projectIds: ["dq9-recompiled", "dragon-quest-ix-dqix", "dragon-quest-ix-dq9-remastered", "dragon-quest-ix-jiplay"],
   },
   {
     slug: "castlevania-dawn-of-sorrow",
@@ -7019,7 +7024,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#12352a] via-[#0a1a14] to-[#050807]",
     blurb: "SNES 上的系列巅峰，以光与暗两个海拉鲁、丰富的道具解谜与线性叙事奠定 2D 塞尔达模板。",
-    projectIds: ["moonpearl", "alttp-snes-recomp", "a-link-to-the-past-jimmyglasscock", "a-link-to-the-past-sp00nznet"],
+    projectIds: ["moonpearl", "alttp-snes-recomp", "a-link-to-the-past-jimmyglasscock", "a-link-to-the-past-sp00nznet", "a-link-to-the-past-aitorcachero"],
   },
   {
     slug: "sonic-adventure-2-battle",
@@ -7084,7 +7089,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Axe,
     cover: "from-[#2a2410] via-[#151208] to-[#070604]",
     blurb: "操控巨型怪兽与机器人拆毁城市的 3D 竞技场格斗，可抓起路灯当武器、攀爬大楼回复能量。",
-    projectIds: ["war-of-the-monsters-recomp", "wotm-android", "war-of-the-monsters-scruffy10k", "war-of-the-monsters-sightama"],
+    projectIds: ["war-of-the-monsters-recomp", "wotm-android", "war-of-the-monsters-scruffy10k", "war-of-the-monsters-sightama", "war-of-the-monsters-shaunypnz"],
   },
   {
     slug: "resident-evil-outbreak",
@@ -7682,7 +7687,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#10222a] via-[#08131a] to-[#05080a]",
     blurb: "极限滑雪系列的第二作，以夸张特技、Uber Trick 与角色成长为核心，节奏明快。",
-    projectIds: ["ssx-tricky-recomp", "open-tricky", "ssx-tricky-pc", "ssx-tricky-ssxdecomp", "ssx-tricky-xador19", "ssx-tricky-heatmzr"],
+    projectIds: ["ssx-tricky-recomp", "open-tricky", "ssx-tricky-pc", "ssx-tricky-ssxdecomp", "ssx-tricky-xador19", "ssx-tricky-heatmzr", "ssx-tricky-zangetsu-sama"],
   },
   {
     slug: "the-sims",
@@ -7786,7 +7791,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#10141a] via-[#080a0d] to-[#050505]",
     blurb: "以「子弹时间」闻名的第三人称射击，用漫画分镜叙事讲述警察佩恩的复仇故事。",
-    projectIds: ["max-payne-recomp", "max-payne-mac", "max-payne-orktes", "max-payne-endmgs"],
+    projectIds: ["max-payne-recomp", "max-payne-mac", "max-payne-orktes", "max-payne-endmgs", "max-payne-igiteam"],
   },
   {
     slug: "resident-evil-3",
@@ -8176,7 +8181,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a140e] via-[#0e0a07] to-[#050302]",
     blurb: "EA 发行的街头足球系列第四作，主打花式技巧与 5v5 小型场地对战。",
-    projectIds: ["fifa-street-recomp", "fifa-street-kurkobein112-bit", "fifa-street-dzakyraf", "fifa-street-n3d1117", "fifa-street-whoismonesh", "fifa-street-justin-koerner", "fifa-street-ismaelgansonre"],
+    projectIds: ["fifa-street-recomp", "fifa-street-kurkobein112-bit", "fifa-street-dzakyraf", "fifa-street-n3d1117", "fifa-street-whoismonesh", "fifa-street-justin-koerner", "fifa-street-ismaelgansonre", "fifa-street-furqanagwan", "fifa-street-ken5998"],
   },
   {
     slug: "draconus",
@@ -8592,7 +8597,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#180a0a] via-[#0c0505] to-[#040202]",
     blurb: "Capcom 生化危机六线交织，Switch 版通过 NVN→Vulkan 静态重编译原生移植 Android。",
-    projectIds: ["re6-recomp", "resident-evil-6-lucasfrasco104-rgb"],
+    projectIds: ["re6-recomp", "resident-evil-6-lucasfrasco104-rgb", "resident-evil-6-boolymonchinese"],
   },
   {
     slug: "resident-evil-gaiden",
@@ -8657,7 +8662,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#0a1a14] via-[#050e0a] to-[#020604]",
     blurb: "GBA 宝可梦第三世代强化版，GBARecomp 框架验证项目，静态重编译至 Windows。",
-    projectIds: ["emerald-recomp", "pokemon-emerald-hctrrb", "pokemon-emerald-dnllnoe", "pokemon-emerald-christinebaker1212-hash", "pokemon-emerald-uehlbran", "pokemon-emerald-extremestonegg"],
+    projectIds: ["emerald-recomp", "pokemon-emerald-hctrrb", "pokemon-emerald-dnllnoe", "pokemon-emerald-christinebaker1212-hash", "pokemon-emerald-uehlbran", "pokemon-emerald-extremestonegg", "pokemon-emerald-lunchbox951", "pokemon-emerald-luminais73"],
   },
   {
     slug: "fire-red-leaf-green",
@@ -8670,7 +8675,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#1a0a0a] via-[#0e0505] to-[#060202]",
     blurb: "GBA 红/绿初代复刻，同一 repo 内 FireRed + LeafGreen 双变体通过 add_gba_variant CMake 函数生成。",
-    projectIds: ["fire-red-leaf-green-recomp", "fire-red-leaf-green-notaxeltv"],
+    projectIds: ["fire-red-leaf-green-recomp", "fire-red-leaf-green-notaxeltv", "fire-red-leaf-green-capituloextra2026-del", "fire-red-leaf-green-felipendelicia"],
   },
   {
     slug: "pokemon-scarlet-violet",
@@ -8696,7 +8701,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#0a1818] via-[#051010] to-[#020808]",
     blurb: "SNES 首发旗舰横版平台跳跃，SNESRecomp 框架静态重编译 PC，自适应宽屏 + 同时双人 + MSU-1。",
-    projectIds: ["super-mario-world-recomp", "super-mario-world-kasugaayumu67", "super-mario-world-jajdp", "super-mario-world-gabrielbigardi", "super-mario-world-masterplusalt"],
+    projectIds: ["super-mario-world-recomp", "super-mario-world-kasugaayumu67", "super-mario-world-jajdp", "super-mario-world-gabrielbigardi", "super-mario-world-masterplusalt", "super-mario-world-marciliofilho"],
   },
   {
     slug: "final-fantasy-xiii-2",
@@ -8891,7 +8896,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#101820] via-[#080e14] to-[#03050a]",
     blurb: "Rockstar HD 时代自由城，Niko Bellic 东欧移民故事，Xbox 360→PC 静态重编译。",
-    projectIds: ["gta-iv-recomp", "gta4-liberty-recomp", "gta4-reliberty", "gta-iv-awis13", "gta-iv-koreanseats1", "gta-iv-itzzace", "gta-iv-gaetanvigner", "gta-iv-deivid22srk", "gta-iv-solid7s", "gta-iv-haha2345", "gta-iv-kamilovnazar3-ui"],
+    projectIds: ["gta-iv-recomp", "gta4-liberty-recomp", "gta4-reliberty", "gta-iv-awis13", "gta-iv-koreanseats1", "gta-iv-itzzace", "gta-iv-gaetanvigner", "gta-iv-deivid22srk", "gta-iv-solid7s", "gta-iv-haha2345", "gta-iv-kamilovnazar3-ui", "gta-iv-jauidev"],
   },
   {
     slug: "borderlands-2",
@@ -9151,7 +9156,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "EA 指环王角色扮演，原创角色在魔戒世界观中参与索隆之战，TheBozos BozoEngine PS2→PC。",
-    projectIds: ["tlotr-tta-recomp", "lord-of-the-rings-third-age-revan67"],
+    projectIds: ["tlotr-tta-recomp", "lord-of-the-rings-third-age-revan67", "lord-of-the-rings-third-age-usaginoyami"],
   },
   {
     slug: "steambot-chronicles",
@@ -9411,7 +9416,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a1a2a] via-[#050d14] to-[#020508]",
     blurb: "Kinect 体感滑板竞速，Wii《索尼克滑板》的续作，如今可用手柄在 PC 与 Android 上玩。",
-    projectIds: ["sonic-free-riders-recomp", "sonic-free-riders-my-appimages"],
+    projectIds: ["sonic-free-riders-recomp", "sonic-free-riders-my-appimages", "sonic-free-riders-mymes1"],
   },
   {
     slug: "burnout-2",
@@ -9606,7 +9611,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#141418] via-[#0a0a0e] to-[#040405]",
     blurb: "马力欧系列的暴力足球，必杀射门与粗野犯规并存。",
-    projectIds: ["strikers-pc", "sms-strikers-recomp", "super-mario-strikers-yannicksuter", "super-mario-strikers-ylports", "super-mario-strikers-tomasguzman2609-crypto", "super-mario-strikers-penguinjanator", "super-mario-strikers-zbastian22", "super-mario-strikers-chrissotraidis", "super-mario-strikers-chrissotraidis-2"],
+    projectIds: ["strikers-pc", "sms-strikers-recomp", "super-mario-strikers-yannicksuter", "super-mario-strikers-ylports", "super-mario-strikers-tomasguzman2609-crypto", "super-mario-strikers-penguinjanator", "super-mario-strikers-zbastian22", "super-mario-strikers-chrissotraidis", "super-mario-strikers-chrissotraidis-2", "super-mario-strikers-jbcgames"],
   },
   {
     slug: "monster-hunter-portable-3rd",
@@ -9879,7 +9884,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#2a1233] via-[#15091a] to-[#070308]",
     blurb: "系列规模最大的一作，三座城市与帮派、健身、飞行学校等系统。",
-    projectIds: ["gta-sa-ps2", "gta-san-andreas-noext", "gta-san-andreas-cheatoofficial", "gta-san-andreas-nagaa95", "gta-san-andreas-just-luis", "gta-san-andreas-jesusokay"],
+    projectIds: ["gta-sa-ps2", "gta-san-andreas-noext", "gta-san-andreas-cheatoofficial", "gta-san-andreas-nagaa95", "gta-san-andreas-just-luis", "gta-san-andreas-jesusokay", "gta-san-andreas-codepdbh"],
   },
   {
     slug: "mega-man-64",
@@ -9944,7 +9949,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a0f1a] via-[#05070e] to-[#020305]",
     blurb: "系列转向街头改装与夜景竞速的一作，奠定后续风格。",
-    projectIds: ["nfsu1-recomp", "nfs-underground-2-mpjsilva", "nfs-underground-2-haidegger22", "nfs-underground-dr-89", "nfs-underground-wannamingo", "nfs-underground-sanyokkua"],
+    projectIds: ["nfsu1-recomp", "nfs-underground-2-mpjsilva", "nfs-underground-2-haidegger22", "nfs-underground-dr-89", "nfs-underground-wannamingo", "nfs-underground-sanyokkua", "nfs-underground-ruslan-k"],
   },
   {
     slug: "road-rash-64",
@@ -10048,7 +10053,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "红警 2 与其资料片尤里的复仇静态重编译。",
-    projectIds: ["command-conquer-red-alert-2", "ra2-engine-android", "command-conquer-red-alert-2-margelenders", "command-conquer-red-alert-2-badrig217", "command-conquer-red-alert-2-shietgrupe-cpu13"],
+    projectIds: ["command-conquer-red-alert-2", "ra2-engine-android", "command-conquer-red-alert-2-margelenders", "command-conquer-red-alert-2-badrig217", "command-conquer-red-alert-2-shietgrupe-cpu13", "command-conquer-red-alert-2-pepepondo"],
   },
   {
     slug: "asuras-wrath",
@@ -10373,7 +10378,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#101418] via-[#080a0c] to-[#030405]",
     blurb: "ReXGlue 重编译，操作与地图完整保留。",
-    projectIds: ["skate-2", "skate2-rust", "skate-2-cookingwithsimon", "skate-2-elcompastreaming18-svg", "skate-2-zenotama"],
+    projectIds: ["skate-2", "skate2-rust", "skate-2-cookingwithsimon", "skate-2-elcompastreaming18-svg", "skate-2-zenotama", "skate-2-johnprogramming1"],
   },
   {
     slug: "007-agent-under-fire",
@@ -10516,7 +10521,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#101418] via-[#080a0c] to-[#030405]",
     blurb: "Xbox 360 版原生移植，重点在稳定与性能。",
-    projectIds: ["wwe-2k14", "wwe2k14-recomp", "wwe-2k14-promethendev", "wwe-2k14-itsbybanshee", "wwe-2k14-waidan2232"],
+    projectIds: ["wwe-2k14", "wwe2k14-recomp", "wwe-2k14-promethendev", "wwe-2k14-itsbybanshee", "wwe-2k14-waidan2232", "wwe-2k14-unknuwprojects"],
   },
   {
     slug: "mortal-kombat-vs-dc-universe",
@@ -10581,7 +10586,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "街机版重编译，法拉利与漂移手感原味。",
-    projectIds: ["outrun-2", "outrun2-decomp", "outrun-2-jcchikikomori"],
+    projectIds: ["outrun-2", "outrun2-decomp", "outrun-2-jcchikikomori", "outrun-2-kristenadd"],
   },
   {
     slug: "ssx-2012",
@@ -10646,7 +10651,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 360 版重编译，支持宽屏。",
-    projectIds: ["crash-mind-over-mutant"],
+    projectIds: ["crash-mind-over-mutant", "crash-mind-over-mutant-jaylikesbunda"],
   },
   {
     slug: "bourne-conspiracy",
@@ -10724,7 +10729,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#101418] via-[#080a0c] to-[#030405]",
     blurb: "Xbox 360 版原生移植。",
-    projectIds: ["wwe-smackdown-vs-raw-2010"],
+    projectIds: ["wwe-smackdown-vs-raw-2010", "wwe-smackdown-vs-raw-2010-jason02gabriel"],
   },
   {
     slug: "chaves-kart",
@@ -10789,7 +10794,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#0a1410] via-[#050a08] to-[#020403]",
     blurb: "GBA 原创塞尔达，重编译并支持宽屏。",
-    projectIds: ["zelda-the-minish-cap", "zelda-the-minish-cap-hayatog", "zelda-the-minish-cap-raposomiguel50", "zelda-the-minish-cap-andrepianco", "zelda-the-minish-cap-genissonemilio", "zelda-the-minish-cap-argoxdevs", "zelda-the-minish-cap-matguitarist"],
+    projectIds: ["zelda-the-minish-cap", "zelda-the-minish-cap-hayatog", "zelda-the-minish-cap-raposomiguel50", "zelda-the-minish-cap-andrepianco", "zelda-the-minish-cap-genissonemilio", "zelda-the-minish-cap-argoxdevs", "zelda-the-minish-cap-matguitarist", "zelda-the-minish-cap-anibalzarate117"],
   },
   {
     slug: "sonic-the-hedgehog-2",
@@ -11179,7 +11184,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "MD 初代重编译，原生 16:9。",
-    projectIds: ["sonic-the-hedgehog", "sonic-the-hedgehog-iammrunemployed", "sonic-the-hedgehog-gaster0215"],
+    projectIds: ["sonic-the-hedgehog", "sonic-the-hedgehog-iammrunemployed", "sonic-the-hedgehog-gaster0215", "sonic-the-hedgehog-squirtledev"],
   },
   {
     slug: "tomba-2",
@@ -11218,7 +11223,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#0a1410] via-[#050a08] to-[#020403]",
     blurb: "GC 原版重编译，cel-shading 渲染保留。",
-    projectIds: ["wind-waker", "wind-waker-pc-native", "wind-waker-deepsea", "wind-waker-mstan"],
+    projectIds: ["wind-waker", "wind-waker-pc-native", "wind-waker-deepsea", "wind-waker-mstan", "wind-waker-coye2"],
   },
   {
     slug: "skyward-sword-hd",
@@ -11361,7 +11366,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "系列最全角色阵容，PS2 版重编译。",
-    projectIds: ["dbz-budokai-tenkaichi-3", "bt3-pc-port", "dbz-budokai-tenkaichi-3-just-luis", "dbz-budokai-tenkaichi-3-sliu772", "dbz-budokai-tenkaichi-3-enryutddxd"],
+    projectIds: ["dbz-budokai-tenkaichi-3", "bt3-pc-port", "dbz-budokai-tenkaichi-3-just-luis", "dbz-budokai-tenkaichi-3-sliu772", "dbz-budokai-tenkaichi-3-enryutddxd", "dbz-budokai-tenkaichi-3-dfdx047"],
   },
   {
     slug: "spikeout",
@@ -11543,7 +11548,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "SNES 版原生移植，宽屏与高帧率。",
-    projectIds: ["illusion-of-gaia"],
+    projectIds: ["illusion-of-gaia", "illusion-of-gaia-benexdrake"],
   },
   {
     slug: "ace-combat-infinity",
@@ -11634,7 +11639,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 360 版重编译，双人合作保留。",
-    projectIds: ["the-legend-of-spyro-dawn-of-the-dragon"],
+    projectIds: ["the-legend-of-spyro-dawn-of-the-dragon", "the-legend-of-spyro-dawn-of-the-dragon-starkka15"],
   },
   {
     slug: "super-mario-advance-4",
@@ -12895,7 +12900,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "面向 Android 的原生移植，含 Custom Track 支持。",
-    projectIds: ["mario-kart-wii", "redshell-linux", "mario-kart-wii-patchzyy", "mario-kart-wii-ethanseagull", "mario-kart-wii-snailspeed3", "mario-kart-wii-doldecomp"],
+    projectIds: ["mario-kart-wii", "redshell-linux", "mario-kart-wii-patchzyy", "mario-kart-wii-ethanseagull", "mario-kart-wii-snailspeed3", "mario-kart-wii-doldecomp", "mario-kart-wii-sirwinstonchurchillthefirst"],
   },
   {
     slug: "dragons-crown-pro",
@@ -12934,7 +12939,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "PS2 版原生移植，特技与赛道保留。",
-    projectIds: ["downhill-domination", "downhill-domination-pc", "downhill-domination-ekansh28", "downhill-domination-soutzzx", "downhill-domination-marmota94", "downhill-domination-aquinoalejandro", "downhill-domination-aldoganper9-sketch", "downhill-domination-lngadesupport", "downhill-domination-ribeirogustav"],
+    projectIds: ["downhill-domination", "downhill-domination-pc", "downhill-domination-ekansh28", "downhill-domination-soutzzx", "downhill-domination-marmota94", "downhill-domination-aquinoalejandro", "downhill-domination-aldoganper9-sketch", "downhill-domination-lngadesupport", "downhill-domination-ribeirogustav", "downhill-domination-keduzbyte"],
   },
   {
     slug: "cod-black-ops-2",
@@ -12947,7 +12952,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 360 版重编译，僵尸模式可玩。",
-    projectIds: ["cod-black-ops-2", "bo2-android", "cod-black-ops-2-hderick"],
+    projectIds: ["cod-black-ops-2", "bo2-android", "cod-black-ops-2-hderick", "cod-black-ops-2-spartansprm", "cod-black-ops-2-hughbertmungus"],
   },
   {
     slug: "colin-mcrae-rally-2",
@@ -12960,7 +12965,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "SDL3 原生移植，车损与天气保留。",
-    projectIds: ["colin-mcrae-rally-2", "colin-mcrae-rally-2-alexbeavs-ps1-ports", "colin-mcrae-rally-2-cmr2decomp", "colin-mcrae-rally-2-pablocpas", "colin-mcrae-rally-2-ralentirunjour", "colin-mcrae-rally-2-dr-89", "colin-mcrae-rally-2-lenaware-works"],
+    projectIds: ["colin-mcrae-rally-2", "colin-mcrae-rally-2-alexbeavs-ps1-ports", "colin-mcrae-rally-2-cmr2decomp", "colin-mcrae-rally-2-pablocpas", "colin-mcrae-rally-2-ralentirunjour", "colin-mcrae-rally-2-dr-89", "colin-mcrae-rally-2-lenaware-works", "colin-mcrae-rally-2-smok8"],
   },
   {
     slug: "odin-sphere-leifthrasir",
@@ -13077,7 +13082,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS4 版原生移植，重力滑翔保留。",
-    projectIds: ["gravity-rush-2", "gr2-pc", "gravity-rush-2-prathewsh", "gravity-rush-2-fur1ousgeorge"],
+    projectIds: ["gravity-rush-2", "gr2-pc", "gravity-rush-2-prathewsh", "gravity-rush-2-fur1ousgeorge", "gravity-rush-2-usetut4"],
   },
   {
     slug: "virtua-racing",
@@ -13129,7 +13134,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Wii U 版原生移植，联机功能有限。",
-    projectIds: ["splatoon", "splatoon-1-pc", "splatoon-nmqx", "splatoon-cpstest-tech", "splatoon-lowserzeditexe-lab"],
+    projectIds: ["splatoon", "splatoon-1-pc", "splatoon-nmqx", "splatoon-cpstest-tech", "splatoon-lowserzeditexe-lab", "splatoon-burnet01"],
   },
   {
     slug: "crash-twinsanity",
@@ -13155,7 +13160,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#2a1206] via-[#150903] to-[#080402]",
     blurb: "面向 Meta Quest 的原生移植，支持 VR 视角。",
-    projectIds: ["super-mario-galaxy", "galaxy-native", "smg-macos", "super-mario-galaxy-im-monee", "super-mario-galaxy-danielnuld", "super-mario-galaxy-robinvrl", "super-mario-galaxy-smgcommunity"],
+    projectIds: ["super-mario-galaxy", "galaxy-native", "smg-macos", "super-mario-galaxy-im-monee", "super-mario-galaxy-danielnuld", "super-mario-galaxy-robinvrl", "super-mario-galaxy-smgcommunity", "super-mario-galaxy-sirwinstonchurchillthefirst"],
   },
   {
     slug: "saints-row",
@@ -13168,7 +13173,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 360 版重编译，帮派系统保留。",
-    projectIds: ["saints-row", "saints-row-sp00nznet", "saints-row-lewis-allen-2001", "saints-row-kikamitrsh22", "saints-row-otavix010", "saints-row-youlax"],
+    projectIds: ["saints-row", "saints-row-sp00nznet", "saints-row-lewis-allen-2001", "saints-row-kikamitrsh22", "saints-row-otavix010", "saints-row-youlax", "saints-row-ken5998"],
   },
   {
     slug: "star-wars-episode-iii",
@@ -13961,7 +13966,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS4 重制版原生移植，直接运行原版 x86-64 代码。",
-    projectIds: ["tlou-remastered", "tlou-remastered-seralliser", "tlou-remastered-matheusflodal-cpu", "tlou-remastered-nathanarend", "tlou-remastered-marco2000xboxbrasil", "tlou-remastered-guistevan", "tlou-remastered-mrinterbugs", "tlou-remastered-kiedrola", "tlou-remastered-updeshxp", "tlou-remastered-feiyunwill", "tlou-remastered-erickmendes22", "tlou-remastered-zfitness"],
+    projectIds: ["tlou-remastered", "tlou-remastered-seralliser", "tlou-remastered-matheusflodal-cpu", "tlou-remastered-nathanarend", "tlou-remastered-marco2000xboxbrasil", "tlou-remastered-guistevan", "tlou-remastered-mrinterbugs", "tlou-remastered-kiedrola", "tlou-remastered-updeshxp", "tlou-remastered-feiyunwill", "tlou-remastered-erickmendes22", "tlou-remastered-zfitness", "tlou-remastered-deadlynch"],
   },
   {
     slug: "the-order-1886",
@@ -14091,7 +14096,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "双人分屏街机竞速，基于反编译重写。",
-    projectIds: ["outrunners", "outrunners-cheviman", "outrunners-misterpezz82", "outrunners-jjburtenshaw", "outrunners-0skarzer0"],
+    projectIds: ["outrunners", "outrunners-cheviman", "outrunners-misterpezz82", "outrunners-jjburtenshaw", "outrunners-0skarzer0", "outrunners-totalfear"],
   },
   {
     slug: "pokemon-xd",
@@ -14117,7 +14122,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "Wii U 版静态重编译，八人乱斗保留。",
-    projectIds: ["smash-4-wii-u"],
+    projectIds: ["smash-4-wii-u", "smash-4-wii-u-whitsuperabundant782"],
   },
   {
     slug: "wangan-midnight-3dx",
@@ -14143,7 +14148,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "PS2 版重编译，三城街区与改装系统保留。",
-    projectIds: ["midnight-club-3", "midnight-club-3-znxee"],
+    projectIds: ["midnight-club-3", "midnight-club-3-znxee", "midnight-club-3-jothat4-rgb"],
   },
   {
     slug: "fire-emblem-fates",
@@ -14156,7 +14161,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "3DS 双版本静态重编译，支援与结婚系统保留。",
-    projectIds: ["fire-emblem-fates", "fire-emblem-fates-suuumiii", "fire-emblem-fates-ft775"],
+    projectIds: ["fire-emblem-fates", "fire-emblem-fates-suuumiii", "fire-emblem-fates-ft775", "fire-emblem-fates-francesqwo"],
   },
   {
     slug: "morrowind",
@@ -14338,7 +14343,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "1998 年电影化平台冒险，基于 SDL2 的原生移植。",
-    projectIds: ["heart-of-darkness", "heart-of-darkness-alexbeavs-ps1-ports", "heart-of-darkness-mxvisor", "heart-of-darkness-realtommygreen"],
+    projectIds: ["heart-of-darkness", "heart-of-darkness-alexbeavs-ps1-ports", "heart-of-darkness-mxvisor", "heart-of-darkness-realtommygreen", "heart-of-darkness-paer76"],
   },
   {
     slug: "star-wars-dark-forces",
@@ -14494,7 +14499,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#2a1206] via-[#150903] to-[#080402]",
     blurb: "DC 版静态重编译，枢纽世界与 Chao 养成保留。",
-    projectIds: ["sonic-adventure", "sonic-adventure-dc-decomp", "sonic-adventure-reshaped", "sonic-adventure-consolesplayingconsoles"],
+    projectIds: ["sonic-adventure", "sonic-adventure-dc-decomp", "sonic-adventure-reshaped", "sonic-adventure-consolesplayingconsoles", "sonic-adventure-kolliuwu"],
   },
   {
     slug: "paper-mario",
@@ -14507,7 +14512,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#2a1206] via-[#150903] to-[#080402]",
     blurb: "N64 纸片风格 RPG，重编译后支持宽屏。",
-    projectIds: ["paper-mario", "super-paper-mario-pc", "paper-mario-pc-upload", "paper-mario-harbourmasters", "paper-mario-chrissotraidis", "paper-mario-n64hub", "paper-mario-smcgames", "paper-mario-zandengoff", "paper-mario-idhmuch10", "paper-mario-zeroz41", "paper-mario-grien25", "paper-mario-gonzobot", "paper-mario-bsinky"],
+    projectIds: ["paper-mario", "super-paper-mario-pc", "paper-mario-pc-upload", "paper-mario-harbourmasters", "paper-mario-chrissotraidis", "paper-mario-n64hub", "paper-mario-smcgames", "paper-mario-zandengoff", "paper-mario-idhmuch10", "paper-mario-zeroz41", "paper-mario-grien25", "paper-mario-gonzobot", "paper-mario-bsinky", "paper-mario-rebelancap"],
   },
   {
     slug: "killer-instinct",
@@ -14611,7 +14616,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "PS1 版静态重编译，双碟赛事与调校保留。",
-    projectIds: ["gran-turismo-2", "gt2-multi", "gt2-decomp", "gran-turismo-2-vulob1", "gran-turismo-2-vulob1-2", "gran-turismo-2-phantasmproject", "gran-turismo-2-orcastrike777", "gran-turismo-2-subhanhabib"],
+    projectIds: ["gran-turismo-2", "gt2-multi", "gt2-decomp", "gran-turismo-2-vulob1", "gran-turismo-2-vulob1-2", "gran-turismo-2-phantasmproject", "gran-turismo-2-orcastrike777", "gran-turismo-2-subhanhabib", "gran-turismo-2-librehaptics"],
   },
   {
     slug: "gran-turismo-6",
@@ -14676,7 +14681,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#2a1206] via-[#150903] to-[#080402]",
     blurb: "载具建造玩法，Xbox 360 版重编译。",
-    projectIds: ["banjo-nuts-bolts", "banjo-nuts-bolts-etonedemid"],
+    projectIds: ["banjo-nuts-bolts", "banjo-nuts-bolts-etonedemid", "banjo-nuts-bolts-modernik", "banjo-nuts-bolts-cadenkalez", "banjo-nuts-bolts-moudoux"],
   },
   {
     slug: "jet-set-radio",
@@ -14819,7 +14824,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "Switch 版静态重编译，全语音与多结局保留。",
-    projectIds: ["tsukihime"],
+    projectIds: ["tsukihime", "tsukihime-waffle631"],
   },
   {
     slug: "p3fes",
@@ -15144,7 +15149,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Neo Geo 版静态重编译，双人合作保留。",
-    projectIds: ["metal-slug", "metal-slug-sp00nznet", "metal-slug-tzeentchnet"],
+    projectIds: ["metal-slug", "metal-slug-sp00nznet", "metal-slug-tzeentchnet", "metal-slug-noedgelordcringe-png"],
   },
   {
     slug: "street-fighter-alpha-2",
@@ -15196,7 +15201,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#2a1206] via-[#150903] to-[#080402]",
     blurb: "SNES 版重编译，冲刺与装甲升级保留。",
-    projectIds: ["mega-man-x", "mega-man-x-team-resurgent", "mega-man-x-wootbeer", "mega-man-x-crispybuns"],
+    projectIds: ["mega-man-x", "mega-man-x-team-resurgent", "mega-man-x-wootbeer", "mega-man-x-crispybuns", "mega-man-x-ahoin001"],
   },
   {
     slug: "crash-team-racing",
@@ -15209,7 +15214,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "顽皮狗打造的卡丁车竞速，反编译后原生重写，支持宽屏与高帧率。",
-    projectIds: ["crash-team-racing", "ctr-static-recomp", "ctr-rs", "crash-team-racing-zando95", "crash-team-racing-lorenzoalfaro", "crash-team-racing-jajdp", "crash-team-racing-alihkhawaher", "crash-team-racing-nyperyuhgard"],
+    projectIds: ["crash-team-racing", "ctr-static-recomp", "ctr-rs", "crash-team-racing-zando95", "crash-team-racing-lorenzoalfaro", "crash-team-racing-jajdp", "crash-team-racing-alihkhawaher", "crash-team-racing-nyperyuhgard", "crash-team-racing-draco892", "crash-team-racing-johnsheppardsga", "crash-team-racing-chrissotraidis"],
   },
   {
     slug: "sly-cooper",
@@ -15222,7 +15227,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "通过逆向工程重建的可玩 PC 移植，潜行与盗窃关卡完整。",
-    projectIds: ["sly-cooper", "open-thievius-pc", "sly-cooper-theonlyzac", "sly-cooper-openthievius", "sly-cooper-slopinator99", "sly-cooper-jidoc01", "sly-cooper-0xleathery", "sly-cooper-komasia", "sly-cooper-907470"],
+    projectIds: ["sly-cooper", "open-thievius-pc", "sly-cooper-theonlyzac", "sly-cooper-openthievius", "sly-cooper-slopinator99", "sly-cooper-jidoc01", "sly-cooper-0xleathery", "sly-cooper-komasia", "sly-cooper-907470", "sly-cooper-redlambert"],
   },
   {
     slug: "test-drive-unlimited",
@@ -15235,7 +15240,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "瓦胡岛开放世界驾驶，开源移植保留车辆与赛事系统。",
-    projectIds: ["test-drive-unlimited", "test-drive-unlimited-gaetanvigner", "test-drive-unlimited-testdriveupgrade", "test-drive-unlimited-andrewgdx"],
+    projectIds: ["test-drive-unlimited", "test-drive-unlimited-gaetanvigner", "test-drive-unlimited-testdriveupgrade", "test-drive-unlimited-andrewgdx", "test-drive-unlimited-szubiennica"],
   },
   {
     slug: "serial-experiments-lain",
@@ -15729,7 +15734,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "360 版重编译，另附 PS5 版本计划。",
-    projectIds: ["naughty-bear"],
+    projectIds: ["naughty-bear", "naughty-bear-deivid22srk"],
   },
   {
     slug: "ea-sports-mma",
@@ -15768,7 +15773,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "360 版静态重编译，红黑共生体双路线保留。",
-    projectIds: ["spider-man-web-of-shadows", "smwos-mobile", "spider-man-web-of-shadows-nazatric"],
+    projectIds: ["spider-man-web-of-shadows", "smwos-mobile", "spider-man-web-of-shadows-nazatric", "spider-man-web-of-shadows-osw4ldd"],
   },
   {
     slug: "kingdom-under-fire-circle-of-doom",
@@ -15846,7 +15851,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS2 版基于反编译的原生移植，SDL3 渲染。",
-    projectIds: ["crash-bandicoot-wrath-of-cortex", "crashwoc-ps2-decomp", "crash-woc-gc-decomp", "crash-bandicoot-wrath-of-cortex-sebaz07", "crash-bandicoot-wrath-of-cortex-miguel0827", "crash-bandicoot-wrath-of-cortex-shendyvisual07-eng"],
+    projectIds: ["crash-bandicoot-wrath-of-cortex", "crashwoc-ps2-decomp", "crash-woc-gc-decomp", "crash-bandicoot-wrath-of-cortex-sebaz07", "crash-bandicoot-wrath-of-cortex-miguel0827", "crash-bandicoot-wrath-of-cortex-shendyvisual07-eng", "crash-bandicoot-wrath-of-cortex-shendyvisual07-eng-2"],
   },
   {
     slug: "shrek-smash-n-crash-racing",
@@ -16249,7 +16254,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "N64 初代重编译，四人乱斗与道具保留。",
-    projectIds: ["super-smash-bros", "super-smash-bros-sonicdcer", "super-smash-bros-rockenrooster", "super-smash-bros-nvd123-yt", "super-smash-bros-techprogabe", "super-smash-bros-mayo1970", "super-smash-bros-team-resurgent", "super-smash-bros-astelmach20"],
+    projectIds: ["super-smash-bros", "super-smash-bros-sonicdcer", "super-smash-bros-rockenrooster", "super-smash-bros-nvd123-yt", "super-smash-bros-techprogabe", "super-smash-bros-mayo1970", "super-smash-bros-team-resurgent", "super-smash-bros-astelmach20", "super-smash-bros-kikweeisw2012"],
   },
   {
     slug: "super-mario-64",
@@ -16262,7 +16267,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#2a1206] via-[#150903] to-[#080402]",
     blurb: "N64 3D 平台经典，静态重编译并支持浏览器运行。",
-    projectIds: ["super-mario-64", "sm64-js", "super-mario-64-harbourmasters", "super-mario-64-coop-deluxe", "super-mario-64-sebastienbreton", "super-mario-64-sahilkdas", "super-mario-64-n64decomp", "super-mario-64-edsonfreeman02-byte", "super-mario-64-sm64-port", "super-mario-64-crapbass", "super-mario-64-luigithejokesteralvarez", "super-mario-64-andrewnakas"],
+    projectIds: ["super-mario-64", "sm64-js", "super-mario-64-harbourmasters", "super-mario-64-coop-deluxe", "super-mario-64-sebastienbreton", "super-mario-64-sahilkdas", "super-mario-64-n64decomp", "super-mario-64-edsonfreeman02-byte", "super-mario-64-sm64-port", "super-mario-64-crapbass", "super-mario-64-luigithejokesteralvarez", "super-mario-64-andrewnakas", "super-mario-64-ronyxdumb", "super-mario-64-vitkkk"],
   },
   {
     slug: "fight-night-champion",
@@ -16522,7 +16527,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS4 版静态重编译，Apple Silicon 与 Metal 原生渲染。",
-    projectIds: ["bloodborne", "bloodborne-deadinside28", "bloodborne-yharnam-hunters", "bloodborne-bloodborne-native", "bloodborne-bettercodegoblin", "bloodborne-ifjy", "bloodborne-godlyfast", "bloodborne-thiago-stein", "bloodborne-wixeria", "bloodborne-bhuaysan", "bloodborne-ayozetr"],
+    projectIds: ["bloodborne", "bloodborne-deadinside28", "bloodborne-yharnam-hunters", "bloodborne-bloodborne-native", "bloodborne-bettercodegoblin", "bloodborne-ifjy", "bloodborne-godlyfast", "bloodborne-thiago-stein", "bloodborne-wixeria", "bloodborne-bhuaysan", "bloodborne-ayozetr", "bloodborne-saeedshow", "bloodborne-lucao019", "bloodborne-mojahedabushawish", "bloodborne-bmy"],
   },
   {
     slug: "persona-5-royal",
@@ -16795,7 +16800,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "360 版经 ReXGlue 重编译，在越狱 PS4 上原生运行。",
-    projectIds: ["max-payne-3", "max-payne-3-ios"],
+    projectIds: ["max-payne-3", "max-payne-3-ios", "max-payne-3-akoli-pilot", "max-payne-3-ihaideez"],
   },
   {
     slug: "dnd-tower-of-doom",
@@ -16938,7 +16943,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#101418] via-[#080a0c] to-[#030405]",
     blurb: "Wii 版静态重编译到 Linux，需自备光盘。",
-    projectIds: ["mario-super-sluggers"],
+    projectIds: ["mario-super-sluggers", "mario-super-sluggers-sirwinstonchurchillthefirst"],
   },
   {
     slug: "metal-slug-x",
@@ -16951,7 +16956,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS1 版静态重编译模板工程，需自备原盘。",
-    projectIds: ["metal-slug-x", "metal-slug-x-omegakatana92", "metal-slug-x-lleandrorodrigzz", "metal-slug-x-tzeentchnet", "metal-slug-x-almazproud"],
+    projectIds: ["metal-slug-x", "metal-slug-x-omegakatana92", "metal-slug-x-lleandrorodrigzz", "metal-slug-x-tzeentchnet", "metal-slug-x-almazproud", "metal-slug-x-technicallycomputers"],
   },
   {
     slug: "senjin-aleste",
@@ -18095,7 +18100,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "现代战争题材的 C&C：三国阵营、将军技能与经验升级，资料片加了九个挑战。",
-    projectIds: ["cnc-generals-zero-hour", "cnc-generals-zero-hour-theodorylabs"],
+    projectIds: ["cnc-generals-zero-hour", "cnc-generals-zero-hour-theodorylabs", "cnc-generals-zero-hour-dvcdsys"],
   },
   {
     slug: "ravenfield",
@@ -18485,7 +18490,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "圣剑传说系列异色作：以放置事件的非线性结构讲述玛娜之树的哀歌。",
-    projectIds: ["legend-of-mana", "legend-of-mana-celophi"],
+    projectIds: ["legend-of-mana", "legend-of-mana-celophi", "legend-of-mana-technicallycomputers"],
   },
   {
     slug: "resident-evil-code-veronica-x",
@@ -18498,7 +18503,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "系列转向全 3D 的一作：克莱尔与克里斯双线，南极基地里上演摇滚式恐怖。",
-    projectIds: ["resident-evil-code-veronica-x", "recvx-ashford-halberd", "resident-evil-code-veronica-x-patt92", "resident-evil-code-veronica-x-ashfordfamily", "resident-evil-code-veronica-x-fmil95"],
+    projectIds: ["resident-evil-code-veronica-x", "recvx-ashford-halberd", "resident-evil-code-veronica-x-patt92", "resident-evil-code-veronica-x-ashfordfamily", "resident-evil-code-veronica-x-fmil95", "resident-evil-code-veronica-x-camybiohazard"],
   },
   {
     slug: "monster-hunter-2",
@@ -19109,7 +19114,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1b2b3a] via-[#0d161f] to-[#050809]",
     blurb: "马力欧足球的 Wii 续作：带电击球与超级射门，节奏比前作更火爆。",
-    projectIds: ["mario-strikers-charged", "mario-strikers-charged-lancesweatpants", "mario-strikers-charged-blackandblue95", "mario-strikers-charged-hderick"],
+    projectIds: ["mario-strikers-charged", "mario-strikers-charged-lancesweatpants", "mario-strikers-charged-blackandblue95", "mario-strikers-charged-hderick", "mario-strikers-charged-sirwinstonchurchillthefirst"],
   },
   {
     slug: "parappa-the-rapper-2",
@@ -19408,7 +19413,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#241a2f] via-[#120d18] to-[#060508]",
     blurb: "DOS 时代的高速跳跃赛车：在悬浮赛道上躲坑洞，节奏极快。",
-    projectIds: ["skyroads", "skyroads-pedrocatalao", "skyroads-bertrandom", "skyroads-kandowontu2", "skyroads-haroldo-ok"],
+    projectIds: ["skyroads", "skyroads-pedrocatalao", "skyroads-bertrandom", "skyroads-kandowontu2", "skyroads-haroldo-ok", "skyroads-moynaastir205"],
   },
   {
     slug: "gran-turismo-7",
@@ -19837,7 +19842,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1b2b3a] via-[#0d161f] to-[#050809]",
     blurb: "银河续作：耀西加入、关卡更密集，重力玩法发挥到极致。",
-    projectIds: ["super-mario-galaxy-2", "super-mario-galaxy-2-lucas-blip-png", "super-mario-galaxy-2-fermatarest", "super-mario-galaxy-2-smgcommunity", "super-mario-galaxy-2-dxrmy"],
+    projectIds: ["super-mario-galaxy-2", "super-mario-galaxy-2-lucas-blip-png", "super-mario-galaxy-2-fermatarest", "super-mario-galaxy-2-smgcommunity", "super-mario-galaxy-2-dxrmy", "super-mario-galaxy-2-sirwinstonchurchillthefirst", "super-mario-galaxy-2-tangerineturtle1"],
   },
   {
     slug: "mass-effect",
@@ -20305,7 +20310,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "系列新作：贝尔蒙特家族再度持鞭，横向卷轴动作回归本源。",
-    projectIds: ["castlevania-belmonts-curse", "castlevania-belmonts-curse-belmantegu", "castlevania-belmonts-curse-reverse-gamer"],
+    projectIds: ["castlevania-belmonts-curse", "castlevania-belmonts-curse-belmantegu", "castlevania-belmonts-curse-reverse-gamer", "castlevania-belmonts-curse-swondev"],
   },
   {
     slug: "cosmology-of-kyoto",
@@ -21098,7 +21103,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "光枪恐怖射击开山作：丧尸围攻的洋馆与疯狂科学家。",
-    projectIds: ["house-of-the-dead-rewrithe", "hotd-web-recomp", "house-of-the-dead-rewrithe-sp00nznet", "house-of-the-dead-rewrithe-jonymichael106-sys"],
+    projectIds: ["house-of-the-dead-rewrithe", "hotd-web-recomp", "house-of-the-dead-rewrithe-sp00nznet", "house-of-the-dead-rewrithe-jonymichael106-sys", "house-of-the-dead-rewrithe-burtmacklin00"],
   },
   {
     slug: "sims-3-ds",
@@ -21579,7 +21584,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1f2a1a] via-[#0f150d] to-[#050706]",
     blurb: "高空悬浮赛道竞速：3D 物理与惊险飞跃的 8 位经典。",
-    projectIds: ["stunt-car-racer", "stunt-car-racer-craigshaw", "stunt-car-racer-retro-foundry"],
+    projectIds: ["stunt-car-racer", "stunt-car-racer-craigshaw", "stunt-car-racer-retro-foundry", "stunt-car-racer-tikkel", "stunt-car-racer-sitkneesweak"],
   },
   {
     slug: "orbitals",
@@ -21839,7 +21844,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1f2a1a] via-[#0f150d] to-[#050706]",
     blurb: "马力欧失踪了：路易吉环球寻找哥哥的教育冒险。",
-    projectIds: ["mario-is-missing-cd-rom-deluxe"],
+    projectIds: ["mario-is-missing-cd-rom-deluxe", "mario-is-missing-cd-rom-deluxe-sirwinstonchurchillthefirst"],
   },
   {
     slug: "jazz-jackrabbit",
@@ -21995,7 +22000,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "六自由度隧道射击：在矿坑里 360 度缠斗。",
-    projectIds: ["descent", "descent-alexbeavs-ps1-ports", "descent-wootbeer", "descent-dxx-redux", "descent-cdarrow"],
+    projectIds: ["descent", "descent-alexbeavs-ps1-ports", "descent-wootbeer", "descent-dxx-redux", "descent-cdarrow", "descent-chvjak"],
   },
   {
     slug: "descent-ii",
@@ -22476,7 +22481,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "纸片马力欧：横版与 3D 切换的幽默 RPG。",
-    projectIds: ["super-paper-mario", "super-paper-mario-seekyct", "super-paper-mario-eladerino", "super-paper-mario-inconspicuouscactus"],
+    projectIds: ["super-paper-mario", "super-paper-mario-seekyct", "super-paper-mario-eladerino", "super-paper-mario-inconspicuouscactus", "super-paper-mario-sirwinstonchurchillthefirst"],
   },
   {
     slug: "warioware-gold",
@@ -24322,7 +24327,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "银河飞将 II：基拉西战役的太空战机模拟。",
-    projectIds: ["wing-commander-ii"],
+    projectIds: ["wing-commander-ii", "wing-commander-ii-sgtbilko76"],
   },
   {
     slug: "x-men-2-clone-wars",
@@ -25648,7 +25653,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "最高通缉：警匪追逐与黑名单竞速。",
-    projectIds: ["need-for-speed-most-wanted", "need-for-speed-most-wanted-ayarem21", "need-for-speed-most-wanted-gaetanvigner", "need-for-speed-most-wanted-vl0n317", "need-for-speed-most-wanted-bep1s69", "need-for-speed-most-wanted-debarshi-sarkar", "need-for-speed-most-wanted-aribrilliantsyah"],
+    projectIds: ["need-for-speed-most-wanted", "need-for-speed-most-wanted-ayarem21", "need-for-speed-most-wanted-gaetanvigner", "need-for-speed-most-wanted-vl0n317", "need-for-speed-most-wanted-bep1s69", "need-for-speed-most-wanted-debarshi-sarkar", "need-for-speed-most-wanted-aribrilliantsyah", "need-for-speed-most-wanted-ariesr91", "need-for-speed-most-wanted-des1roer", "need-for-speed-most-wanted-star0081", "need-for-speed-most-wanted-pablonolascoo"],
   },
   {
     slug: "super-mario-3d-world",
@@ -25661,7 +25666,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "3D 世界：四人同乐的立体平台跳跃。",
-    projectIds: ["super-mario-3d-world", "super-mario-3d-world-vfjoo888", "super-mario-3d-world-sm3dw-recomp"],
+    projectIds: ["super-mario-3d-world", "super-mario-3d-world-vfjoo888", "super-mario-3d-world-sm3dw-recomp", "super-mario-3d-world-sirwinstonchurchillthefirst"],
   },
   {
     slug: "legaia-2-duel-saga",
@@ -25999,7 +26004,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "战斗进化：士官长与星盟的科幻 FPS。",
-    projectIds: ["halo-combat-evolved", "halo-combat-evolved-opencommunityedition", "halo-combat-evolved-generalkidd", "halo-combat-evolved-bnunu", "halo-combat-evolved-zschwendi", "halo-combat-evolved-igiteam"],
+    projectIds: ["halo-combat-evolved", "halo-combat-evolved-opencommunityedition", "halo-combat-evolved-generalkidd", "halo-combat-evolved-bnunu", "halo-combat-evolved-zschwendi", "halo-combat-evolved-igiteam", "halo-combat-evolved-channelramble"],
   },
   {
     slug: "heretic-ii",
@@ -26012,7 +26017,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#241a2f] via-[#120d18] to-[#060508]",
     blurb: "异教徒 II：第三人称奇幻动作射击。",
-    projectIds: ["heretic-ii", "heretic-ii-mrorbay", "heretic-ii-spacefarergames"],
+    projectIds: ["heretic-ii", "heretic-ii-mrorbay", "heretic-ii-spacefarergames", "heretic-ii-m0rb", "heretic-ii-maccasdude"],
   },
   {
     slug: "catacomb-3-d",
@@ -26298,7 +26303,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "重力摩托车：按键手机的平衡特技赛。",
-    projectIds: ["gravity-defied", "gravity-defied-antoxa2584x", "gravity-defied-ohol-vitaliy", "gravity-defied-figonzal1"],
+    projectIds: ["gravity-defied", "gravity-defied-antoxa2584x", "gravity-defied-ohol-vitaliy", "gravity-defied-figonzal1", "gravity-defied-dpsmpx"],
   },
   {
     slug: "gti-club-2",
@@ -27728,7 +27733,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#0e1a14] via-[#070d0a] to-[#030504]",
     blurb: "2001 年发售的模拟经营游戏，原版平台为 Game Boy Advance，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["advance-wars-sp00nznet"],
+    projectIds: ["advance-wars-sp00nznet", "advance-wars-sergiomanzur"],
   },
   {
     slug: "thrasher-skate-and-destroy",
@@ -28586,7 +28591,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1996 年发售的 PlayStation 平台动作经典，Naughty Dog 打造的古惑狼系列初代作品。",
-    projectIds: ["crash-bandicoot-matteo842", "crash-bandicoot-wurlyfox", "crash-bandicoot-purplesmaug96", "crash-bandicoot-khasinski", "crash-bandicoot-purplesmaug96-2", "crash-bandicoot-szczuru", "crash-bandicoot-makaherpasswordlostmedia", "crash-bandicoot-codershah212"],
+    projectIds: ["crash-bandicoot-matteo842", "crash-bandicoot-wurlyfox", "crash-bandicoot-purplesmaug96", "crash-bandicoot-khasinski", "crash-bandicoot-purplesmaug96-2", "crash-bandicoot-szczuru", "crash-bandicoot-makaherpasswordlostmedia", "crash-bandicoot-codershah212", "crash-bandicoot-liltheus"],
   },
   {
     slug: "parappa-the-rapper",
@@ -29899,7 +29904,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#141418] via-[#0a0a0e] to-[#040405]",
     blurb: "2006 年发售的体育游戏，最初登陆 Xbox 360 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["rockstar-games-presents-table-tennis-davidptrssvea", "rockstar-games-presents-table-tennis-henroids"],
+    projectIds: ["rockstar-games-presents-table-tennis-davidptrssvea", "rockstar-games-presents-table-tennis-henroids", "rockstar-games-presents-table-tennis-bartando"],
   },
   {
     slug: "shenmue-i-and-ii",
@@ -29964,7 +29969,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2007 年发售的动作冒险游戏，最初登陆 Windows / Mac 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["peggle-deluxe-teampopwork", "peggle-deluxe-sp00nznet"],
+    projectIds: ["peggle-deluxe-teampopwork", "peggle-deluxe-sp00nznet", "peggle-deluxe-josuemora918"],
   },
   {
     slug: "naruto-x-boruto-ultimate-ninja-storm-connections",
@@ -30419,7 +30424,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2011 年发售的动作冒险游戏，最初登陆 Xbox 360 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["from-dust-gtguerreiro-max"],
+    projectIds: ["from-dust-gtguerreiro-max", "from-dust-gtguerreiro-max-2"],
   },
   {
     slug: "urban-pirate",
@@ -31173,7 +31178,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1999 年发售的角色扮演游戏，最初登陆 PlayStation 平台；本作通过反编译原生移植方式在 Windows、Linux 上原生运行。",
-    projectIds: ["the-legend-of-dragoon-legend-of-dragoon-modding", "the-legend-of-dragoon-benexdrake", "the-legend-of-dragoon-codemasterv", "the-legend-of-dragoon-michelplima", "the-legend-of-dragoon-musouslime"],
+    projectIds: ["the-legend-of-dragoon-legend-of-dragoon-modding", "the-legend-of-dragoon-benexdrake", "the-legend-of-dragoon-codemasterv", "the-legend-of-dragoon-michelplima", "the-legend-of-dragoon-musouslime", "the-legend-of-dragoon-qmqz"],
   },
   {
     slug: "monster-hunter-tri",
@@ -31472,7 +31477,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1996 年发售的动作冒险游戏，最初登陆 Sega Saturn 平台；本作通过静态重编译方式在 Windows、Linux、macOS 上原生运行。",
-    projectIds: ["mega-man-8-desmou", "mega-man-8-maizon", "mega-man-8-douglasjv", "mega-man-8-carlosbravoa"],
+    projectIds: ["mega-man-8-desmou", "mega-man-8-maizon", "mega-man-8-douglasjv", "mega-man-8-carlosbravoa", "mega-man-8-omegakatana92"],
   },
   {
     slug: "mortal-kombat-armageddon",
@@ -31888,7 +31893,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#141a0a] via-[#0a0e05] to-[#040602]",
     blurb: "2012 年发售的平台动作游戏，最初登陆 Nintendo Wii 平台；本作通过反编译原生移植方式在 Windows 上原生运行。",
-    projectIds: ["mario-party-9-ricky074game", "mario-party-9-mariopartyrd", "mario-party-9-columbiazoletan"],
+    projectIds: ["mario-party-9-ricky074game", "mario-party-9-mariopartyrd", "mario-party-9-columbiazoletan", "mario-party-9-sirwinstonchurchillthefirst"],
   },
   {
     slug: "ben-10-alien-force",
@@ -33643,7 +33648,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2011 年发售的动作冒险游戏，最初登陆 PlayStation 3 平台；本作通过静态重编译方式在 Linux、macOS、Android 上原生运行。",
-    projectIds: ["catherine-iamwilmar"],
+    projectIds: ["catherine-iamwilmar", "catherine-ammocache"],
   },
   {
     slug: "prince-of-persia-the-fallen-king",
@@ -33812,7 +33817,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "2000 年发售的竞速游戏，最初登陆 PlayStation 平台；本作通过静态重编译方式在 Windows、Linux、macOS 上原生运行。",
-    projectIds: ["need-for-speed-porsche-unleashed-alexbeavs-ps1-ports", "need-for-speed-porsche-unleashed-buyukcaglar", "need-for-speed-porsche-unleashed-paintenzero"],
+    projectIds: ["need-for-speed-porsche-unleashed-alexbeavs-ps1-ports", "need-for-speed-porsche-unleashed-buyukcaglar", "need-for-speed-porsche-unleashed-paintenzero", "need-for-speed-porsche-unleashed-rzrbld"],
   },
   {
     slug: "eragon",
@@ -34293,7 +34298,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1995 年发售的动作冒险游戏，最初登陆 Super Nintendo 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["terranigma-benexdrake"],
+    projectIds: ["terranigma-benexdrake", "terranigma-zurai"],
   },
   {
     slug: "brain-challenge",
@@ -34436,7 +34441,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2010 年发售的动作冒险游戏，最初登陆 Xbox 360 平台；本作通过静态重编译方式在 Windows、Linux 上原生运行。",
-    projectIds: ["spider-man-shattered-dimensions-hyperartss"],
+    projectIds: ["spider-man-shattered-dimensions-hyperartss", "spider-man-shattered-dimensions-ibuhs"],
   },
   {
     slug: "granny-chapter-two",
@@ -34605,7 +34610,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2008 年发售的动作冒险游戏，最初登陆 PlayStation 2 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["sonic-riders-zero-gravity-thefunhero"],
+    projectIds: ["sonic-riders-zero-gravity-thefunhero", "sonic-riders-zero-gravity-knivesdevilish"],
   },
   {
     slug: "populous",
@@ -34644,7 +34649,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#141a0a] via-[#0a0e05] to-[#040602]",
     blurb: "2010 年发售的平台动作游戏，最初登陆 Nintendo Wii 平台；本作通过反编译原生移植方式在 Windows、macOS 上原生运行。",
-    projectIds: ["mario-sports-mix-eltydev"],
+    projectIds: ["mario-sports-mix-eltydev", "mario-sports-mix-sirwinstonchurchillthefirst"],
   },
   {
     slug: "the-suffering-ties-that-bind",
@@ -35073,7 +35078,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#0e1a14] via-[#070d0a] to-[#030504]",
     blurb: "2012 年发售，收录平台上的原生移植与重编译项目。",
-    projectIds: ["animal-crossing-new-leaf-vhbc"],
+    projectIds: ["animal-crossing-new-leaf-vhbc", "animal-crossing-new-leaf-tetroo"],
   },
   {
     slug: "fallout-3",
@@ -35126,6 +35131,71 @@ const gameDefinitions: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2012 年发售，收录平台上的原生移植与重编译项目。",
     projectIds: ["mass-effect-3-vibeporter"],
+  },
+  {
+    slug: "kingdom-hearts-birth-by-sleep",
+    titleZh: "王国之心：梦中降生",
+    titleEn: "Kingdom Hearts: Birth by Sleep",
+    series: "王国之心",
+    year: 2010,
+    console: "PlayStation Portable",
+    category: "action",
+    icon: Crown,
+    cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
+    blurb: "2010 年发售，收录平台上的原生移植与重编译项目。",
+    projectIds: ["kingdom-hearts-birth-by-sleep-dguillot-gh"],
+  },
+  {
+    slug: "crimson-sea",
+    titleZh: "Crimson Sea",
+    titleEn: "Crimson Sea",
+    series: "Crimson Sea",
+    year: 2002,
+    console: "Xbox",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
+    blurb: "2002 年发售，收录平台上的原生移植与重编译项目。",
+    projectIds: ["crimson-sea-atecep"],
+  },
+  {
+    slug: "wanted-weapons-of-fate",
+    titleZh: "Wanted: Weapons of Fate",
+    titleEn: "Wanted: Weapons of Fate",
+    series: "Wanted",
+    year: 2009,
+    console: "Xbox 360",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
+    blurb: "2009 年发售，收录平台上的原生移植与重编译项目。",
+    projectIds: ["wanted-weapons-of-fate-thegh0sts"],
+  },
+  {
+    slug: "omega-boost",
+    titleZh: "Omega Boost",
+    titleEn: "Omega Boost",
+    series: "Omega Boost",
+    year: 1999,
+    console: "PlayStation",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
+    blurb: "1999 年发售，收录平台上的原生移植与重编译项目。",
+    projectIds: ["omega-boost-omegakatana92"],
+  },
+  {
+    slug: "paper-mario-color-splash",
+    titleZh: "Paper Mario: Color Splash",
+    titleEn: "Paper Mario: Color Splash",
+    series: "纸片马力欧",
+    year: 2016,
+    console: "Nintendo Wii U",
+    category: "rpg",
+    icon: Mountain,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "2016 年发售，收录平台上的原生移植与重编译项目。",
+    projectIds: ["paper-mario-color-splash-kaito-shirakumo"],
   },
 ];
 

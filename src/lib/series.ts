@@ -7566,6 +7566,21 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "幽灵特警",
     description: "《幽灵特警》相关的原生重编译、反编译与移植项目合集。",
   },
+  {
+    slug: "crimson-sea",
+    name: "Crimson Sea",
+    description: "《Crimson Sea》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "wanted-weapons-of-fate",
+    name: "Wanted",
+    description: "《Wanted》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "omega-boost",
+    name: "Omega Boost",
+    description: "《Omega Boost》相关的原生重编译、反编译与移植项目合集。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
