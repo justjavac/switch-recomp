@@ -7556,6 +7556,16 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Mega Man Battle & Chase",
     description: "《Mega Man Battle & Chase》相关的原生重编译、反编译与移植项目合集。",
   },
+  {
+    slug: "dungeon-siege",
+    name: "地牢围攻",
+    description: "《地牢围攻》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "ghost-squad",
+    name: "幽灵特警",
+    description: "《幽灵特警》相关的原生重编译、反编译与移植项目合集。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
