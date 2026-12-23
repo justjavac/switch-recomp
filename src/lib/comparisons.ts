@@ -3,17 +3,13 @@
  * 项目数 ≥ 2 的游戏详情页会展示对比表。
  */
 export const projectNotes: Record<string, string> = {
-  // 塞尔达传说：智慧的再现
   "eow-recomp": "早期版本，Win / Linux / Mac / Android",
   "retri-recomp": "完成度更高，含 Apple Silicon MetalFX 与移动端 nightly",
-  // 塞尔达传说：织梦岛
   "las-recomp": "主力版本，支持 8K 与超宽屏，Win / Linux / Mac",
   "zlaa-android": "Android 专用，适合移动端",
-  // 塞尔达传说：旷野之息
   "savage-wind": "主力版本，Windows / Linux，AI 辅助开发",
   "botw-android": "Android 原生，触屏可玩",
   "mac-native-games": "Mac 通用构建工具，覆盖多款游戏",
-  // 塞尔达传说：王国之泪
   "totk-pc": "最成熟，Vulkan 渲染，Windows / Linux",
   "ultra-tears": "Steam Deck 友好，支持 1.4.3",
   "totk-weeping": "Windows 原生，支持 DLSS 与高帧率",
@@ -22,7 +18,6 @@ export const projectNotes: Record<string, string> = {
   "totk-android": "Android，按屏幕分辨率渲染",
   "totk-linux": "Linux / Steam Deck 专用",
   "totk-ios": "iPhone / iPad 实验版",
-  // 塞尔达传说：时之笛
   "oot-hookshot": "功能最全，内置菜单、帧生成与升频，首选",
   "oot-recomp": "老牌版本，社区资料多，更新节奏放缓",
   "oot-relink": "较新，构建流程简单，适合尝鲜",
@@ -30,588 +25,317 @@ export const projectNotes: Record<string, string> = {
   "oot-ios": "iPhone / iPad，需在 Mac 上构建",
   "oot-echora": "实验性，Windows / Linux 双平台",
   "oot-pc-recomp": "早期版本，覆盖 Windows / Linux",
-  // 超级马力欧：奥德赛
   "smo-recomp": "早期源码版本，暂无公开发布",
   "smo-pc-recomp": "高帧率、4 倍分辨率与 DLSS / FSR / XeSS",
   "smo-rwwo": "1.0.0 专用，高分辨率与现代手柄",
   "powerful-moon": "Power Moon 分支，带安装器与 120 帧修复",
-  // 超级马力欧兄弟 惊奇
   "wonder-recomp": "Windows / macOS / Android，MoltenVK 转译",
   "super-wonders": "基于 DKB / TotK 重编译，带 F1 菜单",
-  // 马力欧卡丁车 世界
   "mkw-recomp": "主力版本，Windows / Linux",
   "mkw-thwomp": "基于 mkw-recomp 的整合版",
   "mkw-kartnative": "Apple Silicon Mac，可完成整场大奖赛",
-  // 宝可梦 Let's Go
   "letsgo": "Windows 原生，基于 LAS Recomp",
   "letsgo-android": "Android 层，世界与战斗可用，文字待完善",
-  // 猎天使魔女 3
   "witch-time": "老牌版本，60 FPS / 4K / 超宽屏",
   "bayo3-recomp": "PC / Steam Deck / Android，Vulkan 后端",
-  // 密特罗德 究极 4
   "mp4-recomp": "Linux 专用实验构建",
   "mp4-jaigner": "Windows，可玩至开场，面向 Switch 1 最终版",
-  // 异界锁链
   "astral-chain-pc": "Windows 安装脚本，已测试至第一章",
   "ac-recomp": "macOS 实验版，第一章 30 FPS",
-  // 异度神剑 2
   "xc2-recomp": "研究项目，附移植笔记与工具",
   "xc2-akshar": "主力版本，可玩到新游戏开场",
   "xc2-ns2": "Switch 2 版，Windows + Vulkan，0.3.1",
-  // 星际火狐
   "space-animals-recomp": "Switch 2 版，Windows 原生",
   "starfox-vulkan": "Vulkan 后端 PC 版",
-  // 火焰纹章 Engage
   "fe-engage": "基础版本，Windows 原生移植",
   "engage-imalti0r": "DLSS + 4K + 简中 UI，功能最全",
-  // 火焰纹章 Fortune's Weave
   "fefw-recomp": "Goldoire 分支，Windows 原生",
   "fefw-metrist": "394 Star，与 Goldoire 分支并行更新",
   "fefw-may22es": "社区分支，需自备转储",
-  // 异度神剑 3
   "xc3-recomp": "主力版本，可玩主线与 4 个 DLC",
   "xc3-android": "Android 掌机移植，早期版本",
-  // 密特罗德 究极 猎人
   "mph-recomp": "Windows 主力版本，290 Star",
   "hunters-android": "双屏 Android，AYN Thor 参考设备",
-  // 斯普拉遁 3
   "inkypaint-recomp": "Windows 早期实验版，基于 ScarletNX",
   "inksplash3-recomp": "Linux 探索项目，验证阶段",
-  // 马力欧派对 3
   "mp3-n64hub": "支持 PC 与网页运行，30 Star",
   "mp3-rainchus": "社区分支，Windows 构建",
-  // 动物森友会：城市人
   "city-folk-recompiled": "主力版本，359 Star 近亲项目作者",
   "accf-recomp": "基于 DolRecomp 的早期版本",
-  // 班卓熊大冒险
   "banjo-recomp": "主力版本，2145 Star，全平台",
   "banjo-jiggies": "大型 mod 版本《Jiggies of Time》",
   "banjo-nostalgia": "大型 mod 版本《Nostalgia 64》",
-  // 马力欧卡丁车 64
   "mk64-recomp": "主力版本，支持分屏与联机",
   "mk64-reloaded": "高清材质增强，兼容 Recomp / Dolphin",
-  // 完美黑暗
   "pd-xbla": "XBLA 重制版，Windows 原生",
   "pd-n64hub": "N64 原版，支持网页运行",
   "pd-remaster": "2010 Remaster 版，ReXGlue",
-  // 黄金眼 007
   "ge-recomp": "主力版本，946 Star，支持宽屏高帧率",
   "ge-xbla": "XBLA 重制版，画面更好",
   "ge-mac-linux": "Mac / Linux 专用构建",
   "ge-bean": "XBLA 版另一实现，探索阶段",
-  // 路易吉洋馆 2
   "lm2-recompiled": "Win / Linux 双平台，需欧版 ROM",
   "lm2-mansion2": "4K / 120 FPS 分支",
-  // 塞尔达无双：封印战记
   "hwaoi-recomp": "Windows 实验版，需固定 60 FPS",
   "hwaoi-decomp": "Win / Linux 整合包，RecompLauncher 就绪",
   "hwaoi-android": "Android 原生移植，移动端尝鲜",
-  // 宝可梦传说 Z-A
   "lza-recomp": "Windows 主力，同时覆盖《传说 阿尔宙斯》",
   "plza-recomp": "Linux 便携 AppImage，解压即用",
-  // 朋友聚会：梦想生活
   "tomodachi-recomp": "Windows 主力，仅含工具与运行时",
   "tomodachi-ltd-recomp": "Linux Alpha，需自行构建",
-  // 黄昏血族
   "duskbloods-afterglow": "Linux 优先，Windows 规划中",
-  // 马力欧卡丁车 8 豪华版
   "racing-8-dx": "主力版本，FSR 3.1 与帧生成",
   "mk8-dougchansan": "独立原生运行时，蘑菇杯约 60 FPS",
-  // 马力欧卡丁车 世界（kart-recomp）
   "mkw-kart-recomp": "Win / Linux，支持 1.0.0 与 1.8.0",
-  // Conker's Bad Fur Day
   "conker-bfd-recomp": "Conker64Recomp 版，Windows",
   "conker-bfd-sciaschi": "独立实现，348 Star",
-  // Conker: Live & Reloaded
   "conker-lr-recomp": "rashevskyv 分支，Win / Linux",
   "conker-lr-mabec": "带启动器，最高 240 FPS 与联机",
-  // Jet Force Gemini
   "jfg-recomp": "VibinToast 版，Win / Linux",
   "jfg-tk22": "另一实现，强化鼠标键盘支持",
-  // New 宝可梦随乐拍
   "new-snap-recomp": "早期重编译，Windows",
   "new-snap-maty": "社区分支，基于 AC / TotK Recomp",
-  // 滑板 3
   "skate3-recomp": "主力版本，Win / Linux / macOS",
   "skate3-5c8": "增强分支，联机与 SteamVR",
-  // 大金刚 64
   "dk64-recomp": "596 Star，RT64 渲染增强",
-  // 恶魔城：月下夜想曲
   "sotn-symphony": "1.1k Star，PSX 原版",
   "sotn-nocturne": "XBLA 版，Win / Linux",
-  // 失落的奥德赛
   "lost-odyssey-recomp": "实验阶段，Windows 原生",
-  // 但丁地狱
   "dantes-inferno-recomp": "ReXGlue 重编译，Windows",
-  // 神鬼寓言 II
   "fable2-recomp": "AI 辅助开发，尚未完整验证",
-  // GTA：罪恶都市传奇
   "gtavcs-recomp": "Win / Linux 原生",
-  // 金刚
   "king-kong-recomp": "Xbox 360 版移植",
-  // 路易吉洋馆
   "luigis-mansion-recompiled": "Win / Linux / macOS，最高 320 帧插值",
-  // 永恒黑暗
   "eternal-darkness-recomp": "仅支持欧版光盘，高清材质与高帧率",
-  // 永恒的阿卡迪亚
   "skies-of-arcadia-recomp": "Win / Linux / macOS / Android，自研 GC 硬件层",
-  // F-Zero GX
   "f-zero-gx-recomp": "源码构建，Win / macOS / Android，可选 VR",
-  // 马力欧卡丁车：双重冲击
   "mario-kart-double-dash-recomp": "源码构建，Win / macOS / Android",
-  // 卡比飞天赛车
   "kirby-air-ride-recomp": "Windows 版，内置联机服务器，City Trial 8 人",
-  // 战神
   "god-of-war-recomp": "Windows 实验版，需自备 PS2 美版镜像",
-  // 星球大战：帝国阴影
   "sote-recomp": "Windows 0.9.8 可玩，Linux 为实验构建",
-  // 大乱斗 X
   "brawl-recomp": "Windows / Linux，支持 Wii 改版与 120 帧插值",
-  // 新超马 Wii
   "nsmbw-recomp": "Win / Linux / Android，支持 4 人联机",
-  // 战争机器
   "gears-of-war-recomp": "四部曲合集，Windows，支持 5K 与超宽屏",
-  // 蜘蛛侠：时间边缘
   "spiderman-edge-of-time": "Win / Linux / macOS 全平台正式版",
-  // 黑暗
   "the-darkness-recomp": "Win / Steam Deck，DX11 原生渲染",
-  // 午夜俱乐部
   "midnight-club-la-recomp": "Windows 1.0.14 稳定版，另有 PS5 版",
-  // 忍者龙剑传 II
   "ninja-gaiden-2-recomp": "Win / Linux，Vulkan 渲染与 8 倍缩放",
-  // 极品飞车：最高通缉
   "nfs-most-wanted-recomp": "Win / Android，自研 Vulkan 渲染器",
-  // 辛普森一家
   "simpsons-game-recomp": "Win / Linux / Android 预览，D3D12 与 Vulkan",
-  // 使命召唤 3
   "cod3-recomp": "Windows 单人模式，实验性构建",
-  // 索尼克：释放
   "sonic-unleashed-recomp": "Win / Linux / macOS，1.0.3 正式版",
-  // 索尼克 2006
   "sonic-2006-recomp": "Win / Linux / macOS，修复原版问题",
-  // 索尼克：色彩
   "sonic-colors-recomp": "Win / Linux，需欧版光盘",
-  // 寂静岭：暴雨
   "silent-hill-downpour-recomp": "Windows，1080p / 60 帧稳定版",
-  // 现代战争 2
   "cod-mw2-recomp": "Win / Linux，含联机包",
-  // 山脊赛车 6
   "ridge-racer-6-recomp": "Windows 0.1.5，自带启动器",
-  // 密特罗德 究极 3
   "metroid-prime-3-recomp": "Win / Linux，含三部曲插件",
-  // 龙腾世纪：起源
   "dragon-age-origins-recomp": "Win / Linux，安装器与 AppImage",
-  // 生化危机 4
   "re4-wii-android": "Android 专用，Wii 体感瞄准",
-  // 光环：致远星
   "halo-reach-recomp": "Linux 可玩，Windows 构建完善中",
-  // 极限竞速：地平线 2
   "forza-horizon-2-recomp": "Android APK，0.4.5.1",
-  // 杀戮地带
   "killzone-recomp": "Windows 0.1.7-alpha，键鼠瞄准",
-  // 勇者斗恶龙 VIII
   "dq8-recomp": "Win / macOS / Linux，需约 8GB 空间",
-  // 神之手
   "god-hand-recomp": "Windows 原生移植，需自备光盘",
-  // 密特罗德：另一个 M
   "other-m-recomp": "Win / Linux / macOS / Android，1.0.0",
-  // 铁拳 6
   "tekken-6-recomp": "Windows 构建器，0.9.4",
-  // 雷曼 3 HD
   "rayman-3-hd-recomp": "Win 正式 / Linux 实验，1.4.0",
-  // 除暴战警
   "crackdown-recomp": "Windows 正式，Linux 实验，0.6.2",
-  // 丧尸围城 2：Case Zero
   "dead-rising-2-case-zero-recomp": "Win / Linux / macOS，1.1.3 完整可通关",
-  // 战地：叛逆连队
   "battlefield-bad-company-recomp": "Windows 1.4.0，D3D12 渲染",
-  // 瓦力欧世界
   "wario-world-recomp": "Windows 1.0，支持 HDR",
-  // 星际火狐：突袭
   "starfox-assault-recomp": "Win / Linux，0.2.15",
-  // 雇佣兵
   "army-of-two-recomp": "Windows 1.6.0，支持在线合作",
-  // 战争机器 2
   "gears-of-war-2-recomp": "Win / Linux / Android，自研原生渲染器",
-  // WET
   "wet-recomp": "Win / Linux，0.6.0",
-  // 侠盗银河
   "rogue-galaxy-recomp": "Windows 0.3.0，需约 16GB 空间",
-  // 时空分裂者 2
   "timesplitters-2-recomp": "Win / Linux，1.3.2，含在线联机",
-  // WWE HCTP
   "wwe-hctp-recomp": "Windows 0.3.7",
-  // 极品飞车：碳化
   "nfs-carbon-recomp": "Android APK，0.3.12",
-  // 罗马之影
   "shadow-of-rome-recomp": "Windows 2.9.5，完整可通关",
-  // 吉他英雄 II
   "guitar-hero-ii-recomp": "Win / Linux / macOS，0.9.1",
-  // 索尼克与暗黑骑士
   "sonic-black-knight-recomp": "Win / Linux，1.0.1 正式版",
-  // 宝可公园 2
   "pokepark-2-recomp": "Win / Linux / macOS / Android，0.4.2-alpha",
-  // 鬼泣
   "dmc-recomp": "Windows 0.1.0-alpha，需自行构建",
-  // 烈火战车：黑
   "twisted-metal-black-recomp": "Win / Linux，0.6.0",
-  // 风之杖 HD
   "wind-waker-hd-recomp": "Win / Linux / macOS / Android，0.5.2",
-  // Driveclub
   "driveclub-recomp": "Win / Linux，0.4.2",
-  // 暗影刺猬
   "shadow-the-hedgehog-recomp": "Win / Linux，1.0.1",
-  // 龙背上的骑兵 3
   "drakengard-3-recomp": "Win / Linux / macOS，0.5.0-alpha",
-  // GTA V
   "gtav-recomp": "Android APK，0.5.0",
-  // 恶魔之魂
   "demons-souls-recomp": "Win / Linux / macOS，2026.11.22",
-  // 生化危机：代号维罗妮卡
   "re-code-veronica-recomp": "Windows，2.1.0",
-  // 战神：登天之路
   "gow-ascension-recomp": "Windows，0.2.0",
-  // 瑞奇与叮当：毁灭工具
   "ratchet-tod-recomp": "Windows，1.3.0",
-  // 抵抗：灭绝人类
   "resistance-fom-recomp": "Windows，0.3.1-beta",
-  // 宝可梦竞技场
   "pokemon-stadium-recomp": "Windows，0.4.7-beta",
-  // 最终幻想战略版 Advance
   "ffta-recomp": "Win / Linux / Android，2.2",
-  // 声名狼藉 2
   "infamous2-recomp": "Windows，0.1.47",
-  // 如龙：见参！
   "yakuza-kenzan-recomp": "Win / Linux，1.0.2",
-  // 跑车浪漫旅 5
   "gt5-recomp": "Windows，0.1.119",
-  // 灵魂能力 II
   "soulcalibur2-recomp": "Win / Linux / macOS / Android，测试版",
-  // 水上摩托 64
   "wave-race-64-recomp": "Win / Linux，1.0.2",
-  // 飞行俱乐部 64
   "pilotwings-64-recomp": "Win / Linux，0.1.1",
-  // 火焰纹章：圣魔之光石
   "sacred-stones-recomp": "Win / Android，0.1.20",
-  // 龙珠 Z：布欧的愤怒
   "buus-fury-recomp": "Windows，0.0.10",
-  // 飞行俱乐部：度假胜地
   "woohoo-flight-school": "Win / Linux，0.1.2",
-  // 超级马力欧 3D 乐园
   "sm3dl-recomp": "Win / Linux，1.1.10",
-  // 真·女神转生 IV
   "smt4-recomp": "Windows，0.1.10",
-  // 新 超级马力欧兄弟 2
   "nsmb2-recomp": "Windows，1.1.4",
-  // 蓝刺
   "blue-stinger-recomp": "Windows，0.9.7",
-  // 炸弹人 Online
   "bomberman-online-recomp": "Win / Linux / macOS，2.0.0",
-  // 灵魂能力（DC）
   "soulcalibur-dc-recomp": "Windows，源码构建",
-  // 街头霸王 Alpha 3
   "sfa3-recomp": "Win / Linux，0.2.17",
-  // 龙珠 Z：悟空的遗产
   "dbz-log-recomp": "Windows，0.0.6",
-  // 恶魔城：晓月圆舞曲
   "aria-of-sorrow-recomp": "Windows，0.1.0 预览",
-  // 指环王：王者归来
   "lotr-rotk-recomp": "Windows，0.3.3",
-  // 耀西与不可思议的图鉴
   "yatmb": "Windows，0.1.2",
-  // 战神：奥林匹斯之链
   "gow-psp-recomp": "Win / macOS，1.6.0",
-  // 第三次生日
   "the-3rd-birthday-recomp": "Windows，0.9.20",
-  // 山脊赛车 PSP
   "ridge-racer-psp-recomp": "Windows，beta1.4",
-  // 杀戮地带：解放
   "killzone-liberation-recomp": "Win / macOS，源码构建",
-  // 反重力赛车：纯正
   "wipeout-pure-recomp": "Win / macOS，0.2.0",
-  // 梦幻之星携带版 2 无限
   "psp2i-recomp": "Win / Android，构建版",
-  // Fighters Megamix
   "fighters-megamix-recomp": "Win / Linux / macOS，0.2.1",
-  // 光明力量 III
   "sfiii-recomp": "Win / Linux / macOS，0.9.2",
-  // 战神 II HD
   "gow2-hd-recomp": "Windows，工作集",
-  // 巴洛克
   "baroque-recomp": "Windows，源码构建",
-  // 马力欧派对 超级明星
   "mps-recomp": "Windows，v1.0.0",
-  // 潜龙谍影：孪蛇
   "mgs-twin-snakes-recomp": "Windows，源码构建",
-  // 女神异闻录 2：罚
   "persona-2-ep-recomp": "Win / Linux，WIP",
-  // 涂鸦小子未来版
   "jsrf-pc": "Win / Linux，源码构建",
-  // 跑车浪漫旅 3 A-Spec
   "gt3-revisited": "Win / Linux / macOS，源码构建",
-  // 光神话：帕尔提娜之镜
   "uprising-recompiled": "Win / macOS / Linux，源码构建",
-  // 捉猴啦
   "ape-escape-recomp": "Windows，源码构建",
-  // 汤姆巴！
   "tomba-recomp": "Windows，源码构建",
-  // 洛克人 X6
   "mega-man-x6-recomp": "Windows，源码构建",
-  // 游戏王：被封印的记忆
   "ygo-fm-recomp": "Windows，源码构建",
-  // 兽化格斗 2
   "bloody-roar-2-recomp": "Win / Linux，源码构建",
-  // 大力士
   "hercules-recomp": "Windows，源码构建",
-  // 洛克人 X4
   "mmx4-recomp": "Windows，源码构建",
-  // 铁拳 3
   "tekken3-recomp": "Windows，预览版",
-  // 女神侧身像
   "valkyrie-recomp": "Windows，源码构建",
-  // 放浪冒险谭
   "vagrant-story-recomp": "Windows，源码构建",
-  // 最终幻想 战略版
   "fft-recomp": "Windows，源码构建",
-  // 虹吸战士 2
   "syphon-filter-2-recomp": "Windows，实验版",
-  // 风之克罗诺亚
   "klonoa-recomp": "Windows，源码构建",
-  // 山脊赛车 4
   "rr4-recomp": "Windows，源码构建",
-  // 横冲直撞 3
   "burnout-3-recomp": "Win / Linux / macOS，源码构建",
-  // BLACK
   "black-xbe-recomp": "Windows，源码构建",
-  // 马力欧卡丁车 DS
   "mario-kart-ds-recomp": "Windows，源码构建",
-  // 瓦力欧大陆：摇晃！
   "wario-land-shake-recomp": "Windows，测试构建",
-  // 任天堂明星大乱斗 特别版
   "ssbu-recomp": "Windows，工具与运行时",
-  // 极品飞车：最高通缉
   "nfsmw-speedbreaker": "Win / Linux / macOS，Steam Deck 友好",
-  // 战神（原生 PC 重编译）
   "gow-native-pc": "Windows，60 FPS，含汉化",
-  // 战神（PC 移植版）
   "gow-pc-port": "Win / Linux，OpenGL 渲染",
-  // Hybrid Heaven
   "hybrid-heaven-dg": "Windows，源码构建",
-  // 罪与罚
   "snp-n64recomp": "Windows，进行中",
-  // 时之笛
   "oot-jonbdev": "Windows，光线追踪与插帧",
-  // 新宝可梦随乐拍
   "new-snap-finalpantasy": "Windows，4K / 144 FPS",
-  // 街头霸王 Alpha 3
   "sfa3-psxrecomp": "Windows，源码构建",
-  // 恶魔城：月下夜想曲（土星）
   "sotn-saturn": "Windows，实验工程",
-  // 烈火战车 4
   "tm4-recomp": "Windows，源码构建",
-  // Wild 9
   "wild9-recomp": "Windows，宽屏与模组",
-  // 破坏者
   "disruptor-recomp": "Win / Linux，60 FPS",
-  // 玩具总动员 2
   "toy-story-2-recomp": "Windows，需自备 BIOS",
-  // 异形：复活
   "alien-resurrection-recomp": "Windows，现代渲染",
-  // 义警 8
   "vigilante-8-recomp": "Windows，v1.1 最终版",
-  // 蜘蛛侠（2000）
   "spider-man-2000-recomp": "Windows，已归档",
-  // 数码宝贝世界 2003
   "digimon-world-2003-recomp": "Windows，源码构建",
-  // 武士之刃 2
   "bushido-blade-2-recomp": "Windows，实验版",
-  // 洛克人 DASH 2
   "mega-man-legends-2-recomp": "Windows，实验版",
-  // 猎头者
   "headhunter-recomp": "Windows，C++20",
-  // 细胞分裂：双重间谍
   "scda-recomp": "Windows，源码构建",
-  // 密特罗德 究极
   "metroid-prime-vr": "Win + Quest，VR 移植",
-  // 密特罗德 究极 2
   "metroid-prime-2-vr": "Win + Quest，VR 移植",
-  // 索尼克英雄
   "sonic-heroes-recomp": "Switch 优先，PC / 移动端 WIP",
-  // 星际火狐：冒险
   "pocket-hollow": "Android ARM64，Vulkan",
-  // Geist
   "geist-recomp": "Windows，8x 分辨率",
-  // 数码宝贝 格斗竞技场 2
   "digimon-ra2-recomp": "Win / Linux，OpenGL 3.3",
-  // P.N.03
   "pn03-winport": "Windows，Vulkan / D3D11",
-  // NFL Blitz 2003
   "nfl-blitz-2003-pc": "Win / Linux，源码构建",
-  // 黄昏公主 HD
   "tp-hd-recomp": "macOS（Apple Silicon），Metal",
-  // 英雄萨姆：次世代遭遇战
   "serious-sam-ne-recomp": "Windows，x64 重编译",
-  // 生化危机 4
   "re4-native-port": "Android arm64，实验性",
-  // 索尼克 释放（Wii）
   "unwiished-recomp": "Windows，源码构建",
-  // 骷髅骑士
   "medievil-recomp": "Windows，源码构建",
-  // 天诛
   "tenchu-recomp": "Windows，C# 工具链",
-  // 街头霸王 EX2 Plus
   "sfex2plus-recomp": "Windows，PSXRecomp",
-  // 龙战士 IV
   "bof4-recomp": "Windows，Odin 重编译",
-  // 装甲核心
   "armored-core-recomp": "Win / Linux，实验版",
-  // 摩托英豪
   "motoracer-recomp": "Win / Linux / macOS / PSP，4K 宽屏",
-  // Urban Reign
   "urban-reign-recomp": "Windows，60 FPS / 8 人",
-  // Shinobi（PS2）
   "shinobi-ps2-recomp": "Windows，含启动器",
-  // Def Jam：复仇
   "def-jam-vendetta-recomp": "Windows，仅源码",
-  // 变形金刚（PS2）
   "transformers-armada-recomp": "Windows，D3D12 / 240 FPS",
-  // 幽灵行动 2
   "ghost-recon-2-recomp": "Windows，Vulkan / FSR 1",
-  // 铁拳：暗黑复苏
   "tkdr-recomp": "Windows / WebAssembly",
-  // 战神（PS2 重编译）
   "god-of-war-ps2-recomp": "Windows，PS2Recomp",
-  // GTA 传奇两部曲
   "gta-stories-recomp": "Win / macOS / Android，合并世界",
-  // Estacado
   "estacado-recomp": "Windows，Xbox 360 重编译",
-  // 恶魔城编年史
   "castlevania-chronicles-recomp": "Win / macOS，实验版",
-  // 辛普森一家：摔角
   "simpsons-wrestling-recomp": "Win / Linux，60 FPS",
-  // 公路狂飙：越狱
   "jailbreak-recomp": "Windows，源码构建",
-  // C-12：最终抵抗
   "c12-recomp": "Windows，含 VR 模组",
-  // Point Blank
   "point-blank-recomp": "Windows，无需光枪",
-  // 斯派罗
   "spyro-trilogy-recomp": "Windows，三部曲 WIP",
-  // Def Jam：为纽约而战
   "def-jam-ffny-recomp": "Win / macOS，D3D11 / Vulkan",
-  // 漫威终极联盟
   "mua-bundle-recomp": "Win / Linux，1 代 + 2 代合集",
-  // 指环王：双塔奇兵
   "lotr-two-towers-recomp": "Windows，源码构建",
-  // Daxter
   "daxter-recomp": "Windows，macOS 进行中",
-  // GTA：唐人街战争
   "chinatown-wars-psp-recomp": "Win / Linux，PSP 版",
-  // 极品飞车：最高通缉（Android）
   "mostwanted-android": "Android arm64，Vulkan",
-  // 数码宝贝世界 3：决定版
   "dw3-definitive": "Win / Android，增强版",
-  // Conker: Live & Reloaded
   "live-and-recompiled": "Windows，源码构建",
-  // 极品飞车：地下狂飙 2
   "nfsu2-recomp": "Windows，pcrecomp 重编译",
-  // 炸弹人 64：第二次攻击
   "pommy-recomp": "Windows，N64Recomp",
-  // Rampage
   "rampage-recomp": "Windows，N64Recomp",
-  // 宝可梦 随乐拍（Apple）
   "snappad": "iOS / macOS，原生移植",
-  // 托尼霍克职业滑板 2（N64）
   "thps2-64-recomp": "Win / macOS，N64 版",
-  // 荣誉勋章：前线
   "moh-frontline-recomp": "Windows，DolRecomp",
-  // 水上摩托：蓝色风暴
   "bluestorm-recomp": "Win / macOS / Linux，含 VR",
-  // 组装机器人
   "custom-robo-recomp": "New 3DS，实验版",
-  // 哈利·波特与密室
   "hp-cos-recomp": "Windows，实验工程",
-  // 风之杖
   "bluewake-recomp": "全平台，原生重编译",
-  // 怪物猎人：自由联合
   "mhforever": "Win / macOS，静态重编译",
-  // 战神：斯巴达之魂
   "gow-gos-pc": "Win / macOS，Vulkan",
-  // 战场女武神 2
   "gallian-chronicles": "Windows，VC2 / VC3",
-  // 灵魂能力（Dreamcast）
   "voldorium": "Win / Linux，回滚网络",
-  // 太空频道 5
   "sc5-native": "Win / Linux / macOS，原生移植",
-  // Vandal Hearts
   "vandal-hearts-pc": "Win / Linux，反编译移植",
-  // 数码宝贝世界 2
   "dw2-pc": "Windows，反编译移植",
-  // 车神
   "driver1-pc": "Windows，反编译 WIP",
-  // 山脊赛车（PS1）
   "rr-pc-port": "Windows，移植脚手架",
-  // 数码宝贝世界 2003（原生移植）
   "dw3-native-port": "Windows，dw3_decomp",
-  // 任天堂明星大乱斗 DX
   "melee-unlocked": "Win / Linux，源码移植 + 重编译双引擎",
-  // 迪迪刚赛车队
   "dkr-recomp": "Win / Linux / macOS / iOS，v1.0.17",
-  // 密特罗德：萨姆斯归来
   "msr2ds": "Win / Linux / macOS / Android，4K / 144 FPS",
-  // 怪物猎人 4G
   "mh4u-native": "Android / Windows，Vulkan",
-  // Daytona USA
   "daytona-recomp": "全桌面 / 手机，Model 2 重编译",
-  // 雇佣兵：破坏游乐场
   "mercenaries-recomp": "Windows，xboxrecomp",
-  // 真人快打：少林武僧
   "shaolin-monks-android": "Android arm64，实验版",
-  // 生化危机：安布雷拉历代记
   "reuc-recomp": "Win / Linux，解锁帧率与在线合作",
-  // 乐高次元
   "dimensions-recomp": "Windows，原生 GPU 0.2.0",
-  // 新超级马力欧兄弟 U
   "nsmbu-recomp": "全平台，四人同屏",
-  // 马力欧卡丁车 7
   "mk7-recomp": "Win / Linux，v1.1.3",
-  // 塞尔达传说：灵魂轨迹
   "spirit-tracks-recomp": "Win / Android，单屏 21:9",
-  // 宝可梦 魂银
   "ssrecomp": "Win / Linux / macOS，已停止更新",
-  // MOTHER 3
   "mother3-recomp": "Win / Linux / Android，v1.0.8",
-  // 怪物猎人 3G
   "cha-cha": "Win / Linux，Android 实验版",
-  // 铁甲飞龙 Orta
   "orta-recomp": "Win / Linux / Android，8x 分辨率",
-  // 终极地带
   "zoe-recomp": "Windows，60 FPS",
-  // 极限竞速
   "redline-recompiled": "Windows，0.3.0 alpha",
-  // 玫瑰法则
   "rule-of-rose-recomp": "Win / Linux，启动器构建",
-  // 最终幻想 VII
   "ff7-recomp-android": "Android ARM64，FFNx",
-  // 塞尔达传说：幻影沙漏
   "phantom-hourglass-recomp": "Win / Linux / Android，8x 分辨率",
-  // 世界街头赛车 2
   "pgr2-recomp": "Windows，最高 144 FPS",
-  // SSX 3
   "ssx3-recomp": "Win / Linux，60 FPS",
-  // 007：谁与争锋
   "007eon-recomp": "Windows，D3D12",
-  // 真实犯罪：纽约城
   "true-crime-nyc-recomp": "Win / Linux，beta 6.5",
-  // 最终幻想 IX
   "ff9-recomp-android": "Android ARM64，Memoria + Moguri",
-  // 勇者斗恶龙 IV
   "dqiv-recompiled": "Windows，双屏合并 16:9",
-  // 古惑狼：泰坦
   "mojo-recomp": "Windows，0.2.0-alpha",
-  // 蜘蛛侠 2
   "sm2-recomp": "Windows，实验性",
-  // Blast Corps
   "blastcorps-recomp": "Win / Linux / macOS，RT64",
   "hard-corps-uprising-recomp": "Win / Linux exp.，ReXGlue，宽屏，DLC",
   "gears-of-war-3-recomp": "Windows，D3D12，战役可玩",
@@ -623,325 +347,165 @@ export const projectNotes: Record<string, string> = {
   "tenchu-z-recomp": "Windows，WIP",
   "blood-wake-recomp": "Windows，4K，原版+Remastered",
   "bully-recomp": "Windows，ReXGlue，WIP",
-  // 狂城丽影
   "haunting-ground-recomp": "Win / Linux，4K，0.1 测试版",
-  // 兽化格斗 极限
   "bloody-roar-extreme-recomp": "Windows，Vulkan，60 FPS",
-  // 耀西物语
   "dinotale": "Win / Linux，RT64，真宽屏",
-  // 火焰纹章 觉醒
   "fe-awakening-recomp": "Win / Linux，zakuro",
-  // 荣誉勋章
   "moh-psx-recomp": "Windows，键鼠 + 实验性 VR",
-  // 皇牌空战 3
   "ace-combat-3-recomp": "Windows，增强 Vulkan 渲染",
-  // 虚拟战士 4
   "vf4-recomp": "Windows，Naomi 2 重编译",
-  // 勇者斗恶龙 IX
   "dq9-recompiled": "Windows，单屏 UI，QoL",
-  // 恶魔城：苍月的十字架
   "castlevania-dos-recomp": "Windows，模块化模组",
-  // 托尼霍克职业滑板 2X
   "thps2x-recomp": "Win / Linux / Android，Vulkan",
-  // 疤面煞星：世界属于你
   "scarface-recomp": "Windows，D3D12，v1.3.2",
-  // 模拟人生 2
   "sims2-recomp": "Win / Linux，D3D12 / Vulkan",
-  // 真·女神转生 NINE
   "smt-nine-recomp": "Windows，多后端 + 中文补丁",
-  // 皇家骑士团外传
   "knight-of-lodis-recomp": "全平台，原味 / 增强预设",
-  // F-Zero
   "fzero-recomp": "Win / Linux / macOS，32:9",
-  // 合金装备
   "mgs-recomp": "Win / Linux / macOS，v0.1.4",
-  // 众神的三角力量
   "moonpearl": "Android，zelda3",
-  // 索尼克大冒险 2 战斗
   "sa2b-recomp": "Windows，在线合作",
-  // 鬼武者
   "genma-recomp": "Win / Linux，v0.6.1",
-  // 梦幻之星在线 Episode I & II
   "pso-plus-recomp": "Windows，自由相机 + 联机",
-  // 痛苦
   "suffering-recomp": "Win / Linux，D3D12 / Vulkan",
-  // 怪兽大战争
   "war-of-the-monsters-recomp": "Windows，4 人同屏 + 模组",
-  // 生化危机：爆发
   "re-outbreak-recomp": "Windows，在线联机",
-  // 最终幻想水晶编年史：时之回声
   "ffcc-eot-recomp": "Win / Linux，16x 分辨率",
-  // 滑雪板少年
   "snowboard-kids-recomp": "全平台，RT64",
-  // 圣斗士星矢：冥王十二宫篇
   "saint-seiya-recomp": "Win / Linux / macOS，16:9 60Hz",
-  // 50 Cent：防弹
   "50cent-recomp": "Windows，D3D12 / D3D11",
-  // 最终幻想 VIII
   "ff8-recomp-android": "Android ARM64，FFNx",
-  // 鬼泣 3
   "dmc3-recomp": "Android，DXVK，实验性",
-  // 科林麦克雷拉力赛 2005
   "colin-mcrae-2005-recomp": "Windows，64 位 + 现代手柄",
-  // 漫威复仇女神
   "marvel-nemesis-recomp": "Windows，D3D12，alpha",
-  // 女神侧身像 2
   "vp2s-recomp": "Windows，原生渲染",
-  // 崩溃
   "breakdown-recomp": "Windows，v0.3.0",
-  // 疯狂都市 3
   "midtown-madness-3-recomp": "Win / Linux，实验性",
-  // 自动模型
   "automodellista-recomp": "全平台，3x 渲染",
-  // 旧共和国武士
   "kotor-recomp": "全平台，原生 C，alpha",
-  // 模拟人生：纯属意外
   "bustinout-recomp": "Win / Linux，D3D12 / Vulkan",
-  // BLiNX 2
   "blinx2-recomp": "全平台，高渲染倍率",
-  // 暗影之塔：深渊
   "shadow-tower-abyss-recomp": "Windows，6x 分辨率",
-  // Wii 派对
   "wii-party-recomp": "Win / Linux，93% 完成度",
-  // 灵魂能力 III
   "soulcalibur-3-recomp": "Win / Linux，原生渲染",
-  // 死或生 2 终极版
   "doa2u-recomp": "Windows，4K + Insignia 联机",
-  // 虚幻竞技场 2
   "unreal-championship-2-recomp": "Windows，原生重编译",
-  // 星际迷航：精英部队
   "elite-force-recomp": "全平台，合作 + Holomatch",
-  // 虚拟网球
   "virtua-tennis-recomp": "Win / Linux，含续作",
-  // 哈利·波特与魔法石
   "hp-philosophers-stone-recomp": "Windows，4K + 16:9",
-  // 真·三国无双 5
   "dw5-recomp": "Android，Vulkan，开发中",
-  // 恐龙危机 2
   "dino-crisis-2-recomp": "全平台，v0.1.4",
-  // 宝可梦不可思议迷宫：探险队之空
   "pmd-sky-recomp": "全平台 + iOS，AOT",
-  // 暗夜守望
   "darkwatch-recomp": "Windows，双人合作",
-  // 恐龙猎人：进化
   "turok-evolution-recomp": "Windows，XISO 本地构建",
-  // 恶魔城：暗黑的诅咒
   "ccod-recomp": "Windows，持续更新",
-  // 机车风暴：极地边缘
   "motorstorm-ae-recomp": "Windows，4x 分辨率 120 FPS",
-  // 超能力战警
   "psi-ops-recomp": "Win / Linux，D3D12 / Vulkan",
-  // 蝙蝠侠：侠影之谜
   "batman-begins-recomp": "Windows，可通关，D3D12",
-  // 火影忍者：终极英雄
   "naruto-ultimate-ninja-recomp": "Android，在线对战",
-  // GTA：自由城故事
   "gta-lcs-recomp": "全平台，0.1.3 可玩",
-  // 暗云
   "dark-cloud-recomp": "Win / Linux，BozoEngine",
-  // 古惑狼 3
   "crash-3-recomp": "全平台，v0.1.4",
-  // 超级马力欧乐园 2
   "sml2-recomp": "全平台，宽屏 + DX 配色",
-  // 荣誉勋章：地下抵抗
   "moh-underground-recomp": "全平台，含 6DoF VR",
-  // 恐龙危机
   "dino-crisis-recomp": "全平台，v0.1.4",
-  // 寂静岭：起源
   "sh-origins-recomp": "Win / macOS，可通关",
-  // 辐射：钢铁兄弟会
   "fallout-bos-recomp": "Windows，16:9",
-  // 战斗坦克：全球突击
   "battletanx-ga-recomp": "Win / Android，RT64",
-  // 潜龙谍影：掌上行动
   "mgs-po-recomp": "Windows，已进入游戏内",
-  // 捉猴啦 3
   "ape-escape-3-recomp": "Windows，可玩但有崩溃风险",
-  // SSX Tricky
   "ssx-tricky-recomp": "Linux，Windows 未验证",
-  // 模拟人生
   "sims-recomp": "Win / Linux，D3D12 / Vulkan",
-  // 马力欧网球
   "mario-tennis-recomp": "Windows，RT64",
-  // 超级猴子球 豪华版
   "smbd-recomp": "Win / Linux，1.0.0 已发布",
-  // G-Police
   "g-police-recomp": "Windows，双光盘运行时",
-  // 机甲先锋 2
   "mechassault-2-recomp": "Windows，离线机器人对战",
-  // 恐龙猎人：狂怒之战
   "turok-rage-wars-recomp": "Win / Linux，RT64",
-  // 骷髅骑士 II
   "medievil-2-recomp": "全平台，psxrecomp",
-  // 马克思佩恩
   "max-payne-recomp": "Win / macOS，可玩",
-  // 生化危机 3
   "re3-recomp": "全平台，v0.1.4",
-  // Burnout
   "burnout-recomp": "Windows，0.1.0 早期版",
-  // 战地 2：现代战争
   "bf2-mc-recomp": "Windows，离线单人 beta",
-  // 烈火战车 1–4
   "twisted-metal-1234-recomp": "Windows，四作统一启动器",
-  // 落日骑士
   "sunset-riders-recomp": "Windows，本地四人 + 实验联机",
-  // 哈利·波特与阿兹卡班的囚徒
   "hp-poa-recomp": "Windows，D3D12 可通关",
-  // 噩梦鬼魅 II
   "nightmare-creatures-2-recomp": "全平台，psxrecomp",
-  // 魂斗罗 ReBirth
   "contra-rebirth-recomp": "Win / Linux，WiiWare 重编译",
-  // 吸血鬼之夜
   "vampire-night-recomp": "Windows，System 246 街机版",
-  // 吸血鬼猎人巴菲
   "buffy-recomp": "macOS，内置 28 个成就",
-  // 古惑狼赛车：团队竞速
   "cttr-recomp": "Windows，ps2-native-recomp",
-  // 光环 2
   "halo-2-recomp": "Windows，60 FPS + Insignia",
-  // 耀西岛
   "sma3-recomp": "Android，幽灵回放",
-  // 宇宙巡航机 ReBirth
   "gradius-rebirth-recomp": "Win / Linux，WiiWare 重编译",
-  // 世界车手锦标赛
   "wdc-recomp": "Windows，实验性",
-  // 龙之勇者
   "dragon-valor-recomp": "Windows，无需 BIOS",
-  // 忍道：戒
   "shinobido-recomp": "Win / Linux，可通关",
-  // 瑞奇与叮当
   "ratchet-recomp": "Windows，安装器",
-  // 闪电十一人 3
   "ie3-ogre-recomp": "Windows，NDS 重编译",
-  // 泰格伍兹 2004
   "tiger-woods-2004-recomp": "Windows，宽屏 + 键鼠",
-  // 毁灭全人类
   "destroy-all-humans-recomp": "Windows，开发中",
-  // 猪战
   "hogs-of-war-recomp": "Windows，可通关",
-  // 布偶赛车狂热
   "muppet-racemania-recomp": "Win / Linux，16:9 60 FPS",
-  // 红侠乔伊
   "viewtiful-joe-recomp": "Windows，GameCube 重编译",
-  // Illbleed
   "illbleed-recomp": "Windows，Dreamcast 重编译，预发布",
-  // Metropolis Street Racer
   "metropolis-street-racer-recomp": "Win / Linux / macOS，Vulkan 1-8x 分辨率",
-  // SSX On Tour
   "ssx-on-tour-recomp": "Win / Linux，PSP 重编译",
-  // 初音未来 Project DIVA extend
   "diva-extend-recomp": "Windows，日/英/西三语，30/60 FPS",
-  // 星球大战：精英中队
   "swbes-recomp": "Windows，原生键鼠，支持 Mod",
-  // GTA 自由城故事（Windows）
   "gta-lcs-win-recomp": "Windows，PS2 重编译，公测阶段",
-  // BLACK（Windows）
   "black-win-recomp": "Windows，Xbox 原版重编译",
-  // FIFA Street
   "fifa-street-recomp": "Windows，Xbox 360 重编译，支持在线",
-  // Draconus
   "draconus-recomp": "Windows，Dreamcast 重编译，Vulkan",
-  // Toy Commander
   "toy-commander-recomp": "Win / Linux / macOS / iOS，Dreamcast 重编译",
-  // Ecco 海豚
   "ecco-dolphin-recomp": "Linux / Windows，Dreamcast 重编译",
-  // Sonic Shuffle
   "sonic-shuffle-recomp": "Win / macOS / Android，Dreamcast 重编译",
-  // SF Rush 2049
   "sf-rush-2049-recomp": "Win / Android，Dreamcast 重编译",
-  // 最终幻想 XIII
   "ffxiii-recomp": "Win / Linux / macOS / Android，Steam 版重编译",
-  // deSPIRIA
   "despiria-recomp": "Windows，Dreamcast 重编译，内置英化",
-  // 玩具兵大战
   "army-men-recomp": "Win / Linux，Dreamcast 重编译",
-  // 女神异闻录 2
   "persona2-recomp": "Win / Android，PSP 双作重编译",
-  // 正义联盟英雄
   "justice-league-heroes-recomp": "Windows，Xbox 重编译，D3D11 + 240 Hz 帧生成",
-  // 寂静岭：孤儿
   "silent-hill-orphan-recomp": "Windows，J2ME 手机版重编译",
-  // 乐克乐克
   "loco-roco-recomp": "Windows，PSP 重编译 v0.1.3 预览",
-  // 火焰纹章：圣魔之光石
   "fepor-recomp": "Win / Linux / macOS，GameCube 重编译，三版本已验证",
-  // 火影忍者：激斗忍者大战
   "naruto-clash-of-ninja-recomp": "Win / macOS / Linux，GameCube 重编译，6-9.5x 帧率",
-  // 潜龙谍影
   "mgsone-recomp": "Windows，PS1 重编译，Vulkan 渲染，实验性",
-  // 黑暗之魂 2：原罪学者
   "ds2-sotfs-recomp": "Android，Xbox 360 重编译，原生 arm64，Beta 可玩",
-  // 天诛 Z
   "tenchu-z-pc-recomp": "Win / Linux，Xbox 360 重编译，D3D11 + 现代特性",
-  // 战神 II（第二个项目）
   "god-of-war-2-recomp": "Windows，PS2 PAL 重编译，Vulkan 1.3，open beta",
-  // 狂乱国度
   "anarchy-reigns-recomp": "Windows，Xbox 360 重编译，D3D12，Platinum 神作",
-  // 生化危机：黑暗编年史
   "re-darkside-chronicles-recomp": "Win / Linux，Wii 重编译，光枪控制，Chapter 1 可玩",
-  // 异度神剑 1 DE Switch 2
   "xc1de-switch2-recomp": "Windows，Switch 2 重编译，Vulkan 1.3，experimental",
-  // 光明力量 Neo
   "shining-force-neo-recomp": "Windows，PS2 重编译，21:9 宽屏，60 FPS",
-  // 牧场物语：动物大游行
   "harvest-moon-animal-parade-recomp": "Windows，Wii 重编译，experimental",
-  // MGS 西语追加项目
   "metal-gear-solid-spanish-recomp": "Windows，西语配音，4K 60 FPS，LLVM",
-  // 寂静岭 3
   "sh3-pc-recomp": "Win / Linux / Switch，原版 PC 重编译，v1.15.0",
-  // 寂静岭 4
   "sh4-xbox-recomp": "Windows，Xbox 重编译，D3D12",
-  // DS3 Android
   "ds3-android-recomp": "Android，PS4 重编译，v0.4 playable",
-  // Sonic 06
   "sonic06-recomp": "Windows，PS3 重编译，v0.4.0，launcher 自建",
-  // RE6 Android
   "re6-recomp": "Android，Switch 重编译，NVN→Vulkan，arm64",
-  // RE Gaiden
   "regaiden-recomp": "Win/Android/Linux，GBC 重编译，真宽屏+手电+HD纹理",
-  // RE1 HD Apple Silicon
   "re1-remake-recomp": "macOS，D3D9→Metal，arm64 原生，无 Rosetta",
-  // Umbrella Chronicles Wii
   "umbrella-chronicles-recomp": "Win/Linux，Wii 重编译，光枪指针，60 FPS",
-  // Sonic Advance
   "sonic-advance-recomp": "Win/Linux/macOS/Android，GBA 重编译，GBARecomp",
-  // Pokemon Emerald
   "emerald-recomp": "Windows，GBA 重编译，GBARecomp 框架验证",
-  // Pokemon FR/LG
   "fire-red-leaf-green-recomp": "Windows，GBA 重编译，双变体 CMake",
-  // Pokemon SV
   "tera-recomp": "Windows，Switch 重编译，Vulkan，自托管联机",
-  // SMW
   "super-mario-world-recomp": "Windows，SNES 重编译，宽屏+双人+MSU-1",
-  // PLA
   "pla-recomp": "Linux AppImage，Switch 重编译，cheats+FSR",
-  // FF XIII-2 AlbaRecomp
   "ff13-2-recomp": "Win/macOS/Linux，Steam 重编译，XRC translator，ARM64",
-  // Lightning Returns WeissRecomp
   "lightning-returns-recomp": "Win/macOS/Linux，Steam 重编译，WeissRecomp",
-  // LR FF XIII Android
   "ff13-lr-android": "Android，Xbox 360 重编译，ReXGlue，双屏 HUD",
-  // FF Resonance
   "ff-resonance-android": "Android arm64，Retroid Pocket 5/Flip 2 专用",
-  // Fight Night Round 3
   "fnr3-recomp": "Win/Linux，Xbox 360 重编译，ReXGlue+Vulkan，v1.0.5",
-  // Fight Night Round 2
   "fnr2-recomp": "Windows，Xbox 重编译，D3D12+11",
-  // Def Jam Android
   "defjam-ffny-android": "Android arm64，Xbox 重编译，Vulkan+SDL3",
-  // Onimusha
   "onimusha-recomp": "Win/Linux，PS2 重编译，BozoEngine EE→C++",
-  // NFS HP2
   "nfshp2-recomp": "Linux，PS2 重编译，ps2-native-recomp",
-  // Shadow PS2
   "shadow-ps2-recomp": "Windows，PS2 重编译，ps2xRuntime HLE",
-  // Raw Danger
   "rawdanger-recomp": "Windows，PS2 重编译，v0.10.17，宽屏+日语音轨",
-  // ZOE PS2
   "zoe-ps2-recomp": "Windows，PS2 重编译，Vulkan，启动时自建",
-  // FF IX PS1
   "ff9-ps1-recomp": "Windows，PS1 重编译，PSXRecomp",
-  // COD 全家桶
   "cod4-recomp": "Android arm64，Xbox 360 重编译，yassinsolim",
   "mw2-recomp": "Android arm64，Xbox 360 重编译，yassinsolim",
   "cod-aw-recomp": "Android arm64，Xbox 360 重编译，yassinsolim",
@@ -992,128 +556,68 @@ export const projectNotes: Record<string, string> = {
   "maximo-recomp": "Windows，PS2Native 研究构建，PAL 版实验",
   "tsfp-recomp": "Windows，XBE Recomp，System Link 与恢复内容",
   "nba-hangtime-recomp": "Win/Linux，N64 重编译，可从开场打到结算",
-  // Super Metroid
   "super-metroid-snes": "Win/Linux/macOS，SNES 重编译，snesrecomp 框架",
-  // Mega Man X2
   "mmx2-snes": "Windows，SNES 重编译，v0.1.5 全程宽屏",
-  // Sonic Free Riders
   "sonic-free-riders-recomp": "Win/Linux/Android，Xbox 360 重编译，Kinect 体感可选",
-  // Burnout 2
   "burnout2-recomp": "Win/Linux/macOS，Xbox 重编译，6 倍分辨率与 CRT 滤镜",
-  // Time Crisis 4
   "tc4-recomp": "Windows，System 256 街机重编译，双机台与 LAN 联机",
-  // The Bigs 2
   "bigs2-recomp": "Win/Linux/macOS，Xbox 360 重编译，ReXGlue",
-  // Batman Arkham Origins
   "arkham-origins-android": "Android arm64，Steam 重编译，DXVK on Vulkan",
-  // Ghosts'n Goblins
   "gng-recomp": "Win/Linux/macOS，街机 6809 重编译，内存对齐 MAME",
-  // Fighting Vipers
   "fighting-vipers-recomp": "Win/Linux/macOS，Saturn 重编译，训练模式与帧数据",
-  // Prince of Persia Two Thrones
   "two-thrones-recomp": "Win/Linux，Xbox XBE 重编译，启动时本机构建",
-  // Fire Emblem Engage
   "engage-recomp": "Win/Linux，Switch 重编译，面向 Steam Deck",
-  // Skylanders Trap Team
   "trapteam-recomp": "Windows，Xbox 360 重编译，实体手办可选",
-  // UNO 2006
   "uno-2006-recomp": "Win/Linux/Android，XBLA 重编译，跨平台联机",
-  // FF XII Zodiac Age
   "ff12-recomp": "Windows，Steam 重编译，35183 个函数全量翻译",
-  // Daytona USA XBLA
   "daytona-xbla-recomp": "Win/Linux/macOS，Xbox 360 重编译，ReXGlue",
-  // GTA Vice City Stories
   "miami-stories-recompiled": "Win/Linux，PS2 重编译，60 帧以上与 8 倍分辨率",
-  // Forza Horizon
   "pinyon-shift": "Win/Linux/macOS/Android，Xbox 360 重编译，最高 4K",
-  // Blue Dragon
   "reblue": "Win/Linux/macOS，Xbox 360 重编译，高帧率与模组",
-  // Skyrim Android
   "skyrim-android": "Android arm64，PC 版重编译，Vulkan 1.1",
-  // Animal Crossing New Horizons
   "project-dodo": "Win/Linux/macOS/Android，Switch 重编译",
-  // Super Mario Strikers
   "strikers-pc": "Win/Linux/macOS，GameCube 反编译移植，回滚联机",
-  // Monster Hunter Portable 3rd HD
   "yakumo": "Win/Linux/macOS/Android，PSP 重编译，帧插值",
-  // Super Mario RPG
   "smrpg-recomp": "Win/Linux，Switch 重编译，LASRecomp 运行时",
-  // Knuckles' Chaotix
   "chaotix-recomp": "Win/Linux/macOS，32X 重编译，SDL3",
-  // Batman Arkham City Android
   "arkham-city-android": "Android arm64，Steam 重编译，DXVK on Vulkan",
-  // Duke Nukem Time to Kill
   "duke-ttk-recomp": "Win/Linux，PS1 重编译，第一人称视角可选",
-  // Army of Two 40th Day
   "40th-day-recomp": "Windows，Xbox 360 重编译，ReXGlue + D3D12",
-  // Mushihimesama Futari
   "futari-recomp": "Win/macOS，Xbox 360 重编译，ReXGlue",
-  // Burnout Revenge
   "xerenge": "Win/Linux/Android，Xbox 360 重编译，ReXGlue + Plume",
-  // Midnight Club LA
   "larecomp": "Win/Linux，Xbox 360 重编译，D3D12 / Vulkan",
-  // MK Shaolin Monks
   "openshao": "Windows，Xbox 重编译，宽屏与双人",
-  // inFAMOUS 2
   "infamous2-port": "Win/Linux，PS3 重编译，4K + DLSS/FSR",
-  // NFS Underground 2 Mac
   "nfsu2-mac": "macOS arm64，PC 版重编译，Metal 原生",
-  // God of War Ascension
   "ascension-ps3": "Windows，PS3 重编译，ps3recomp 实验版",
-  // Bully Android
   "bully-android": "Android arm64，PC 版重编译，GLES 3.2",
-  // Dinosaur Planet
   "dino-recomp": "Windows，N64 原型重编译",
-  // Condemned 2
   "condemned2-recomp": "Windows，Xbox 360 重编译，ReXGlue",
-  // Donkey Kong Country
   "dkc1-recomp": "Win/macOS，SNES 重编译，原生宽屏",
-  // Castlevania Grimoire
   "cv-grimoire-recomp": "Windows，Apple Arcade 版重编译",
-  // Ridge Racer 7
   "rr7-recomp": "Win/Linux/macOS/iOS，PS3 重编译，120 帧",
-  // Billy Hatcher
   "billy-hatcher-recomp": "Win/Linux/macOS，GameCube 重编译",
-  // Simpsons Road Rage
   "road-rage-recomp": "Win/Linux/macOS，Xbox 重编译",
-  // Grabbed by the Ghoulies
   "ghoulies-recomp": "Win/Linux/macOS，Xbox 重编译",
-  // Rhythm Heaven Fever
   "rhythm-fever-recomp": "Win/Linux/macOS/Android，Wii 重编译，8 倍分辨率",
-  // Punch-Out Wii
   "punch-out-wii-recomp": "Win/Linux/macOS，Wii 重编译",
-  // Perfect Dark Zero
   "pd0-recomp": "Win/Linux，Xbox 360 重编译，ReXGlue",
-  // MK8 Deluxe online
   "mk8-online": "Windows，Switch 重编译，联机实验版",
-  // Silent Hill 3 Definitive
   "sh3-definitive": "Windows x64，D3D12，高清材质",
-  // Auto Modellista Xbox
   "automodellista-xbox": "Windows，Xbox 重编译",
-  // Diablo III NSD3
   "diablo3-nsd3": "Windows，源码重建，实验阶段",
-  // Pokemon Gen 2
   "gen2-recomp": "Win/Linux/macOS/Android，GBC 重编译，LÖVE 框架",
-  // GTA San Andreas
   "gta-sa-ps2": "全平台，PS2 重编译，支持模组",
-  // Mega Man 64
   "mega-man-64-recomp": "Windows，N64 重编译",
-  // Earthworm Jim HD
   "earthworm-jim-hd-recomp": "Win/Linux，XBLA 重编译",
-  // DBZ Burst Limit
   "dbz-burst-limit-recomp": "Windows x64，Xbox 360 重编译",
-  // SSF2T HD Remix
   "ssf2t-hd-recomp": "Windows，XBLA 重编译，高清素材",
-  // NFS Underground
   "nfsu1-recomp": "Android，PC 版重编译",
-  // Road Rash 64
   "road-rash-64-recomp": "Windows，N64 重编译，60 帧宽屏",
-  // Einhander
   "einhander-recomp": "Windows，PS1 重编译",
-  // TMNT Re-Shelled
   "tmnt-reshelled-recomp": "Windows，XBLA 重编译，四人合作",
-  // Geometry Wars RE2
-  "geometry-wars-re2": "Windows，XBLA 重编译",  "quest-64": "windows，Rainchus/Quest64-Recomp",
+  "geometry-wars-re2": "Windows，XBLA 重编译",
+  "quest-64": "windows，Rainchus/Quest64-Recomp",
   "viva-pinata-tip": "windows，SolarCookies/TiP-Recomp",
   "naruto-rise-of-a-ninja": "windows，jorjbarbosa/naruto-rise-recomp",
   "command-conquer-red-alert-2": "windows，sp00nznet/redalert2-recomp",
@@ -1828,7 +1332,6 @@ export const projectNotes: Record<string, string> = {
   "banjo-android": "Android 移植",
   "rhf-recomp": "Wii 版重编译",
   "night100-recomp": "PS2 版重编译",
-
   "ufc-3": "PlayStation 4 版单项目，首发生成",
   "cricket-07": "Windows / Mac 版单项目，首发生成",
   "a-link-between-worlds": "Nintendo 3DS 版单项目，首发生成",
@@ -3021,4 +2524,638 @@ export const projectNotes: Record<string, string> = {
   "the-king-of-fighters-98-alexbeavs-ps1-ports": "Win，PS1 静态重编译，本机安装构建",
   "kof-97-alexbeavs-ps1-ports": "Win，PS1 静态重编译，本机安装构建",
   "disneys-hercules-alexbeavs-ps1-ports": "Win，PS1 静态重编译，本机安装构建",
+  "urban-chaos-riot-response-linkssy2": "Win / Linux，静态重编译",
+  "crash-team-racing-nitro-fueled-getlostin": "Win / Linux，静态重编译，Vulkan 渲染",
+  "eternal-sonata-birabittoh": "Win / Linux / Mac / Android，静态重编译，Vulkan 渲染",
+  "the-legend-of-zelda-ocarina-of-time-3d-otpr26": "Win / Linux / Mac / Android / iOS，静态重编译，Vulkan 渲染",
+  "gta-liberty-city-stories-elmasas": "Win / Linux，静态重编译，Vulkan 渲染",
+  "forza-motorsport-2-0herculabs": "Win，静态重编译，Vulkan 渲染",
+  "double-s-t-e-a-l-the-second-clash-antair267": "Win / Linux，静态重编译，Vulkan 渲染",
+  "halo-2-kirklandsig": "Win / Linux，原生移植，Vulkan 渲染",
+  "resistance-2-miroslavdanutalexandru-alt": "Win / Linux，静态重编译，Vulkan 渲染",
+  "ridge-racer-v-danisandoval": "Win / Mac / Linux，原生移植，D3D12 渲染",
+  "burnout-3-takedown-sp00nznet": "Win，静态重编译",
+  "rockstar-games-presents-table-tennis-davidptrssvea": "Win，静态重编译，超宽屏",
+  "shenmue-i-and-ii-lemonhaze420": "Win，静态重编译",
+  "gta-iv-koreanseats1": "iOS，静态重编译，Vulkan 渲染",
+  "indiana-jones-and-the-emperor-s-tomb-mertcnoz": "Win，静态重编译，Vulkan 渲染",
+  "doom-nightsightproductions": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "gran-turismo-4-gustavocanepa": "Linux，原生移植",
+  "naruto-the-broken-bond-auremana666": "Win / Linux，静态重编译，D3D12 渲染",
+  "peggle-deluxe-teampopwork": "Win，静态重编译",
+  "gta-iv-itzzace": "Win / iOS，静态重编译",
+  "naruto-x-boruto-ultimate-ninja-storm-connections-masterllgod": "Android，静态重编译，Vulkan 渲染",
+  "battletech-wootbeer": "Win / Linux / Android，静态重编译，OpenGL 渲染",
+  "kingdom-under-fire-heroes-apexjcl": "Win / Linux / Mac，静态重编译，D3D11 渲染",
+  "samurai-shodown-omegakatana92": "Win / Linux，静态重编译",
+  "guitar-hero-warriors-of-rock-ronniecloud": "Win，静态重编译",
+  "spartan-gtteancum": "Win，静态重编译，D3D12 渲染",
+  "metal-marines-blackerking": "Win，静态重编译，宽屏",
+  "spider-man-2000-xdivorex-gif": "Win，静态重编译，D3D11 渲染",
+  "nuclear-strike-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "nhl-2k8-anishchandra24": "Win，静态重编译，D3D12 渲染",
+  "resident-evil-outbreak-sp00nznet": "Win，静态重编译",
+  "spaceengine-fpetras": "Win / Mac，静态重编译，OpenGL 渲染",
+  "castle-of-illusion-nagaa95": "Android，静态重编译",
+  "gran-turismo-4-gustavocanepa-2": "Win / Linux / Mac，原生移植",
+  "chaos-break-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "countdown-vampires-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "tears-of-the-kingdom-ihaideez": "Linux，静态重编译，Vulkan 渲染",
+  "bayonetta-exerra": "Win / Mac，静态重编译，Metal 渲染",
+  "the-elder-scrolls-adventures-redguard-michidk": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "breath-of-the-wild-deivid22srk": "Android，静态重编译，Vulkan 渲染",
+  "the-simpsons-hit-and-run-nvd123-yt": "Win，静态重编译",
+  "technomage-gamerecomp": "Win / Linux / Mac / Android / iOS，静态重编译，Vulkan 渲染",
+  "half-life-2-sp00nznet": "Win，静态重编译，D3D11 渲染",
+  "conduit-victormarcinschi": "Win / iOS，静态重编译，Vulkan 渲染",
+  "resident-evil-jmingardi": "Win，静态重编译，OpenGL 渲染",
+  "ape-escape-3-open-ape": "Win / Linux，原生移植",
+  "wizard-s-harmony-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "tactics-ogre-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "shadow-tower-verdite-project": "Win / Linux，原生移植，Vulkan 渲染",
+  "final-fantasy-origins-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "wario-land-4-zaxaerith": "Win，静态重编译",
+  "shadow-tower-abyss-verdite-project": "Win / Linux，原生移植",
+  "porsche-challenge-thypirate": "Win / Linux / Mac，静态重编译，宽屏",
+  "cool-boarders-2001-pussk": "Win，静态重编译，OpenGL 渲染",
+  "mvp-baseball-2005-maddog847": "Win，静态重编译，宽屏",
+  "nhl-rock-the-rink-samska": "Win，静态重编译，Vulkan 渲染",
+  "racing-lagoon-dguillot-gh": "Win / Android，静态重编译，OpenGL 渲染",
+  "mvp-baseball-2005-ptitty12": "Win / Linux / Mac，静态重编译",
+  "tomba-2-the-evil-swine-return-dguillot-gh": "Win / Android，静态重编译，OpenGL 渲染",
+  "rock-n-roll-racing-fulalas": "Win / Linux，静态重编译，宽屏",
+  "darkwatch-jittleyang42": "Win，静态重编译，Vulkan 渲染",
+  "breath-of-fire-ii-rages4calm": "Win，静态重编译，超宽屏",
+  "skullmonkeys-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "nfs-underground-2-th0mk": "Win / Linux / Mac，静态重编译，宽屏",
+  "let-s-go-saijinjun": "Win，静态重编译，Vulkan 渲染",
+  "motorstorm-oddtrie": "Win / Linux，静态重编译，D3D12 渲染",
+  "worms-revolution-sp00nznet": "Win，静态重编译，Vulkan 渲染",
+  "shogo-mobile-armor-division-sp00nznet": "Win / Linux / Mac，静态重编译，D3D11 渲染",
+  "nfs-carbon-vasist15-source": "Win / Mac，静态重编译，Metal 渲染",
+  "hp-chamber-of-secrets-middleducky": "Win，静态重编译，D3D12 渲染",
+  "sly-3-honor-among-thieves-nagaa95": "Win / Linux，静态重编译",
+  "quackattack-wasongas": "Win，静态重编译",
+  "star-fox-64-sonicdcer-2": "Win / Linux，原生移植",
+  "project-delta-760hdz-creator": "Win，静态重编译，Vulkan 渲染",
+  "thegreat-dreaxer": "Win，静态重编译，Vulkan 渲染",
+  "sly-cooper-theonlyzac": "Win / Linux，原生移植",
+  "from-dust-gtguerreiro-max": "Win，静态重编译，D3D12 渲染",
+  "urban-pirate-sp00nznet": "Win，静态重编译",
+  "god-of-war-collection-rogerzinho9": "Android，静态重编译",
+  "super-mario-3d-world-vfjoo888": "Win / Linux，静态重编译，Vulkan 渲染",
+  "superman-returns-retrogameworld": "Win，静态重编译，D3D12 渲染",
+  "alien-shooter-banhmi93p": "Win，静态重编译，OpenGL 渲染",
+  "infamous-2-erikomis": "Win / Linux / Mac，静态重编译，Metal 渲染",
+  "digimon-story-time-stranger-haydra77": "Android，静态重编译，Vulkan 渲染",
+  "cozy-grove-tcsenpai": "Linux / Mac / Android，静态重编译，Vulkan 渲染",
+  "bloodborne-yharnam-hunters": "Linux / Mac，原生移植",
+  "naruto-ultimate-ninja-storm-opaiva-1721": "Win，静态重编译，D3D12 渲染",
+  "dustbowl-sp00nznet": "Win，静态重编译，D3D11 渲染",
+  "kirby-64-crystal-shards-kirby64ret": "Win / Linux，原生移植",
+  "fable-ii-pub-games-mgrayd": "Win，静态重编译",
+  "guitar-hero-world-tour-zenthora": "Win，静态重编译，Vulkan 渲染",
+  "infamous-second-son-castlesea": "Win / Linux，静态重编译，Vulkan 渲染",
+  "little-big-adventure-vs-sr-dev": "Win，静态重编译",
+  "far-cry-3-gaetanvigner": "Win / Linux，静态重编译，Vulkan 渲染",
+  "snowboard-kids-2-cdlewis": "Win / Linux / Mac，原生移植",
+  "silent-hill-3-dreamingmoths": "Win，原生移植",
+  "metroid-zero-mission-metroidret": "Win，原生移植",
+  "pokemon-legends-arceus-carlosexabyte": "Win，静态重编译",
+  "blinx-the-time-sweeper-apexjcl": "Win / Linux / Mac / Android / iOS，静态重编译，Vulkan 渲染",
+  "super-mario-world-2-zaxaerith": "Win，静态重编译",
+  "sonic-adventure-reshaped": "Win / Linux / Mac，原生移植，Vulkan 渲染",
+  "infamous-2-sifdinnafaa15-lang": "Win / Linux，静态重编译，Vulkan 渲染",
+  "super-mario-strikers-yannicksuter": "Win / Mac，原生移植",
+  "brave-fencer-musashi-druthulu": "Linux，原生移植",
+  "nfs-hot-pursuit-buyukcaglar": "Win，静态重编译，OpenGL 渲染",
+  "mega-man-legends-chrisnonyminus": "Win / Linux，原生移植",
+  "metroid-fusion-metroidret": "Win，原生移植",
+  "call-of-duty-3-tgp482": "Win，静态重编译，Vulkan 渲染",
+  "comix-zone-sp00nznet": "Win，静态重编译，D3D12 渲染",
+  "super-mario-kart-zaxaerith": "Win / Linux，静态重编译",
+  "twisted-metal-2-tokatta007": "Win / Linux / Mac，原生移植，Vulkan 渲染",
+  "enter-the-matrix-antair267": "Win / Linux，静态重编译，Vulkan 渲染",
+  "xenosaga-episode-i-opokxeno": "Win / Linux，原生移植",
+  "bloodborne-bloodborne-native": "Mac / iOS，静态重编译",
+  "infamous-2-thiagofraga761": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "resistance-fom-erikomis": "Win / Mac / Android，静态重编译，Vulkan 渲染",
+  "syphon-filter-3-thypirate": "Win / Linux / Mac，静态重编译，宽屏",
+  "wwe-13-ab2030909": "Win / Linux，静态重编译，Vulkan 渲染",
+  "a-link-between-worlds-pacetea": "Win / Linux，静态重编译，Vulkan 渲染",
+  "ridge-racer-psp-kazuyette": "Win / Linux，原生移植",
+  "the-warriors-matt-code-d": "Win，静态重编译，Vulkan 渲染",
+  "nfs-carbon-codepdbh": "Win / Android，静态重编译",
+  "syphon-filter-thypirate": "Win / Linux / Mac，静态重编译，宽屏",
+  "tekken-tag-tournament-2-crownwiz": "Win / Linux / Android，静态重编译，Vulkan 渲染",
+  "house-of-the-dead-rewrithe-sp00nznet": "Win，静态重编译",
+  "skyroads-pedrocatalao": "Win / Linux / Mac，静态重编译",
+  "the-warriors-mattiasribera": "Win / Linux，原生移植，Vulkan 渲染",
+  "banjo-tooie-vidanox": "Win / Linux，原生移植，Vulkan 渲染",
+  "guitar-hero-3-luisxl15": "Win / Android，静态重编译，Vulkan 渲染",
+  "sonic-r-zinexda": "Android，原生移植，OpenGL 渲染",
+  "alien-resurrection-heromachine": "Linux，静态重编译",
+  "zelda-four-swords-adventures-mstan": "Win，原生移植，宽屏",
+  "mega-man-x-command-mission-mstan": "Win，原生移植，宽屏",
+  "dinosaur-planet-n64hub": "Win / Linux，原生移植",
+  "wwe-smackdown-vs-raw-2007-nefariousjosiah": "Win / Linux，静态重编译，Vulkan 渲染",
+  "crimson-skies-saironbusatto": "Win / Linux，原生移植，D3D11 渲染",
+  "zelda-the-minish-cap-hayatog": "Win / Linux / Mac，原生移植",
+  "gow-ascension-machinegun3": "Win，静态重编译，Vulkan 渲染",
+  "battlefield-bad-company-crabinacrabic": "Win，静态重编译，D3D12 渲染",
+  "final-fantasy-viii-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "def-jam-fight-for-ny-comoria08": "Win，静态重编译",
+  "lego-batman-ttom795": "Win / Linux / Android，原生移植，Vulkan 渲染",
+  "super-mario-rpg-mstan": "Win，静态重编译，宽屏",
+  "tmnt-arcade-cheviman": "Win / Linux / Mac，原生移植",
+  "zelda-oracle-of-seasons-mstan": "Win，静态重编译，OpenGL 渲染",
+  "zelda-oracle-of-ages-mstan": "Win，静态重编译，OpenGL 渲染",
+  "super-smash-bros-melee-mstan": "Win，原生移植，宽屏",
+  "super-mario-64-ds-mstan": "Win，原生移植，宽屏",
+  "outrunners-cheviman": "Win，原生移植",
+  "asuras-wrath-otavix010": "Win / Linux，静态重编译，D3D12 渲染",
+  "nhl-legacy-csrpfivem": "Win / Linux，静态重编译，D3D12 渲染",
+  "twisted-metal-sp00nznet": "Win，静态重编译，D3D12 渲染",
+  "captain-america-super-soldier-bc160201983": "Win，静态重编译",
+  "digimon-world-2003-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "battlefield-bad-company-solidussnake95": "Win，静态重编译，D3D12 渲染",
+  "champions-of-norrath-ensapra": "Win / Linux，原生移植",
+  "shadow-of-the-colossus-sp00nznet": "Win，静态重编译，D3D12 渲染",
+  "street-fighter-alpha-2-tmcleroy": "Win / Linux / Mac，静态重编译，宽屏",
+  "dead-or-alive-4-redc0rvus": "Win，静态重编译，D3D12 渲染",
+  "donkey-kong-bananza-cloudiny": "Win / Linux，静态重编译，Vulkan 渲染",
+  "god-hand-potatorecomp": "Win / Android，静态重编译，Vulkan 渲染",
+  "battletanx-global-assault-thegh0stship": "Win / Linux，原生移植，Vulkan 渲染",
+  "grand-theft-auto-sp00nznet": "Win，静态重编译，D3D11 渲染",
+  "gta-san-andreas-cheatoofficial": "Win，静态重编译",
+  "secret-of-evermore-poultrytumor": "Win / Linux / Mac / Android，静态重编译，OpenGL 渲染",
+  "army-of-two-genesis5500": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "tokyo-jungle-sp00nznet": "Win，静态重编译，D3D12 渲染",
+  "ocarina-of-time-unkn0wnali4n": "Win / Linux，静态重编译，Vulkan 渲染",
+  "kirby-super-star-nvd123-yt": "Win / Linux / Mac，静态重编译，宽屏",
+  "army-of-two-40th-day-crabscrab650-sketch": "Win，静态重编译，D3D12 渲染",
+  "sega-sonic-cheviman": "Win / Linux / Mac，原生移植",
+  "torchlight-xbla-yapel": "Win / Linux / Mac / Android，静态重编译，D3D11 渲染",
+  "goemon-64-ogdanimal": "Android，静态重编译，Vulkan 渲染",
+  "watch-dogs-android-banhmi93p": "Win，静态重编译",
+  "hp-prisoner-of-azkaban-barthes-recompiled": "Win，静态重编译，D3D12 渲染",
+  "ace-combat-04-presidentraptor": "Win，静态重编译，Vulkan 渲染",
+  "trials-hd-trev82usa": "Win / Linux，静态重编译，Vulkan 渲染",
+  "conker-live-and-reloaded-codepdbh": "Win / Linux / Android，静态重编译，Vulkan 渲染",
+  "mario-kart-double-dash-mstan": "Win，静态重编译",
+  "superman-returns-loliver1823": "Win / Linux，静态重编译，D3D12 渲染",
+  "super-mario-sunshine-mstan": "Win，原生移植，宽屏",
+  "syphon-filter-2-thypirate": "Win / Linux / Mac，静态重编译，宽屏",
+  "super-mario-rpg-elkiro1311": "Win / Android，静态重编译，Vulkan 渲染",
+  "dead-or-alive-2-ultimate-vini1264": "Win，静态重编译，D3D12 渲染",
+  "hp-chamber-of-secrets-barthes-recompiled": "Win，静态重编译，D3D12 渲染",
+  "ace-combat-3-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "driver-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "sengoku-basara-4-sumeragi-potatorecomp": "Win / Linux / Android，静态重编译，Vulkan 渲染",
+  "super-mario-3d-land-starboard-nx": "Win，静态重编译，OpenGL 渲染",
+  "metal-slug-sp00nznet": "Win / Linux / Mac，静态重编译，Metal 渲染",
+  "unreal-tournament-sp00nznet": "Win，静态重编译，OpenGL 渲染",
+  "mortal-kombat-trilogy-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "j-stars-victory-vs-potatorecomp": "Android，静态重编译，Vulkan 渲染",
+  "super-mario-galaxy-2-lucas-blip-png": "Win / Linux，原生移植，Vulkan 渲染",
+  "drakengard-berry-wilson": "Win，静态重编译",
+  "duke-nukem-time-to-kill-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "shinobido-umagamer83182": "Win，静态重编译，D3D11 渲染",
+  "need-for-speed-high-stakes-buyukcaglar": "Win，静态重编译，OpenGL 渲染",
+  "simpsons-arcade-sp00nznet-2": "Win，静态重编译，Vulkan 渲染",
+  "crazy-taxi-sp00nznet-2": "Win，原生移植",
+  "alien-resurrection-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "armored-core-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "colin-mcrae-rally-2-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "bugs-bunny-lost-in-time-periblugaming": "Win / Linux / Mac，静态重编译，宽屏",
+  "eat-lead-the-return-of-matt-hazard-thegh0sts": "Win / Linux，静态重编译，Vulkan 渲染",
+  "armored-core-for-answer-fromsoftserve": "Win / Linux，静态重编译，Vulkan 渲染",
+  "orbitals-asomimlrxd": "Win / Linux，静态重编译，Vulkan 渲染",
+  "ape-escape-3-datibrr": "Win，静态重编译，D3D11 渲染",
+  "king-kong-tekrantgaming": "Win，原生移植",
+  "breakdown-vini1264": "Win，静态重编译，Vulkan 渲染",
+  "animal-crossing-techprogabe": "Linux，原生移植，OpenGL 渲染",
+  "wwe-here-comes-the-pain-potatorecomp": "Win / Android，静态重编译，Vulkan 渲染",
+  "einhander-darkuni": "Win / Linux，静态重编译，OpenGL 渲染",
+  "the-punisher-tekcomps": "Win，静态重编译，Vulkan 渲染",
+  "crimson-skies-sp00nznet": "Win，原生移植，Vulkan 渲染",
+  "diablo-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "thps-3-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "donkey-kong-country-mpolizel": "Win，静态重编译，OpenGL 渲染",
+  "gow-2-hd-evilnathan": "Win / Android，静态重编译，Vulkan 渲染",
+  "demon-souls-leonardorobertomotalvao": "Win，静态重编译，D3D12 渲染",
+  "afterburner-climax-nagaa95": "Android，静态重编译",
+  "ecstatica-xesf": "Win / Linux / Mac / Android / iOS，原生移植，OpenGL 渲染",
+  "ocarina-of-time-jabroni1kanobi": "Win，静态重编译，Vulkan 渲染",
+  "wipeout-3-special-edition-retroportingtoolkit": "Win，静态重编译",
+  "lord-of-the-rings-third-age-revan67": "Win，静态重编译，D3D12 渲染",
+  "majin-and-the-forsaken-kingdom-gm-0856": "Win / Linux，静态重编译，Vulkan 渲染",
+  "bomberman-64-paulodiasred": "Win / Linux，原生移植，Vulkan 渲染",
+  "soldier-of-fortune-sp00nznet": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "civilization-sp00nznet": "Win，静态重编译，D3D11 渲染",
+  "valkyrie-profile-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "xena-warrior-princess-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "final-fantasy-vii-technicallycomputers": "Win，静态重编译",
+  "splashdown-jeremybris": "Win / Linux，静态重编译，Vulkan 渲染",
+  "army-of-two-40th-day-crabinacrabic": "Win，静态重编译，D3D12 渲染",
+  "halo-reach-igvartolu": "Win / iOS，静态重编译，Vulkan 渲染",
+  "super-smash-bros-sonicdcer": "Win / Linux / Mac，原生移植，Vulkan 渲染",
+  "pokemon-gold-silver-mstan": "Win，静态重编译，OpenGL 渲染",
+  "sonic-the-fighters-player124413": "Win / Linux / Mac，静态重编译，宽屏",
+  "blur-codepdbh": "Win / Android，静态重编译，Vulkan 渲染",
+  "turok-2-n64hub": "Win / Linux，原生移植，宽屏",
+  "gow-2-hd-arboff": "Win，静态重编译，Vulkan 渲染",
+  "skylanders-giants-thebiemgamer": "Win / Linux，静态重编译，Vulkan 渲染",
+  "brave-fencer-musashi-saironbusatto": "Win / Linux / Mac，静态重编译，OpenGL 渲染",
+  "alundra-benexdrake": "Win / Linux / Mac，静态重编译，宽屏",
+  "littlebigplanet-notsagxyz": "Win / Android，静态重编译，Vulkan 渲染",
+  "saturn-bomberman-mauriciosuporte": "Win，静态重编译",
+  "skifree-sp00nznet": "Win / Linux / Mac，原生移植，宽屏",
+  "gt5-prologue-sp00nznet": "Win，静态重编译，D3D12 渲染",
+  "vib-ribbon-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "sunset-riders-diogozarpelo": "Win，静态重编译",
+  "iss-2000-djultra64": "Win / Linux，静态重编译，Vulkan 渲染",
+  "virtua-tennis-consolesplayingconsoles": "Win / Linux / Mac / Android，原生移植",
+  "castlevania-belmonts-curse-belmantegu": "Linux / Android，静态重编译，Vulkan 渲染",
+  "gears-of-war-2-cischi": "Win，静态重编译，D3D12 渲染",
+  "galerians-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "diddy-kong-racing-sp00nznet": "Win，原生移植，D3D12 渲染",
+  "jet-set-radio-future-mstan": "Win / Linux，静态重编译，Vulkan 渲染",
+  "g-police-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "spyro-the-dragon-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "resogun-darkuni": "Win / Linux，静态重编译，Vulkan 渲染",
+  "castle-crashers-gtteancum": "Win，静态重编译",
+  "iss-deluxe-mabec-games": "Win / Linux，静态重编译，OpenGL 渲染",
+  "dirge-of-cerberus-otavix010": "Win / Linux，静态重编译",
+  "donkey-kong-country-3-mpolizel": "Win，静态重编译，OpenGL 渲染",
+  "peggle-2-mac-tacitts": "Win / Linux，静态重编译，Vulkan 渲染",
+  "morrowind-smokingonthatgeorgebush": "Win / Linux / Mac，原生移植",
+  "tekken-5-isaaki87": "Win，静态重编译，Vulkan 渲染",
+  "disruptor-phroster": "Win，静态重编译，OpenGL 渲染",
+  "digimon-world-2-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "luigis-mansion-sp00nznet": "Win，原生移植，D3D11 渲染",
+  "nightmare-creatures-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "spider-man-2000-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "thps-4-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "thps2-64-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "real-steel-thefixinhixon": "Win / Linux，静态重编译，Vulkan 渲染",
+  "nier-gestalt-techman771": "Win / Linux，静态重编译，D3D12 渲染",
+  "enter-the-matrix-jeremybris": "Win / Linux，静态重编译，D3D11 渲染",
+  "south-park-n64-adhd-tism": "Win，静态重编译，宽屏",
+  "jet-set-radio-future-apexjcl": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "snowboard-kids-sonicdcer": "Win / Linux，原生移植",
+  "phantasy-star-nova-myu-unix": "Mac，原生移植，Vulkan 渲染",
+  "crackdown-gaetanvigner": "Win / Linux，原生移植，Vulkan 渲染",
+  "silent-hill-downpour-fungalspores": "Android，静态重编译，Vulkan 渲染",
+  "rayman-origins-hihoffff": "Win / Linux，静态重编译，Vulkan 渲染",
+  "snowboard-kids-hikarilucy": "Win / Linux，原生移植，Vulkan 渲染",
+  "ben10-protector-of-earth-aitorcachero": "Win / Linux，静态重编译，Vulkan 渲染",
+  "guitar-hero-ii-sp00nznet": "Win，静态重编译，D3D12 渲染",
+  "saints-row-2-sp00nznet": "Win，静态重编译，D3D12 渲染",
+  "battle-arena-toshinden-omegakatana92": "Win / Linux，静态重编译",
+  "dragon-ball-gt-final-bout-mstan": "Win，静态重编译，超宽屏",
+  "house-of-the-dead-3-codepdbh": "Win / Android，静态重编译，OpenGL 渲染",
+  "conkers-bad-fur-day-codepdbh": "Win，静态重编译，Vulkan 渲染",
+  "mega-man-legends-vulob1": "Win / Linux，静态重编译，宽屏",
+  "battlefield-bc2-android-tzeentchnet": "Win，静态重编译，Vulkan 渲染",
+  "robotech-battlecry-dalves408": "Win，静态重编译，D3D11 渲染",
+  "syphon-filter-alexbeav": "Win，静态重编译，宽屏",
+  "call-of-duty-black-ops-gaetanvigner": "Win / Linux，原生移植，Vulkan 渲染",
+  "battletanx-bdragoncore": "Win / Linux / Mac，静态重编译",
+  "aggressive-inline-spaced1127": "Win，静态重编译，宽屏",
+  "nfl-street-2-rac08241988": "Win / Linux，静态重编译，Vulkan 渲染",
+  "haunting-ground-lasvola": "Win，原生移植",
+  "ace-combat-5-chunmargin": "Win / Linux / Mac / Android，静态重编译，Vulkan 渲染",
+  "real-steel-proqaz54-dev": "Android，静态重编译，Vulkan 渲染",
+  "wwe-all-stars-bulususaanthoshini": "Win，静态重编译，Vulkan 渲染",
+  "micro-maniacs-taktloss": "Win / Linux / Mac，静态重编译，OpenGL 渲染",
+  "azure-dreams-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "gran-turismo-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "p3fes-timftw21": "Win，静态重编译，D3D11 渲染",
+  "resident-evil-survivor-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "new-super-mario-bros-2-hassanb48": "Win / Linux，静态重编译，宽屏",
+  "skate-3-chasmlol": "Win，静态重编译",
+  "mechwarrior-3-sp00nznet": "Win，静态重编译，D3D11 渲染",
+  "esprade-omegakatana92": "Win / Linux，原生移植",
+  "the-king-of-fighters-98-omegakatana92": "Win / Linux，静态重编译",
+  "tenchu-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "conker-live-and-reloaded-codepdbh-2": "Win / Linux，静态重编译，D3D11 渲染",
+  "pacific-rim-thefixinhixon": "Win / Linux，静态重编译，Vulkan 渲染",
+  "forza-motorsport-3-twilightysparkle": "Win，静态重编译，Vulkan 渲染",
+  "earthworm-jim-hd-devex780": "Win / Linux，静态重编译，Vulkan 渲染",
+  "mario-kart-world-zuancrisp": "Win，静态重编译，Vulkan 渲染",
+  "buffy-the-vampire-slayer-kaikoclanworth1": "Win，静态重编译，D3D11 渲染",
+  "breakdown-apexjcl": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "wreckless-the-yakuza-missions-antair267": "Win / Linux，静态重编译，Vulkan 渲染",
+  "thps2x-almost-drowned-rat": "Win / Linux / Android，静态重编译，Vulkan 渲染",
+  "the-simpsons-game-gaetanvigner": "Win / Linux，原生移植，Vulkan 渲染",
+  "shadow-the-hedgehog-zenkazex": "Win，静态重编译，D3D12 渲染",
+  "the-sims-2-oddtrie": "Win / Linux，静态重编译，OpenGL 渲染",
+  "robotech-battlecry-omegakatana92": "Linux，静态重编译",
+  "pes-2013-erikomis": "Win / Mac / Android，静态重编译，Vulkan 渲染",
+  "kamen-rider-battride-war-crimsonsz-q": "Win，静态重编译，Vulkan 渲染",
+  "vib-ribbon-gorigamia": "Win，静态重编译",
+  "breath-of-fire-4-benexdrake": "Win / Linux / Mac，静态重编译，宽屏",
+  "wave-race-64-wacomalt": "Win / Linux，原生移植，Vulkan 渲染",
+  "forza-horizon-luiz3du": "Android，静态重编译，Vulkan 渲染",
+  "sonic-4-episode-1-gustavocaruzogoncalves": "Win / Android，静态重编译，Vulkan 渲染",
+  "afterburner-climax-sp00nznet": "Win，静态重编译",
+  "the-king-of-fighters-99-omegakatana92": "Win / Linux，静态重编译",
+  "metal-slug-3-omegakatana92": "Win / Linux，静态重编译",
+  "macross-vf-x2-omegakatana92": "Win，静态重编译",
+  "vigilante-8-2nd-offense-mstan": "Win，静态重编译，宽屏",
+  "bugs-bunny-taz-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "bloody-roar-2-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "the-warriors-darkuni": "Win，静态重编译，D3D11 渲染",
+  "superman-returns-darkuni": "Win / Linux，静态重编译，Vulkan 渲染",
+  "manhunt-xbox-codepdbh": "Android，静态重编译，OpenGL 渲染",
+  "gran-turismo-2-vulob1": "Win / Linux，静态重编译，OpenGL 渲染",
+  "bugs-life-nekiklokan": "Win / Linux，静态重编译，OpenGL 渲染",
+  "kula-world-zap0xfce2": "Win / Linux / Mac / Android，静态重编译，超宽屏",
+  "xenosaga-episode-i-beyondneteros": "Win，原生移植，OpenGL 渲染",
+  "drakengard-boubou666": "Win，静态重编译，Vulkan 渲染",
+  "ghost-rider-otavix010": "Win / Linux，静态重编译",
+  "god-of-war-otavix010": "Win / Linux，静态重编译，OpenGL 渲染",
+  "spawn-armageddon-otavix010": "Win / Linux，静态重编译",
+  "splinter-cell-double-agent-wahadinho": "Mac / Android / iOS，静态重编译，Vulkan 渲染",
+  "crash-bandicoot-2-gabriel-twobits": "Win / Linux / Mac，原生移植，Vulkan 渲染",
+  "mega-man-7-rac08241988": "Win / Linux，静态重编译，Vulkan 渲染",
+  "carmageddon-kitaaaaaa": "Win / Android，静态重编译，OpenGL 渲染",
+  "ssx-3-apexjcl": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "digimon-world-4-crashbashash": "Win / Linux，原生移植",
+  "yu-gi-oh-forbidden-memories-christmasfactorselkup1193": "Win，静态重编译",
+  "test-drive-unlimited-gaetanvigner": "Win / Linux，原生移植，Vulkan 渲染",
+  "xenoblade-chronicles-2-nyx2sw": "Win，静态重编译，Vulkan 渲染",
+  "paper-mario-n64hub": "Win / Linux，原生移植，Vulkan 渲染",
+  "god-hand-ptraaah": "Android，静态重编译，Vulkan 渲染",
+  "soulcalibur-3-n0madic": "Win / Linux / Mac，静态重编译，Metal 渲染",
+  "yu-gi-oh-duelists-of-the-roses-thebozos": "Win / Linux，静态重编译，OpenGL 渲染",
+  "resistance-3-erikomis": "Mac，静态重编译，Metal 渲染",
+  "armored-core-verdict-day-stiben7": "Win / Android，静态重编译，Vulkan 渲染",
+  "f-zero-x-zorkats": "Win / Linux / Mac / Android，原生移植，D3D11 渲染",
+  "infamous-whompay": "Win / Linux，静态重编译，D3D12 渲染",
+  "resistance-fom-psyykosis": "Win，静态重编译，D3D12 渲染",
+  "skate-3-onlymoisties": "Win / Linux，静态重编译，Vulkan 渲染",
+  "gran-turismo-6-mabec-games": "Win / Linux，原生移植，Vulkan 渲染",
+  "paper-mario-smcgames": "Win，静态重编译，宽屏",
+  "skate-3-buku313": "Android，静态重编译，Vulkan 渲染",
+  "god-of-war-collection-luisxl15": "Android，静态重编译，Vulkan 渲染",
+  "mario-kart-64-estebanpdn": "Win / Linux / Mac，原生移植",
+  "sega-rally-2-snicolast": "Win，静态重编译，Vulkan 渲染",
+  "metroid-prime-ethannicholas": "Win / Mac / Android，静态重编译，Vulkan 渲染",
+  "serial-experiments-lain-virtualonno": "Win，原生移植",
+  "tekken-3-omarma": "Win / Linux / Mac / Android，静态重编译，OpenGL 渲染",
+  "timesplitters-future-perfect-thedoffman": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "metal-gear-solid-integral-cheeserlpc": "Win / Linux / Mac，静态重编译，Metal 渲染",
+  "shadow-of-the-colossus-fantaskink": "Linux，原生移植",
+  "40-winks-dreaxer": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "wave-race-64-domazinus": "Win，静态重编译，Vulkan 渲染",
+  "super-mario-odyssey-deez-coder": "Win / Android，静态重编译，Vulkan 渲染",
+  "dark-souls-nekomancer01": "Win / Linux，原生移植，Vulkan 渲染",
+  "shadow-of-the-colossus-lightvelox": "Win，静态重编译，OpenGL 渲染",
+  "rallisport-challenge-2-mortify7612": "Win / Linux，静态重编译，Vulkan 渲染",
+  "xenogears-yaz0r": "Win / Linux，原生移植",
+  "prototype-vinterus": "Linux / Android，静态重编译，Vulkan 渲染",
+  "animal-crossing-techprogabe-2": "Win / Linux，原生移植，OpenGL 渲染",
+  "sonic-the-fighters-pathz0rum": "Win / Linux / Mac，静态重编译，宽屏",
+  "p3fes-frangarcj": "Win / Linux，静态重编译，OpenGL 渲染",
+  "wipeout-xl-njh-1001": "Win / Linux / Mac，静态重编译，OpenGL 渲染",
+  "skate-3-andrewnakas": "Android，静态重编译，Vulkan 渲染",
+  "shadow-of-the-colossus-ghostscitsmt": "Android，静态重编译",
+  "fable-ii-whompay": "Win，静态重编译，D3D12 渲染",
+  "fifa-world-cup-2010-ramichaaben8": "Win，静态重编译",
+  "lego-dimensions-vascon-es": "Win，静态重编译，Vulkan 渲染",
+  "banjo-tooie-locme": "Win / Linux / Android，静态重编译，Vulkan 渲染",
+  "colin-mcrae-rally-2-cmr2decomp": "Win，原生移植",
+  "body-harvest-jaytheham": "Win / Linux，原生移植",
+  "gears-of-war-2-vasilkovnd": "Win，静态重编译，Vulkan 渲染",
+  "castlevania-grimoire-of-souls-tralalerotralala-png": "Win / Android / iOS，静态重编译，OpenGL 渲染",
+  "super-smash-bros-rockenrooster": "Win，原生移植",
+  "dark-souls-ii-alesson000": "Win / Android，静态重编译，Vulkan 渲染",
+  "halo-3-george0815": "Win / Linux，静态重编译，Vulkan 渲染",
+  "body-harvest-12feihu": "Win，原生移植，D3D12 渲染",
+  "f-zero-gx-karamzov123": "Win / Linux / Mac，原生移植",
+  "portal-montotech": "Android，静态重编译",
+  "blue-dragon-jayeldragon": "Android，静态重编译",
+  "ace-combat-3-alexbeavs-ps1-ports-2": "Win / Linux / Mac，静态重编译",
+  "fifa-street-kurkobein112-bit": "Android，静态重编译，Vulkan 渲染",
+  "super-smash-bros-nvd123-yt": "Win / Linux / Mac，静态重编译",
+  "yoshis-story-damobeanrod": "Win / Linux，静态重编译，Vulkan 渲染",
+  "starcraft-64-thegabr0-ai": "Win / Linux / Mac / Android，静态重编译，Vulkan 渲染",
+  "tears-of-the-kingdom-dittobyte": "Win / Linux，静态重编译",
+  "beatles-rock-band-mercurialw0rld": "Win，静态重编译，Vulkan 渲染",
+  "forza-motorsport-4-davydovdaniil4406-prog": "Android，静态重编译，Vulkan 渲染",
+  "ultimate-spider-man-boomannotjeff": "Win，静态重编译",
+  "shadow-the-hedgehog-flyinrabit205": "Win / Linux，静态重编译",
+  "mechassault-2-legendaryxp": "Win，静态重编译，宽屏",
+  "midnight-club-los-angeles-zarif98": "Win，静态重编译",
+  "conkers-bad-fur-day-sholdee": "Linux，原生移植",
+  "super-mario-sunshine-zeranemesis": "Win，原生移植，Vulkan 渲染",
+  "scooby-doo-night-of-100-frights-frightworks": "Win / Linux，静态重编译，Vulkan 渲染",
+  "gta-2-almost-drowned-rat": "Win / Android，静态重编译，Vulkan 渲染",
+  "tekken-4-isaaki87": "Win / Linux / Android，静态重编译，Vulkan 渲染",
+  "silent-hill-3-mewheninamemyself": "Win / Android，静态重编译",
+  "beetle-adventure-racing-synamaxmusic": "Win / Linux，原生移植",
+  "quest-64-boricuapab": "Win / Linux，静态重编译，Vulkan 渲染",
+  "conan-2007-zonehammer": "Win，静态重编译，超宽屏",
+  "armored-core-project-phantasma-omegakatana92": "Win，静态重编译",
+  "goldeneye-007-fate6": "Win / Linux / Mac，原生移植，Vulkan 渲染",
+  "forza-horizon-2-fabioap-cpu": "Win，静态重编译",
+  "rumble-roses-xx-revan67": "Win，静态重编译",
+  "monster-hunter-2-batenkaitos-dev": "Win / Linux，原生移植，宽屏",
+  "sly-cooper-openthievius": "Win / Linux / Mac，原生移植",
+  "koudelka-cho1409": "Win，静态重编译，Vulkan 渲染",
+  "gta-vice-city-stories-theurbanninja1993-sketch": "Win / Linux，静态重编译",
+  "animal-forest-bruder-grimm": "Mac，原生移植",
+  "gta-liberty-city-stories-theurbanninja1993-sketch": "Win / Linux，静态重编译",
+  "donkey-kong-64-trinalord777": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "the-simpsons-game-portingpete": "Win，静态重编译，Vulkan 渲染",
+  "perfect-dark-mr4xd3mn": "Win / Linux / Mac / Android，原生移植，OpenGL 渲染",
+  "silent-hill-4-phoenixd123": "Win，静态重编译，OpenGL 渲染",
+  "gta-2-sunshinin11": "Win，原生移植",
+  "skate-3-helmxgaming": "Win，静态重编译",
+  "beach-spikers-kobayashi90": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "fight-night-champion-zorcerer": "Win / Linux / Android，静态重编译，Vulkan 渲染",
+  "devil-may-cry-3-nicolasspaiva": "Win / Android，静态重编译，OpenGL 渲染",
+  "spider-man-2-saltyboosack-blip": "Win，静态重编译",
+  "tekken-4-thewishin": "Win，静态重编译，宽屏",
+  "rule-of-rose-notmanrivera": "Linux，原生移植",
+  "fifa-street-dzakyraf": "Android，静态重编译，Vulkan 渲染",
+  "mega-man-64-devzer0d4y": "Android / iOS，静态重编译，Vulkan 渲染",
+  "crash-nitro-kart-onedeck-launcher": "Win，静态重编译，宽屏",
+  "manhunt-xbox-jokdgboia": "Win / Linux / Mac，静态重编译，OpenGL 渲染",
+  "bakugan-battle-brawlers-realamethyst": "Win / Linux，静态重编译",
+  "gears-of-war-2-kiltedkernel": "Win，静态重编译，D3D12 渲染",
+  "space-station-silicon-valley-threetoucansinatrenchcoat": "Win / Linux / Mac，静态重编译，超宽屏",
+  "mega-man-64-adumah": "Android，静态重编译，OpenGL 渲染",
+  "king-kong-tekrantgaming-2": "Win / Linux，静态重编译，Vulkan 渲染",
+  "mario-kart-64-sonicdcer": "Win / Linux / Mac，原生移植",
+  "bomberman-64-taelds": "Win / Linux / Mac，静态重编译",
+  "pes-6-iptory": "Win / Android，静态重编译，Vulkan 渲染",
+  "super-mario-odyssey-2whitelol": "Android，原生移植",
+  "shadow-the-hedgehog-dev-camo": "Win / Linux / Mac，原生移植",
+  "wave-race-64-hllartyparty": "Android，静态重编译，Vulkan 渲染",
+  "tekken-3-muqaddas12": "Win，静态重编译，Vulkan 渲染",
+  "sonic-unleashed-lightmaxifrvr": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "castlevania-harmony-of-despair-mpolizel": "Win / Linux / Mac，静态重编译，超宽屏",
+  "the-sims-2-tokenbroker": "Win / Linux，静态重编译，Vulkan 渲染",
+  "gran-turismo-2-vulob1-2": "Win / Linux，静态重编译，宽屏",
+  "pepsiman-fermatarest": "Win / Linux / Mac / Android，静态重编译，宽屏",
+  "conkers-bad-fur-day-henrykun55": "Win / Linux / Mac，原生移植，Vulkan 渲染",
+  "kung-fu-chaos-onedeck-launcher": "Win，静态重编译",
+  "oblivion-jorgespfear": "Linux，静态重编译，Vulkan 渲染",
+  "killzone-hd-maiconjsv": "Linux，静态重编译，Vulkan 渲染",
+  "parappa-the-rapper-2-vyzroh": "Win，静态重编译，Vulkan 渲染",
+  "f-zero-gx-pipyakas": "Win / Android，静态重编译，Vulkan 渲染",
+  "xenoblade-chronicles-3-cloudiny": "Win / Linux，静态重编译，Vulkan 渲染",
+  "pes-6-ismaelmelgar": "Win / Linux / Mac，静态重编译，宽屏",
+  "pes-2013-codepdbh": "Win / Android，静态重编译，Vulkan 渲染",
+  "valkyrie-profile-hachi23": "Win / Linux，静态重编译，Vulkan 渲染",
+  "final-fantasy-vii-jrbarkin": "Win / Linux，原生移植",
+  "mission-impossible-nickallevato": "Win / Linux，静态重编译，Vulkan 渲染",
+  "beetle-adventure-racing-bryankruman": "Linux，原生移植",
+  "beetle-adventure-racing-mercuryuwu": "Linux，原生移植",
+  "rock-band-3-freeqaz": "Win / Linux / Mac，原生移植",
+  "ocarina-of-time-jabroni1kanobi-2": "Win，静态重编译，Vulkan 渲染",
+  "sonic-riders-andradepv": "Win，静态重编译，Vulkan 渲染",
+  "ninja-gaiden-2-piscacho": "Win，静态重编译，D3D12 渲染",
+  "gow-ascension-miguelpetriv6-crypto": "Win，静态重编译，Vulkan 渲染",
+  "pokemon-snap-64-philosophimoonbeam": "Win / Linux，原生移植",
+  "dirge-of-cerberus-handsomestrife": "Win / Linux，原生移植，OpenGL 渲染",
+  "snowboard-kids-jeff-strutb": "Win / Linux / Mac / Android / iOS，原生移植，Vulkan 渲染",
+  "extreme-g-2-darkluiside305": "Win，原生移植，Vulkan 渲染",
+  "mega-man-64-randygil": "Android，静态重编译",
+  "50-cent-bulletproof-villain2991": "Win，静态重编译，Vulkan 渲染",
+  "crazy-taxi-sp00nznet-3": "Win，静态重编译",
+  "final-fantasy-xiii-naubasurq": "Win / Linux / Android / iOS，静态重编译，Vulkan 渲染",
+  "shadow-of-the-colossus-coru182": "Linux / Mac，静态重编译，Vulkan 渲染",
+  "snowboard-kids-2-cdlewis-2": "Win / Linux / Mac，原生移植",
+  "neverdeth-zonehammer": "Win / Linux，静态重编译，Vulkan 渲染",
+  "paper-mario-zandengoff": "Mac，原生移植，OpenGL 渲染",
+  "world-is-not-enough-retroreversing": "Win / Linux / Mac，原生移植",
+  "civilization-junior-jones": "Win，静态重编译",
+  "time-crisis-4-crownparkcomputing": "Win / Linux / Android，静态重编译，Vulkan 渲染",
+  "custom-robo-musouslime": "Win / Linux，静态重编译，OpenGL 渲染",
+  "sonic-heroes-kasugaayumu67": "Win / Android，静态重编译，Vulkan 渲染",
+  "pokemon-snap-64-jackandbeans": "Win / Linux，静态重编译",
+  "trap-gunner-thomasgroch": "Win / Linux / Mac / Android，静态重编译，OpenGL 渲染",
+  "n2o-nitrous-oxide-adhd-tism": "Win，静态重编译，宽屏",
+  "fighting-force-ozanorfa": "Win / Mac，静态重编译，Metal 渲染",
+  "mortal-kombat-trilogy-kingzmanh": "Win，静态重编译，D3D12 渲染",
+  "driver-2-opendriver2": "Win / Linux，原生移植",
+  "final-fantasy-mystic-quest-rages4calm": "Win，静态重编译，OpenGL 渲染",
+  "street-fighter-ex-plus-alpha-guimaraf": "Win，静态重编译，OpenGL 渲染",
+  "yakuza-ivanbarbosafilho": "Win / Linux，静态重编译",
+  "toca-race-driver-3-pipeknight": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "evil-dead-hail-to-the-king-killersheaven": "Win / Linux / Mac / Android，静态重编译，OpenGL 渲染",
+  "tom-clancy-s-rainbow-six-3-phobos665": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "serious-sam-markpremier": "Win，静态重编译，D3D11 渲染",
+  "demon-s-crest-magnopaz": "Win / Linux，静态重编译，宽屏",
+  "ice-age-2-the-meltdown-meluxz": "Linux，静态重编译，Vulkan 渲染",
+  "gladius-phobos665": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "the-new-tetris-seveerj": "Win，静态重编译，宽屏",
+  "sled-storm-periblugaming": "Win / Linux / Mac，静态重编译，宽屏",
+  "akuji-the-heartless-fuzzybark": "Win，静态重编译",
+  "harvest-moon-a-wonderful-life-special-edition-kingzmanh": "Win，静态重编译，OpenGL 渲染",
+  "bust-a-groove-2-betinn": "Win / Android，静态重编译，OpenGL 渲染",
+  "haven-call-of-the-king-lk-kronic991": "Win，静态重编译，OpenGL 渲染",
+  "battle-hunter-salman95": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "need-for-speed-ii-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "dead-or-alive-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "clock-tower-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "super-tennis-craigshaw": "Win / Linux / Mac，静态重编译，OpenGL 渲染",
+  "kirby-s-dream-land-3-marciliofilho": "Win / Linux / Mac，静态重编译，OpenGL 渲染",
+  "shadowrun-mrweedster": "Win / Linux / Mac，静态重编译",
+  "pro-evolution-soccer-6-kilnan": "Win / Linux / Mac，静态重编译，Metal 渲染",
+  "devil-kings-davvidmac": "Win / Android，静态重编译，Vulkan 渲染",
+  "front-mission-3-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "overblood-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "chameleon-twist-2-rainchus": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "final-fantasy-tactics-a2-grimoire-of-the-rift-itsporkchopper": "Win / Linux / Mac，原生移植",
+  "nascar-heat-2002-shohamc1": "Win / Mac，原生移植",
+  "hotel-dusk-room-215-usename00": "Win / Linux / Mac，原生移植",
+  "fossil-fighters-champions-arcnid": "Win，原生移植",
+  "destroy-all-humans-big-willy-unleashed-zippingrocks": "Win，静态重编译",
+  "virtual-on-cyber-troopers-desmou": "Win / Linux / Mac，静态重编译，宽屏",
+  "magic-carpet-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "pilotwings-zaxaerith": "Win，静态重编译，OpenGL 渲染",
+  "nascar-rumble-lleandrorodrigzz": "Win，静态重编译，宽屏",
+  "shadow-hearts-covenant-magnusyunus7": "Win，静态重编译，Vulkan 渲染",
+  "jikkyou-oshaberi-parodius-parodius-project": "Win，静态重编译",
+  "wayne-s-world-rac08241988": "Win / Linux，静态重编译，Vulkan 渲染",
+  "eternal-ring-verdite-project": "Win / Linux，原生移植，Vulkan 渲染",
+  "ms-saga-a-new-dawn-spamroach": "Win，原生移植",
+  "forsaken-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "destruction-derby-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "super-army-war-yaqzans": "Android，原生移植，OpenGL 渲染",
+  "crash-bandicoot-2-n-tranced-elmatapollos": "Mac，原生移植",
+  "the-legend-of-dragoon-legend-of-dragoon-modding": "Win / Linux，原生移植",
+  "monster-hunter-tri-grarak": "Win / Linux，静态重编译，OpenGL 渲染",
+  "mischief-makers-drahsid": "Linux / Mac，原生移植",
+  "smash-t-v-meathax": "Win / Linux，静态重编译，宽屏",
+  "harvest-moon-magical-melody-rodoly": "Win / Linux / Android，静态重编译，Vulkan 渲染",
+  "mario-party-4-mariopartyrd": "Win / Linux / Mac / Android / iOS，原生移植",
+  "phantom-dust-zacheerkour": "Win，静态重编译，D3D11 渲染",
+  "resident-evil-outbreak-file-2-caprado": "Win / Linux，原生移植",
+  "lagoon-rages4calm": "Win / Linux / Mac，静态重编译，D3D11 渲染",
+  "glover-thatguymcd": "Win / Linux，静态重编译，宽屏",
+  "earthworm-jim-2-elprogramadorloco-arch": "Win / Android，静态重编译，宽屏",
+  "maximo-ghosts-to-glory-biorhythmicstudios": "Win，静态重编译，Vulkan 渲染",
+  "super-bomberman-5-mauriciosuporte": "Win / Linux / Android，静态重编译，D3D11 渲染",
+  "x-men-origins-wolverine-dracula-reborn": "Android，静态重编译，Vulkan 渲染",
+  "ducktales-formae-group": "Win，静态重编译，D3D11 渲染",
+  "1080-snowboarding-djsaunde": "Win / Linux / Mac / Android，原生移植，OpenGL 渲染",
+  "eternal-poison-marlonmikami": "Win，静态重编译，D3D11 渲染",
+  "yakuza-2-ivanbarbosafilho": "Win / Linux，静态重编译",
+  "the-matrix-path-of-neo-jeremybris": "Win / Linux，静态重编译，Vulkan 渲染",
+  "super-bomberman-elliotttate": "Win，静态重编译",
+  "scooby-doo-mystery-mayhem-campfirecrucifix": "Win，静态重编译，宽屏",
+  "conflict-global-terror-potatorecomp": "Linux / Android，静态重编译，Vulkan 渲染",
+  "i-ninja-jeremybris": "Win / Linux，静态重编译，Vulkan 渲染",
+  "mega-man-8-desmou": "Win / Linux / Mac，静态重编译，宽屏",
+  "mortal-kombat-armageddon-masterllgod": "Linux / Mac / Android，静态重编译，Vulkan 渲染",
+  "puyo-puyo-box-kirby1237": "Win，静态重编译",
+  "um-jammer-lammy-mstan": "Win / Linux，静态重编译，宽屏",
+  "clock-tower-3-legendarysavagegamer": "Win，静态重编译，D3D11 渲染",
+  "godzilla-save-the-earth-jlagamer": "Win / Linux，静态重编译，Vulkan 渲染",
+  "kya-dark-lineage-icey1717": "Win，原生移植，Vulkan 渲染",
+  "fifa-street-2-jv36": "Win，静态重编译",
+  "jungle-strike-junior-jones": "Win，静态重编译，宽屏",
+  "the-king-of-fighters-neowave-bromurok": "Win，静态重编译，D3D12 渲染",
+  "mad-dash-racing-wootbeer": "Win / Linux / Android，静态重编译，Vulkan 渲染",
+  "indiana-jones-and-the-infernal-machine-bockwurstwilly": "Win，静态重编译，Vulkan 渲染",
+  "super-star-wars-scandro1d": "Win，静态重编译，宽屏",
+  "contra-iii-the-alien-wars-brixw": "Win / Linux，静态重编译，OpenGL 渲染",
+  "advance-wars-dual-strike-sturmds": "Linux，原生移植",
+  "theme-park-world-cpressland": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "tony-hawk-s-underground-2-jeremybris": "Win / Linux，静态重编译，Vulkan 渲染",
+  "kartia-the-word-of-fate-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "prince-of-persia-warrior-within-jeremybris": "Win / Linux，静态重编译，Vulkan 渲染",
+  "test-drive-6-antair267": "Win / Linux，静态重编译，Vulkan 渲染",
+  "green-lantern-rise-of-the-manhunters-mrpowerup82": "Win，静态重编译，Vulkan 渲染",
+  "mario-party-7-vyzroh": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "worms-world-party-nvd123-yt": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "wild-arms-3-mcm190": "Win / Linux，静态重编译，超宽屏",
+  "california-speed-rpf16rj": "Win / Linux，静态重编译",
+  "street-fighter-ii-sp00nznet": "Win，静态重编译",
+  "links-2004-cgpartlow": "Win，静态重编译，Vulkan 渲染",
+  "virtua-cop-sp00nznet": "Win，静态重编译",
+  "kowloon-s-gate-unbalanced69": "Win，静态重编译，Vulkan 渲染",
+  "castlevania-portrait-of-ruin-neguchads": "Win，静态重编译",
+  "cool-boarders-2-corriedivitt": "Win，静态重编译，OpenGL 渲染",
+  "thunder-force-v-danimanx": "Win / Linux / Mac，静态重编译，Vulkan 渲染",
+  "mario-party-9-ricky074game": "Win，原生移植",
+  "ben-10-alien-force-erikbergamim": "Win / Linux，静态重编译，Vulkan 渲染",
+  "mega-man-x8-desmou": "Win / Linux，静态重编译，Vulkan 渲染",
+  "redcard-20-03-dalves408": "Win，静态重编译，D3D11 渲染",
+  "astro-boy-omega-factor-goodshepherd23": "Win，静态重编译",
+  "ogre-battle-the-march-of-the-black-queen-hoyajavis": "Win / Linux / Mac，静态重编译，宽屏",
+  "pro-pinball-timeshock-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译，OpenGL 渲染",
+  "ms-pac-man-maze-madness-adumah": "Win / Linux，静态重编译，宽屏",
+  "ncaa-football-06-maddog847": "Win，静态重编译",
+  "super-street-fighter-ii-omegakatana92": "Win / Linux，静态重编译",
+  "the-fifth-element-alexbeavs-ps1-ports": "Win / Linux / Mac，静态重编译",
+  "spawn-in-the-demon-s-hand-artem03r": "Win，静态重编译，Vulkan 渲染",
+  "f-zero-gp-legend-zaxaerith": "Win，静态重编译",
+  "garou-mark-of-the-wolves-omegakatana92": "Win / Linux，静态重编译",
 };
