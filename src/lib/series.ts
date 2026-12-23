@@ -7271,6 +7271,151 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Scooby-Doo Mystery",
     description: "《Scooby-Doo Mystery》相关的原生重编译、反编译与移植项目合集。",
   },
+  {
+    slug: "lego-racers",
+    name: "LEGO Racers",
+    description: "《LEGO Racers》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "yoshis-safari",
+    name: "Yoshi's Safari",
+    description: "《Yoshi's Safari》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "chaos-legion",
+    name: "Chaos Legion",
+    description: "《Chaos Legion》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "pursuit-force",
+    name: "Pursuit Force",
+    description: "《Pursuit Force》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "hagane-the-final-conflict",
+    name: "Hagane: The Final Conflict",
+    description: "《Hagane: The Final Conflict》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "freedom-fighters",
+    name: "Freedom Fighters",
+    description: "《Freedom Fighters》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "red-faction-ii",
+    name: "Red Faction II",
+    description: "《Red Faction II》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "harvest-moon-friends-of-mineral-town",
+    name: "Harvest Moon: Friends of Mineral Town",
+    description: "《Harvest Moon: Friends of Mineral Town》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "x2-wolverines-revenge",
+    name: "X2: Wolverine's Revenge",
+    description: "《X2: Wolverine's Revenge》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "guitar-rock-tour",
+    name: "Guitar Rock Tour",
+    description: "《Guitar Rock Tour》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "terranigma",
+    name: "Terranigma",
+    description: "《Terranigma》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "brain-challenge",
+    name: "Brain Challenge",
+    description: "《Brain Challenge》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "kings-field-iii",
+    name: "King's Field III",
+    description: "《King's Field III》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "penny-racers",
+    name: "Penny Racers",
+    description: "《Penny Racers》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "zumas-revenge",
+    name: "Zuma's Revenge",
+    description: "《Zuma's Revenge》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "chaos-control",
+    name: "Chaos Control",
+    description: "《Chaos Control》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "superman-64",
+    name: "Superman 64",
+    description: "《Superman 64》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "devil-may-cry-4",
+    name: "Devil May Cry 4",
+    description: "《Devil May Cry 4》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "nascar-98",
+    name: "NASCAR 98",
+    description: "《NASCAR 98》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "aero-fighters-assault",
+    name: "Aero Fighters Assault",
+    description: "《Aero Fighters Assault》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "mega-man-x7",
+    name: "Mega Man X7",
+    description: "《Mega Man X7》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "spider-man-shattered-dimensions",
+    name: "Spider-Man: Shattered Dimensions",
+    description: "《Spider-Man: Shattered Dimensions》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "granny-chapter-two",
+    name: "Granny: Chapter Two",
+    description: "《Granny: Chapter Two》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "lego-the-hobbit",
+    name: "LEGO® The Hobbit™",
+    description: "《LEGO® The Hobbit™》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "fury-of-the-furries",
+    name: "Fury of the Furries",
+    description: "《Fury of the Furries》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "jagged-alliance-2",
+    name: "Jagged Alliance 2",
+    description: "《Jagged Alliance 2》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "tom-clancy-s-ghost-recon-advanced-warfighter-2",
+    name: "Tom Clancy's Ghost Recon Advanced Warfighter 2",
+    description: "《Tom Clancy's Ghost Recon Advanced Warfighter 2》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "odell-down-under",
+    name: "Odell Down Under",
+    description: "《Odell Down Under》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "dark-sector",
+    name: "Dark Sector",
+    description: "《Dark Sector》相关的原生重编译、反编译与移植项目合集。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
