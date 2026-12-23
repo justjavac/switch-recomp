@@ -7511,6 +7511,51 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Hyper Duel",
     description: "《Hyper Duel》相关的原生重编译、反编译与移植项目合集。",
   },
+  {
+    slug: "street-fighter-ii-turbo",
+    name: "Street Fighter II Turbo",
+    description: "《Street Fighter II Turbo》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "trackmania-nations-forever",
+    name: "TrackMania Nations Forever",
+    description: "《TrackMania Nations Forever》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "take-no-prisoners",
+    name: "Take No Prisoners",
+    description: "《Take No Prisoners》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "killzone-mercenary",
+    name: "Killzone Mercenary",
+    description: "《Killzone Mercenary》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "raiden-fighters-remix-collection",
+    name: "RAIDEN FIGHTERS REMIX COLLECTION",
+    description: "《RAIDEN FIGHTERS REMIX COLLECTION》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "desperados-wanted-dead-or-alive",
+    name: "Desperados: Wanted Dead or Alive",
+    description: "《Desperados: Wanted Dead or Alive》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "over-g-fighters",
+    name: "Over G Fighters",
+    description: "《Over G Fighters》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "old-school-rally",
+    name: "Old School Rally",
+    description: "《Old School Rally》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "mega-man-battle-and-chase",
+    name: "Mega Man Battle & Chase",
+    description: "《Mega Man Battle & Chase》相关的原生重编译、反编译与移植项目合集。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
