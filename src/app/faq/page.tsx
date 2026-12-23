@@ -49,8 +49,8 @@ export default function FaqPage() {
       </p>
 
       <div className="mt-9 divide-y divide-border border-y border-border">
-        {faqs.map((item) => (
-          <section key={item.question} className="py-5">
+        {faqs.map((item, index) => (
+          <section key={item.question} id={`q-${index}`} className="scroll-mt-24 py-5">
             <h2 className="text-[16px] font-semibold tracking-tight">
               {item.question}
             </h2>

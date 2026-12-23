@@ -2,12 +2,17 @@ import type { MetadataRoute } from "next";
 import { articles } from "@/lib/articles";
 import { games } from "@/lib/games";
 import { platforms } from "@/lib/projects";
+import { isGameIndexable, isSeriesIndexable, getGameLatestPush, getSeriesLatestPush } from "@/lib/seo";
 import { seriesList } from "@/lib/series";
 import { siteConfig } from "@/lib/site";
 
-const lastModified = new Date(siteConfig.updatedAt);
+function toUtcDate(day: string) {
+  return new Date(`${day.slice(0, 10)}T00:00:00.000Z`);
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const lastModified = toUtcDate(siteConfig.updatedAt);
+
   const staticEntries: MetadataRoute.Sitemap = [
     {
       url: siteConfig.url,
@@ -37,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteConfig.url}/articles`,
       lastModified,
       changeFrequency: "weekly",
-      priority: 0.7,
+      priority: 0.8,
     },
     {
       url: `${siteConfig.url}/faq`,
@@ -49,13 +54,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteConfig.url}/about`,
       lastModified,
       changeFrequency: "monthly",
-      priority: 0.5,
+      priority: 0.6,
     },
     {
       url: `${siteConfig.url}/contact`,
       lastModified,
       changeFrequency: "monthly",
-      priority: 0.4,
+      priority: 0.5,
     },
     {
       url: `${siteConfig.url}/privacy`,
@@ -73,25 +78,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const articleEntries: MetadataRoute.Sitemap = articles.map((article) => ({
     url: `${siteConfig.url}/articles/${article.slug}`,
-    lastModified: new Date(article.updatedAt),
+    lastModified: toUtcDate(article.updatedAt),
     changeFrequency: "monthly",
-    priority: 0.6,
-  }));
-
-  const gameEntries: MetadataRoute.Sitemap = games.map((game) => ({
-    url: `${siteConfig.url}/games/${game.slug}`,
-    lastModified,
-    changeFrequency: "weekly",
     priority: 0.8,
-    images: [`${siteConfig.url}${game.image}`],
   }));
 
-  const seriesEntries: MetadataRoute.Sitemap = seriesList.map((series) => ({
-    url: `${siteConfig.url}/series/${series.slug}`,
-    lastModified,
-    changeFrequency: "weekly",
-    priority: 0.6,
-  }));
+  const gameEntries: MetadataRoute.Sitemap = games
+    .filter(isGameIndexable)
+    .map((game) => ({
+      url: `${siteConfig.url}/games/${game.slug}`,
+      lastModified: toUtcDate(getGameLatestPush(game)),
+      changeFrequency: "weekly",
+      priority: 0.7,
+      images: [`${siteConfig.url}${game.image}`],
+    }));
+
+  const seriesEntries: MetadataRoute.Sitemap = seriesList
+    .filter(isSeriesIndexable)
+    .map((series) => ({
+      url: `${siteConfig.url}/series/${series.slug}`,
+      lastModified: toUtcDate(getSeriesLatestPush(series)),
+      changeFrequency: "weekly",
+      priority: 0.6,
+    }));
 
   const platformEntries: MetadataRoute.Sitemap = platforms.map((platform) => ({
     url: `${siteConfig.url}/platforms/${platform.id}`,

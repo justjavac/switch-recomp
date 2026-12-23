@@ -19,7 +19,7 @@ export const gameGuides: Record<string, GameGuide> = {
     tips: [
       {
         title: "优先选 totk-pc",
-        body: "Vulkan 渲染，兼容性与性能最均衡；macOS / iOS 用户看 totk-mobile，Linux / Steam Deck 看 totk-recomp。",
+        body: "totk-pc 支持 Windows 与 Linux，兼容多个游戏版本；macOS / iOS 可了解实验性的 MacNativeGames，Android 可比较 TOTKDroid 与 totk-android，Steam Deck 也可参考 UltraTears 分支。",
       },
       {
         title: "先原生分辨率跑稳",
@@ -33,23 +33,22 @@ export const gameGuides: Record<string, GameGuide> = {
   },
   "ocarina-of-time": {
     prerequisites: [
-      "自备 N64 版《时之笛》ROM（美版 / 欧版 / 日版 1.0）",
-      "Windows / Linux / macOS，部分分支支持 Switch 或 Android",
-      "支持 OpenGL 3.3 或 Vulkan 的显卡",
-      "建议使用支持摇杆的手柄",
+      "先分清来源版本：N64 反编译移植（如 Ship of Harkinian）需自备 N64 ROM；Switch 2 重制版重编译分支需自备对应 Switch 2 游戏转储",
+      "桌面分支支持 Windows / Linux / macOS（按具体项目声明为准），Apple 移动端分支需 Mac 本机构建",
+      "支持 OpenGL 或 Vulkan 的显卡，建议使用带摇杆的手柄",
     ],
     tips: [
       {
-        title: "Hookshot 系功能最全",
-        body: "内置 60 FPS、宽屏、帧生成与材质包支持；ProjectReLink 等分支更接近原版体验。",
+        title: "求稳优先选 Ship of Harkinian",
+        body: "Ship of Harkinian（HarbourMasters/Shipwright）基于已完成的 N64 反编译构建，标注为可玩且支持 Windows / Linux / macOS；想要 Switch 2 重制版画面再看对应重编译分支。",
       },
       {
-        title: "ROM 校验会拦截修改版",
-        body: "启动时会校验 ROM 版本，打过补丁或改过 ROM 的文件可能无法通过。",
+        title: "Switch 2 重编译分支成熟度差异大",
+        body: "Project ReLink、Echora 等多处于实验或测试阶段；原 NotRexed/Hookshot 仓库已无法访问（失效），不要再按旧教程寻找该仓库。",
       },
       {
-        title: "材质包按需加载",
-        body: "高清材质包体积较大，建议确认基础运行稳定后再启用。",
+        title: "严格核对游戏版本",
+        body: "静态重编译分支通常只匹配特定版本与区域的转储（部分针对 1.0.0），版本或哈希不符会被安装器拒绝。",
       },
     ],
   },
@@ -283,7 +282,7 @@ export const gameGuides: Record<string, GameGuide> = {
     tips: [
       {
         title: "选活跃度高的分支",
-        body: "fefw-recomp 的 Star 与提交都更多，遇到问题更容易找到修复版本。",
+        body: "优先查看仍在维护的 Metrist 版（fefw-metrist，测试版）；原 Goldoire 名下的同名分支仓库目前已无法访问（失效），社区分支 fefw-may22es 仍处于实验阶段，遇到问题先对照各自 Release 说明。",
       },
       {
         title: "战棋对帧率不敏感",

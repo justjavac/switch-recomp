@@ -52,7 +52,7 @@ export async function generateMetadata({
   const playableCount = platformProjects.filter(
     (project) => project.status === "playable",
   ).length;
-  const description = `收录 ${platformGames.length} 款支持 ${platform.label} 的 Switch 游戏和 ${platformProjects.length} 个原生移植项目，其中 ${playableCount} 个标注为可玩。`;
+  const description = `收录 ${platformGames.length} 款支持 ${platform.label} 的游戏和 ${platformProjects.length} 个原生移植与重编译项目，其中 ${playableCount} 个标注为可玩。`;
   const topGame = platformGames[0] ?? games[0];
 
   return {
@@ -123,7 +123,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: `${platform.label} 移植游戏`,
-    description: `支持 ${platform.label} 的 Switch 游戏原生移植项目合集。`,
+    description: `支持 ${platform.label} 的游戏原生移植与静态重编译项目合集。`,
     url: `${siteConfig.url}/platforms/${platform.id}`,
     inLanguage: "zh-CN",
     mainEntity: {
@@ -191,7 +191,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
           平台聚合
         </span>
         <h1 className="mt-3.5 text-[2rem] font-bold tracking-[-0.01em] sm:text-[2.5rem]">
-          {platform.label} 上的 Switch 移植
+          {platform.label} 上的原生移植与重编译
         </h1>
         <p className="mt-3 max-w-2xl text-[14.5px] leading-[1.9] text-muted-foreground">
           这里汇总所有声明支持 {platform.label} 的游戏与项目。平台信息来自项目自述或发布说明，实际可用版本请以仓库 README 和发布页为准。

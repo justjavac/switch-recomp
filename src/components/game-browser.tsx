@@ -236,9 +236,9 @@ export function GameBrowser({ stats }: GameBrowserProps) {
         );
       }
 
-      if (sort === "reviews") {
+      if (sort === "playable") {
         return (
-          (statsB?.reviewAverage ?? 0) - (statsA?.reviewAverage ?? 0) ||
+          (statsB?.playable ?? 0) - (statsA?.playable ?? 0) ||
           b.stars - a.stars
         );
       }

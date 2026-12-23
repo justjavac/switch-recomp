@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "专题与指南",
   description:
-    "SwitchRecomp 原创专题：静态重编译原理、项目选择指南、游戏文件与版权常识、平台对比、术语表与 2026 年生态观察。",
+    "SwitchRecomp 原创深度专题与实战指南：静态重编译原理、多项目横向案例拆解、常见故障排查、五大目标平台对比、游戏文件版本核对、术语表与收录方法白皮书。",
   alternates: {
     canonical: "/articles",
   },
@@ -20,7 +20,7 @@ export default function ArticlesPage() {
     "@type": "CollectionPage",
     name: "专题与指南",
     description:
-      "关于主机游戏静态重编译、原生移植与项目选择的原创中文指南。",
+      "关于主机游戏静态重编译、原生移植与项目选择的原创中文指南与数据观察文章。",
     url: `${siteConfig.url}/articles`,
     inLanguage: "zh-CN",
     mainEntity: {
@@ -46,7 +46,7 @@ export default function ArticlesPage() {
         读懂重编译，选对项目
       </h1>
       <p className="mt-3 max-w-2xl text-[14.5px] leading-[1.9] text-muted-foreground">
-        这里收录我们原创撰写的中文指南与观察文章：从静态重编译的基本原理，到如何筛选项目、准备游戏文件、比较目标平台，再到术语与年度生态梳理。
+        这里收录我们原创撰写并持续维护的中文指南与数据观察，涵盖技术原理对比、多分支横向案例拆解、故障排查步骤、目标平台实战、游戏文件版本核对、术语参考与收录方法白皮书。文章内的统计数字直接来自当前库快照，配有对比表格与可核实的项目链接。
       </p>
 
       <div className="mt-10 grid gap-5 sm:grid-cols-2">
@@ -56,10 +56,10 @@ export default function ArticlesPage() {
             className="flex h-full flex-col rounded-2xl border border-border bg-card p-5"
           >
             <div className="flex flex-wrap items-center gap-2 text-[11px] text-muted-foreground">
-              <span>{article.publishedAt}</span>
+              <span>更新于 {article.updatedAt}</span>
               <span className="inline-flex items-center gap-1">
                 <Clock className="size-3" />
-                {article.readingMinutes} 分钟阅读
+                约 {article.readingMinutes} 分钟阅读
               </span>
             </div>
             <h2 className="mt-2 text-[18px] leading-snug font-bold tracking-tight">
@@ -104,21 +104,29 @@ export default function ArticlesPage() {
         >
           《静态重编译是什么》
         </Link>
-        和
+        ，再看一组真实的
         <Link
-          href="/faq"
+          href="/articles/multi-project-comparison-cases"
           prefetch={false}
           className="mx-1 font-medium text-foreground hover:text-brand"
         >
-          常见问题
+          《多项目横向对比案例》
         </Link>
-        ，再回到
+        ，然后回到
         <Link
           href="/games"
           prefetch={false}
           className="mx-1 font-medium text-foreground hover:text-brand"
         >
           游戏库
+        </Link>
+        或
+        <Link
+          href="/faq"
+          prefetch={false}
+          className="mx-1 font-medium text-foreground hover:text-brand"
+        >
+          常见问题
         </Link>
         按设备筛选项目。
       </div>

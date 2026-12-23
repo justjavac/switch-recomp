@@ -1,5 +1,5 @@
 import Link from "@/components/app-link";
-import { ArrowUpRight, Sparkles, Star } from "lucide-react";
+import { ArrowUpRight, Star } from "lucide-react";
 import { GameArt } from "@/components/game-art";
 import type { Game } from "@/lib/games";
 import type { GameStats } from "@/lib/game-stats";
@@ -49,24 +49,15 @@ export function GameCard({ game, stats, index }: GameCardProps) {
           <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-medium">
             {stats.playable > 0 ? (
               <span
-                title="已标注为可玩的项目数"
+                title="仍在维护且已标注为可玩的项目数"
                 className="rounded-full bg-emerald-500/10 px-2 py-0.5 text-emerald-600 dark:text-emerald-400"
               >
                 {stats.playable} 个可玩
               </span>
             ) : null}
-            {stats.reviewCount > 0 ? (
-              <span
-                title="AI 口碑平均分（满分 5 分）"
-                className="inline-flex items-center gap-1 rounded-full bg-amber-400/10 px-2 py-0.5 text-amber-600 dark:text-amber-400"
-              >
-                <Sparkles className="size-2.5" />
-                AI {stats.reviewAverage.toFixed(1)}
-              </span>
-            ) : null}
             {stats.updatedDate ? (
               <span className="text-muted-foreground">
-                {stats.updatedDate} 更新
+                {stats.updatedDate} 仓库更新
               </span>
             ) : null}
           </div>

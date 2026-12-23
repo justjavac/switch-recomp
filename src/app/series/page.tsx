@@ -9,7 +9,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "游戏系列",
   description:
-    "按系列浏览 Switch 游戏的原生移植项目：塞尔达传说、宝可梦、超级马力欧、密特罗德、异度神剑、火焰纹章等。",
+    "按系列浏览各主机游戏的原生移植与重编译项目：塞尔达传说、宝可梦、超级马力欧、密特罗德、异度神剑、火焰纹章等。",
   keywords: [
     "Switch 游戏系列",
     "Switch 系列移植",
@@ -44,7 +44,7 @@ export default function SeriesIndexPage() {
     "@type": "CollectionPage",
     name: "游戏系列",
     description:
-      "按系列浏览 Switch 游戏的原生移植项目，聚合同系列的多个游戏与社区仓库。",
+      "按系列浏览各主机游戏的原生移植与重编译项目，聚合同系列的多个游戏与社区仓库。",
     url: `${siteConfig.url}/series`,
     inLanguage: "zh-CN",
     mainEntity: {

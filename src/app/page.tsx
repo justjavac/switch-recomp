@@ -4,41 +4,40 @@ import { HomeEditorial } from "@/components/home-editorial";
 import { JsonLd } from "@/components/json-ld";
 import { gameStats } from "@/lib/game-stats";
 import { featuredGame, games } from "@/lib/games";
+import { projects } from "@/lib/projects";
+import { isGameIndexable } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
+
+const pageDescription = `${siteConfig.description} 当前收录 ${games.length} 款游戏与 ${projects.length} 个公开社区项目。`;
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Switch 游戏原生移植库 · SwitchRecomp",
+    absolute: siteConfig.title,
   },
-  description:
-    "SwitchRecomp 是 Switch / Wii U / 3DS / PS / Xbox / Dreamcast 游戏静态重编译项目索引站。收录 400+ 款游戏的 Windows / Linux / macOS / Android / iOS 原生移植，聚合 GitHub 社区仓库。",
+  description: pageDescription,
   keywords: [
-    "Switch 移植",
     "Switch 重编译",
-    "Switch recomp",
-    "Switch 原生移植",
-    "Switch PC 移植",
-    "Switch 静态重编译",
-    "Switch 模拟器替代",
-    "Switch 游戏移植站",
-    "Wii U 重编译",
-    "PS2 重编译",
-    "PSP 重编译",
-    "N64 重编译",
-    "GameCube 重编译",
-    "Dreamcast 重编译",
-    "Xbox 重编译",
-    "原生移植",
     "静态重编译",
-    "recompilation",
+    "游戏原生移植",
     "recomp",
+    "static recompilation",
+    "PS2 重编译",
+    "GameCube 重编译",
+    "N64 重编译",
+    "Xbox 360 重编译",
+    "PS1 重编译",
+    "Wii 重编译",
+    "原生移植",
+    "PC 移植",
+    "Android 移植",
+    "Windows 原生移植",
   ],
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Switch 游戏原生移植库 · SwitchRecomp",
-    description: siteConfig.description,
+    title: siteConfig.title,
+    description: pageDescription,
     type: "website",
     url: siteConfig.url,
     locale: "zh_CN",
@@ -54,18 +53,18 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Switch 游戏原生移植库 · SwitchRecomp",
-    description: siteConfig.description,
+    title: siteConfig.title,
+    description: pageDescription,
     images: [featuredGame.image],
   },
 };
 
 export default function Home() {
+  const indexableGames = games.filter(isGameIndexable);
   const websiteLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: siteConfig.name,
-    alternateName: "Switch 游戏移植库",
     url: siteConfig.url,
     description: siteConfig.description,
     inLanguage: "zh-CN",
@@ -81,16 +80,16 @@ export default function Home() {
     "@type": "Organization",
     name: siteConfig.name,
     url: siteConfig.url,
-    description: "Switch 游戏原生移植项目索引与社区聚合站",
+    description: "主机游戏静态重编译与原生移植项目索引与对比站",
     sameAs: [siteConfig.repository],
   };
 
   const listLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Switch 游戏移植库",
-    numberOfItems: games.length,
-    itemListElement: games.map((game, index) => ({
+    name: "游戏静态重编译与原生移植精选项目",
+    numberOfItems: indexableGames.length,
+    itemListElement: indexableGames.map((game, index) => ({
       "@type": "ListItem",
       position: index + 1,
       name: game.titleZh,

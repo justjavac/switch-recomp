@@ -79,14 +79,14 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
               {games.length} 款游戏 · {projects.length} 个开源项目
             </span>
             <h1 className="mt-4 text-[32px] leading-[1.12] font-bold tracking-[-0.02em] sm:text-[42px]">
-              Switch 游戏
+              游戏静态
               <span className="brand-gradient bg-clip-text text-transparent">
-                原生移植
+                重编译
               </span>
-              库
+              与原生移植库
             </h1>
             <p className="mt-3 max-w-xl text-[14.5px] leading-7 text-foreground/80 sm:text-[15px]">
-              找到能让 Switch 游戏在 PC、Mac、Linux 与手机上原生运行的开源项目。
+              找到能让 Switch、PS2、GameCube、Xbox 等主机游戏在 Windows、Mac、Linux 与手机上原生运行的开源项目，并横向比较它们的平台、状态与最近维护情况。
             </p>
           </div>
 

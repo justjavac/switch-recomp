@@ -100,3 +100,25 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.2; letter-spac
 .foot a:hover { color: var(--fg); }
 .lead { margin: 10px 0 0; font-size: 14px; line-height: 1.8; color: #b5b5b5; max-width: 760px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+.cmp-wrap { margin-top: 14px; overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; background: var(--card); }
+.cmp-table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 12px; line-height: 1.6; text-align: left; }
+.cmp-table th { background: rgba(255, 255, 255, 0.03); color: var(--fg); font-weight: 600; padding: 10px 12px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.cmp-table td { padding: 10px 12px; border-bottom: 1px solid rgba(38, 38, 38, 0.7); color: #c4c4c4; vertical-align: top; }
+.cmp-table tr:last-child td { border-bottom: none; }
+.cmp-table td a { color: var(--brand); }
+.repo-sub { display: block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; color: var(--muted-fg); margin-top: 2px; }
+.facts-grid { margin-top: 12px; display: grid; gap: 8px; }
+@media (min-width: 640px) { .facts-grid { grid-template-columns: repeat(2, 1fr); } }
+.fact-card { border: 1px solid var(--border); background: rgba(255, 255, 255, 0.02); border-radius: 10px; padding: 10px 12px; font-size: 12px; color: #c4c4c4; line-height: 1.65; }
+.fact-card strong { color: var(--fg); display: block; margin-bottom: 2px; font-size: 12.5px; }
+.plain-list { margin: 10px 0 0; padding-left: 18px; font-size: 12.5px; line-height: 1.85; color: #b5b5b5; }
+.qa-list { margin-top: 12px; display: grid; gap: 10px; }
+.qa-item { border: 1px solid var(--border); background: var(--card); border-radius: 12px; padding: 12px 14px; }
+.qa-item h3 { margin: 0 0 6px; font-size: 13.5px; color: var(--fg); }
+.qa-item p { margin: 0; font-size: 12.5px; line-height: 1.8; color: #b5b5b5; }
+.tbl-game { display: inline-flex; align-items: center; gap: 10px; }
+.tbl-game img { width: 64px; height: 36px; object-fit: cover; border-radius: 5px; border: 1px solid var(--border); flex: 0 0 auto; }
+.tbl-game strong { display: block; font-size: 12.5px; font-weight: 600; color: var(--fg); }
+.tbl-game small { display: block; font-size: 10.5px; color: var(--muted-fg); margin-top: 1px; }
+.panel p.body-p { margin: 0 0 10px; font-size: 13px; line-height: 1.85; color: #c4c4c4; }
+.panel p.body-p:last-child { margin-bottom: 0; }

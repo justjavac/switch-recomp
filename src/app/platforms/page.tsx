@@ -34,7 +34,7 @@ export default function PlatformsPage() {
     "@type": "CollectionPage",
     name: "平台支持",
     description:
-      "按目标平台浏览 Switch 游戏原生移植项目，覆盖 Windows、Linux、macOS、Android 与 iOS / iPadOS。",
+      "按目标平台浏览各主机游戏的原生移植与静态重编译项目，覆盖 Windows、Linux、macOS、Android 与 iOS / iPadOS。",
     url: `${siteConfig.url}/platforms`,
     inLanguage: "zh-CN",
     mainEntity: {
