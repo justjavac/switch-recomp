@@ -7416,6 +7416,101 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Dark Sector",
     description: "《Dark Sector》相关的原生重编译、反编译与移植项目合集。",
   },
+  {
+    slug: "mercs",
+    name: "Mercs",
+    description: "《Mercs》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "spyro-year-of-the-dragon",
+    name: "Spyro: Year of the Dragon",
+    description: "《Spyro: Year of the Dragon》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "spyro-2-riptos-rage",
+    name: "Spyro 2: Ripto's Rage!",
+    description: "《Spyro 2: Ripto's Rage!》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "far-cry-instincts-evolution",
+    name: "Far Cry Instincts: Evolution",
+    description: "《Far Cry Instincts: Evolution》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "populous",
+    name: "Populous",
+    description: "《Populous》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "shaun-palmers-pro-snowboarder",
+    name: "Shaun Palmer's Pro Snowboarder",
+    description: "《Shaun Palmer's Pro Snowboarder》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "the-suffering-ties-that-bind",
+    name: "The Suffering: Ties That Bind",
+    description: "《The Suffering: Ties That Bind》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "sports-car-gt",
+    name: "Sports Car GT",
+    description: "《Sports Car GT》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "viewtiful-joe-revival",
+    name: "Viewtiful Joe Revival",
+    description: "《Viewtiful Joe Revival》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "bahamut-lagoon",
+    name: "Bahamut Lagoon",
+    description: "《Bahamut Lagoon》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "ape-escape-2",
+    name: "Ape Escape 2",
+    description: "《Ape Escape 2》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "circuit-breakers",
+    name: "Circuit Breakers",
+    description: "《Circuit Breakers》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "spore-creatures",
+    name: "Spore Creatures",
+    description: "《Spore Creatures》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "south-park-rally",
+    name: "South Park Rally",
+    description: "《South Park Rally》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "nppl-championship-paintball-2009",
+    name: "NPPL Championship Paintball 2009",
+    description: "《NPPL Championship Paintball 2009》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "medal-of-honor-heroes-2",
+    name: "Medal of Honor: Heroes 2",
+    description: "《Medal of Honor: Heroes 2》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "super-puzzle-fighter-ii-turbo",
+    name: "Super Puzzle Fighter II Turbo",
+    description: "《Super Puzzle Fighter II Turbo》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "hydro-thunder",
+    name: "Hydro Thunder",
+    description: "《Hydro Thunder》相关的原生重编译、反编译与移植项目合集。",
+  },
+  {
+    slug: "hyper-duel",
+    name: "Hyper Duel",
+    description: "《Hyper Duel》相关的原生重编译、反编译与移植项目合集。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
