@@ -28,7 +28,7 @@ type PlatformPageProps = {
   params: Promise<{ id: string }>;
 };
 
-const PLATFORM_GAMES_LIMIT = 60;
+const PLATFORM_GAMES_LIMIT = 24;
 
 export const dynamicParams = false;
 
@@ -295,7 +295,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
               支持 {platform.label} 的游戏
             </h2>
             <p className="mt-1.5 text-[13px] leading-6 text-muted-foreground">
-              按社区热度排序，进入游戏页查看具体项目。
+              按社区热度排序展示前 {PLATFORM_GAMES_LIMIT} 款，可在游戏库中筛选查看该平台全部游戏。
             </p>
           </div>
           <Link
