@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "@/components/app-link";
 import { ArrowUpRight, MonitorSmartphone } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
-import { games } from "@/lib/games";
-import { platforms, projects } from "@/lib/projects";
+import { platformsIndexSummary } from "@/lib/page-summaries";
+import { platforms } from "@/lib/ui-meta";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -25,9 +25,7 @@ export const metadata: Metadata = {
 };
 
 export default function PlatformsPage() {
-  const playableCount = projects.filter(
-    (project) => project.status === "playable",
-  ).length;
+  const { playableCount, gameCount, projectCount, byId } = platformsIndexSummary;
 
   const listLd = {
     "@context": "https://schema.org",
@@ -72,13 +70,13 @@ export default function PlatformsPage() {
         </span>
         <span>
           <strong className="font-semibold text-foreground tabular-nums">
-            {games.length}
+            {gameCount}
           </strong>{" "}
           款游戏
         </span>
         <span>
           <strong className="font-semibold text-foreground tabular-nums">
-            {projects.length}
+            {projectCount}
           </strong>{" "}
           个项目
         </span>
@@ -93,14 +91,10 @@ export default function PlatformsPage() {
       <div className="mt-9 grid gap-4">
         {platforms.map((platform) => {
           const PlatformIcon = platform.icon;
-          const platformProjects = projects.filter((project) =>
-            project.platforms.includes(platform.id),
-          );
-          const platformGames = games.filter((game) =>
-            game.platforms.includes(platform.id),
-          );
+
+          const itemSummary = byId[platform.id];
           const coverage = Math.round(
-            (platformGames.length / games.length) * 100,
+            (itemSummary.gameCount / gameCount) * 100,
           );
 
           return (
@@ -122,7 +116,7 @@ export default function PlatformsPage() {
                     </Link>
                   </h2>
                   <p className="mt-1 text-[12px] text-muted-foreground">
-                    {platformGames.length} 款游戏 · {platformProjects.length} 个项目
+                    {itemSummary.gameCount} 款游戏 · {itemSummary.projectCount} 个项目
                   </p>
                 </div>
                 <div className="flex items-center gap-2">
@@ -143,7 +137,7 @@ export default function PlatformsPage() {
               </div>
 
               <div className="mt-4 flex flex-wrap gap-1.5 border-t border-border pt-4">
-                {platformGames.slice(0, 8).map((game) => (
+                {itemSummary.topGames.map((game) => (
                   <Link
                     key={game.slug}
                     href={`/games/${game.slug}`}
@@ -153,12 +147,12 @@ export default function PlatformsPage() {
                     <ArrowUpRight className="size-2.5" />
                   </Link>
                 ))}
-                {platformGames.length > 8 ? (
+                {itemSummary.gameCount > 8 ? (
                   <Link
                     href={`/games?platform=${platform.id}`}
                     className="inline-flex items-center gap-1 rounded-full border border-dashed border-border px-3 py-1 text-[11.5px] font-medium text-muted-foreground transition-colors hover:border-brand/40 hover:text-foreground"
                   >
-                    全部 {platformGames.length} 款
+                    全部 {itemSummary.gameCount} 款
                     <ArrowUpRight className="size-2.5" />
                   </Link>
                 ) : null}

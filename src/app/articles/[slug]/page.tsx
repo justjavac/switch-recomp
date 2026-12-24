@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowUpRight, Clock, List } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
 import { articles, getArticle } from "@/lib/articles";
-import { featuredGame } from "@/lib/games";
+
 import { siteConfig } from "@/lib/site";
 
 type ArticlePageProps = {
@@ -46,7 +46,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: `${article.title} · ${siteConfig.name}`,
       description: article.description,
-      images: [featuredGame.image],
+      images: ["/covers/ocarina-of-time.jpg"],
     },
   };
 }

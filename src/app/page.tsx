@@ -2,16 +2,26 @@ import type { Metadata } from "next";
 import { Directory } from "@/components/directory";
 import { HomeEditorial } from "@/components/home-editorial";
 import { JsonLd } from "@/components/json-ld";
-import { toCardGame } from "@/lib/card-game";
-import { gameStats } from "@/lib/game-stats";
-import { featuredGame, games, newGames } from "@/lib/games";
-import { projects } from "@/lib/projects";
-import { isGameIndexable } from "@/lib/seo";
-import { seriesList } from "@/lib/series";
+import { homeSummary } from "@/lib/page-summaries";
 import { siteConfig } from "@/lib/site";
-import { categories, platforms } from "@/lib/ui-meta";
 
-const pageDescription = `${siteConfig.description} 当前收录 ${games.length} 款游戏与 ${projects.length} 个公开社区项目。`;
+const {
+  gameCount,
+  projectCount,
+  playableProjectCount,
+  seriesCount,
+  categoryTotals,
+  platformTotals,
+  featured,
+  playableTop,
+  projectTop,
+  newGames,
+  newGameStats,
+  topSeries,
+  indexableGames,
+} = homeSummary;
+
+const pageDescription = `${siteConfig.description} 当前收录 ${gameCount} 款游戏与 ${projectCount} 个公开社区项目。`;
 
 export const metadata: Metadata = {
   title: {
@@ -47,10 +57,10 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     images: [
       {
-        url: featuredGame.image,
+        url: featured.image,
         width: 1200,
         height: 675,
-        alt: `${featuredGame.titleZh} 游戏封面`,
+        alt: `${featured.titleZh} 游戏封面`,
       },
     ],
   },
@@ -58,12 +68,11 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: siteConfig.title,
     description: pageDescription,
-    images: [featuredGame.image],
+    images: [featured.image],
   },
 };
 
 export default function Home() {
-  const indexableGames = games.filter(isGameIndexable);
   const websiteLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -104,53 +113,18 @@ export default function Home() {
     <>
       <JsonLd data={[websiteLd, orgLd, listLd]} />
       <Directory
-        gameCount={games.length}
-        projectCount={projects.length}
-        playableProjectCount={games.reduce(
-          (total, game) => total + (gameStats[game.slug]?.playable ?? 0),
-          0,
-        )}
-        seriesCount={seriesList.length}
-        categoryTotals={categories
-          .map((category) => ({
-            id: category.id,
-            count: games.filter((game) => game.category === category.id).length,
-          }))
-          .filter((item) => item.count > 0)}
-        platformTotals={platforms
-          .map((platform) => ({
-            id: platform.id,
-            count: games.filter((game) => game.platforms.includes(platform.id)).length,
-          }))
-          .filter((item) => item.count > 0)}
-        featured={toCardGame(featuredGame)}
-        playableTop={games
-          .map((game) => ({ game, playable: gameStats[game.slug]?.playable ?? 0 }))
-          .filter((item) => item.playable > 0)
-          .sort((a, b) => b.playable - a.playable || b.game.stars - a.game.stars)
-          .slice(0, 12)
-          .map((item) => toCardGame(item.game))}
-        projectTop={[...games]
-          .sort((a, b) => b.projects.length - a.projects.length || b.stars - a.stars)
-          .slice(0, 12)
-          .map(toCardGame)}
-        newGames={newGames.map(toCardGame)}
-        newGameStats={Object.fromEntries(
-          newGames.map((game) => [game.slug, gameStats[game.slug]]),
-        )}
-        topSeries={[...seriesList]
-          .filter((series) => series.games.length >= 2)
-          .sort((a, b) => b.stars - a.stars)
-          .slice(0, 10)
-          .map((series) => ({
-            slug: series.slug,
-            name: series.name,
-            gameCount: series.games.length,
-            projectCount: series.projects.length,
-            stars: series.stars,
-            leadImage: series.games[0]?.image,
-            leadCover: series.games[0]?.cover,
-          }))}
+        gameCount={gameCount}
+        projectCount={projectCount}
+        playableProjectCount={playableProjectCount}
+        seriesCount={seriesCount}
+        categoryTotals={categoryTotals}
+        platformTotals={platformTotals}
+        featured={featured}
+        playableTop={playableTop}
+        projectTop={projectTop}
+        newGames={newGames}
+        newGameStats={newGameStats}
+        topSeries={topSeries}
       />
       <HomeEditorial />
     </>

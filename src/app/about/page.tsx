@@ -3,7 +3,7 @@ import Link from "@/components/app-link";
 import { Info } from "lucide-react";
 import { GithubIcon } from "@/components/brand-icons";
 import { JsonLd } from "@/components/json-ld";
-import { platforms, statuses } from "@/lib/projects";
+import { platforms, statuses } from "@/lib/ui-meta";
 import { siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
 

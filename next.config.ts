@@ -7,6 +7,11 @@ const PAGE_CACHE_CONTROL =
 const nextConfig: NextConfig = {
   experimental: { serverSourceMaps: false },
   poweredByHeader: false,
+  outputFileTracingExcludes: {
+    "next-server": [
+      "**/node_modules/next/dist/server/capsize-font-metrics.json",
+    ],
+  },
   images: {
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 2678400,

@@ -12,17 +12,9 @@ import { GameCard } from "@/components/game-card";
 import { JsonLd } from "@/components/json-ld";
 import { ProjectUpdateRow } from "@/components/project-update-row";
 import { gameStats } from "@/lib/game-stats";
-import { toCardGame } from "@/lib/card-game";
-import { games } from "@/lib/games";
-import {
-  compareProjects,
-  formatStars,
-  platforms,
-  projects,
-} from "@/lib/projects";
-import { seriesList } from "@/lib/series";
+import { platformsDetailSummary } from "@/lib/page-summaries";
+import { formatStars, platforms } from "@/lib/ui-meta";
 import { siteConfig } from "@/lib/site";
-import { getRecentUpdatesFor } from "@/lib/updates";
 
 type PlatformPageProps = {
   params: Promise<{ id: string }>;
@@ -44,17 +36,8 @@ export async function generateMetadata({
 
   if (!platform) return {};
 
-  const platformGames = games.filter((game) =>
-    game.platforms.includes(platform.id),
-  );
-  const platformProjects = projects.filter((project) =>
-    project.platforms.includes(platform.id),
-  );
-  const playableCount = platformProjects.filter(
-    (project) => project.status === "playable",
-  ).length;
-  const description = `收录 ${platformGames.length} 款支持 ${platform.label} 的游戏和 ${platformProjects.length} 个原生移植与重编译项目，其中 ${playableCount} 个标注为可玩。`;
-  const topGame = platformGames[0] ?? games[0];
+  const detail = platformsDetailSummary[platform.id];
+  const description = `收录 ${detail.gameCount} 款支持 ${platform.label} 的游戏和 ${detail.projectCount} 个原生移植与重编译项目，其中 ${detail.playableCount} 个标注为可玩。`;
 
   return {
     title: `${platform.label} 移植游戏`,
@@ -69,10 +52,10 @@ export async function generateMetadata({
       locale: "zh_CN",
       images: [
         {
-          url: topGame.image,
+          url: detail.topGame.image,
           width: 1200,
           height: 675,
-          alt: `${topGame.titleZh} 游戏封面`,
+          alt: `${detail.topGame.titleZh} 游戏封面`,
         },
       ],
     },
@@ -80,7 +63,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: `${platform.label} 移植游戏 · ${siteConfig.name}`,
       description,
-      images: [topGame.image],
+      images: [detail.topGame.image],
     },
   };
 }
@@ -94,31 +77,12 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
   }
 
   const PlatformIcon = platform.icon;
-  const platformGames = games
-    .filter((game) => game.platforms.includes(platform.id))
-    .sort((a, b) => b.stars - a.stars);
-  const visiblePlatformGames = platformGames.slice(0, PLATFORM_GAMES_LIMIT);
-  const platformProjects = projects
-    .filter((project) => project.platforms.includes(platform.id))
-    .sort(compareProjects);
-  const playableCount = platformProjects.filter(
-    (project) => project.status === "playable",
-  ).length;
-  const stars = platformGames.reduce((total, game) => total + game.stars, 0);
-  const platformSeries = seriesList
-    .map((series) => ({
-      series,
-      count: series.games.filter((game) =>
-        game.platforms.includes(platform.id),
-      ).length,
-    }))
-    .filter((item) => item.count > 0)
-    .sort(
-      (a, b) =>
-        b.count - a.count || b.series.stars - a.series.stars,
-    )
-    .slice(0, 8);
-  const platformUpdates = getRecentUpdatesFor(platformProjects, 4);
+  const detail = platformsDetailSummary[platform.id];
+  const playableCount = detail.playableCount;
+  const stars = detail.stars;
+  const visiblePlatformGames = detail.visibleGames;
+  const platformSeries = detail.series;
+  const platformUpdates = detail.updates;
 
   const collectionLd = {
     "@context": "https://schema.org",
@@ -129,7 +93,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
     inLanguage: "zh-CN",
     mainEntity: {
       "@type": "ItemList",
-      numberOfItems: platformGames.length,
+      numberOfItems: detail.gameCount,
       itemListElement: visiblePlatformGames.map((game, index) => ({
         "@type": "ListItem",
         position: index + 1,
@@ -205,7 +169,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
             支持游戏
           </dt>
           <dd className="mt-1 text-[20px] font-bold tabular-nums">
-            {platformGames.length}
+            {detail.gameCount}
           </dd>
         </div>
         <div className="rounded-xl border border-border bg-card p-4">
@@ -213,7 +177,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
             移植项目
           </dt>
           <dd className="mt-1 text-[20px] font-bold tabular-nums">
-            {platformProjects.length}
+            {detail.projectCount}
           </dd>
         </div>
         <div className="rounded-xl border border-border bg-card p-4">
@@ -310,20 +274,20 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
           {visiblePlatformGames.map((game, index) => (
             <GameCard
               key={game.slug}
-              game={toCardGame(game)}
+              game={game}
               stats={gameStats[game.slug]}
               index={index}
             />
           ))}
         </div>
 
-        {platformGames.length > visiblePlatformGames.length ? (
+        {detail.gameCount > visiblePlatformGames.length ? (
           <div className="mt-7 flex justify-center">
             <Link
               href={`/games?platform=${platform.id}`}
               className="inline-flex items-center gap-1.5 rounded-xl border border-border bg-card px-4 py-2.5 text-[12.5px] font-semibold text-foreground transition-colors hover:border-brand/40 hover:text-brand"
             >
-              在游戏库中查看全部 {platformGames.length} 款 {platform.label} 游戏
+              在游戏库中查看全部 {detail.gameCount} 款 {platform.label} 游戏
               <ArrowUpRight className="size-3.5" />
             </Link>
           </div>

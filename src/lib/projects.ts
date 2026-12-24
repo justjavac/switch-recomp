@@ -24,7 +24,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-import type { CategoryId, PlatformId, StatusId } from "@/lib/ui-meta";
+import type { CategoryId, PlatformId, RepoStateId, StatusId } from "@/lib/ui-meta";
 
 export { categories, platforms, statuses, formatStars } from "@/lib/ui-meta";
 export type {
@@ -36,11 +36,6 @@ export type {
 } from "@/lib/ui-meta";
 
 export type HostId = "github" | "gitlab";
-export type RepoStateId =
-  | "archived"
-  | "missing"
-  | "unmaintained"
-  | "outdated";
 
 export type Project = {
   id: string;
@@ -58,18 +53,8 @@ export type Project = {
   repoState?: RepoStateId;
 };
 
-export const repoStates: Record<RepoStateId, { label: string; hint: string }> = {
-  archived: { label: "已归档", hint: "上游仓库已归档，仍可构建但不再维护" },
-  missing: { label: "仓库失效", hint: "上游仓库当前无法访问，可能已删除或转为私有" },
-  unmaintained: {
-    label: "停止维护",
-    hint: "作者已声明停止维护或停止开发，建议优先选择仍维护的项目",
-  },
-  outdated: {
-    label: "已过时",
-    hint: "作者已标注过时、弃用或已被其他实现取代，建议优先查看最新版本或后续项目",
-  },
-};
+export type { RepoStateId };
+export { repoStates, repoUrl, repoAddress } from "@/lib/ui-meta";
 
 const projectsPart1: Project[] = [
   {
@@ -91168,12 +91153,4 @@ export function isRepoInactive(project: Project) {
 export function compareProjects(a: Project, b: Project) {
   const inactive = Number(isRepoInactive(a)) - Number(isRepoInactive(b));
   return inactive || b.stars - a.stars;
-}
-
-export function repoUrl(project: Project) {
-  return `https://${project.host}.com/${project.repo}`;
-}
-
-export function repoAddress(project: Project) {
-  return `${project.host}.com/${project.repo}`;
 }

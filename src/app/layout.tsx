@@ -6,9 +6,11 @@ import { SiteHeader } from "@/components/site-header";
 import { BackToTop } from "@/components/back-to-top";
 import { BaiduAnalytics } from "@/components/baidu-analytics";
 import { ThemeProvider } from "@/components/theme-provider";
-import { featuredGame } from "@/lib/games";
 import { siteConfig } from "@/lib/site";
 import "./globals.css";
+
+const ogImagePath = "/covers/ocarina-of-time.jpg";
+const ogImageAlt = "塞尔达传说：时之笛 游戏封面";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -63,10 +65,10 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     images: [
       {
-        url: featuredGame.image,
+        url: ogImagePath,
         width: 1200,
         height: 675,
-        alt: `${featuredGame.titleZh} 游戏封面`,
+        alt: ogImageAlt,
       },
     ],
   },
@@ -74,7 +76,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: siteConfig.title,
     description: siteConfig.description,
-    images: [featuredGame.image],
+    images: [ogImagePath],
   },
 };
 

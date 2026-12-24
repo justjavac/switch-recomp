@@ -15,8 +15,8 @@ import {
   repoStates,
   repoUrl,
   statuses,
-  type Project,
-} from "@/lib/projects";
+} from "@/lib/ui-meta";
+import type { Project } from "@/lib/projects";
 
 type ProjectCardProps = {
   project: Project;

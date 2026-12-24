@@ -1,13 +1,14 @@
 import { games, type Game } from "@/lib/games";
 import type { Project } from "@/lib/projects";
 import { projectUpdates } from "@/lib/project-updates";
-import { siteConfig } from "@/lib/site";
 
 export type RecentUpdate = {
   game: Game;
   project: Project;
   updatedAt: string;
 };
+
+export { formatUpdateDate } from "@/lib/ui-meta";
 
 const latestByGame = new Map<string, RecentUpdate>();
 
@@ -54,21 +55,4 @@ export function getRecentUpdatesFor(
         b.project.stars - a.project.stars,
     )
     .slice(0, limit);
-}
-
-export function formatUpdateDate(updatedAt: string) {
-  const updated = Date.parse(`${updatedAt}T00:00:00Z`);
-  const snapshot = Date.parse(`${siteConfig.updatedAt}T00:00:00Z`);
-
-  if (!Number.isFinite(updated) || !Number.isFinite(snapshot)) {
-    return updatedAt.slice(5).replace("-", "/");
-  }
-
-  const days = Math.round((snapshot - updated) / 86_400_000);
-
-  if (days <= 0) return "今天";
-  if (days === 1) return "昨天";
-  if (days < 7) return `${days} 天前`;
-
-  return updatedAt.slice(5).replace("-", "/");
 }

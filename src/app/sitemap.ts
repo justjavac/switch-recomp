@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { articles } from "@/lib/articles";
 import { games } from "@/lib/games";
-import { platforms } from "@/lib/projects";
+import { platforms } from "@/lib/ui-meta";
 import { isGameIndexable, isSeriesIndexable, getGameLatestPush, getSeriesLatestPush } from "@/lib/seo";
 import { seriesList } from "@/lib/series";
 import { siteConfig } from "@/lib/site";

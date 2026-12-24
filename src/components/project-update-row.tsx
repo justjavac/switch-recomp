@@ -1,11 +1,36 @@
 import Link from "@/components/app-link";
 import { ArrowUpRight } from "lucide-react";
 import { GameArt } from "@/components/game-art";
-import { repoUrl, statuses } from "@/lib/projects";
-import { formatUpdateDate, type RecentUpdate } from "@/lib/updates";
+import {
+  formatUpdateDate,
+  repoUrl,
+  statuses,
+  type PlatformId,
+  type StatusId,
+} from "@/lib/ui-meta";
 import { cn } from "@/lib/utils";
 
-export function ProjectUpdateRow({ game, project, updatedAt }: RecentUpdate) {
+export type ProjectUpdateRowData = {
+  game: {
+    slug: string;
+    titleZh: string;
+    series: string;
+    year: number;
+    image: string;
+    platforms: PlatformId[];
+    cover: string;
+  };
+  project: {
+    id: string;
+    host: string;
+    repo: string;
+    titleZh: string;
+    status: StatusId;
+  };
+  updatedAt: string;
+};
+
+export function ProjectUpdateRow({ game, project, updatedAt }: ProjectUpdateRowData) {
   const status = statuses[project.status];
 
   return (

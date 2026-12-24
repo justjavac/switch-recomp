@@ -1,6 +1,5 @@
-import { games } from "./games";
-import { platforms, projects } from "./projects";
-import { projectUpdates } from "./project-updates";
+import { platforms } from "./ui-meta";
+import articleStats from "./generated/article-stats.json";
 import { siteConfig } from "./site";
 
 export type ArticleTable = {
@@ -49,39 +48,22 @@ function articleCharCount(article: ArticleInput) {
   }, article.lead.length);
 }
 
-const activeProjects = projects.filter((project) => !project.repoState);
-const activePlayableCount = projects.filter(
-  (project) => project.status === "playable" && !project.repoState,
-).length;
-const stateCounts = {
-  archived: projects.filter((project) => project.repoState === "archived").length,
-  missing: projects.filter((project) => project.repoState === "missing").length,
-  unmaintained: projects.filter((project) => project.repoState === "unmaintained").length,
-  outdated: projects.filter((project) => project.repoState === "outdated").length,
-};
-const multiProjectGames = games.filter((game) => game.projects.length >= 2).length;
-const cutoff30Days = new Date(
-  Date.parse(`${siteConfig.updatedAt}T00:00:00Z`) - 30 * 24 * 60 * 60 * 1000,
-)
-  .toISOString()
-  .slice(0, 10);
-const pushedWithin30Days = activeProjects.filter((project) => {
-  const date = projectUpdates[project.repo];
-  return Boolean(date && date >= cutoff30Days);
-}).length;
-const pushedWithin30Pct = (
-  (pushedWithin30Days * 100) / Math.max(1, activeProjects.length)
-).toFixed(1);
-const playableActivePct = (
-  (activePlayableCount * 100) / Math.max(1, activeProjects.length)
-).toFixed(1);
-const osActiveCounts = Object.fromEntries(
-  platforms.map((platform) => [
-    platform.id,
-    activeProjects.filter((project) => project.platforms.includes(platform.id))
-      .length,
-  ]),
-) as Record<(typeof platforms)[number]["id"], number>;
+const {
+  gameCount,
+  projectCount,
+  activeProjectCount,
+  activePlayableCount,
+  stateCounts,
+  multiProjectGames,
+  cutoff30Days,
+  pushedWithin30Days,
+  pushedWithin30Pct,
+  playableActivePct,
+} = articleStats;
+const osActiveCounts = articleStats.osActiveCounts as Record<
+  (typeof platforms)[number]["id"],
+  number
+>;
 
 const articlesPartA: ArticleInput[] = [
   {
@@ -370,7 +352,7 @@ const articlesPartB: ArticleInput[] = [
     publishedAt: "2026-12-21",
     updatedAt: "2026-12-22",
     tags: ["生态观察", "真实数据", "趋势分析"],
-    lead: `截至 ${siteConfig.snapshotDate} 快照，SwitchRecomp 共收录 ${games.length} 款游戏、${projects.length} 个社区项目。在这 ${projects.length} 个项目里，仍在维护（未标记归档、失效、停更或过时）的有 ${activeProjects.length} 个，其中标注为“可玩”的只有 ${activePlayableCount} 个，占活跃项目的 ${playableActivePct}%。这组数字比任何口号都更能说明 2026 年的重编译生态：工具链让新项目爆发式增长，但从“能跑”走到“能通关”仍然是一道窄门。`,
+    lead: `截至 ${siteConfig.snapshotDate} 快照，SwitchRecomp 共收录 ${gameCount} 款游戏、${projectCount} 个社区项目。在这 ${projectCount} 个项目里，仍在维护（未标记归档、失效、停更或过时）的有 ${activeProjectCount} 个，其中标注为“可玩”的只有 ${activePlayableCount} 个，占活跃项目的 ${playableActivePct}%。这组数字比任何口号都更能说明 2026 年的重编译生态：工具链让新项目爆发式增长，但从“能跑”走到“能通关”仍然是一道窄门。`,
     sections: [
       {
         heading: "用快照数据看全景：数量繁荣与可玩率的落差",
@@ -381,8 +363,8 @@ const articlesPartB: ArticleInput[] = [
         table: {
           headers: ["统计指标", "当前快照数值", "解读"],
           rows: [
-            ["收录游戏 / 社区项目总数", `${games.length} 款 / ${projects.length} 个`, "按游戏聚合展示多分支，避免同一游戏多个仓库彼此分散"],
-            ["未标记维护异常的活跃项目", `${activeProjects.length} 个`, "排除了已归档、仓库失效、声明停更与已过时项目"],
+            ["收录游戏 / 社区项目总数", `${gameCount} 款 / ${projectCount} 个`, "按游戏聚合展示多分支，避免同一游戏多个仓库彼此分散"],
+            ["未标记维护异常的活跃项目", `${activeProjectCount} 个`, "排除了已归档、仓库失效、声明停更与已过时项目"],
             [
               "活跃且标注为可玩的项目",
               `${activePlayableCount} 个（${playableActivePct}%）`,
@@ -700,7 +682,7 @@ const articlesPartC: ArticleInput[] = [
       {
         heading: "搜索索引与 Sitemap 的质量控制",
         paragraphs: [
-          `本站目前有 ${games.length} 款游戏页面。如果一款游戏只收录了 1 个仓库、又没有专门编写的上手指南，它的详情页本质上是单仓库摘要加通用链接，信息密度不足以成为一个独立的优质搜索落地页。因此我们对搜索引擎提交索引采取主动收缩策略：`,
+          `本站目前有 ${gameCount} 款游戏页面。如果一款游戏只收录了 1 个仓库、又没有专门编写的上手指南，它的详情页本质上是单仓库摘要加通用链接，信息密度不足以成为一个独立的优质搜索落地页。因此我们对搜索引擎提交索引采取主动收缩策略：`,
         ],
         bullets: [
           "游戏详情页：只有当它包含至少 2 个可对比项目（且至少有一个未失效项目）或配有专门撰写的上手指南时，才标记为 index 并写入 sitemap.xml；其余页面正常开放给站内读者浏览，但设置 noindex, follow，不进入 Sitemap。",

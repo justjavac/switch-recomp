@@ -16,6 +16,7 @@ import {
   WandSparkles,
   type LucideIcon,
 } from "lucide-react";
+import { siteConfig } from "./site";
 
 export type CategoryId =
   | "zelda"
@@ -35,6 +36,11 @@ export type CategoryFilterId = "all" | CategoryId;
 export type PlatformId = "windows" | "linux" | "macos" | "android" | "ios";
 export type PlatformFilterId = "all" | PlatformId;
 export type StatusId = "playable" | "beta" | "experimental";
+export type RepoStateId =
+  | "archived"
+  | "missing"
+  | "unmaintained"
+  | "outdated";
 
 export const categories: {
   id: CategoryId;
@@ -50,7 +56,7 @@ export const categories: {
   { id: "donkey-kong", label: "咚奇刚", icon: Banana },
   { id: "racing", label: "竞速", icon: Car },
   { id: "rhythm", label: "音乐节奏", icon: Music },
-  { id: "simulation", label: "模拟经营", icon: Leaf },
+  { id: "simulation", label: "生活模拟", icon: Leaf },
 ];
 
 export const platforms: {
@@ -77,4 +83,45 @@ export function formatStars(stars: number) {
     return `${(stars / 1000).toFixed(1).replace(/\.0$/, "")}k`;
   }
   return String(stars);
+}
+
+export const repoStates: Record<
+  RepoStateId,
+  { label: string; hint: string }
+> = {
+  archived: { label: "已归档", hint: "上游仓库已归档，仍可构建但不再维护" },
+  missing: { label: "仓库失效", hint: "上游仓库当前无法访问，可能已删除或转为私有" },
+  unmaintained: {
+    label: "停止维护",
+    hint: "作者已声明停止维护或停止开发，建议优先选择仍维护的项目",
+  },
+  outdated: {
+    label: "已过时",
+    hint: "作者已标注过时、弃用或已被其他实现取代，建议优先查看最新版本或后续项目",
+  },
+};
+
+export function repoUrl(project: { host: string; repo: string }) {
+  return `https://${project.host}.com/${project.repo}`;
+}
+
+export function repoAddress(project: { host: string; repo: string }) {
+  return `${project.host}.com/${project.repo}`;
+}
+
+export function formatUpdateDate(updatedAt: string) {
+  const updated = Date.parse(`${updatedAt}T00:00:00Z`);
+  const snapshot = Date.parse(`${siteConfig.updatedAt}T00:00:00Z`);
+
+  if (!Number.isFinite(updated) || !Number.isFinite(snapshot)) {
+    return updatedAt.slice(5).replace("-", "/");
+  }
+
+  const days = Math.round((snapshot - updated) / 86_400_000);
+
+  if (days <= 0) return "今天";
+  if (days === 1) return "昨天";
+  if (days < 7) return `${days} 天前`;
+
+  return updatedAt.slice(5).replace("-", "/");
 }

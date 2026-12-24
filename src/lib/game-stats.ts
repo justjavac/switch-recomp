@@ -1,5 +1,4 @@
-import { games } from "@/lib/games";
-import { projectUpdates } from "@/lib/project-updates";
+import rawGameStats from "./generated/game-stats.json";
 
 export type GameStats = {
   playable: number;
@@ -8,20 +7,12 @@ export type GameStats = {
 };
 
 export const gameStats: Record<string, GameStats> = Object.fromEntries(
-  games.map((game) => {
-    const updatedAt =
-      game.projects
-        .map((project) => projectUpdates[project.repo])
-        .filter((value): value is string => Boolean(value))
-        .sort()
-        .at(-1) ?? null;
-
+  Object.entries(rawGameStats).map(([slug, tuple]) => {
+    const [playable, updatedAt] = tuple as [number, string | null];
     return [
-      game.slug,
+      slug,
       {
-        playable: game.projects.filter(
-          (project) => project.status === "playable" && !project.repoState,
-        ).length,
+        playable,
         updatedAt,
         updatedDate: updatedAt ? updatedAt.slice(5).replace("-", "/") : null,
       },

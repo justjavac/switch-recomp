@@ -3,8 +3,7 @@ import Link from "@/components/app-link";
 import { ArrowUpRight, Layers } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
 import { SeriesBrowser } from "@/components/series-browser";
-import { isSeriesIndexable } from "@/lib/seo";
-import { seriesList } from "@/lib/series";
+import { seriesSummary } from "@/lib/page-summaries";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -27,19 +26,14 @@ export const metadata: Metadata = {
 };
 
 export default function SeriesIndexPage() {
-  const totalGames = seriesList.reduce(
-    (total, series) => total + series.games.length,
-    0,
-  );
-  const totalProjects = seriesList.reduce(
-    (total, series) => total + series.projects.length,
-    0,
-  );
-  const totalPlayable = seriesList.reduce(
-    (total, series) => total + series.playableCount,
-    0,
-  );
-  const indexableSeries = seriesList.filter(isSeriesIndexable);
+  const {
+    seriesCount,
+    totalGames,
+    totalProjects,
+    totalPlayable,
+    indexableSeries,
+    items,
+  } = seriesSummary;
 
   const listLd = {
     "@context": "https://schema.org",
@@ -91,7 +85,7 @@ export default function SeriesIndexPage() {
         <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[12px] text-muted-foreground">
           <span>
             <strong className="font-semibold text-foreground tabular-nums">
-              {seriesList.length}
+              {seriesCount}
             </strong>{" "}
             个系列
           </span>
@@ -116,18 +110,7 @@ export default function SeriesIndexPage() {
         </div>
       </div>
 
-      <SeriesBrowser
-        items={seriesList.map((series) => ({
-          slug: series.slug,
-          name: series.name,
-          description: series.description,
-          gameCount: series.games.length,
-          projectCount: series.projects.length,
-          stars: series.stars,
-          platforms: series.platforms,
-          playableCount: series.playableCount,
-        }))}
-      />
+      <SeriesBrowser items={items} />
 
       <div className="mt-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border bg-card px-5 py-4">
         <p className="text-[12.5px] leading-6 text-muted-foreground">

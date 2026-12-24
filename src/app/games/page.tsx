@@ -3,13 +3,15 @@ import { Suspense } from "react";
 import Link from "@/components/app-link";
 import { GameBrowser } from "@/components/game-browser";
 import { gameStats } from "@/lib/game-stats";
-import { games } from "@/lib/games";
-import { projects } from "@/lib/projects";
+import articleStats from "@/lib/generated/article-stats.json";
+
+const gameCount = articleStats.gameCount;
+const projectCount = articleStats.projectCount;
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "游戏库",
-  description: `浏览全部 ${games.length} 款游戏，支持按原作主机、目标平台、类型、状态筛选与分页排序，共 ${projects.length} 个原生移植项目。`,
+  description: `浏览全部 ${gameCount} 款游戏，支持按原作主机、目标平台、类型、状态筛选与分页排序，共 ${projectCount} 个原生移植项目。`,
   keywords: [
     "Switch 游戏移植",
     "Switch 原生移植",
@@ -24,7 +26,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: `游戏库 · ${siteConfig.name}`,
-    description: `浏览全部 ${games.length} 款游戏的静态重编译项目。`,
+    description: `浏览全部 ${gameCount} 款游戏的静态重编译项目。`,
     url: `${siteConfig.url}/games`,
     locale: "zh_CN",
   },
@@ -51,11 +53,11 @@ export default function GamesPage() {
         <p className="mt-2.5 max-w-2xl text-[14px] leading-7 text-muted-foreground">
           共{" "}
           <span className="font-semibold text-foreground tabular-nums">
-            {games.length}
+            {gameCount}
           </span>{" "}
           款游戏、{" "}
           <span className="font-semibold text-foreground tabular-nums">
-            {projects.length}
+            {projectCount}
           </span>{" "}
           个社区原生移植项目，可按主机、平台、类型与状态筛选。
         </p>
