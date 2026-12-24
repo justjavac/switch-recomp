@@ -7581,6 +7581,267 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Omega Boost",
     description: "《Omega Boost》相关的原生重编译、反编译与移植项目合集。",
   },
+
+  {
+    slug: "bayonetta-origins-cereza-and-the-lost-demon",
+    name: "Bayonetta Origins: Cereza and the Lost Demon",
+    description: "《Bayonetta Origins: Cereza and the Lost Demon》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "formula-one-championship-edition",
+    name: "Formula One Championship Edition",
+    description: "《Formula One Championship Edition》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "king-s-field",
+    name: "King's Field",
+    description: "《国王密令》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "pikmin-4",
+    name: "Pikmin 4",
+    description: "《皮克敏 4》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "tatsunoko-vs-capcom-ultimate-all-stars",
+    name: "Tatsunoko vs. Capcom: Ultimate All-Stars",
+    description: "《龙之子对卡普空：终极全明星》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "arms",
+    name: "ARMS",
+    description: "《神臂斗士》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "ghostbusters-the-video-game",
+    name: "Ghostbusters: The Video Game",
+    description: "《捉鬼敢死队：电子游戏》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "mag",
+    name: "MAG",
+    description: "《MAG》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "nfl-blitz-2000",
+    name: "NFL Blitz 2000",
+    description: "《NFL Blitz 2000》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "phantasy-star-online-episode-3-c-a-r-d-revolution",
+    name: "Phantasy Star Online Episode 3 C.A.R.D. Revolution",
+    description: "《梦幻之星在线 Episode 3：卡片革命》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "phantasy-star-zero",
+    name: "Phantasy Star Zero",
+    description: "《梦幻之星 ZERO》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "sega-superstars-tennis",
+    name: "Sega Superstars Tennis",
+    description: "《世嘉全明星网球》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "toejam-earl-iii-mission-to-earth",
+    name: "ToeJam & Earl III: Mission to Earth",
+    description: "《ToeJam & Earl III: Mission to Earth》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "trauma-center-second-opinion",
+    name: "Trauma Center: Second Opinion",
+    description: "《超执刀：第二次诊断》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "tropico",
+    name: "Tropico",
+    description: "《海岛大亨》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "x-men-legends-ii-rise-of-apocalypse",
+    name: "X-Men Legends II: Rise of Apocalypse",
+    description: "《X 战警传奇 II：天启崛起》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "rocket-robot-on-wheels",
+    name: "Rocket: Robot on Wheels",
+    description: "《Rocket: Robot on Wheels》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "stuntman-ignition",
+    name: "Stuntman: Ignition",
+    description: "《特技车手：点火》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "lufia-ii-rise-of-the-sinistrals",
+    name: "Lufia II: Rise of the Sinistrals",
+    description: "《四狂神战记 II》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "noita",
+    name: "Noita",
+    description: "《Noita》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "steel-battalion",
+    name: "Steel Battalion",
+    description: "《重铁骑》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "planet-harriers",
+    name: "Planet Harriers",
+    description: "《Planet Harriers》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "super-stardust-hd",
+    name: "Super Stardust HD",
+    description: "《超级星尘 HD》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "tna-impact",
+    name: "TNA iMPACT!",
+    description: "《TNA iMPACT!》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "vigilante-8-arcade",
+    name: "Vigilante 8 Arcade",
+    description: "《Vigilante 8 Arcade》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "wwe-2k16",
+    name: "WWE 2K16",
+    description: "《WWE 2K16》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "flappy-bird",
+    name: "Flappy Bird",
+    description: "《像素鸟》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "virtua-cop-2-2",
+    name: "Virtua Cop 2",
+    description: "《VR 战警 2》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "black-white",
+    name: "Black & White",
+    description: "《黑与白》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "heavy-metal-fakk2",
+    name: "Heavy Metal: FAKK2",
+    description: "《Heavy Metal: F.A.K.K.2》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "rings-of-power",
+    name: "Rings of Power",
+    description: "《Rings of Power》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "too-human",
+    name: "Too Human",
+    description: "《Too Human》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "wizardry-8",
+    name: "Wizardry 8",
+    description: "《巫术 8》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "ace-combat-6-fires-of-liberation",
+    name: "Ace Combat 6: Fires of Liberation",
+    description: "《皇牌空战 6：解放之火》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "hollow-knight-silksong",
+    name: "Hollow Knight: Silksong",
+    description: "《空洞骑士：丝之歌》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "descent-3",
+    name: "Descent 3",
+    description: "《天旋地转 3》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "space-rangers-hd-a-war-apart",
+    name: "Space Rangers HD: A War Apart",
+    description: "《太空游侠 HD：战争拆分》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "starbound",
+    name: "Starbound",
+    description: "《星界边境》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "barony",
+    name: "Barony",
+    description: "《巴罗尼》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "fighting-layer",
+    name: "Fighting Layer",
+    description: "《格斗争霸》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "return-to-castle-wolfenstein",
+    name: "Return to Castle Wolfenstein",
+    description: "《重返德军总部》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "hollow-knight",
+    name: "Hollow Knight",
+    description: "《空洞骑士》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "abuse",
+    name: "Abuse",
+    description: "《Abuse》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "zombies-ate-my-neighbors",
+    name: "Zombies Ate My Neighbors",
+    description: "《僵尸吃掉了我的邻居》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "street-rod-2",
+    name: "Street Rod 2",
+    description: "《Street Rod 2》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "bugdom-2",
+    name: "Bugdom 2",
+    description: "《Bugdom 2》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "theme-hospital",
+    name: "Theme Hospital",
+    description: "《主题医院》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "duke-nukem-3d",
+    name: "Duke Nukem 3D",
+    description: "《毁灭公爵 3D》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "shadow-warrior",
+    name: "Shadow Warrior",
+    description: "《影子武士（1997）》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "witchaven",
+    name: "Witchaven",
+    description: "《Witchaven》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "splatterhouse",
+    name: "Splatterhouse",
+    description: "《腐尸之屋（2010）》相关作品的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "terraria",
+    name: "Terraria",
+    description: "《泰拉瑞亚》相关作品的原生移植与重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
