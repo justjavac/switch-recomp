@@ -1,5 +1,3 @@
-"use client";
-
 import Image from "next/image";
 import Link from "@/components/app-link";
 import {
@@ -14,60 +12,70 @@ import { GameRail } from "@/components/game-rail";
 import { LibraryShelf } from "@/components/library-shelf";
 import { NewGamesRail } from "@/components/new-games-rail";
 import { Input } from "@/components/ui/input";
-import {
-  coverClass,
-  featuredGame,
-  games,
-  newGames,
-} from "@/lib/games";
+import { coverClassOf, type CardGame } from "@/lib/card-game";
 import type { GameStats } from "@/lib/game-stats";
 import {
-  categories,
+  categories as categoryMeta,
   formatStars,
-  platforms,
-  projects,
+  platforms as platformMeta,
   statuses,
-} from "@/lib/projects";
-import { seriesList } from "@/lib/series";
+  type CategoryId,
+  type PlatformId,
+} from "@/lib/ui-meta";
 import { cn } from "@/lib/utils";
 
-const topSeries = [...seriesList]
-  .filter((series) => series.games.length >= 2)
-  .sort((a, b) => b.stars - a.stars)
-  .slice(0, 10);
+export type TopSeriesItem = {
+  slug: string;
+  name: string;
+  gameCount: number;
+  projectCount: number;
+  stars: number;
+  leadImage?: string;
+  leadCover?: string;
+};
 
-const categoryTotals = categories
-  .map((category) => ({
-    ...category,
-    count: games.filter((game) => game.category === category.id).length,
-  }))
-  .filter((category) => category.count > 0);
+type DirectoryProps = {
+  gameCount: number;
+  projectCount: number;
+  playableProjectCount: number;
+  seriesCount: number;
+  categoryTotals: { id: CategoryId; count: number }[];
+  platformTotals: { id: PlatformId; count: number }[];
+  featured: CardGame;
+  playableTop: CardGame[];
+  projectTop: CardGame[];
+  newGames: CardGame[];
+  newGameStats: Record<string, GameStats>;
+  topSeries: TopSeriesItem[];
+};
 
-const platformTotals = platforms
-  .map((platform) => ({
-    ...platform,
-    count: games.filter((game) => game.platforms.includes(platform.id)).length,
-  }))
-  .filter((platform) => platform.count > 0);
-
-const projectTop = [...games]
-  .sort((a, b) => b.projects.length - a.projects.length || b.stars - a.stars)
-  .slice(0, 12);
-
-export function Directory({ stats }: { stats: Record<string, GameStats> }) {
-  const featuredStatus = statuses[featuredGame.status];
-  const playableProjectCount = games.reduce(
-    (total, game) => total + (stats[game.slug]?.playable ?? 0),
-    0,
-  );
-  const playableTop = games
-    .map((game) => ({ game, playable: stats[game.slug]?.playable ?? 0 }))
-    .filter((item) => item.playable > 0)
-    .sort(
-      (a, b) => b.playable - a.playable || b.game.stars - a.game.stars,
-    )
-    .slice(0, 12)
-    .map((item) => item.game);
+export function Directory({
+  gameCount,
+  projectCount,
+  playableProjectCount,
+  seriesCount,
+  categoryTotals: categoryCounts,
+  platformTotals: platformCounts,
+  featured,
+  playableTop,
+  projectTop,
+  newGames,
+  newGameStats,
+  topSeries,
+}: DirectoryProps) {
+  const featuredStatus = statuses[featured.status];
+  const categoryTotals = categoryMeta
+    .map((category) => ({
+      ...category,
+      count: categoryCounts.find((item) => item.id === category.id)?.count ?? 0,
+    }))
+    .filter((category) => category.count > 0);
+  const platformTotals = platformMeta
+    .map((platform) => ({
+      ...platform,
+      count: platformCounts.find((item) => item.id === platform.id)?.count ?? 0,
+    }))
+    .filter((platform) => platform.count > 0);
 
   return (
     <>
@@ -76,7 +84,7 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
           <div className="max-w-2xl">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-brand/25 bg-brand/[0.08] px-3 py-1 text-[11.5px] font-semibold text-brand">
               <Sparkles className="size-3.5" />
-              {games.length} 款游戏 · {projects.length} 个开源项目
+              {gameCount} 款游戏 · {projectCount} 个开源项目
             </span>
             <h1 className="mt-4 text-[32px] leading-[1.12] font-bold tracking-[-0.02em] sm:text-[42px]">
               游戏静态
@@ -116,8 +124,8 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
 
         <dl className="mt-7 grid grid-cols-3 divide-x divide-border overflow-hidden rounded-2xl border border-border bg-card">
           {[
-            { label: "收录游戏", value: games.length, href: "/games" },
-            { label: "静态重编译项目", value: projects.length, href: "/games?sort=projects" },
+            { label: "收录游戏", value: gameCount, href: "/games" },
+            { label: "静态重编译项目", value: projectCount, href: "/games?sort=projects" },
             {
               label: "标注可玩项目",
               value: playableProjectCount,
@@ -144,12 +152,12 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
 
       <section className="mx-auto max-w-7xl px-4 pt-7 sm:px-6">
         <Link
-          href={`/games/${featuredGame.slug}`}
+          href={`/games/${featured.slug}`}
           prefetch={false}
           className="group grid overflow-hidden rounded-3xl border border-border bg-card transition-all duration-300 hover:border-brand/40 hover:shadow-[0_36px_80px_-48px_var(--brand)] lg:grid-cols-[1.15fr_1fr]"
         >
           <GameArt
-            game={featuredGame}
+            game={featured}
             preload
             className="aspect-[16/9] lg:aspect-auto lg:min-h-[300px]"
             sizes="(max-width: 1024px) 100vw, 720px"
@@ -161,16 +169,16 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
                 热度推荐
               </span>
               <h2 className="mt-4 text-[26px] leading-[1.15] font-bold tracking-tight sm:text-[32px]">
-                {featuredGame.titleZh}
+                {featured.titleZh}
               </h2>
               <p className="mt-2 truncate text-[11px] font-medium tracking-[0.14em] text-muted-foreground uppercase">
-                {featuredGame.titleEn}
+                {featured.titleEn}
               </p>
               <p className="mt-3.5 text-[14px] leading-7 text-foreground/85">
-                {featuredGame.blurb}
+                {featured.blurb}
               </p>
               <div className="mt-4 flex flex-wrap gap-1.5">
-                {[featuredGame.series, featuredGame.genre, `${featuredGame.year}`].map(
+                {[featured.series, featured.genre, `${featured.year}`].map(
                   (tag) => (
                     <span
                       key={tag}
@@ -190,9 +198,9 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
                 </span>
                 <span className="inline-flex items-center gap-1 font-medium tabular-nums">
                   <Star className="size-3 fill-amber-400 text-amber-400" />
-                  {formatStars(featuredGame.stars)}
+                  {formatStars(featured.stars)}
                 </span>
-                <span>{featuredGame.projects.length} 个项目</span>
+                <span>{featured.projectCount} 个项目</span>
               </div>
               <span className="brand-gradient inline-flex h-10 items-center gap-1.5 rounded-full px-5 text-[13px] font-semibold text-white shadow-[0_10px_26px_-14px_var(--brand)] transition-transform duration-200 group-hover:translate-x-0.5">
                 查看游戏
@@ -291,7 +299,7 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
         className="mx-auto max-w-7xl px-4 pt-7 sm:px-6"
       />
 
-      <NewGamesRail games={newGames} />
+      <NewGamesRail games={newGames} stats={newGameStats} />
 
       <section
         aria-label="热门系列"
@@ -304,7 +312,7 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
               热门系列
             </h2>
             <p className="mt-1.5 text-[13px] leading-6 text-muted-foreground">
-              按系列浏览同世界观与玩法的作品，共 {seriesList.length} 个系列。
+              按系列浏览同世界观与玩法的作品，共 {seriesCount} 个系列。
             </p>
           </div>
           <Link
@@ -316,46 +324,48 @@ export function Directory({ stats }: { stats: Record<string, GameStats> }) {
           </Link>
         </div>
         <div className="mt-4 flex gap-3 overflow-x-auto pb-2">
-          {topSeries.map((series) => {
-            const lead = series.games[0];
-            return (
-              <Link
-                key={series.slug}
-                href={`/series/${series.slug}`}
-                prefetch={false}
-                className="group flex w-60 shrink-0 items-center gap-3 rounded-xl border border-border bg-card/70 p-3 transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/40 hover:bg-card"
-              >
-                {lead ? (
-                  <span className="relative aspect-[16/10] w-16 shrink-0 overflow-hidden rounded-lg">
-                    <span className={cn(coverClass(lead), "absolute inset-0")} />
-                    <Image
-                      src={lead.image}
-                      alt=""
-                      fill
-                      sizes="64px"
-                      className="object-cover"
-                    />
-                  </span>
-                ) : null}
-                <span className="min-w-0">
-                  <span className="block truncate text-[13px] font-semibold transition-colors group-hover:text-brand">
-                    {series.name}
-                  </span>
-                  <span className="mt-0.5 block text-[11.5px] text-muted-foreground">
-                    {series.games.length} 款 · {series.projects.length} 个项目
-                  </span>
-                  <span className="mt-0.5 flex items-center gap-1 text-[11.5px] text-muted-foreground">
-                    <Star className="size-3 fill-amber-400 text-amber-400" />
-                    {formatStars(series.stars)}
-                  </span>
+          {topSeries.map((series) => (
+            <Link
+              key={series.slug}
+              href={`/series/${series.slug}`}
+              prefetch={false}
+              className="group flex w-60 shrink-0 items-center gap-3 rounded-xl border border-border bg-card/70 p-3 transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/40 hover:bg-card"
+            >
+              {series.leadImage && series.leadCover !== undefined ? (
+                <span className="relative aspect-[16/10] w-16 shrink-0 overflow-hidden rounded-lg">
+                  <span
+                    className={cn(
+                      coverClassOf({ cover: series.leadCover }),
+                      "absolute inset-0",
+                    )}
+                  />
+                  <Image
+                    src={series.leadImage}
+                    alt=""
+                    fill
+                    sizes="64px"
+                    className="object-cover"
+                  />
                 </span>
-              </Link>
-            );
-          })}
+              ) : null}
+              <span className="min-w-0">
+                <span className="block truncate text-[13px] font-semibold transition-colors group-hover:text-brand">
+                  {series.name}
+                </span>
+                <span className="mt-0.5 block text-[11.5px] text-muted-foreground">
+                  {series.gameCount} 款 · {series.projectCount} 个项目
+                </span>
+                <span className="mt-0.5 flex items-center gap-1 text-[11.5px] text-muted-foreground">
+                  <Star className="size-3 fill-amber-400 text-amber-400" />
+                  {formatStars(series.stars)}
+                </span>
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
 
-      <LibraryShelf games={games} />
+      <LibraryShelf />
     </>
   );
 }

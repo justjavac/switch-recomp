@@ -1,10 +1,11 @@
 import Image from "next/image";
-import { coverClass, type Game } from "@/lib/games";
-import { platforms } from "@/lib/projects";
+import { coverClassOf } from "@/lib/card-game";
+import type { Game } from "@/lib/games";
+import { platforms } from "@/lib/ui-meta";
 import { cn } from "@/lib/utils";
 
 type GameArtProps = {
-  game: Game;
+  game: Pick<Game, "titleZh" | "series" | "year" | "image" | "platforms" | "cover">;
   className?: string;
   preload?: boolean;
   sizes?: string;
@@ -18,7 +19,7 @@ export function GameArt({
 }: GameArtProps) {
   return (
     <div className={cn("relative overflow-hidden", className)}>
-      <div className={cn(coverClass(game), "absolute inset-0")} />
+      <div className={cn(coverClassOf(game), "absolute inset-0")} />
       <Image
         src={game.image}
         alt={`${game.titleZh} 官方封面`}

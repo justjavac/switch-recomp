@@ -20,6 +20,7 @@
 # generated static detail pages
 /public/games-static/
 /public/series-static/
+/src/lib/generated/
 
 # production
 /build

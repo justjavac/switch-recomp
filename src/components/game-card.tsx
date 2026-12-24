@@ -1,13 +1,13 @@
 import Link from "@/components/app-link";
 import { ArrowUpRight, Star } from "lucide-react";
 import { GameArt } from "@/components/game-art";
-import type { Game } from "@/lib/games";
+import type { CardGame } from "@/lib/card-game";
 import type { GameStats } from "@/lib/game-stats";
-import { formatStars, platforms, statuses } from "@/lib/projects";
+import { formatStars, platforms, statuses } from "@/lib/ui-meta";
 import { cn } from "@/lib/utils";
 
 type GameCardProps = {
-  game: Game;
+  game: CardGame;
   stats: GameStats;
   index: number;
 };
@@ -19,7 +19,7 @@ export function GameCard({ game, stats, index }: GameCardProps) {
     <Link
       href={`/games/${game.slug}`}
       prefetch={false}
-      aria-label={`${game.titleZh}，${game.projects.length} 个项目`}
+      aria-label={`${game.titleZh}，${game.projectCount} 个项目`}
       className="library-card group animate-card-in block h-full rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-brand/50"
       style={{ animationDelay: `${Math.min(index, 12) * 24}ms` }}
     >
@@ -85,7 +85,7 @@ export function GameCard({ game, stats, index }: GameCardProps) {
               })}
             </span>
             <span className="ml-auto inline-flex shrink-0 items-center gap-1 text-[12px] font-semibold text-foreground transition-colors group-hover:text-brand">
-              {game.projects.length} 个项目
+              {game.projectCount} 个项目
               <ArrowUpRight className="size-3" />
             </span>
           </div>

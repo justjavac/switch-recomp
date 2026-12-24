@@ -1,10 +1,15 @@
 import { ArrowRight, Sparkles } from "lucide-react";
 import Link from "@/components/app-link";
 import { GameArt } from "@/components/game-art";
-import { gameStats } from "@/lib/game-stats";
-import type { Game } from "@/lib/games";
+import type { CardGame } from "@/lib/card-game";
+import type { GameStats } from "@/lib/game-stats";
 
-export function NewGamesRail({ games }: { games: Game[] }) {
+type NewGamesRailProps = {
+  games: CardGame[];
+  stats: Record<string, GameStats>;
+};
+
+export function NewGamesRail({ games, stats }: NewGamesRailProps) {
   if (games.length === 0) {
     return null;
   }
@@ -38,7 +43,7 @@ export function NewGamesRail({ games }: { games: Game[] }) {
 
       <div className="mt-4 flex gap-3 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {games.map((game) => {
-          const stats = gameStats[game.slug];
+          const stat = stats[game.slug];
           return (
             <Link
               key={game.slug}
@@ -51,9 +56,9 @@ export function NewGamesRail({ games }: { games: Game[] }) {
                   {game.titleZh}
                 </p>
                 <p className="mt-1 text-[11px] text-muted-foreground">
-                  {game.projects.length} 个项目
-                  {stats && stats.playable > 0
-                    ? ` · ${stats.playable} 个可玩`
+                  {game.projectCount} 个项目
+                  {stat && stat.playable > 0
+                    ? ` · ${stat.playable} 个可玩`
                     : ""}
                 </p>
               </div>

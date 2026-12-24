@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "@/components/app-link";
 import { ArrowUpRight, Layers } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
-import { formatStars, platforms } from "@/lib/projects";
+import { SeriesBrowser } from "@/components/series-browser";
+import { isSeriesIndexable } from "@/lib/seo";
 import { seriesList } from "@/lib/series";
 import { siteConfig } from "@/lib/site";
 
@@ -38,6 +39,7 @@ export default function SeriesIndexPage() {
     (total, series) => total + series.playableCount,
     0,
   );
+  const indexableSeries = seriesList.filter(isSeriesIndexable);
 
   const listLd = {
     "@context": "https://schema.org",
@@ -49,8 +51,8 @@ export default function SeriesIndexPage() {
     inLanguage: "zh-CN",
     mainEntity: {
       "@type": "ItemList",
-      numberOfItems: seriesList.length,
-      itemListElement: seriesList.map((series, index) => ({
+      numberOfItems: indexableSeries.length,
+      itemListElement: indexableSeries.map((series, index) => ({
         "@type": "ListItem",
         position: index + 1,
         name: series.name,
@@ -114,62 +116,18 @@ export default function SeriesIndexPage() {
         </div>
       </div>
 
-      <div className="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {seriesList.map((series) => {
-          return (
-            <Link
-              key={series.slug}
-              href={`/series/${series.slug}`}
-              aria-label={`${series.name}系列，${series.games.length} 款游戏`}
-              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card outline-none transition-all duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-[0_24px_50px_-30px_rgba(0,0,0,0.9)] focus-visible:ring-2 focus-visible:ring-brand/50"
-            >
-              <div className="flex flex-1 flex-col p-4">
-                <div className="flex items-start justify-between gap-2">
-                  <div className="min-w-0">
-                    <h2 className="text-[18px] font-bold tracking-tight">
-                      {series.name}
-                    </h2>
-                    <p className="mt-1.5 line-clamp-2 text-[12px] leading-5 text-muted-foreground">
-                      {series.description}
-                    </p>
-                  </div>
-                  <ArrowUpRight className="mt-0.5 size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-brand" />
-                </div>
-
-                <div className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-border/70 pt-3 text-[11px] text-muted-foreground">
-                  <span className="font-medium text-foreground">
-                    {series.games.length} 款游戏
-                  </span>
-                  <span>{series.projects.length} 个项目</span>
-                  <span>{formatStars(series.stars)} Star</span>
-                </div>
-
-                <div className="mt-2 flex items-center gap-1.5 text-muted-foreground">
-                  {series.platforms.map((platformId) => {
-                    const platform = platforms.find(
-                      (item) => item.id === platformId,
-                    );
-                    if (!platform) return null;
-                    const PlatformIcon = platform.icon;
-                    return (
-                      <span
-                        key={platformId}
-                        title={platform.label}
-                        className="inline-flex"
-                      >
-                        <PlatformIcon className="size-3.5" />
-                      </span>
-                    );
-                  })}
-                  <span className="ml-auto text-[10.5px]">
-                    {series.playableCount} 个可玩
-                  </span>
-                </div>
-              </div>
-            </Link>
-          );
-        })}
-      </div>
+      <SeriesBrowser
+        items={seriesList.map((series) => ({
+          slug: series.slug,
+          name: series.name,
+          description: series.description,
+          gameCount: series.games.length,
+          projectCount: series.projects.length,
+          stars: series.stars,
+          platforms: series.platforms,
+          playableCount: series.playableCount,
+        }))}
+      />
 
       <div className="mt-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border bg-card px-5 py-4">
         <p className="text-[12.5px] leading-6 text-muted-foreground">

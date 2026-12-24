@@ -12,6 +12,7 @@ import { GameCard } from "@/components/game-card";
 import { JsonLd } from "@/components/json-ld";
 import { ProjectUpdateRow } from "@/components/project-update-row";
 import { gameStats } from "@/lib/game-stats";
+import { toCardGame } from "@/lib/card-game";
 import { games } from "@/lib/games";
 import {
   compareProjects,
@@ -309,7 +310,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
           {visiblePlatformGames.map((game, index) => (
             <GameCard
               key={game.slug}
-              game={game}
+              game={toCardGame(game)}
               stats={gameStats[game.slug]}
               index={index}
             />

@@ -1,8 +1,8 @@
 import Image from "next/image";
 import Link from "@/components/app-link";
 import { ArrowRight, Star } from "lucide-react";
-import { coverClass, type Game } from "@/lib/games";
-import { formatStars, statuses } from "@/lib/projects";
+import { coverClassOf, type CardGame } from "@/lib/card-game";
+import { formatStars, statuses } from "@/lib/ui-meta";
 import { cn } from "@/lib/utils";
 
 type GameRailProps = {
@@ -11,11 +11,11 @@ type GameRailProps = {
   hint?: string;
   href?: string;
   moreLabel?: string;
-  games: Game[];
+  games: CardGame[];
   className?: string;
 };
 
-function RailCard({ game }: { game: Game }) {
+function RailCard({ game }: { game: CardGame }) {
   const status = statuses[game.status];
 
   return (
@@ -25,7 +25,7 @@ function RailCard({ game }: { game: Game }) {
       className="group w-[168px] shrink-0 snap-start rounded-xl border border-border bg-card/70 p-2 outline-none transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/40 hover:bg-card focus-visible:ring-2 focus-visible:ring-brand/50"
     >
       <span className="relative block aspect-[16/10] overflow-hidden rounded-lg">
-        <span className={cn(coverClass(game), "absolute inset-0")} />
+        <span className={cn(coverClassOf(game), "absolute inset-0")} />
         <Image
           src={game.image}
           alt=""
@@ -39,7 +39,7 @@ function RailCard({ game }: { game: Game }) {
       </span>
       <span className="mt-1 flex items-center gap-1.5 text-[10.5px] text-muted-foreground">
         <span className={cn("size-1.5 shrink-0 rounded-full", status.dot)} />
-        <span className="truncate">{game.projects.length} 个项目</span>
+        <span className="truncate">{game.projectCount} 个项目</span>
         <span className="ml-auto inline-flex shrink-0 items-center gap-0.5 tabular-nums">
           <Star className="size-2.5 fill-amber-400 text-amber-400" />
           {formatStars(game.stars)}

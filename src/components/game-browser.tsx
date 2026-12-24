@@ -20,16 +20,19 @@ import { GameCard } from "@/components/game-card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { adSlots } from "@/lib/ads";
-import { games, type GameConsole } from "@/lib/games";
+import type { GameConsole } from "@/lib/games";
 import {
-  PAGE_SIZE,
   consoleCoverage,
   genreCoverage,
   indexedGames,
   platformCoverage,
+  popularPicks,
+  statusCoverage,
+} from "@/lib/client-browser-data";
+import {
+  PAGE_SIZE,
   shortConsole,
   sortOptions,
-  statusCoverage,
   type SortId,
 } from "@/lib/game-index";
 import type { GameStats } from "@/lib/game-stats";
@@ -39,7 +42,7 @@ import {
   type CategoryId,
   type PlatformFilterId,
   type StatusId,
-} from "@/lib/projects";
+} from "@/lib/ui-meta";
 import { cn } from "@/lib/utils";
 
 type GameBrowserProps = {
@@ -62,10 +65,6 @@ const quickOptions: { id: Exclude<QuickId, "all">; label: string; hint: string }
 ];
 
 const FRESH_CUTOFF = Date.now() - 90 * 24 * 60 * 60 * 1000;
-
-const popularPicks = [...games]
-  .sort((a, b) => b.stars - a.stars)
-  .slice(0, 3);
 
 type ParsedFilters = {
   query: string;
@@ -209,7 +208,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
         if (playableOnly && !(stats[game.slug]?.playable > 0)) {
           return false;
         }
-        if (quick === "multi" && game.projects.length < 3) {
+        if (quick === "multi" && game.projectCount < 3) {
           return false;
         }
         if (quick === "hot" && game.stars < 1000) {
@@ -244,7 +243,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
       }
 
       if (sort === "projects") {
-        return b.projects.length - a.projects.length || b.stars - a.stars;
+        return b.projectCount - a.projectCount || b.stars - a.stars;
       }
 
       return b.stars - a.stars;
@@ -957,7 +956,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
                       {game.titleZh}
                     </span>
                     <span className="shrink-0 text-[10.5px] text-muted-foreground tabular-nums">
-                      {game.projects.length} 个项目
+                      {game.projectCount} 个项目
                     </span>
                   </Link>
                 ))}

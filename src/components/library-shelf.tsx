@@ -4,12 +4,12 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "@/components/app-link";
 import { Heart } from "lucide-react";
-import { coverClass, type Game } from "@/lib/games";
+import { coverClassOf, type CardGame } from "@/lib/card-game";
 import { LIBRARY_EVENT, readFavorites } from "@/lib/game-library";
 import { cn } from "@/lib/utils";
 
 type ShelfItem = {
-  game: Game;
+  game: CardGame;
   label: string;
 };
 
@@ -42,7 +42,7 @@ function ShelfChip({ game, label }: ShelfItem) {
       className="group flex w-44 shrink-0 items-center gap-2 rounded-xl border border-border bg-background/60 p-1.5 outline-none transition-colors hover:border-brand/40 focus-visible:ring-2 focus-visible:ring-brand/50"
     >
       <span className="relative aspect-[16/10] w-14 shrink-0 overflow-hidden rounded-lg">
-        <span className={cn(coverClass(game), "absolute inset-0")} />
+        <span className={cn(coverClassOf(game), "absolute inset-0")} />
         <Image
           src={game.image}
           alt=""
@@ -63,13 +63,27 @@ function ShelfChip({ game, label }: ShelfItem) {
   );
 }
 
-export function LibraryShelf({ games }: { games: Game[] }) {
+export function LibraryShelf() {
   const favorites = useFavorites();
-  const gameBySlug = new Map(games.map((game) => [game.slug, game]));
+  const [library, setLibrary] = useState<CardGame[] | null>(null);
 
+  useEffect(() => {
+    if (favorites.length === 0 || library) return;
+    let cancelled = false;
+    import("@/lib/client-browser-data").then((mod) => {
+      if (!cancelled) setLibrary(mod.allCardGames);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [favorites.length, library]);
+
+  if (favorites.length === 0 || !library) return null;
+
+  const gameBySlug = new Map(library.map((game) => [game.slug, game]));
   const favoriteItems = favorites
     .map((slug) => gameBySlug.get(slug))
-    .filter((game): game is Game => Boolean(game));
+    .filter((game): game is CardGame => Boolean(game));
 
   if (favoriteItems.length === 0) return null;
 
@@ -92,7 +106,7 @@ export function LibraryShelf({ games }: { games: Game[] }) {
               <ShelfChip
                 key={game.slug}
                 game={game}
-                label={`${game.projects.length} 个项目`}
+                label={`${game.projectCount} 个项目`}
               />
             ))}
           </div>
