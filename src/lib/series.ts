@@ -7988,6 +7988,93 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "ChuChu Rocket!",
     description: "ChuChu Rocket!相关游戏的原生移植与开源重实现项目汇总。",
   },
+
+  {
+    slug: "sheep-dog-n-wolf",
+    name: "Sheep, Dog 'n' Wolf",
+    description: "Sheep, Dog 'n' Wolf相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "shadow-of-the-beast",
+    name: "Shadow of the Beast",
+    description: "Shadow of the Beast相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "railroad-tycoon",
+    name: "铁路大亨",
+    description: "铁路大亨相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "makai-toushi-saga",
+    name: "魔界塔士 SaGa",
+    description: "魔界塔士 SaGa相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "chili-con-carnage",
+    name: "Chili Con Carnage",
+    description: "Chili Con Carnage相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "gt-64",
+    name: "GT 64",
+    description: "GT 64相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "the-lost-vikings",
+    name: "失落的维京人",
+    description: "失落的维京人相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "djmax",
+    name: "DJMAX",
+    description: "DJMAX相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "go-go-ackman",
+    name: "Go Go Ackman",
+    description: "Go Go Ackman相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "nights-journey",
+    name: "NiGHTS",
+    description: "NiGHTS相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "toca-race-driver",
+    name: "TOCA Race Driver",
+    description: "TOCA Race Driver相关游戏的原生移植与开源重实现项目汇总。",
+  },
+
+  {
+    slug: "axelay",
+    name: "Axelay",
+    description: "Axelay相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "ganpuru",
+    name: "Ganpuru",
+    description: "Ganpuru相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "the-last-blade",
+    name: "The Last Blade",
+    description: "The Last Blade相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "manx-tt",
+    name: "Manx TT",
+    description: "Manx TT相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "blades-of-steel",
+    name: "Blades of Steel",
+    description: "Blades of Steel相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "sega-alien-storm",
+    name: "异形风暴",
+    description: "异形风暴相关游戏的原生移植与开源重实现项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
