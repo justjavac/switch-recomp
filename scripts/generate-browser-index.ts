@@ -105,6 +105,40 @@ const articleStats = {
 };
 writeFileSync(join(outDir, "article-stats.json"), JSON.stringify(articleStats));
 
+const browserFilters = (() => {
+  const counts = new Map<string, number>();
+  for (const game of games) counts.set(game.console, (counts.get(game.console) ?? 0) + 1);
+  const statusCounts = { playable: 0, beta: 0, experimental: 0 };
+  for (const game of games) statusCounts[game.status] += 1;
+  return {
+    totalCount: games.length,
+    consoleCounts: [...counts.entries()]
+      .map(([id, count]) => ({ id, count }))
+      .sort((a, b) => b.count - a.count),
+    platformCounts: Object.fromEntries(
+      platforms.map((platform) => [
+        platform.id,
+        games.filter((game) => game.platforms.includes(platform.id)).length,
+      ]),
+    ),
+    categoryCounts: Object.fromEntries(
+      categories.map((category) => [
+        category.id,
+        games.filter((game) => game.category === category.id).length,
+      ]),
+    ),
+    statusCounts,
+    playableGameCount: games.filter(
+      (game) => (gameStatsFull[game.slug]?.playable ?? 0) > 0,
+    ).length,
+    popularPicks: [...games]
+      .sort((a, b) => b.stars - a.stars)
+      .slice(0, 3)
+      .map(toCardGame),
+  };
+})();
+writeFileSync(join(outDir, "browser-filters.json"), JSON.stringify(browserFilters));
+
 const pageSummaries = {
   home: {
     gameCount: games.length,

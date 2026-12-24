@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import Link from "@/components/app-link";
 import { GameBrowser } from "@/components/game-browser";
 import { gameStats } from "@/lib/game-stats";
+import { gamesFirstPage } from "@/lib/page-summaries";
 import articleStats from "@/lib/generated/article-stats.json";
+import { siteConfig } from "@/lib/site";
 
 const gameCount = articleStats.gameCount;
 const projectCount = articleStats.projectCount;
-import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "游戏库",
@@ -64,25 +64,11 @@ export default function GamesPage() {
       </header>
 
       <div className="mt-7">
-        <Suspense
-          fallback={
-            <div className="flex flex-col gap-3">
-              <div className="h-11 w-full max-w-md animate-pulse rounded-xl border border-border bg-card/60" />
-              <div className="h-9 w-full animate-pulse rounded-full border border-border bg-card/40" />
-              <div className="h-9 w-4/5 animate-pulse rounded-full border border-border bg-card/40" />
-              <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-                {Array.from({ length: 8 }).map((_, index) => (
-                  <div
-                    key={index}
-                    className="aspect-[16/11] animate-pulse rounded-2xl border border-border bg-card/40"
-                  />
-                ))}
-              </div>
-            </div>
-          }
-        >
-          <GameBrowser stats={gameStats} />
-        </Suspense>
+        <GameBrowser
+          stats={gameStats}
+          initialItems={gamesFirstPage}
+          totalCount={gameCount}
+        />
       </div>
     </div>
   );

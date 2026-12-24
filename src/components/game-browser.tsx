@@ -1,7 +1,14 @@
 "use client";
 
-import { Fragment, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
-import { useSearchParams } from "next/navigation";
+import {
+  Fragment,
+  useDeferredValue,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+} from "react";
 import {
   ChevronDown,
   ChevronLeft,
@@ -21,14 +28,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { adSlots } from "@/lib/ads";
 import type { GameConsole } from "@/lib/games";
-import {
-  consoleCoverage,
-  genreCoverage,
-  indexedGames,
-  platformCoverage,
-  popularPicks,
-  statusCoverage,
-} from "@/lib/client-browser-data";
+import { browserFilterSummary } from "@/lib/browser-filter-summary";
+import type { CardGame } from "@/lib/card-game";
 import {
   PAGE_SIZE,
   shortConsole,
@@ -37,6 +38,7 @@ import {
 } from "@/lib/game-index";
 import type { GameStats } from "@/lib/game-stats";
 import {
+  categories,
   platforms,
   statuses,
   type CategoryId,
@@ -47,7 +49,44 @@ import { cn } from "@/lib/utils";
 
 type GameBrowserProps = {
   stats: Record<string, GameStats>;
+  initialItems: CardGame[];
+  totalCount: number;
 };
+
+type IndexedGame = { game: CardGame; haystack: string };
+
+const consoleCoverage = browserFilterSummary.consoleCounts;
+const platformCoverage = platforms.map((entry) => ({
+  ...entry,
+  count: browserFilterSummary.platformCounts[entry.id] ?? 0,
+}));
+const genreCoverage = categories
+  .map((entry) => ({
+    ...entry,
+    count: browserFilterSummary.categoryCounts[entry.id] ?? 0,
+  }))
+  .filter((entry) => entry.count > 0);
+const statusCoverage = (["playable", "beta", "experimental"] as StatusId[]).map(
+  (id) => ({
+    id,
+    label: statuses[id].label,
+    count: browserFilterSummary.statusCounts[id] ?? 0,
+  }),
+);
+const popularPicks = browserFilterSummary.popularPicks;
+
+function subscribeToLocation(onChange: () => void) {
+  window.addEventListener("popstate", onChange);
+  return () => window.removeEventListener("popstate", onChange);
+}
+
+function getLocationSearch() {
+  return window.location.search;
+}
+
+function getServerLocationSearch() {
+  return "";
+}
 
 function normalizeConsole(value: string | null): "all" | GameConsole {
   if (!value) return "all";
@@ -141,26 +180,63 @@ function getPageItems(current: number, total: number): (number | "gap")[] {
   return items;
 }
 
-export function GameBrowser({ stats }: GameBrowserProps) {
-  const searchParams = useSearchParams();
-  const [initial] = useState(() => parseFilters(searchParams));
-  const [query, setQuery] = useState(initial.query);
-  const [platform, setPlatform] = useState<PlatformFilterId>(initial.platform);
-  const [gameConsole, setGameConsole] = useState<"all" | GameConsole>(
-    initial.gameConsole,
+export function GameBrowser(props: GameBrowserProps) {
+  const locationSearch = useSyncExternalStore(
+    subscribeToLocation,
+    getLocationSearch,
+    getServerLocationSearch,
   );
-  const [genre, setGenre] = useState<"all" | CategoryId>(initial.genre);
-  const [status, setStatus] = useState<"all" | StatusId>(initial.status);
-  const [playableOnly, setPlayableOnly] = useState(initial.playableOnly);
-  const [quick, setQuick] = useState<QuickId>(initial.quick);
-  const [sort, setSort] = useState<SortId>(initial.sort);
+  const initialFilters = useMemo(
+    () => parseFilters(new URLSearchParams(locationSearch)),
+    [locationSearch],
+  );
+
+  return (
+    <GameBrowserInner
+      key={locationSearch}
+      {...props}
+      initialFilters={initialFilters}
+    />
+  );
+}
+
+function GameBrowserInner({
+  stats,
+  initialItems,
+  totalCount,
+  initialFilters,
+}: GameBrowserProps & { initialFilters: ParsedFilters }) {
+  const [query, setQuery] = useState(initialFilters.query);
+  const [platform, setPlatform] = useState<PlatformFilterId>(initialFilters.platform);
+  const [gameConsole, setGameConsole] = useState<"all" | GameConsole>(
+    initialFilters.gameConsole,
+  );
+  const [genre, setGenre] = useState<"all" | CategoryId>(initialFilters.genre);
+  const [status, setStatus] = useState<"all" | StatusId>(initialFilters.status);
+  const [playableOnly, setPlayableOnly] = useState(initialFilters.playableOnly);
+  const [quick, setQuick] = useState<QuickId>(initialFilters.quick);
+  const [sort, setSort] = useState<SortId>(initialFilters.sort);
   const [pagination, setPagination] = useState({
-    key: toFilterKey(initial),
-    page: initial.page,
+    key: toFilterKey(initialFilters),
+    page: initialFilters.page,
   });
+  const [indexed, setIndexed] = useState<IndexedGame[] | null>(null);
   const [showAllConsoles, setShowAllConsoles] = useState(false);
   const deferredQuery = useDeferredValue(query);
   const searchRef = useRef<HTMLInputElement>(null);
+  const didMountRef = useRef(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    import("@/lib/client-browser-data")
+      .then((mod) => {
+        if (!cancelled) setIndexed(mod.indexedGames);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -185,13 +261,14 @@ export function GameBrowser({ stats }: GameBrowserProps) {
   }, []);
 
   const results = useMemo(() => {
+    if (!indexed) return initialItems;
     const terms = deferredQuery
       .trim()
       .toLowerCase()
       .split(/\s+/)
       .filter(Boolean);
 
-    const filtered = indexedGames
+    const filtered = indexed
       .filter(({ game, haystack }) => {
         if (platform !== "all" && !game.platforms.includes(platform)) {
           return false;
@@ -258,6 +335,8 @@ export function GameBrowser({ stats }: GameBrowserProps) {
     quick,
     sort,
     stats,
+    indexed,
+    initialItems,
   ]);
 
   const filterKey = [
@@ -269,15 +348,15 @@ export function GameBrowser({ stats }: GameBrowserProps) {
     playableOnly ? "playable" : "all",
     sort,
   ].join("|");
-  const totalPages = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
+  const effectiveCount = indexed ? results.length : totalCount;
+  const totalPages = Math.max(1, Math.ceil(effectiveCount / PAGE_SIZE));
   const currentPage =
-    pagination.key === filterKey
+    indexed && pagination.key === filterKey
       ? Math.min(Math.max(1, pagination.page), totalPages)
       : 1;
-  const pageResults = results.slice(
-    (currentPage - 1) * PAGE_SIZE,
-    currentPage * PAGE_SIZE,
-  );
+  const pageResults = indexed
+    ? results.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE)
+    : initialItems;
   const filtersActive =
     query.trim() !== "" ||
     platform !== "all" ||
@@ -288,9 +367,9 @@ export function GameBrowser({ stats }: GameBrowserProps) {
     quick !== "all";
   const sortLabel =
     sortOptions.find((option) => option.id === sort)?.label ?? "热度";
-  const playableGameCount = results.filter(
-    (game) => (stats[game.slug]?.playable ?? 0) > 0,
-  ).length;
+  const playableGameCount = indexed
+    ? results.filter((game) => (stats[game.slug]?.playable ?? 0) > 0).length
+    : browserFilterSummary.playableGameCount;
   const visibleConsoles = showAllConsoles
     ? consoleCoverage
     : consoleCoverage.slice(0, 8);
@@ -298,6 +377,10 @@ export function GameBrowser({ stats }: GameBrowserProps) {
 
   // 把筛选、排序与页码同步到地址栏，便于分享与刷新后保持状态
   useEffect(() => {
+    if (!didMountRef.current) {
+      didMountRef.current = true;
+      return;
+    }
     const params = new URLSearchParams();
     if (query.trim()) params.set("q", query.trim());
     if (platform !== "all") params.set("platform", platform);
@@ -327,28 +410,6 @@ export function GameBrowser({ stats }: GameBrowserProps) {
     sort,
     currentPage,
   ]);
-
-  // 支持浏览器前进 / 后退时恢复筛选状态
-  useEffect(() => {
-    const onPopState = () => {
-      const next = parseFilters(
-        new URLSearchParams(window.location.search),
-      );
-
-      setQuery(next.query);
-      setPlatform(next.platform);
-      setGameConsole(next.gameConsole);
-      setGenre(next.genre);
-      setStatus(next.status);
-      setPlayableOnly(next.playableOnly);
-      setQuick(next.quick);
-      setSort(next.sort);
-      setPagination({ key: toFilterKey(next), page: next.page });
-    };
-
-    window.addEventListener("popstate", onPopState);
-    return () => window.removeEventListener("popstate", onPopState);
-  }, []);
 
   const activeChips: { id: string; label: string; clear: () => void }[] = [];
 
@@ -580,7 +641,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
                   : "text-muted-foreground",
               )}
             >
-              {results.length}
+              {effectiveCount}
             </span>
           </button>
           {visibleConsoles.map(({ id, count }) => {
@@ -659,7 +720,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
                 platform === "all" ? "text-white/75" : "text-muted-foreground",
               )}
             >
-              {results.length}
+              {effectiveCount}
             </span>
           </button>
 
@@ -828,10 +889,10 @@ export function GameBrowser({ stats }: GameBrowserProps) {
         <p aria-live="polite" className="text-[13px] leading-6 text-muted-foreground">
           共{" "}
           <span className="font-semibold text-foreground tabular-nums">
-            {results.length}
+            {effectiveCount}
           </span>{" "}
           款游戏
-          {results.length > 0 ? (
+          {effectiveCount > 0 ? (
             <>
               {" "}
               · 第{" "}
@@ -852,7 +913,7 @@ export function GameBrowser({ stats }: GameBrowserProps) {
       </div>
 
       <div id="games-list" className="scroll-mt-24">
-        {results.length > 0 ? (
+        {effectiveCount > 0 ? (
           <>
             <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {pageResults.map((game, index) => (
