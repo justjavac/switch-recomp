@@ -13,8 +13,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - 游戏封面禁止使用 AI 生成图片。
 - 封面请直接使用任天堂 eShop / 官方商店的真实封面，或其它可信来源（官方宣传图、维基百科词条封面等）。
 - 来源不明确的图片不要使用；找不到可用封面时先向用户确认，不要自行生成占位图。
-- 封面统一保存为 `public/covers/<slug>.jpg`（800×450 JPEG），并压缩到合适体积。
-- 封面是母图：EdgeOne 构建插件会注入自定义图片 loader，浏览器实际请求的是 CDN 端 `imageMogr2` 按展示宽度裁剪的 WebP。不要用低质量参数反复重编码母图来硬凑体积；脚本默认只做幂等优化，支持 `node scripts/compress-covers.mjs --dry-run` 预览。
+- 封面统一保存为 `public/covers/<slug>.jpg`，母图统一为 **640×360 JPEG**（mozjpeg q80），并压缩到合适体积。
+- 封面是母图：EdgeOne 构建插件会注入自定义图片 loader，浏览器实际请求的是 CDN 端 `imageMogr2` 按展示宽度裁剪的 WebP。不要用低质量参数反复重编码母图来硬凑体积；`scripts/compress-covers.mjs` 默认幂等（已是 640×360 的文件直接跳过），支持 `node scripts/compress-covers.mjs --dry-run` 预览。
 
 ## EdgeOne 构建与部署约束
 
