@@ -6243,4 +6243,12 @@ export const projectNotes: Record<string, string> = {
   "kings-field-enhanced": "PS1 初代 King’s Field 原生 Win 移植：可选英文，宽屏/高帧率/快速存档",
   "metal-arms-pc-port": "Xbox 版重建为原生 32 位 Win exe：逐关加载已测，原生 Win 全流程未跑完",
   "nba-jam-ofe-recomp": "Xbox 360 版静态重编译到 Windows：离线全模式可玩完且存档持久",
+  "heroes-of-might-and-magic-ii-fheroes2": "开源重实现（稳定版 1.1.18）：支持 Win/Linux/macOS/Android 原生包与演示版资源",
+  "heroes-of-might-and-magic-iii-vcmi": "五平台官方安装包（含 iOS IPA 与 Android APK）：1.7.5 版，附地图编辑器",
+  "caesar-iii-julius": "忠实原版逻辑且 100% 兼容原版存档：宽屏增强，Win/Linux/macOS/Android",
+  "caesar-iii-augustus": "玩法增强分支（路障/全局劳力池，4.0.0）：注意存档与 Julius 不互通",
+  "daggerfall-daggerfall-unity": "Unity 重制 v1.1.1（Win/Linux/macOS 无需模拟器）：支持 MOD，读取免费 DOS 资源",
+  "lego-island-isle-portable": "反编译工程的跨平台便携版：5 平台构建包；滚动持续构建（标 beta）",
+  "rollercoaster-tycoon-2-openrct2": "16.7k star 开源重实现（v0.5.8 稳定版）：Win/Linux/macOS/Android 官方包",
+  "openttd-official": "官方主仓库：Linux/macOS/Windows 主动维护平台，提供 stable 稳定版与旧存档兼容",
 };

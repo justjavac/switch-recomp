@@ -7912,6 +7912,21 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Marble Marcher",
     description: "分形物理滚球游戏《Marble Marcher》的原版源码与社区增强版项目汇总。",
   },
+  {
+    slug: "caesar",
+    name: "凯撒大帝",
+    description: "凯撒大帝相关作品的原生引擎重实现与开源移植项目汇总。",
+  },
+  {
+    slug: "rollercoaster-tycoon",
+    name: "过山车大亨",
+    description: "过山车大亨相关作品的原生引擎重实现与开源移植项目汇总。",
+  },
+  {
+    slug: "openttd",
+    name: "OpenTTD",
+    description: "OpenTTD相关作品的原生引擎重实现与开源移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
