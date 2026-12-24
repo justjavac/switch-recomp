@@ -96,12 +96,13 @@ export default function Home() {
     sameAs: [siteConfig.repository],
   };
 
+  const listItems = indexableGames.slice(0, 50);
   const listLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "游戏静态重编译与原生移植精选项目",
-    numberOfItems: indexableGames.length,
-    itemListElement: indexableGames.map((game, index) => ({
+    numberOfItems: listItems.length,
+    itemListElement: listItems.map((game, index) => ({
       "@type": "ListItem",
       position: index + 1,
       name: game.titleZh,

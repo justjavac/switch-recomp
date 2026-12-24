@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { games, featuredGame, newGames } from "../src/lib/games";
+import { games, featuredGame, newGames, type Game } from "../src/lib/games";
 import { projects, compareProjects } from "../src/lib/projects";
 import { projectUpdates } from "../src/lib/project-updates";
 import { seriesList } from "../src/lib/series";
@@ -14,6 +14,49 @@ const PLATFORM_GAMES_LIMIT = 24;
 
 const outDir = join(process.cwd(), "src/lib/generated");
 const outFile = join(outDir, "browser-index.json");
+
+function buildExtraTerms(game: Game): string {
+  const baseHaystack = [
+    game.titleZh,
+    game.titleEn,
+    game.series,
+    game.genre,
+    String(game.year),
+  ]
+    .join(" ")
+    .toLowerCase();
+
+  const candidates = new Set<string>();
+  const pushWords = (raw: string) => {
+    const normalized = raw
+      .toLowerCase()
+      .replace(/[（）()【】\[\]「」『』：:，,、]/g, " ");
+    for (const part of normalized.split(/\s+/).filter(Boolean)) {
+      candidates.add(part);
+    }
+  };
+
+  for (const alias of game.aliases) pushWords(alias);
+  for (const project of game.projects) {
+    candidates.add(project.repo.toLowerCase());
+    pushWords(project.titleZh);
+  }
+
+  const tokens = [...candidates].filter(
+    (token) =>
+      token.length > 0 &&
+      !(token.length === 1 && /^\p{P}$/u.test(token)) &&
+      !baseHaystack.includes(token),
+  );
+  tokens.sort((a, b) => b.length - a.length || a.localeCompare(b));
+
+  const kept: string[] = [];
+  for (const token of tokens) {
+    if (kept.some((existing) => existing.includes(token))) continue;
+    kept.push(token);
+  }
+  return kept.join(" ");
+}
 
 const rows = games.map((game) => [
   game.slug,
@@ -30,9 +73,7 @@ const rows = games.map((game) => [
   game.cover,
   game.blurb,
   game.addedAt ?? "",
-  [...game.aliases, ...game.projects.map((p) => p.titleZh), ...game.projects.map((p) => p.repo)]
-    .join(" ")
-    .toLowerCase(),
+  buildExtraTerms(game),
 ]);
 
 const json = JSON.stringify(rows);
