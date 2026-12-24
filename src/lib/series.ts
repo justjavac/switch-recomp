@@ -7842,6 +7842,71 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Terraria",
     description: "《泰拉瑞亚》相关作品的原生移植与重编译项目汇总。",
   },
+  {
+    slug: "adventure-island",
+    name: "高桥名人冒险岛",
+    description: "Hudson Soft 经典横版动作《冒险岛》（Adventure Island）系列相关作品的静态重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "duck-hunt-series",
+    name: "打鸭子",
+    description: "任天堂经典光线枪射击游戏《打鸭子》（Duck Hunt）的原生重编译与鼠标光枪映射项目汇总。",
+  },
+  {
+    slug: "faxanadu",
+    name: "Faxanadu",
+    description: "Falcom《Dragon Slayer》衍生的横版动作 RPG《Faxanadu》的原生静态重编译项目汇总。",
+  },
+  {
+    slug: "yoshi-puzzle",
+    name: "Yoshi",
+    description: "任天堂 1991 年推出的下落式益智游戏《Yoshi》（耀西 FC 益智版）相关重编译项目汇总。",
+  },
+  {
+    slug: "super-dodge-ball",
+    name: "Super Dodge Ball",
+    description: "热血系列躲避球竞技游戏《Super Dodge Ball》（超级躲避球）的原生重编译项目汇总。",
+  },
+  {
+    slug: "crystalis",
+    name: "Crystalis",
+    description: "SNK 经典动作角色扮演游戏《Crystalis》的原生静态重编译与 Mod 扩展项目汇总。",
+  },
+  {
+    slug: "bubble-bobble",
+    name: "泡泡龙",
+    description: "TAITO 经典街机益智动作游戏《泡泡龙》（Bubble Bobble）的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "monster-party",
+    name: "Monster Party",
+    description: "Bandai 发行的怪诞风 NES 动作游戏《Monster Party》的原生重编译项目汇总。",
+  },
+  {
+    slug: "rushn-attack",
+    name: "Rush'n Attack",
+    description: "科乐美经典潜入动作游戏《Rush'n Attack》（绿色兵团）的原生重编译项目汇总。",
+  },
+  {
+    slug: "friday-the-13th-series",
+    name: "Friday the 13th",
+    description: "LJN 发行、Atlus 开发的 NES 恐怖电影改编游戏《Friday the 13th》（十三号星期五）相关重编译项目汇总。",
+  },
+  {
+    slug: "a-nightmare-on-elm-street",
+    name: "A Nightmare on Elm Street",
+    description: "Rare 开发的 NES 恐怖动作游戏《A Nightmare on Elm Street》（猛鬼街）相关重编译项目汇总。",
+  },
+  {
+    slug: "in-pursuit-of-greed",
+    name: "In Pursuit of Greed",
+    description: "1995 年科幻第一人称射击游戏《In Pursuit of Greed》的源码移植与重实现项目汇总。",
+  },
+  {
+    slug: "marble-blast-series",
+    name: "Marble Blast",
+    description: "GarageGames 物理滚球闯关游戏《Marble Blast》系列的重实现与逆向工程项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

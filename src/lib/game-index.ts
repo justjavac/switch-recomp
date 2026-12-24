@@ -16,6 +16,7 @@ export function shortConsole(console: GameConsole) {
     .replace("Nintendo Switch / Nintendo Switch 2", "Switch / Switch 2")
     .replace("Nintendo Switch 2", "Switch 2")
     .replace("Nintendo Switch", "Switch")
+    .replace("Nintendo Entertainment System", "NES")
     .replace("Nintendo 64", "N64")
     .replace("Nintendo GameCube", "GameCube")
     .replace("Nintendo Wii U", "Wii U")
@@ -28,5 +29,7 @@ export function shortConsole(console: GameConsole) {
     .replace("PlayStation 3", "PS3")
     .replace("PlayStation 2", "PS2")
     .replace("PlayStation", "PS1")
-    .replace("Sega Saturn", "Saturn");
+    .replace("Sega Saturn", "Saturn")
+    .replace("Sega Master System", "Master System")
+    .replace("Sega Game Gear", "Game Gear");
 }
