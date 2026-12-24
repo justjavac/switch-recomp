@@ -7927,6 +7927,67 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "OpenTTD",
     description: "OpenTTD相关作品的原生引擎重实现与开源移植项目汇总。",
   },
+
+  {
+    slug: "shantae",
+    name: "桑塔",
+    description: "桑塔相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "jackal",
+    name: "赤色要塞",
+    description: "赤色要塞相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "ncaa-football",
+    name: "NCAA Football",
+    description: "NCAA Football相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "fat-princess",
+    name: "胖公主",
+    description: "胖公主相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "stranglehold",
+    name: "Stranglehold",
+    description: "Stranglehold相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "atv-offroad-fury",
+    name: "ATV Offroad Fury",
+    description: "ATV Offroad Fury相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "wakfu",
+    name: "Wakfu",
+    description: "Wakfu相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "doritos-crash-course",
+    name: "Doritos Crash Course",
+    description: "Doritos Crash Course相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "recca",
+    name: "Recca",
+    description: "Recca相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "crimsonland",
+    name: "血腥大地",
+    description: "血腥大地相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "cut-the-rope",
+    name: "割绳子",
+    description: "割绳子相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "chuchu-rocket",
+    name: "ChuChu Rocket!",
+    description: "ChuChu Rocket!相关游戏的原生移植与开源重实现项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
