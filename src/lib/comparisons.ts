@@ -6188,4 +6188,9 @@ export const projectNotes: Record<string, string> = {
   "dragon-warrior-iv-arichmond": "Mac Apple Silicon / Linux 实测，附 HD 贴图包",
   "in-pursuit-of-greed-xgreed": "Win 经典源码移植：640x400 软渲 + 鼠标视角",
   "marble-blast-gold-openmbg": "Win VS2022/CMake 逆向重构，原版录像有差异",
+  "marble-marcher-original": "原版源码（2.5k star）：作者声明停更并指向社区版；README 列 macOS/Linux 构建",
+  "marble-marcher-community-edition": "社区维护版：同分辨率提速 1–2 倍，支持 Win/Linux/macOS 构建",
+  "duke-nukem-3d-icculus": "经典 icculus SDL 移植：含 Linux/Mac Makefile，另有 Watcom/DOS 构建",
+  "a-link-to-the-past-zelda3-android": "Android 原生 zelda3 引擎移植；需手柄（暂无触屏虚拟按键）",
+  "mafia-ii-dedsec-ios": "iOS 17+ arm64 重编译：DXVK→MoltenVK 渲染，作者标 beta",
 };

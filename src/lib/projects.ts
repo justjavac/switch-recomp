@@ -88529,6 +88529,75 @@ const projectsPart51: Project[] = [
   },
 ];
 
+const projectsPart52: Project[] = [
+  {
+    id: "marble-marcher-original",
+    titleZh: "Marble Marcher（原版源码）",
+    game: "Marble Marcher",
+    repo: "HackerPoet/MarbleMarcher",
+    host: "github",
+    stars: 2561,
+    category: "action",
+    platforms: ["macos", "linux"],
+    status: "playable",
+    icon: CircleDot,
+    description: "CodeParade（HackerPoet）发布的原版 Marble Marcher C++/SFML 源码，包含 24 个关卡与三维分形物理渲染引擎；作者在 README 中声明不再计划继续开发，并引导用户前往 Community Edition 仓库反馈。",
+    repoState: "unmaintained",
+  },
+  {
+    id: "marble-marcher-community-edition",
+    titleZh: "Marble Marcher（社区增强版）",
+    game: "Marble Marcher",
+    repo: "WAUthethird/Marble-Marcher-Community-Edition",
+    host: "github",
+    stars: 289,
+    category: "action",
+    platforms: ["windows", "linux", "macos"],
+    status: "playable",
+    icon: CircleDot,
+    description: "社区持续维护的 Marble Marcher 增强版（v1.4.6），保留全部 24 个原版关卡并在相同分辨率下提升约 100%–200% 速度，加入更多图形选项与性能优化；支持 Windows、Linux（Ubuntu/Arch）和 macOS 构建。",
+  },
+  {
+    id: "duke-nukem-3d-icculus",
+    titleZh: "毁灭公爵 3D（icculus SDL 源码移植）",
+    game: "Duke Nukem 3D",
+    repo: "icculus/duke3d",
+    host: "github",
+    stars: 20,
+    category: "action",
+    platforms: ["windows", "linux", "macos"],
+    status: "playable",
+    icon: Sword,
+    description: "Ryan Gordon（icculus）的经典源码移植仓库，保留 3D Realms v1.5 原始代码并附带 SDL 跨平台 Makefile（含 Linux/Cygwin 配置）与 macOS Makefile（macosx := true），与 JFDuke3D 属于不同的早期移植分支。",
+  },
+  {
+    id: "a-link-to-the-past-zelda3-android",
+    titleZh: "塞尔达传说：众神的三角力量（Android 手柄移植）",
+    game: "The Legend of Zelda: A Link to the Past",
+    repo: "Waterdish/zelda3-android",
+    host: "github",
+    stars: 218,
+    category: "zelda",
+    platforms: ["android"],
+    status: "playable",
+    icon: Sword,
+    description: "将 snesrev/zelda3 逆向工程源码移植到 Android 的版本，使用玩家从 ROM 提取的 zelda3_assets.dat 原生运行，发布页提供 Android 13 专用 APK；README 注明目前仅支持手柄操作、暂无触屏虚拟按键。",
+  },
+  {
+    id: "mafia-ii-dedsec-ios",
+    titleZh: "黑手党 II（iOS 静态重编译）",
+    game: "Mafia II",
+    repo: "dedsec-reth0/mafia2-ios",
+    host: "github",
+    stars: 9,
+    category: "action",
+    platforms: ["ios"],
+    status: "beta",
+    icon: Crosshair,
+    description: "将玩家自有 PC 版 pc/mafia2.exe 从 x86 静态重编译为 C 并构建为 iOS arm64 原生应用，D3D9 经 DXVK→MoltenVK→Metal 渲染并保留原版 PhysX/APEX 物理；支持情境触屏按键、地图手势和 Core Haptics 震动（iOS 17+，作者标注 beta）。",
+  },
+];
+
 export const projects: Project[] = [
   ...projectsPart1,
   ...projectsPart2,
@@ -88581,6 +88650,7 @@ export const projects: Project[] = [
   ...projectsPart49,
   ...projectsPart50,
   ...projectsPart51,
+  ...projectsPart52,
 ];
 
 export function isRepoInactive(project: Project) {

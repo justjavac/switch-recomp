@@ -7907,6 +7907,11 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Marble Blast",
     description: "GarageGames 物理滚球闯关游戏《Marble Blast》系列的重实现与逆向工程项目汇总。",
   },
+  {
+    slug: "marble-marcher",
+    name: "Marble Marcher",
+    description: "分形物理滚球游戏《Marble Marcher》的原版源码与社区增强版项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

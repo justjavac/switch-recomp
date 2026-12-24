@@ -2660,6 +2660,7 @@ const recentlyAdded: Record<string, string> = {
   "dragon-warrior-iv": "2026-12-24",
   "in-pursuit-of-greed": "2026-12-24",
   "marble-blast-gold": "2026-12-24",
+  "marble-marcher": "2026-12-24",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -3066,6 +3067,22 @@ const gameDefinitionsPart51: GameDefinition[] = [
     blurb: "GarageGames 于 2003 年推出的滚球闯关游戏，玩家操纵弹力玻璃球在悬浮平台上滚动、弹跳并寻找捷径，凭借物理手感与关卡设计积累了大量核心玩家。",
     projectIds: ["marble-blast-gold-openmbg"],
   }
+];
+
+const gameDefinitionsPart52: GameDefinition[] = [
+  {
+    slug: "marble-marcher",
+    titleZh: "Marble Marcher",
+    titleEn: "Marble Marcher",
+    series: "Marble Marcher",
+    year: 2018,
+    console: "Windows / Mac",
+    category: "action",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "CodeParade（HackerPoet）开发的实时分形渲染滚球游戏，关卡地形由三维分形程序化生成，玩家操控玻璃球在随时变化的迷宫结构上加速滚动抵达旗帜，共有 24 个关卡。收录原版源码与社区持续维护的增强版。",
+    projectIds: ["marble-marcher-original", "marble-marcher-community-edition"],
+  },
 ];
 
 const gameDefinitions: GameDefinition[] = [
@@ -7539,7 +7556,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#12352a] via-[#0a1a14] to-[#050807]",
     blurb: "SNES 上的系列巅峰，以光与暗两个海拉鲁、丰富的道具解谜与线性叙事奠定 2D 塞尔达模板。",
-    projectIds: ["moonpearl", "alttp-snes-recomp", "a-link-to-the-past-jimmyglasscock", "a-link-to-the-past-sp00nznet", "a-link-to-the-past-aitorcachero"],
+    projectIds: ["moonpearl", "alttp-snes-recomp", "a-link-to-the-past-jimmyglasscock", "a-link-to-the-past-sp00nznet", "a-link-to-the-past-aitorcachero", "a-link-to-the-past-zelda3-android"],
   },
   {
     slug: "sonic-adventure-2-battle",
@@ -17067,8 +17084,8 @@ const gameDefinitions: GameDefinition[] = [
     category: "action",
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
-    blurb: "x86 静态重编译移植到 Android，自带 Win32/D3D9 翻译层。",
-    projectIds: ["mafia-ii", "mafia-ii-sasky828373"],
+    blurb: "2010 年发售的黑手党系列第二作，讲述 Vito Scaletta 在帝国湾黑帮世界中的浮沉。收录将 PC 版通过 x86 静态重编译移植到 Android 与 iOS 原生平台的社区实现。",
+    projectIds: ["mafia-ii", "mafia-ii-sasky828373", "mafia-ii-dedsec-ios"],
   },
   {
     slug: "3d-dot-game-heroes",
@@ -36607,8 +36624,8 @@ const gameDefinitions: GameDefinition[] = [
     category: "action",
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
-    blurb: "3D Realms 于 1996 年推出的经典 Build 引擎 FPS，主角 Duke Nukem 手持霰弹枪对抗外星入侵。JFDuke3D 提供 Windows、Linux 与 macOS 原生跨平台版本。",
-    projectIds: ["duke-nukem-3d-jfduke3d"],
+    blurb: "3D Realms 于 1996 年推出的经典 Build 引擎 FPS，主角 Duke Nukem 手持霰弹枪对抗外星入侵。本站收录 JFDuke3D 与 icculus SDL 移植等不同分支的原生跨平台源码移植版本。",
+    projectIds: ["duke-nukem-3d-jfduke3d", "duke-nukem-3d-icculus"],
   },
   {
     slug: "shadow-warrior",
@@ -36663,6 +36680,7 @@ const gameDefinitions: GameDefinition[] = [
     projectIds: ["terraria-terrariaogc"],
   },
   ...gameDefinitionsPart51,
+  ...gameDefinitionsPart52,
 ];
 
 export const games: Game[] = gameDefinitions
