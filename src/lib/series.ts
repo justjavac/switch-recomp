@@ -9283,6 +9283,12 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Shaun White Snowboarding",
     description: "Ubisoft《Shaun White Snowboarding》（肖恩·怀特单板滑雪）系列游戏的原生移植与静态重编译项目汇总。",
   },
+
+  {
+    slug: "deus-ex",
+    name: "Deus Ex",
+    description: "Ion Storm《Deus Ex》（杀出重围，2000）系列游戏的原生重实现、移植与静态重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

@@ -3262,6 +3262,10 @@ const recentlyAdded: Record<string, string> = {
   "soul-sacrifice-delta": "2026-12-26",
   "pes-2018": "2026-12-26",
   "shaun-white-snowboarding": "2026-12-26",
+
+  "shinobido-2": "2026-12-26",
+  "deus-ex": "2026-12-26",
+  "wipeout-pulse": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -11190,6 +11194,48 @@ const gameDefinitionsPart80: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart81: GameDefinition[] = [
+  {
+    slug: "shinobido-2",
+    titleZh: "忍道 2：复仇",
+    titleEn: "Shinobido 2: Revenge of Zen",
+    series: "忍道",
+    year: 2012,
+    console: "PlayStation Vita",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS Vita《忍道 2：复仇》（Shinobido 2）游戏与其加载的固件模块 AOT 重编译为 C++ 在无 JIT 宿主运行，四平台原生支持；主线已在原生代码上通关至结局并验证追加任务，支持 60–120 帧任务预设与 Vita 存档互通。",
+    projectIds: ["shinobido-2-utakata"],
+  },
+  {
+    slug: "deus-ex",
+    titleZh: "杀出重围",
+    titleEn: "Deus Ex",
+    series: "Deus Ex",
+    year: 2000,
+    console: "Windows / Mac",
+    category: "rpg",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "2000 年《Deus Ex》（杀出重围 GOTY 版）用 Rust + Bevy 从零重写的引擎实现，读你自备正版安装的地图与素材游玩全部任务和三个结局；含最多 16 人合作与死斗联机、Classic/Modern 一键切换与 MOD 管理器。",
+    projectIds: ["deus-ex-dx-rust"],
+  },
+  {
+    slug: "wipeout-pulse",
+    titleZh: "反重力赛车：脉冲",
+    titleEn: "WipEout Pulse",
+    series: "反重力赛车",
+    year: 2007,
+    console: "PlayStation Portable",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Studio Liverpool《WipEout Pulse》（反重力赛车：脉冲）的 Rust 洁净室引擎重写：不跑原版可执行代码而读你自备 PSP/PS2 光盘镜像，战役/奖牌解锁/全模式/纪录幽灵车可玩并支持最多 8 座本地分屏与早期联机。",
+    projectIds: ["wipeout-pulse-openantigrav"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -14907,7 +14953,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a2436] via-[#0e131d] to-[#05070a]",
     blurb: "系列第二作改为迷宫探索与战车养成的玩法。",
-    projectIds: ["dw2-pc", "digimon-world-2-alexbeavs-ps1-ports", "digimon-world-2-emrah1818", "digimon-world-2-reverse-gamer", "digimon-world-2-jkpet"],
+    projectIds: ["dw2-pc", "digimon-world-2-alexbeavs-ps1-ports", "digimon-world-2-emrah1818", "digimon-world-2-reverse-gamer", "digimon-world-2-jkpet", "digimon-world-2-digimonworldsrecompiled"],
   },
   {
     slug: "driver",
@@ -25294,7 +25340,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "日版 PS Vita 作品经静态重编译移植，需自备游戏文件。",
-    projectIds: ["phantasy-star-nova", "phantasy-star-nova-myu-unix", "phantasy-star-nova-torytyler", "phantasy-star-nova-psnova-android-recomp"],
+    projectIds: ["phantasy-star-nova", "phantasy-star-nova-myu-unix", "phantasy-star-nova-torytyler", "phantasy-star-nova-psnova-android-recomp", "phantasy-star-nova-re-nova"],
   },
   {
     slug: "road-rash",
@@ -26932,7 +26978,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "系列口碑巅峰：种田、养畜、恋爱与节日，一年四季的慢生活。",
-    projectIds: ["harvest-moon-back-to-nature", "harvest-moon-back-to-nature-ghazifardhan", "harvest-moon-back-to-nature-alexbeavs-ps1-ports", "harvest-moon-back-to-nature-shereneeeee", "harvest-moon-back-to-nature-ramarivansyah"],
+    projectIds: ["harvest-moon-back-to-nature", "harvest-moon-back-to-nature-ghazifardhan", "harvest-moon-back-to-nature-alexbeavs-ps1-ports", "harvest-moon-back-to-nature-shereneeeee", "harvest-moon-back-to-nature-ramarivansyah", "harvest-moon-back-to-nature-hmbtn-refarmed"],
   },
   {
     slug: "db-raging-blast-2",
@@ -32314,7 +32360,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "魔法飞球：奇幻角色与夸张球道的高尔夫网游。",
-    projectIds: ["pangya-fantasy-golf"],
+    projectIds: ["pangya-fantasy-golf", "pangya-fantasy-golf-pangya-port"],
   },
   {
     slug: "re-mercenaries-3d",
@@ -35928,7 +35974,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1999 年发售的角色扮演游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["digimon-world-lordsouth", "digimon-world-jype0", "digimon-world-danicannt", "digimon-world-cogential"],
+    projectIds: ["digimon-world-lordsouth", "digimon-world-jype0", "digimon-world-danicannt", "digimon-world-cogential", "digimon-world-dmon-1-bevy-public-v1"],
   },
   {
     slug: "apocalypse",
@@ -36084,7 +36130,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1998 年发售的角色扮演游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["jade-cocoon-story-of-the-tamamayu-alexbeavs-ps1-ports"],
+    projectIds: ["jade-cocoon-story-of-the-tamamayu-alexbeavs-ps1-ports", "jade-cocoon-story-of-the-tam-jade-cocoon-bevy-public-v1"],
   },
   {
     slug: "dragon-ball-z-ultimate-battle-22",
@@ -39516,7 +39562,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2006 年发售的动作冒险游戏，最初登陆 PlayStation 2 平台；本作通过静态重编译方式在 Windows、Linux、macOS 上原生运行。",
-    projectIds: ["pro-evolution-soccer-6-kilnan"],
+    projectIds: ["pro-evolution-soccer-6-kilnan", "pro-evolution-soccer-6-pes6androidport"],
   },
   {
     slug: "devil-kings",
@@ -44839,6 +44885,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart79,
 
   ...gameDefinitionsPart80,
+
+  ...gameDefinitionsPart81,
 ];
 
 export const games: Game[] = gameDefinitions

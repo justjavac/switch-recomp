@@ -6983,4 +6983,12 @@ export const projectNotes: Record<string, string> = {
   "ghost-recon-advanced-warfigh-grawbox": "实验性：ReXGlue 重编译 GRAW 1+2 配原生 D3D12；导入自备 ISO 与 TU 玩战役，已达战斗 60 帧但战役未通关",
   "pokemon-lets-go-pikachu-lgp-build-kit": "测试版：Switch ARM64 译 C++ 配 WebGPU 无 JIT；Windows 抽样通关与 iOS 真机测过首个道馆，须自备解包游戏本机编译",
   "turok-2-turok2-decomp": "实验性：匹配反编译 C 配 libultraship 编成 64 位原生码；无窗口脚本打到好结局 0 死且两平台哈希一致，真窗口首跑未做",
+
+  "phantasy-star-nova-re-nova": "实验性（作者标 alpha）：PS Vita 1.05 共 9 模块 AOT 译 C++ 无 JIT 运行；Windows 开场实测至第 5 级，支持 Ad Hoc 联机，须自备日版 1.05 dump 本机编译",
+  "harvest-moon-back-to-nature-hmbtn-refarmed": "测试版：HarvestMoonBTN 上游增强独立仓库，整盘 AOT 译 C 免 BIOS；农场/小镇/菜单/存读档已测，节日与合作尚实验性，须自备美版 SLUS-01115 raw 盘生成",
+  "jade-cocoon-story-of-the-tam-jade-cocoon-bevy-public-v1": "测试版：Rust+Bevy 重写引擎读光盘脚本与数据表（非机器码重编译、不执行 PS1 指令）；作者记录剧情已玩到结局含捉虫合体与二周目走廊，须自备欧版 SLES-02201 raw BIN 镜像",
+  "digimon-world-2-digimonworldsrecompiled": "测试版：MIPS 代码翻译为原生机器码跑在 Rust 周期计时 PS1 硬件模型上，内置 OpenBIOS 免 BIOS；一个启动器支持 DW1/DW2/DW3 但本条按规则只挂 DW2 一次，DW2 暂不支持鼠标点选",
+  "digimon-world-dmon-1-bevy-public-v1": "实验性：Rust+Bevy 重写引擎解释光盘脚本（不跑 PS1 机器码）；241 图与结局已实现但作者注明主要脚本验证、无真人全程通关，须自备 SLES-02914 BIN",
+  "pangya-fantasy-golf-pangya-port": "可玩（离线主体）：约 1.1 万 MIPS 函数译为 C 配自写 PSP 系统层；剧情/巡回/18 角色/全球场可玩且集显全速，仅 Linux 原生，须自备美版 ISO 本机编译",
+  "pro-evolution-soccer-6-pes6androidport": "测试版：PSP 欧版代码 AOT 译为安卓 ARM64 原生码，脚本保证 APK 无 ISO/ELF/EBOOT；真机 3× 整场约 60 帧，含可关智利补丁与跨帧率联机",
 };
