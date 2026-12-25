@@ -8941,6 +8941,67 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Racing Battle",
     description: "Genki《Racing Battle: C1 Grand Prix》重编译项目汇总。",
   },
+
+  {
+    slug: "all-pro-football-series",
+    name: "All-Pro Football",
+    description: "2K Sports《All-Pro Football》橄榄球游戏重编译项目汇总。",
+  },
+  {
+    slug: "frogger-series",
+    name: "Frogger",
+    description: "青蛙过河（Frogger）系列游戏重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "space-hulk-series",
+    name: "Space Hulk",
+    description: "战锤40K《Space Hulk》系列游戏重编译项目汇总。",
+  },
+  {
+    slug: "dust-series",
+    name: "Dust",
+    description: "90 年代西部题材冒险游戏《Dust: A Tale of the Wired West》重制移植项目汇总。",
+  },
+  {
+    slug: "nba-showtime-series",
+    name: "NBA Showtime",
+    description: "Midway 街机篮球游戏《NBA Showtime》重编译项目汇总。",
+  },
+  {
+    slug: "nora-time-studio-series",
+    name: "Nora and the Time Studio",
+    description: "NDS 炼金冒险游戏《诺拉与时间工坊》原生移植项目汇总。",
+  },
+  {
+    slug: "magic-the-gathering-series",
+    name: "Magic: The Gathering",
+    description: "万智牌（Magic: The Gathering）电子游戏重编译项目汇总。",
+  },
+  {
+    slug: "alan-wake-series",
+    name: "Alan Wake",
+    description: "Remedy《Alan Wake》（心灵杀手）系列游戏重编译项目汇总。",
+  },
+  {
+    slug: "big-ol-bass-series",
+    name: "Big Ol' Bass",
+    description: "Konami《Fisherman's Bait / Big Ol' Bass》钓鱼游戏重编译项目汇总。",
+  },
+  {
+    slug: "power-pro-series",
+    name: "Power Pro",
+    description: "KONAMI《实况强力职业棒球》（Powerful Pro Yakyuu）系列重编译项目汇总。",
+  },
+  {
+    slug: "dark-tales-series",
+    name: "Dark Tales",
+    description: "PS1 日版暗黑迷宫 RPG《Dark Tales: From the Lost Soul》重编译项目汇总。",
+  },
+  {
+    slug: "yuyu-hakusho-series",
+    name: "幽游白书",
+    description: "《幽游白书》（Yu Yu Hakusho）改编游戏重编译与原生移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
