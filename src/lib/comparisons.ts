@@ -6966,4 +6966,14 @@ export const projectNotes: Record<string, string> = {
   "mega-man-x5-mmxlauncherplus": "测试版：Swift 原生 Apple silicon 启动器在你的 Mac 上用命令行工具从自备 ROM/PS 光盘本地编译 mstan 的 X1–X5（X6 尚未在 Mac 实测）重编译，独立配置档存档备份且无需 BIOS",
   "yu-gi-oh-falsebound-kingdom-yu-gi-oh-the-falsebound-ki": "实验性：GC 美版 GYFEA4 PowerPC 译为 C 无解释器运行；已在 Linux 实机键盘操作打赢首场战役、拿经验并验证存读档，但 183 个怪兽攻击 REL 模块目前只翻了首战的 5 组，未覆盖对战会主动报错停止",
   "fight-night-round-3-fight-night-3-ps2-unoffici": "测试版：修改版 PS2Recomp 把 PS2 美版 SLUS-21383 译为原生 ARM64 跑在安卓上，APK 不含游戏、原位读取自备 ISO；Redmi Note 9 Pro 实测比赛 30 帧，在线联机不可用、手柄未实测",
+
+  "cricket-07-cricket07-android": "测试版：PC x86 译 C 成 ARM64 配 Vulkan，Galaxy A17 约 60 帧；导入自备目录即玩，双机联机未在两真机互测",
+  "boom-boom-rocket-boomboomrocketrevolution": "测试版：ReXGlue 静态重编译 XBLA 版，校验导入自备 xex/LIVE 包；支持自动校准，修好排行榜与成就",
+  "yo-kai-watch-2-psychic-spect-clockwork": "测试版：3DS ARM 译 C 无解释器/固件；Psychic Specters 实测最深，须自备解密 dump 本机编译",
+  "bayonetta-origins-cereza-and-cerezapc": "测试版：ARM64→C 本机编为 Linux ELF，NVN 走 Vulkan 1.3；仅 Linux，Windows 仅有启动器壳",
+  "prince-of-persia-sands-of-ti-pop-sot-android": "测试版：GOG POP.EXE 译 C 编 ARM64 读自备目录；Galaxy A17 约 45–60 帧，部分敌人缺腿模",
+  "sonic-heroes-sheroes-nx": "实验性：初代 Xbox 美版 xboxrecomp 本机译 C 在 Windows Vulkan 跑通第一关；后续关卡未测",
+  "nfs-underground-2-nfsu2-sw": "测试版：初代 Xbox 美版译 C 编为 Linux 原生码；Steam Deck 与 Linux 均可玩，须放自备光盘文件",
+  "nfs-underground-nfsu1-sw": "测试版：初代 Xbox 美版译 C 本机编译为 Linux 原生程序；实测 Quick Race 30 帧，生涯未测",
+  "nfs-carbon-nfsc-sw": "测试版：初代 Xbox Carbon 译 C 本机编译 Linux 原生版；实测比赛 30–60 帧，部分碰撞待修",
 };

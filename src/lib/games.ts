@@ -3254,6 +3254,9 @@ const recentlyAdded: Record<string, string> = {
   "tokyo-bus-guide": "2026-12-25",
   "earth-siege-2": "2026-12-25",
   "puyo-puyo": "2026-12-25",
+
+  "the-godfather-the-dons-edition": "2026-12-26",
+  "castlevania-lords-of-shadow": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -4713,7 +4716,7 @@ const gameDefinitionsPart57: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "LEVEL-5 于 2014 年在任天堂 3DS 推出的《妖怪手表 2》第三版本扩充作（继《元祖》/《本家》之后发售的完全版，日版副标题真打，欧美版名 Psychic Specters“灵界”，台湾推出过官方繁体中文版《妖怪手錶2 靈界》）。主角天野景太（景太/文花可选）佩戴妖怪手表能看见并收服日常妖怪，本作新增更多传说与限定妖怪、扩充了妖怪特工队与 Boss 挑战内容，并围绕过去的时空穿越事件补齐完整剧情。",
-    projectIds: ["yo-kai-watch-2-psychic-specter-yo-kai-watch-2-recompiled"],
+    projectIds: ["yo-kai-watch-2-psychic-specter-yo-kai-watch-2-recompiled", "yo-kai-watch-2-psychic-spect-clockwork"],
   },
 ];
 
@@ -9627,7 +9630,7 @@ const gameDefinitionsPart70: GameDefinition[] = [
     icon: Music,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《Boom Boom Rocket》（2007，Xbox Live Arcade）是 EA 推出的音乐节奏游戏，玩家随电子音乐节拍输入方向键引爆夜空烟花，内置多首曲目与视觉特效联动。本条目收录将其 XBLA 版静态重编译到 PC 的原生项目。",
-    projectIds: ["boom-boom-rocket-boom-boom-rocket-xbla-pc-r"],
+    projectIds: ["boom-boom-rocket-boom-boom-rocket-xbla-pc-r", "boom-boom-rocket-boomboomrocketrevolution"],
   },
   {
     slug: "hot-shots-tennis",
@@ -11108,6 +11111,35 @@ const gameDefinitionsPart78: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "世嘉 Mega Drive 1992 年初代日版《噗哟噗哟》（Puyo Puyo）原生静态重编译 Windows 版，选自备日版卡带即可玩，内置完整英文本地化 MOD 默认开启。",
     projectIds: ["puyo-puyo-puyopuyorecomp"],
+  },
+];
+
+const gameDefinitionsPart79: GameDefinition[] = [
+  {
+    slug: "the-godfather-the-dons-edition",
+    titleZh: "教父（The Godfather: The Don's Edition）",
+    titleEn: "The Godfather: The Don's Edition",
+    series: "The Godfather",
+    year: 2007,
+    console: "PlayStation 3",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS3 欧版《教父：The Don's Edition》（BLES00043）经 ps3recomp 把 Cell PowerPC 与 SPU 代码静态重编译为 Windows x86-64 原生程序，D3D12 渲染，支持本机双人合作与大量增强 MOD。",
+    projectIds: ["the-godfather-the-dons-editi-godfatherreborn"],
+  },
+  {
+    slug: "castlevania-lords-of-shadow",
+    titleZh: "恶魔城：暗影之王",
+    titleEn: "Castlevania: Lords of Shadow",
+    series: "恶魔城",
+    year: 2010,
+    console: "Xbox 360",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Xbox 360《恶魔城：暗影之王》（2010，双光盘）基于 ReXGlue 静态重编译 PowerPC→C++ 并配自写 Vulkan 原生渲染器，在 Windows 上从你的双盘 ISO 本机构建原生运行。",
+    projectIds: ["castlevania-lords-of-shadow-los1-nx"],
   },
 ];
 
@@ -13099,7 +13131,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#231a2e] via-[#110d16] to-[#06050a]",
     blurb: "山道竞速与帮派地盘战：在 Palmont 市组建车队，用肌肉车与漂移夺回街道。",
-    projectIds: ["nfs-carbon-recomp", "speedbreaker-carbon", "nfsc-android-recomp", "nfs-carbon-vasist15-source", "nfs-carbon-codepdbh", "nfs-carbon-swisha33", "nfs-carbon-valentinorzusa", "nfs-carbon-valentinorzusa-2", "nfs-carbon-linuxopt", "nfs-carbon-chizuui", "nfs-carbon-elforeign", "nfs-carbon-recarbon", "nfs-carbon-nfs-carbon-ce-recomp", "nfs-carbon-nfsc-ios"],
+    projectIds: ["nfs-carbon-recomp", "speedbreaker-carbon", "nfsc-android-recomp", "nfs-carbon-vasist15-source", "nfs-carbon-codepdbh", "nfs-carbon-swisha33", "nfs-carbon-valentinorzusa", "nfs-carbon-valentinorzusa-2", "nfs-carbon-linuxopt", "nfs-carbon-chizuui", "nfs-carbon-elforeign", "nfs-carbon-recarbon", "nfs-carbon-nfs-carbon-ce-recomp", "nfs-carbon-nfsc-ios", "nfs-carbon-nfsc-sw"],
   },
   {
     slug: "shadow-of-rome",
@@ -14230,7 +14262,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#10203a] via-[#08111d] to-[#04070a]",
     blurb: "以三人小队切换玩法为核心的 3D 索尼克，四组队伍路线各异。",
-    projectIds: ["sonic-heroes-recomp", "sonicheroes-decomp", "sonic-heroes-kasugaayumu67", "sonic-heroes-cwf1997", "sonic-heroes-recompheroes"],
+    projectIds: ["sonic-heroes-recomp", "sonicheroes-decomp", "sonic-heroes-kasugaayumu67", "sonic-heroes-cwf1997", "sonic-heroes-recompheroes", "sonic-heroes-sheroes-nx"],
   },
   {
     slug: "star-fox-adventures",
@@ -14633,7 +14665,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#101a2a] via-[#080f18] to-[#04060a]",
     blurb: "开放城市改装竞速，以街头赛事与深度车辆定制为核心。",
-    projectIds: ["nfsu2-recomp", "nfsu2-mac", "nfsu2-android-alt", "nfs-underground-2-th0mk", "nfs-underground-2-bastigamer128", "nfs-underground-2-sanyokkua", "nfs-underground-2-leonardo-ferioli", "nfs-underground-2-satriaranggaj", "nfs-underground-2-sasky828373", "nfs-underground-2-chaiwatsuksri2525-png", "nfs-underground-2-skin4ik123", "nfs-underground-2-chaiwatsuksri2525-png-2", "nfs-underground-2-daniiichan", "nfs-underground-2-lelios", "nfs-underground-2-mininxd", "nfs-underground-2-elmnt22", "nfs-underground-2-gangg111", "nfs-underground-2-icleyvin", "nfs-underground-2-haltcortez", "nfs-underground-2-undrgnd2", "nfs-underground-2-tebwritescode", "nfs-underground-2-keduzbyte", "nfs-underground-2-manuelpllull", "nfs-underground-2-nfsu2-linux"],
+    projectIds: ["nfsu2-recomp", "nfsu2-mac", "nfsu2-android-alt", "nfs-underground-2-th0mk", "nfs-underground-2-bastigamer128", "nfs-underground-2-sanyokkua", "nfs-underground-2-leonardo-ferioli", "nfs-underground-2-satriaranggaj", "nfs-underground-2-sasky828373", "nfs-underground-2-chaiwatsuksri2525-png", "nfs-underground-2-skin4ik123", "nfs-underground-2-chaiwatsuksri2525-png-2", "nfs-underground-2-daniiichan", "nfs-underground-2-lelios", "nfs-underground-2-mininxd", "nfs-underground-2-elmnt22", "nfs-underground-2-gangg111", "nfs-underground-2-icleyvin", "nfs-underground-2-haltcortez", "nfs-underground-2-undrgnd2", "nfs-underground-2-tebwritescode", "nfs-underground-2-keduzbyte", "nfs-underground-2-manuelpllull", "nfs-underground-2-nfsu2-linux", "nfs-underground-2-nfsu2-sw"],
   },
   {
     slug: "bomberman-64-second-attack",
@@ -18507,7 +18539,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a0f1a] via-[#05070e] to-[#020305]",
     blurb: "系列转向街头改装与夜景竞速的一作，奠定后续风格。",
-    projectIds: ["nfsu1-recomp", "nfs-underground-2-mpjsilva", "nfs-underground-2-haidegger22", "nfs-underground-dr-89", "nfs-underground-wannamingo", "nfs-underground-sanyokkua", "nfs-underground-ruslan-k"],
+    projectIds: ["nfsu1-recomp", "nfs-underground-2-mpjsilva", "nfs-underground-2-haidegger22", "nfs-underground-dr-89", "nfs-underground-wannamingo", "nfs-underground-sanyokkua", "nfs-underground-ruslan-k", "nfs-underground-nfsu1-sw"],
   },
   {
     slug: "road-rash-64",
@@ -22316,7 +22348,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 360 版重编译，时之匕首回溯保留。",
-    projectIds: ["prince-of-persia-sands-of-time", "prince-of-persia-sands-of-time-metalsyntax", "prince-of-persia-sands-of-time-repop"],
+    projectIds: ["prince-of-persia-sands-of-time", "prince-of-persia-sands-of-time-metalsyntax", "prince-of-persia-sands-of-time-repop", "prince-of-persia-sands-of-ti-pop-sot-android"],
   },
   {
     slug: "crazy-taxi",
@@ -26385,7 +26417,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "EA 板球系列经典：一日赛与测试赛俱全，手感轻快，是南亚玩家的集体回忆。",
-    projectIds: ["cricket-07"],
+    projectIds: ["cricket-07", "cricket-07-cricket07-android"],
   },
   {
     slug: "a-link-between-worlds",
@@ -43819,7 +43851,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "白金工作室 2023 年在 Switch 推出的动作冒险前传，讲述少女时期贝优妮塔在妖精森林中的冒险。Storybook 是基于静态重编译的非官方 PC 移植。",
-    projectIds: ["bayonetta-origins-cereza-and-the-lost-demon-storybook"],
+    projectIds: ["bayonetta-origins-cereza-and-the-lost-demon-storybook", "bayonetta-origins-cereza-and-cerezapc"],
   },
   {
     slug: "formula-one-championship-edition",
@@ -44756,6 +44788,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart77,
 
   ...gameDefinitionsPart78,
+
+  ...gameDefinitionsPart79,
 ];
 
 export const games: Game[] = gameDefinitions

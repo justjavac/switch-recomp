@@ -9266,6 +9266,12 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Puyo Puyo",
     description: "经典下落消除游戏《噗哟噗哟》（Puyo Puyo）系列的原生移植与静态重编译项目汇总。",
   },
+
+  {
+    slug: "the-godfather-series",
+    name: "The Godfather",
+    description: "电影改编动作冒险游戏《教父》（The Godfather）系列的原生移植与静态重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
