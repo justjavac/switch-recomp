@@ -8839,6 +8839,47 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "迪士尼：亚特兰蒂斯",
     description: "迪士尼《亚特兰蒂斯：失落的帝国》相关游戏的原生移植项目汇总。",
   },
+
+  {
+    slug: "commandos-series",
+    name: "盟军敢死队",
+    description: "《盟军敢死队》（Commandos）系列战术潜行游戏的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "fast-and-furious-series",
+    name: "速度与激情",
+    description: "《速度与激情》（The Fast and the Furious）影视改编游戏的原生移植项目汇总。",
+  },
+  {
+    slug: "kaido-battle-series",
+    name: "Kaido Battle",
+    description: "Genki 山路竞速《Kaido Battle / Kaido Racer》系列原生重编译项目汇总。",
+  },
+  {
+    slug: "battle-gear-series",
+    name: "Battle Gear",
+    description: "Taito《Battle Gear》竞速系列原生重编译项目汇总。",
+  },
+  {
+    slug: "korokoro-post-nin-series",
+    name: "KoroKoro Post nin",
+    description: "PS1 日版迷宫动作游戏《KoroKoro Post nin》原生重编译项目汇总。",
+  },
+  {
+    slug: "beyblade-series",
+    name: "爆旋陀螺",
+    description: "《爆旋陀螺》（Beyblade）系列游戏的原生重编译与移植项目汇总。",
+  },
+  {
+    slug: "samurai-jack-series",
+    name: "Samurai Jack",
+    description: "《Samurai Jack》（武士杰克）改编游戏的原生重编译项目汇总。",
+  },
+  {
+    slug: "hello-kitty-series",
+    name: "Hello Kitty",
+    description: "Sanrio《Hello Kitty》（凯蒂猫）相关游戏的原生移植与重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

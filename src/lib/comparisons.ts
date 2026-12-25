@@ -6802,4 +6802,10 @@ export const projectNotes: Record<string, string> = {
   "skate-3-skate3ios": "实验性：ios，需自备原版游戏文件",
   "king-kong-kongios": "实验性：ios，需自备原版游戏文件",
   "bloody-roar-extreme-bloodyroar-native": "可玩：linux，需自备原版游戏文件",
+
+  "lotr-conquest-lotr-conquest-360-recomp": "实验性：windows，需自备原版游戏文件",
+  "lotr-conquest-lotrconquestios": "实验性：ios，需自备原版游戏文件",
+  "army-men-rts-army-men-rts-recomp": "实验性：linux/windows/android，需自备原版游戏文件",
+  "darkened-skye-darkened-sky-recomp": "实验性：linux/windows/android，需自备原版游戏文件",
+  "godzilla-destroy-all-monster-godzilla-koam-gc-recomp": "实验性：linux/windows/android，需自备原版游戏文件",
 };
