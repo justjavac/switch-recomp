@@ -6957,4 +6957,13 @@ export const projectNotes: Record<string, string> = {
   "mario-kart-world-mariokartworldios": "测试版：NX 18 改写 Switch 2 版 1.8.0 并 AOT 译 11,601 着色器到 Metal；须 Mac 用自备 dump 与 prod.keys 构建，iPhone Duo 实测热机 30/温热 54 FPS",
   "smash-brawl-h700-ports": "测试版：gekko-recomp + Starlet 路线，RG CubeXX 真机实测双人 35–60 帧/四人约 30 帧；在掌机首次启动从自备美版 rev1 Zstandard .rvz 本机翻译，无 CPU 模拟不超频",
   "need-for-speed-undercover-undercover-ios": "测试版：XenonRecomp AOT C++ 配自写 Metal 运行时（同 prostreet-ios 作者）；须美版 360 ISO+必需 TU3 与手柄，支持多款 PC 大修 MOD",
+
+  "outrun-2006-outrun-06-psp-recomp-sonne": "实验性：PSP 美版 ULUS-10064 的 BOOT.BIN 本机译为 C 配 Vulkan 渲染在 Linux 跑；Just Drive 第 1 赛段开到 171 km/h 与尾流超车截图已出，整场完赛/扬声器发声未验证、天空发黑",
+  "dragon-ball-z-the-legacy-of-hyperbolic": "实验性：基于 mstan gbarecomp 把三款 GBA 作品在你电脑本地从自备 ROM 生成并编译成独立原生模块，须另备自备 GBA BIOS；仅开头区域实测，无一款通关、回退解释段偶发卡顿",
+  "jet-set-radio-future-jet2": "正式可用：基于 Jet2Decomp 反编译源码构建的原生源移植（非模拟器、非指令重编译），支持全部区版光盘及 Sega GT 2002 双盘版，最高 64 人在线、480Hz 逻辑与四平台发行包",
+  "nfs-special-edition-spirited-drive": "公开测试版：全新 C 引擎逐系统重写（非静态重编译），读自备 1996 PC SE 英/德文 CD 或 ISO；Stock/Restored/Restomod 三模式整游可玩，联机很 beta",
+  "digimon-rumble-arena-2-digimonbattlechroniclereco": "测试版：约 16.6 万 PowerPC 基本块提前译为 C 编译，无模拟器/解释器/BIOS；Windows/Linux/Android 均标可玩，骁龙 8 Gen 2 四人战 58–60 场帧率，Builder 包纯源码本机构建",
+  "mega-man-x5-mmxlauncherplus": "测试版：Swift 原生 Apple silicon 启动器在你的 Mac 上用命令行工具从自备 ROM/PS 光盘本地编译 mstan 的 X1–X5（X6 尚未在 Mac 实测）重编译，独立配置档存档备份且无需 BIOS",
+  "yu-gi-oh-falsebound-kingdom-yu-gi-oh-the-falsebound-ki": "实验性：GC 美版 GYFEA4 PowerPC 译为 C 无解释器运行；已在 Linux 实机键盘操作打赢首场战役、拿经验并验证存读档，但 183 个怪兽攻击 REL 模块目前只翻了首战的 5 组，未覆盖对战会主动报错停止",
+  "fight-night-round-3-fight-night-3-ps2-unoffici": "测试版：修改版 PS2Recomp 把 PS2 美版 SLUS-21383 译为原生 ARM64 跑在安卓上，APK 不含游戏、原位读取自备 ISO；Redmi Note 9 Pro 实测比赛 30 帧，在线联机不可用、手柄未实测",
 };

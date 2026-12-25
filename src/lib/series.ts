@@ -9250,6 +9250,22 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Eggs of Steel",
     description: "PS1 动作解谜游戏《Eggs of Steel: Charlie's Eggcellent Adventure》的原生静态重编译项目汇总。",
   },
+
+  {
+    slug: "tokyo-bus-guide-series",
+    name: "Tokyo Bus Guide",
+    description: "PS2 巴士驾驶模拟游戏《Tokyo Bus Guide / 东京巴士案内》系列（含第 1 代与第 2 代）的原生静态重编译项目汇总。",
+  },
+  {
+    slug: "earthsiege-series",
+    name: "EarthSiege",
+    description: "Dynamix/Sierra 1990 年代经典机甲模拟游戏《EarthSiege》（地球围攻）系列的原生静态重编译项目汇总。",
+  },
+  {
+    slug: "puyo-puyo-series",
+    name: "Puyo Puyo",
+    description: "经典下落消除游戏《噗哟噗哟》（Puyo Puyo）系列的原生移植与静态重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

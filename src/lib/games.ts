@@ -3248,6 +3248,12 @@ const recentlyAdded: Record<string, string> = {
   "digimon-super-xros-wars-red": "2026-12-25",
   "red-asphalt": "2026-12-25",
   "eggs-of-steel": "2026-12-25",
+
+  "rockman-and-forte": "2026-12-25",
+  "star-wars-jedi-knight-dark-forces-ii": "2026-12-25",
+  "tokyo-bus-guide": "2026-12-25",
+  "earth-siege-2": "2026-12-25",
+  "puyo-puyo": "2026-12-25",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -4775,7 +4781,7 @@ const gameDefinitionsPart58: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "世嘉经典街机竞速续作《OutRun 2006: Coast 2 Coast》，收录了 15 款法拉利车型与多款模式。本条目收录基于 PC 版反编译重构源码封装的 macOS Apple Silicon 原生运行方案。",
-    projectIds: ["outrun-2006-macrecomp-outrun-2006-coas"],
+    projectIds: ["outrun-2006-macrecomp-outrun-2006-coas", "outrun-2006-outrun-06-psp-recomp-sonne"],
   },
   {
     slug: "animal-crossing-wild-world",
@@ -11037,6 +11043,74 @@ const gameDefinitionsPart77: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart78: GameDefinition[] = [
+  {
+    slug: "rockman-and-forte",
+    titleZh: "洛克人与佛鲁迪",
+    titleEn: "Rockman & Forte",
+    series: "洛克人",
+    year: 1998,
+    console: "Super Nintendo",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "SFC 日版独占《洛克人与佛鲁迪》（Rockman & Forte，1998）基于 snesrecomp 的原生重编译，脚本路线字节级对齐解释器参考实现，开场关双角色通关与电池存档已验证。",
+    projectIds: ["rockman-and-forte-rockmanfortesnesrecomp"],
+  },
+  {
+    slug: "star-wars-jedi-knight-dark-forces-ii",
+    titleZh: "星球大战绝地武士：黑暗原力 II",
+    titleEn: "Star Wars Jedi Knight: Dark Forces II",
+    series: "星球大战",
+    year: 1997,
+    console: "Windows / Mac",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "1997 年 PC 经典《星球大战绝地武士：黑暗原力 II》基于 OpenJKDF2 C 语言引擎重实现的 iPhone/iPad 移植，读你自备的 Steam/GOG 游戏文件，含触控与原力/光剑战斗及多人合作。",
+    projectIds: ["star-wars-jedi-knight-dark-f-openjkdf2-ios"],
+  },
+  {
+    slug: "tokyo-bus-guide",
+    titleZh: "东京巴士案内（Tokyo Bus Guide）",
+    titleEn: "Tokyo Bus Guide",
+    series: "Tokyo Bus Guide",
+    year: 2001,
+    console: "PlayStation 2",
+    category: "simulation",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS2 日版巴士驾驶模拟《Tokyo Bus Guide / 东京バス案内》（2001 初代，含 SuperLite 2000 版 SLPM-65032）C++ 静态重编译 Vulkan 原生版，一代练习路线已实测 60 帧输出游玩。",
+    projectIds: ["tokyo-bus-guide-tokyobusguide-qilinrecomp"],
+  },
+  {
+    slug: "earth-siege-2",
+    titleZh: "EarthSiege 2",
+    titleEn: "EarthSiege 2",
+    series: "EarthSiege",
+    year: 1996,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "1996 年 Win95 机甲模拟经典《EarthSiege 2》两个主程序（界面壳 VSHELL 与战斗模拟 DBSIM）经 pcrecomp 整体重编译为原生 C 主机，第 1 关实机行走、转向、开火已验证。",
+    projectIds: ["earth-siege-2-earthsiege2-recomp"],
+  },
+  {
+    slug: "puyo-puyo",
+    titleZh: "噗哟噗哟",
+    titleEn: "Puyo Puyo",
+    series: "Puyo Puyo",
+    year: 1992,
+    console: "Sega Genesis",
+    category: "action",
+    icon: WandSparkles,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "世嘉 Mega Drive 1992 年初代日版《噗哟噗哟》（Puyo Puyo）原生静态重编译 Windows 版，选自备日版卡带即可玩，内置完整英文本地化 MOD 默认开启。",
+    projectIds: ["puyo-puyo-puyopuyorecomp"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -13701,7 +13775,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#24163a] via-[#120b1e] to-[#060509]",
     blurb: "Xbox 续作，以东京都心为舞台的涂鸦动作游戏，延续街头滑轮与嘻哈风格。",
-    projectIds: ["jsrf-pc", "jsrf-recomp", "jsrf-macos", "jet-set-radio-future-jumatt", "jet-set-radio-future-mstan", "jet-set-radio-future-apexjcl", "jet-set-radio-future-edudicasegameplay", "jet-set-radio-future-andrewnakas", "jet-set-radio-future-dplewis", "jet-set-radio-future-2jet2set", "jet-set-radio-future-yacineolivier-maker", "jet-set-radio-future-moff3tt"],
+    projectIds: ["jsrf-pc", "jsrf-recomp", "jsrf-macos", "jet-set-radio-future-jumatt", "jet-set-radio-future-mstan", "jet-set-radio-future-apexjcl", "jet-set-radio-future-edudicasegameplay", "jet-set-radio-future-andrewnakas", "jet-set-radio-future-dplewis", "jet-set-radio-future-2jet2set", "jet-set-radio-future-yacineolivier-maker", "jet-set-radio-future-moff3tt", "jet-set-radio-future-jet2"],
   },
   {
     slug: "gran-turismo-3",
@@ -14195,7 +14269,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a2436] via-[#0e131d] to-[#05070a]",
     blurb: "数码宝贝大乱斗式格斗，支持四人同乐与进化系统。",
-    projectIds: ["digimon-ra2-recomp", "digimon-ra2-pc", "digimon-rumble-arena-2-pbarrera813", "digimon-rumble-arena-2-ryyv3nn", "digimon-rumble-arena-2-lauraayuchyntia-blip"],
+    projectIds: ["digimon-ra2-recomp", "digimon-ra2-pc", "digimon-rumble-arena-2-pbarrera813", "digimon-rumble-arena-2-ryyv3nn", "digimon-rumble-arena-2-lauraayuchyntia-blip", "digimon-rumble-arena-2-digimonbattlechroniclereco"],
   },
   {
     slug: "pn03",
@@ -17237,7 +17311,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1c0a0a] via-[#0e0505] to-[#050202]",
     blurb: "EA Sports 拳击模拟第三部，Xbox 360→PC 静态重编译，ReXGlue + Xenos Vulkan，原生 60 FPS。",
-    projectIds: ["fnr3-recomp", "fight-night-round-3-fnr3-releases", "fight-night-round-3-punch-evening-part-3", "fight-night-round-3-fightnight3ios"],
+    projectIds: ["fnr3-recomp", "fight-night-round-3-fnr3-releases", "fight-night-round-3-punch-evening-part-3", "fight-night-round-3-fightnight3ios", "fight-night-round-3-fight-night-3-ps2-unoffici"],
   },
   {
     slug: "fight-night-round-2",
@@ -19057,7 +19131,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS1 版静态重编译，多结局完整保留。",
-    projectIds: ["mega-man-x5", "mega-man-x5-mmx5"],
+    projectIds: ["mega-man-x5", "mega-man-x5-mmx5", "mega-man-x5-mmxlauncherplus"],
   },
   {
     slug: "outrun-2",
@@ -21813,7 +21887,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "系列初代特别版原生移植。",
-    projectIds: ["nfs-special-edition", "nfs-special-edition-nfs-classics-pc-recompile"],
+    projectIds: ["nfs-special-edition", "nfs-special-edition-nfs-classics-pc-recompile", "nfs-special-edition-spirited-drive"],
   },
   {
     slug: "tony-hawks-project-8",
@@ -24517,7 +24591,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "GC 战略 RPG，基于反编译的原生移植。",
-    projectIds: ["yu-gi-oh-falsebound-kingdom", "yu-gi-oh-falsebound-kingdom-alixfarin"],
+    projectIds: ["yu-gi-oh-falsebound-kingdom", "yu-gi-oh-falsebound-kingdom-alixfarin", "yu-gi-oh-falsebound-kingdom-yu-gi-oh-the-falsebound-ki"],
   },
   {
     slug: "scars",
@@ -35502,7 +35576,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2002 年发售的角色扮演游戏，原版平台为 Game Boy Advance，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["dragon-ball-z-the-legacy-of-goku-ii-mstan"],
+    projectIds: ["dragon-ball-z-the-legacy-of-goku-ii-mstan", "dragon-ball-z-the-legacy-of-hyperbolic"],
   },
   {
     slug: "wrc-rally-evolved",
@@ -44680,6 +44754,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart76,
 
   ...gameDefinitionsPart77,
+
+  ...gameDefinitionsPart78,
 ];
 
 export const games: Game[] = gameDefinitions
