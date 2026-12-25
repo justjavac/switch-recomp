@@ -9120,6 +9120,22 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "The Thing",
     description: "《The Thing》（怪形）改编恐怖射击游戏重编译与原生移植项目汇总。",
   },
+
+  {
+    slug: "mr-nutz-series",
+    name: "Mr. Nutz",
+    description: "Ocean《Mr. Nutz》平台动作游戏重编译与移植项目汇总。",
+  },
+  {
+    slug: "pit-fighter-series",
+    name: "Pit-Fighter",
+    description: "Atari / Tengen《Pit-Fighter》格斗游戏重编译与移植项目汇总。",
+  },
+  {
+    slug: "cobra-the-arcade-series",
+    name: "Cobra",
+    description: "街机光枪掩护射击游戏《Cobra: The Arcade》重编译与移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

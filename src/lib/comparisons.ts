@@ -6910,4 +6910,12 @@ export const projectNotes: Record<string, string> = {
   "asphalt-5-asphalt5-revived": "测试版：android，需自备原版游戏文件",
   "star-wars-galactic-battlegro-opengenie-galactic": "实验性：android，需自备原版游戏文件",
   "midnight-club-3-dub-edition-mdcr-android-evolved": "测试版：android，需自备原版游戏文件",
+
+  "mewgenics-mewgenics-android": "测试版：android，需自备原版游戏文件",
+  "star-trek-tng-final-unity-afinalunity-decomp": "测试版：windows/linux，需自备原版游戏文件",
+  "trag-tactical-rescue-assault-trag-mission-of-mercy-reco": "测试版：windows，需自备原版游戏文件",
+  "doshin-the-giant-doshin-decomp": "测试版：windows/linux/macos，需自备原版游戏文件",
+  "shadowrun-shadowrun-snes-c": "测试版：windows/linux，需自备原版游戏文件",
+  "mega-man-x-megamanxsnesrecomp-macos-l": "可玩：windows/linux/macos，需自备原版游戏文件",
+  "final-fantasy-resonance-echorecomp": "测试版：linux，需自备原版游戏文件",
 };
