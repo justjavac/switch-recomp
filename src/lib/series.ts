@@ -8333,6 +8333,127 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Giga Wing",
     description: "Giga Wing相关游戏的原生移植与开源重实现项目汇总。",
   },
+
+  {
+    slug: "monster-high",
+    name: "Monster High",
+    description: "Monster High相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "hugo-franchise",
+    name: "Hugo",
+    description: "Hugo相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "10000-bullets",
+    name: "10,000 Bullets",
+    description: "10,000 Bullets相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "super-baseball",
+    name: "Super Baseball",
+    description: "Super Baseball相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "magna-carta",
+    name: "Magna Carta",
+    description: "Magna Carta相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "enthusia",
+    name: "Enthusia",
+    description: "Enthusia相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "18-wheeler",
+    name: "18 Wheeler",
+    description: "18 Wheeler相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "barbie-series",
+    name: "Barbie",
+    description: "Barbie相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "gauntlet-franchise",
+    name: "Gauntlet",
+    description: "Gauntlet相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "3d-pixel-racing",
+    name: "3D Pixel Racing",
+    description: "3D Pixel Racing相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "shoot-many-robots",
+    name: "Shoot Many Robots",
+    description: "Shoot Many Robots相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "mickey-mouse",
+    name: "Mickey Mouse",
+    description: "Mickey Mouse相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "jimmy-neutron",
+    name: "天才小子吉米",
+    description: "天才小子吉米相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "twinbee-franchise",
+    name: "兵蜂",
+    description: "兵蜂相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "nhl-2k",
+    name: "NHL 2K",
+    description: "NHL 2K相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "battalion-wars",
+    name: "Battalion Wars",
+    description: "Battalion Wars相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "bionicle-franchise",
+    name: "Bionicle",
+    description: "Bionicle相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "finding-nemo-series",
+    name: "海底总动员",
+    description: "海底总动员相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "power-rangers",
+    name: "Power Rangers",
+    description: "Power Rangers相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "smash-court-tennis",
+    name: "Smash Court Tennis",
+    description: "Smash Court Tennis相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "11eyes-franchise",
+    name: "11eyes",
+    description: "11eyes相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "time-travelers-franchise",
+    name: "Time Travelers",
+    description: "Time Travelers相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "nintendogs-franchise",
+    name: "任天狗",
+    description: "任天狗相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "tales-of-phantasia",
+    name: "Tales of Phantasia",
+    description: "Tales of Phantasia相关游戏的原生移植与开源重实现项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
