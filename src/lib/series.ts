@@ -8545,6 +8545,92 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Rogue Trip",
     description: "Rogue Trip相关游戏的原生移植与开源重实现项目汇总。",
   },
+
+  {
+    slug: "ninety-nine-nights",
+    name: "九十九夜",
+    description: "九十九夜相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "starflight-series",
+    name: "Starflight",
+    description: "Starflight相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "enclave-series",
+    name: "Enclave",
+    description: "Enclave相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "sid-meiers-pirates-series",
+    name: "席德·梅尔的海盗",
+    description: "席德·梅尔的海盗相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "shadowgate-series",
+    name: "暗影之门",
+    description: "暗影之门相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "sweet-home-series",
+    name: "甜蜜的家",
+    description: "甜蜜的家相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "yo-noid-series",
+    name: "Yo! Noid",
+    description: "Yo! Noid相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "soul-blazer-series",
+    name: "Soul Blazer",
+    description: "Soul Blazer相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "plok-series",
+    name: "Plok",
+    description: "Plok相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "phalanx-series",
+    name: "Phalanx",
+    description: "Phalanx相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "the-addams-family-series",
+    name: "亚当斯一家",
+    description: "亚当斯一家相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "billy-and-mandy-series",
+    name: "比利与曼迪的恐怖冒险",
+    description: "比利与曼迪的恐怖冒险相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "unreal-championship-series",
+    name: "Unreal Championship",
+    description: "Unreal Championship相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "mlb-2k-series",
+    name: "MLB 2K",
+    description: "MLB 2K相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "ed-edd-n-eddy-series",
+    name: "Ed, Edd n Eddy",
+    description: "Ed, Edd n Eddy相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "hyperdimension-neptunia-series",
+    name: "超次元游戏：海王星",
+    description: "超次元游戏：海王星相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "jeanne-darc-series",
+    name: "Jeanne d'Arc",
+    description: "Jeanne d'Arc相关游戏的原生移植与开源重实现项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
