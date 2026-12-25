@@ -53,6 +53,7 @@ export type GameConsole =
   | "PlayStation Portable"
   | "PlayStation 3"
   | "PlayStation 4"
+  | "PlayStation Vita"
   | "Xbox 360"
   | "Xbox"
   | "iOS / Android"
@@ -3257,6 +3258,10 @@ const recentlyAdded: Record<string, string> = {
 
   "the-godfather-the-dons-edition": "2026-12-26",
   "castlevania-lords-of-shadow": "2026-12-26",
+
+  "soul-sacrifice-delta": "2026-12-26",
+  "pes-2018": "2026-12-26",
+  "shaun-white-snowboarding": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -7782,7 +7787,7 @@ const gameDefinitionsPart65: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2011 年发售的 PSP 平台《最终幻想》全明星动作格斗游戏《纷争 012》，汇集历代正作主角与反派进行 3D 竞技场对决，并新增 Lili、尤娜等可操作角色与协助系统。本条目收录 PSP 原版的原生静态重编译实现。",
-    projectIds: ["dissidia-012-duodecim-final-dissidia012-pc"],
+    projectIds: ["dissidia-012-duodecim-final-dissidia012-pc", "dissidia-012-duodecim-final-dissidia"],
   },
   {
     slug: "mortal-kombat-unchained",
@@ -11140,6 +11145,48 @@ const gameDefinitionsPart79: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Xbox 360《恶魔城：暗影之王》（2010，双光盘）基于 ReXGlue 静态重编译 PowerPC→C++ 并配自写 Vulkan 原生渲染器，在 Windows 上从你的双盘 ISO 本机构建原生运行。",
     projectIds: ["castlevania-lords-of-shadow-los1-nx"],
+  },
+];
+
+const gameDefinitionsPart80: GameDefinition[] = [
+  {
+    slug: "soul-sacrifice-delta",
+    titleZh: "灵魂献祭 Delta",
+    titleEn: "Soul Sacrifice Delta",
+    series: "Soul Sacrifice",
+    year: 2014,
+    console: "PlayStation Vita",
+    category: "action",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS Vita《灵魂献祭 Delta》（1.30 版）游戏与所加载固件模块提前重编译为 C++ 原生运行（构建内无 JIT），四平台原生 60 帧、已打赢最终 Boss 通关并支持跨平台 Ad Hoc 联机。",
+    projectIds: ["soul-sacrifice-delta-ss-delta"],
+  },
+  {
+    slug: "pes-2018",
+    titleZh: "实况足球 2018",
+    titleEn: "PES 2018",
+    series: "实况足球",
+    year: 2017,
+    console: "Xbox 360",
+    category: "sports",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Xbox 360 欧版《PES 2018》（XEX v16）经 XenonRecomp 静态重编译为安卓 ARM64 原生代码，直读你自备 ISO 免安装、支持内置可关印尼语翻译、Mali 专用驱动与多款真机实测比赛。",
+    projectIds: ["pes-2018-pes2018-port-android"],
+  },
+  {
+    slug: "shaun-white-snowboarding",
+    titleZh: "肖恩怀特单板滑雪",
+    titleEn: "Shaun White Snowboarding",
+    series: "Shaun White Snowboarding",
+    year: 2008,
+    console: "Xbox 360",
+    category: "sports",
+    icon: Mountain,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Xbox 360 版《Shaun White Snowboarding》（支持零售版与 Target 限量版及 Target 专属山）ReXGlue 本机重编译 Windows 原生版，含 5K 画质档与 40 份滚动存档自动备份。",
+    projectIds: ["shaun-white-snowboarding-sw-snowboarding-recomp"],
   },
 ];
 
@@ -18643,7 +18690,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "红警 2 与其资料片尤里的复仇静态重编译。",
-    projectIds: ["command-conquer-red-alert-2", "ra2-engine-android", "command-conquer-red-alert-2-margelenders", "command-conquer-red-alert-2-badrig217", "command-conquer-red-alert-2-shietgrupe-cpu13", "command-conquer-red-alert-2-pepepondo", "command-conquer-red-alert-2-redalert2-macos"],
+    projectIds: ["command-conquer-red-alert-2", "ra2-engine-android", "command-conquer-red-alert-2-margelenders", "command-conquer-red-alert-2-badrig217", "command-conquer-red-alert-2-shietgrupe-cpu13", "command-conquer-red-alert-2-pepepondo", "command-conquer-red-alert-2-redalert2-macos", "command-conquer-red-alert-2-ra2-linux"],
   },
   {
     slug: "asuras-wrath",
@@ -20684,7 +20731,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 360 版重编译，小队指挥保留。",
-    projectIds: ["ghost-recon-advanced-warfighter", "ghost-recon-advanced-warfighter-blashtedpc", "ghost-recon-advanced-warfighter-q8itz", "ghost-recon-advanced-warfigh-graw-recomp"],
+    projectIds: ["ghost-recon-advanced-warfighter", "ghost-recon-advanced-warfighter-blashtedpc", "ghost-recon-advanced-warfighter-q8itz", "ghost-recon-advanced-warfigh-graw-recomp", "ghost-recon-advanced-warfigh-grawbox"],
   },
   {
     slug: "breath-of-fire-iii",
@@ -21633,7 +21680,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS3 版原生移植，多人地图待补。",
-    projectIds: ["killzone-2", "killzone-2-k2xpc"],
+    projectIds: ["killzone-2", "killzone-2-k2xpc", "killzone-2-tokisaki-port"],
   },
   {
     slug: "super-mario-sunshine",
@@ -24285,7 +24332,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "N64 射击经典，N64Recomp 静态移植。",
-    projectIds: ["turok-2", "turok-2-n64hub"],
+    projectIds: ["turok-2", "turok-2-n64hub", "turok-2-turok2-decomp"],
   },
   {
     slug: "robotron-64",
@@ -32501,7 +32548,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "宝可梦 Let's Go 皮卡丘：关都地区抓捕与养成。",
-    projectIds: ["pokemon-lets-go-pikachu", "pokemon-lets-go-pikachu-pokemonletsgo", "pokemon-lets-go-pikachu-cerulean"],
+    projectIds: ["pokemon-lets-go-pikachu", "pokemon-lets-go-pikachu-pokemonletsgo", "pokemon-lets-go-pikachu-cerulean", "pokemon-lets-go-pikachu-lgp-build-kit"],
   },
   {
     slug: "uniracers",
@@ -44790,6 +44837,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart78,
 
   ...gameDefinitionsPart79,
+
+  ...gameDefinitionsPart80,
 ];
 
 export const games: Game[] = gameDefinitions

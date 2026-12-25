@@ -6976,4 +6976,11 @@ export const projectNotes: Record<string, string> = {
   "nfs-underground-2-nfsu2-sw": "测试版：初代 Xbox 美版译 C 编为 Linux 原生码；Steam Deck 与 Linux 均可玩，须放自备光盘文件",
   "nfs-underground-nfsu1-sw": "测试版：初代 Xbox 美版译 C 本机编译为 Linux 原生程序；实测 Quick Race 30 帧，生涯未测",
   "nfs-carbon-nfsc-sw": "测试版：初代 Xbox Carbon 译 C 本机编译 Linux 原生版；实测比赛 30–60 帧，部分碰撞待修",
+
+  "dissidia-012-duodecim-final-dissidia": "测试版：PSPRecomp 分支译 C++ 原生运行；Linux 与 Steam Deck 端到端可玩，须自备欧版或美版 ISO 本机编译",
+  "killzone-2-tokisaki-port": "实验性：ps3recomp 提升 PPU 与 SPU 编译为 Linux 原生码配 Vulkan；第一关带声可玩约 13–22 帧，片头需跳过",
+  "command-conquer-red-alert-2-ra2-linux": "测试版：RA2 game.exe 静态译 C 在 Linux 编译（pcrecomp 运行时）；以 Wine 随机数与单位比对验证战役，仅限 CD 1.006",
+  "ghost-recon-advanced-warfigh-grawbox": "实验性：ReXGlue 重编译 GRAW 1+2 配原生 D3D12；导入自备 ISO 与 TU 玩战役，已达战斗 60 帧但战役未通关",
+  "pokemon-lets-go-pikachu-lgp-build-kit": "测试版：Switch ARM64 译 C++ 配 WebGPU 无 JIT；Windows 抽样通关与 iOS 真机测过首个道馆，须自备解包游戏本机编译",
+  "turok-2-turok2-decomp": "实验性：匹配反编译 C 配 libultraship 编成 64 位原生码；无窗口脚本打到好结局 0 死且两平台哈希一致，真窗口首跑未做",
 };

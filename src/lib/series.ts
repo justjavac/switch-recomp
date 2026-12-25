@@ -9272,6 +9272,17 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "The Godfather",
     description: "电影改编动作冒险游戏《教父》（The Godfather）系列的原生移植与静态重编译项目汇总。",
   },
+
+  {
+    slug: "soul-sacrifice-series",
+    name: "Soul Sacrifice",
+    description: "PS Vita 动作狩猎游戏《Soul Sacrifice》（灵魂献祭）系列的原生重编译移植项目汇总。",
+  },
+  {
+    slug: "shaun-white-snowboarding-series",
+    name: "Shaun White Snowboarding",
+    description: "Ubisoft《Shaun White Snowboarding》（肖恩·怀特单板滑雪）系列游戏的原生移植与静态重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

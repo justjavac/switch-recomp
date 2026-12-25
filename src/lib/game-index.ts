@@ -25,6 +25,7 @@ export function shortConsole(console: GameConsole) {
     .replace("Nintendo DS", "NDS")
     .replace("Game Boy Advance", "GBA")
     .replace("PlayStation Portable", "PSP")
+    .replace("PlayStation Vita", "PS Vita")
     .replace("PlayStation 4", "PS4")
     .replace("PlayStation 3", "PS3")
     .replace("PlayStation 2", "PS2")
