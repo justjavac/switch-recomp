@@ -9522,6 +9522,62 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Gish",
     description: "Cryptic Sea 与 Edmund McMillen 2004 年物理平台解谜《Gish》的开源引擎移植与社区数据重制项目汇总。",
   },
+
+  {
+    slug: "sailor-moon",
+    name: "美少女战士",
+    description: "《美少女战士》（Sailor Moon / Bishoujo Senshi Sailor Moon）系列游戏的原生静态重编译与移植项目汇总。",
+  },
+  {
+    slug: "armour-geddon",
+    name: "Armour-Geddon",
+    description: "Psygnosis 1992 年 DOS 科幻载具战斗模拟《Armour-Geddon》（坦克与飞行器战略攻防）的原生重编译项目汇总。",
+  },
+  {
+    slug: "le-fetiche-maya",
+    name: "Le Fétiche Maya",
+    description: "Silmarils 1989 年 Amiga 奇幻动作冒险《Le Fétiche Maya》（玛雅冒险）的原生静态重编译移植项目汇总。",
+  },
+  {
+    slug: "lale-savascilari",
+    name: "Lale Savaşçıları",
+    description: "土耳其 DOS 角色扮演游戏《İstanbul Efsaneleri: Lale Savaşçıları》（伊斯坦布尔传奇：郁金香战士，1996）的反编译移植项目汇总。",
+  },
+  {
+    slug: "good-job",
+    name: "Good Job!",
+    description: "Paladin Studios 开发、任天堂 2020 年发行的 Switch 办公室物理破坏解谜游戏《Good Job!》的原生静态重编译项目汇总。",
+  },
+  {
+    slug: "the-incredible-machine",
+    name: "The Incredible Machine",
+    description: "Dynamix / Sierra 经典鲁布·戈德堡机械解谜《The Incredible Machine》系列的开源重写与网页移植项目汇总。",
+  },
+  {
+    slug: "oxyd",
+    name: "Oxyd",
+    description: "Dongleware 经典滚珠物理解谜《Oxyd》系列的开源网页移植与逆向工程项目汇总。",
+  },
+  {
+    slug: "nitro-racers",
+    name: "Nitro Racers",
+    description: "Torc Interactive 1997 年 DOS 俯视角赛车游戏《Nitro Racers》的开源网页移植与逆向工程项目汇总。",
+  },
+  {
+    slug: "prehistorik",
+    name: "Prehistorik",
+    description: "Titus 1991 年 DOS 动作平台游戏《Prehistorik》（史前原始人初代，非 1993 年二代）的原生重写与移植项目汇总。",
+  },
+  {
+    slug: "deathtrack",
+    name: "Deathtrack",
+    description: "Dynamix / Activision 1989 年 DOS 武装赛车游戏《Deathtrack》的开源网页移植与现代锦标赛重制项目汇总。",
+  },
+  {
+    slug: "moon-patrol",
+    name: "Moon Patrol",
+    description: "Irem 1982 年街机月球车射击《Moon Patrol》的原生重制项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
