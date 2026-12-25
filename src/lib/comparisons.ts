@@ -7075,4 +7075,16 @@ export const projectNotes: Record<string, string> = {
   "future-cop-l-a-p-d-re-futurecop": "测试版：Apache-2.0 自写 C++ 引擎读你 PC 版目录数据（不执行原 exe），Releases 安装器免管理员；v0.3.0 发布说明列明前 4 关可赢，缺音乐与引擎脚步声",
   "prehistorik-2-preh2": "可玩：4,769 个基本块（99.3% 代码段）译为 C 函数本机编译，解释器仅兜底漏网与自修改代码；读你 PRE2.SQZ 目录，宽屏不改逻辑",
   "splatoon-2-splattershot-web": "测试版：游戏代码静态重编译为 WASM 并用 WebGPU 绘制（无模拟器），在你电脑浏览器里导入自备 .nsp/.xci 与 prod.keys 后游玩，占 4–5GB 内存",
+
+  "the-settlers-freeserf": "可玩：GPL-3.0 C++/SDL3 重写初代工人物语，读你原版 DOS SPAx.PA 或 Amiga 数据；v0.5 补齐原版电脑 AI、教学与结局",
+  "the-settlers-freeserf-net": "测试版：C# 移植并扩展 Freeserf 的原生引擎（Windows/Linux/macOS/Android 包齐全），读自备 DOS SPAx.PA 或 Amiga 数据；局域网多人尚属实验性",
+  "sid-meiers-alpha-centauri-glsmac": "实验性：GPL/AGPL 开源 OpenGL2/SDL2 重写引擎读你原版 SMAC 安装素材（不执行原 exe），当前 v0.3 阶段以引擎/地图/联机底座为主",
+  "sid-meiers-alpha-centauri-smac-port": "测试版：纯 C11/SDL2 净室原生引擎（零游戏素材），支持至多 7 人热座/AI、加密 PBEM 回合与局域网对战；Linux 有预编译包，macOS 本机构建",
+  "in-the-hunt-inthehunt": "可玩：游戏逻辑反编译为 C 模块本机编译（非街机模拟器），导入自备 MAME ROM 压缩包一次即可玩全 6 关与双结局，支持本地双人",
+  "xenosaga-episode-ii-project-zohar": "测试版：游戏逻辑重写/移植为原生模块运行（无 PS2 模拟器），本机转换器从你的美版或日版光盘生成 .zpk 数据包；支持 NTSC-U 与 NTSC-J 特定版本",
+  "waku-waku-7-neogecomp": "可玩：68000/Z80 代码由自备 ROM 本地提前译为 C++ 编译（未覆盖处解释器兜底，非模拟器）；wakuwak7 带专属判定框训练模式与回滚网战",
+  "kirby-forgotten-land-inhale": "实验性：在玩家 PC 上从你的 Switch 2 版转储本地翻译并编译代码、Vulkan 绘制；已手测世界 1 关卡与 Boss，后续世界尚未实测",
+  "age-of-empires-ii-openaok": "测试版：MIT 从零重写确定性定点引擎读你 1999 原版 CD 数据（不支持征服者/HD/DE），含战役/编辑器/局域网 TCP 同步对战",
+  "soldier-of-fortune-openmerc": "实验性：基于 Yamagi Quake II 净室重写 SoF 引擎，全 75 张地图加载渲染、32 关战役可进入但 AI/脚本/部分武器逻辑尚未完成",
+  "pokemon-sword-shield-galar-native-android": "测试版：ARM64 代码直接在手机 CPU 运行、原生 Vulkan 渲染（无模拟器）；仅支持自备 1.3.2 剑/盾与密钥，实测限定高通 Adreno GPU 机型",
 };

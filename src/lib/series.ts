@@ -9338,6 +9338,32 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Woody Woodpecker",
     description: "Eko Software / Cryo 2001 年 PC 平台冒险游戏《Woody Woodpecker: Escape from Buzz Buzzard Park》（啄木鸟伍迪，区别于 PS1 同系列其他作品）的原生移植与引擎重实现项目汇总。",
   },
+
+  {
+    slug: "the-settlers",
+    name: "The Settlers",
+    description: "Blue Byte 1993 年策略建造游戏《The Settlers》（初代，北美 DOS 版名《Serf City: Life is Feudal》，德文原名《Die Siedler》）的原生引擎重实现项目汇总，区别于 1996 年续作《The Settlers II》。",
+  },
+  {
+    slug: "alpha-centauri",
+    name: "Alpha Centauri",
+    description: "Firaxis / Sid Meier 1999 年经典 4X 回合策略《Sid Meier's Alpha Centauri》（半人马座阿尔法，含资料片 Alien Crossfire 生态）的开源原生引擎重实现项目汇总。",
+  },
+  {
+    slug: "motocross-madness",
+    name: "Motocross Madness",
+    description: "Rainbow Studios 开发、Microsoft 2000 年发行的 PC 越野摩托竞速《Motocross Madness 2》的原生开源引擎重实现项目汇总（与系列初代区分）。",
+  },
+  {
+    slug: "simgolf",
+    name: "SimGolf",
+    description: "Firaxis / Sid Meier 2002 年高尔夫球场经营模拟《Sid Meier's SimGolf》的开源引擎重实现与网页/多端移植项目汇总。",
+  },
+  {
+    slug: "banished",
+    name: "Banished",
+    description: "Shining Rock Software 2014 年中世纪城市生存建造《Banished》（放逐之城）的开源原生引擎重实现项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

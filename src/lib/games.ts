@@ -3295,6 +3295,15 @@ const recentlyAdded: Record<string, string> = {
   "woody-woodpecker-buzz-buzzard-park": "2026-12-26",
   "warcraft-iii-the-frozen-throne": "2026-12-26",
   "gradius": "2026-12-26",
+
+  "the-settlers": "2026-12-26",
+  "sid-meiers-alpha-centauri": "2026-12-26",
+  "atomic-bomberman": "2026-12-26",
+  "motocross-madness-2": "2026-12-26",
+  "sid-meiers-simgolf": "2026-12-26",
+  "banished": "2026-12-26",
+  "warcraft-orcs-humans": "2026-12-26",
+  "igi-2-covert-strike": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -11582,6 +11591,113 @@ const gameDefinitionsPart87: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart88: GameDefinition[] = [
+  {
+    slug: "the-settlers",
+    titleZh: "工人物语（初代 / Serf City）",
+    titleEn: "The Settlers",
+    series: "The Settlers",
+    year: 1993,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Sprout,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Blue Byte 1993 年经典物流建造策略《工人物语》初代（北美名 Serf City: Life is Feudal）的原生重实现汇总：收录 C++ 原生开源引擎 Freeserf 与 C# 重写扩展版 Freeserf.net 两个独立仓库，均从你自备的 DOS 或 Amiga 原版数据文件读取资源，不含商业素材。",
+    projectIds: ["the-settlers-freeserf", "the-settlers-freeserf-net"],
+  },
+  {
+    slug: "sid-meiers-alpha-centauri",
+    titleZh: "席德·梅尔的半人马座阿尔法",
+    titleEn: "Sid Meier's Alpha Centauri",
+    series: "Alpha Centauri",
+    year: 1999,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Mountain,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Sid Meier 1999 年科幻 4X 策略名作《半人马座阿尔法》（Sid Meier's Alpha Centauri）的原生引擎重实现汇总：收录 OpenGL/SDL2 长期重构版 GLSMAC 与纯 C11 模块化多端版 smac-port 两个独立仓库，均读取玩家自备原版 SMAC/ Alien Crossfire 数据，不分发任何商业素材。",
+    projectIds: ["sid-meiers-alpha-centauri-glsmac", "sid-meiers-alpha-centauri-smac-port"],
+  },
+  {
+    slug: "atomic-bomberman",
+    titleZh: "原子炸弹人",
+    titleEn: "Atomic Bomberman",
+    series: "炸弹人",
+    year: 1997,
+    console: "Windows / Mac",
+    category: "action",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Interplay / Hudson Soft 1997 年 PC 聚会对战游戏《Atomic Bomberman》（原子炸弹人）的 C++20/SDL3 从零重实现：内置完全自绘的免费图像、音效、音乐与场地可零门槛直接开战，拥有原版数据时也可一键导入还原原版视听与全部场地，支持本地至多 10 人、隐藏战役、关卡编辑器与网络对战。",
+    projectIds: ["atomic-bomberman-atomic-bomberman"],
+  },
+  {
+    slug: "motocross-madness-2",
+    titleZh: "疯狂越野摩托 2",
+    titleEn: "Motocross Madness 2",
+    series: "Motocross Madness",
+    year: 2000,
+    console: "Windows / Mac",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Rainbow Studios 2000 年 PC 越野摩托竞速《Motocross Madness 2》的 Rust 从零引擎重实现 OpenMCM2：macOS Metal、Windows DX12/Vulkan、Linux Vulkan 与浏览器原生运行，既读你自备 MM2 安装或光盘数据，也提供完整原创 Free Pack 赛道与车辆素材，含职业巡回赛、赛道编辑器、怪兽卡车与自由驾驶彩蛋。",
+    projectIds: ["motocross-madness-2-openmcm2"],
+  },
+  {
+    slug: "sid-meiers-simgolf",
+    titleZh: "席德·梅尔的模拟高尔夫",
+    titleEn: "Sid Meier's SimGolf",
+    series: "SimGolf",
+    year: 2002,
+    console: "Windows / Mac",
+    category: "sports",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Sid Meier 2002 年高尔夫球场设计经营游戏《Sid Meier's SimGolf》的开源 Rust 引擎重实现 OpenSGolf：Windows/macOS/Linux/Android 原生包与浏览器版齐全，既可用你自备的原版 CD/ISO 或安装目录，也内置完全原创的免费基础素材，支持随时存档、撤销建造、高清宽屏增强与多人联赛（beta）。",
+    projectIds: ["sid-meiers-simgolf-opensgolf"],
+  },
+  {
+    slug: "banished",
+    titleZh: "放逐之城",
+    titleEn: "Banished",
+    series: "Banished",
+    year: 2014,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Sprout,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Shining Rock Software 2014 年中世纪聚落生存建造游戏《Banished》（放逐之城）的开源 C++ 引擎重实现 OpenBA：把原版主程序、运行时与视频模块全部重写进自身源码并以二进制兼容布局读取原版数据，原生支持 Windows、Linux、macOS（ARM）与 Android（12+ 实测），自带丰富的可选扩展功能。",
+    projectIds: ["banished-openba"],
+  },
+  {
+    slug: "warcraft-orcs-humans",
+    titleZh: "魔兽争霸：人类与兽人",
+    titleEn: "Warcraft: Orcs & Humans",
+    series: "魔兽争霸",
+    year: 1994,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "暴雪 1994 年开创系列的即时战略初代《Warcraft: Orcs & Humans》（魔兽争霸：人类与兽人）基于开源 Stratagus 引擎的原生重实现 War1gus：包含人族与兽人完整战役脚本、AI 与地图编辑器，加入现代框选编队、多镇与多人阵营等改进，从你自备的原版安装程序本地提取美术与声音数据。",
+    projectIds: ["warcraft-orcs-humans-war1gus"],
+  },
+  {
+    slug: "igi-2-covert-strike",
+    titleZh: "秘密潜入 2：隐秘打击（I.G.I. 2）",
+    titleEn: "I.G.I. 2: Covert Strike",
+    series: "I.G.I.",
+    year: 2003,
+    console: "Windows / Mac",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Innerloop Studios 2003 年战术潜入射击《I.G.I. 2: Covert Strike》（秘密潜入 2 / 隐秘打击）的 Android ARM64 原生引擎移植：基于 OpenIGI 的 C# 引擎在嵌入式 .NET 10 CoreCLR 上原生运行（非 Mono、非 x86 翻译层），Vulkan 1.1 渲染与 OpenAL 空间音效，从你自备的 PC 零售版目录导入全部数据，19 关战役与 QVM 界面完整跑在手机上。",
+    projectIds: ["igi-2-covert-strike-igi-2-covert-strike-androi"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -11698,7 +11814,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#231b45] via-[#110d22] to-[#07060b]",
     blurb: "第八世代正统作，舞台为伽勒尔地区，引入极巨化与旷野地带，围绕道馆挑战展开冒险。",
-    projectIds: ["swsh", "pokemon-sword-and-shield-swsh-recomp"],
+    projectIds: ["swsh", "pokemon-sword-and-shield-swsh-recomp", "pokemon-sword-shield-galar-native-android"],
   },
   {
     slug: "smash-ultimate",
@@ -12140,7 +12256,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#3a1a2a] via-[#1d0d15] to-[#080506]",
     blurb: "卡比的首次 3D 平台冒险：在被遗忘的废墟世界用「塞满嘴」变形，救出被掳走的瓦多迪。",
-    projectIds: ["kirby-fl-recomp", "kirby-forgotten-land-star-recomp-switch"],
+    projectIds: ["kirby-fl-recomp", "kirby-forgotten-land-star-recomp-switch", "kirby-forgotten-land-inhale"],
   },
   {
     slug: "hyrule-warriors-de",
@@ -28260,7 +28376,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "异度传说三部曲中段：JRPG 式的哲学叙事与机甲战斗，剧情承上启下。",
-    projectIds: ["xenosaga-episode-ii"],
+    projectIds: ["xenosaga-episode-ii", "xenosaga-episode-ii-project-zohar"],
   },
   {
     slug: "xenosaga-episode-iii",
@@ -28611,7 +28727,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "即时战略的国民级作品：四大战役与文明树，至今仍有大量玩家。",
-    projectIds: ["age-of-empires-ii", "age-of-empires-ii-samuelcaldas", "age-of-empires-ii-glouw", "age-of-empires-ii-javierbule", "age-of-empires-ii-aoe2-on-browser"],
+    projectIds: ["age-of-empires-ii", "age-of-empires-ii-samuelcaldas", "age-of-empires-ii-glouw", "age-of-empires-ii-javierbule", "age-of-empires-ii-aoe2-on-browser", "age-of-empires-ii-openaok"],
   },
   {
     slug: "robotech-battlecry",
@@ -32641,7 +32757,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "命运战士：Q2 引擎的暴力战术射击。",
-    projectIds: ["soldier-of-fortune", "soldier-of-fortune-sp00nznet"],
+    projectIds: ["soldier-of-fortune", "soldier-of-fortune-sp00nznet", "soldier-of-fortune-openmerc"],
   },
   {
     slug: "star-trek-tng-final-unity",
@@ -32992,7 +33108,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "海底大战争：潜艇横版射击的街机名作。",
-    projectIds: ["in-the-hunt"],
+    projectIds: ["in-the-hunt", "in-the-hunt-inthehunt"],
   },
   {
     slug: "mechcommander-2",
@@ -35657,7 +35773,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "雀跃 7：Sunsoft 的搞笑 2D 格斗。",
-    projectIds: ["waku-waku-7"],
+    projectIds: ["waku-waku-7", "waku-waku-7-neogecomp"],
   },
   {
     slug: "tokyo-jungle",
@@ -45245,6 +45361,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart86,
 
   ...gameDefinitionsPart87,
+
+  ...gameDefinitionsPart88,
 ];
 
 export const games: Game[] = gameDefinitions
