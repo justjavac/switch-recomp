@@ -3286,6 +3286,10 @@ const recentlyAdded: Record<string, string> = {
   "landstalker": "2026-12-26",
   "littlebigplanet-ps-vita": "2026-12-26",
   "tearaway": "2026-12-26",
+
+  "rainbow-six-lockdown": "2026-12-26",
+  "star-wars-lightsaber-duels": "2026-12-26",
+  "donkey-kong-nes": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -6083,7 +6087,7 @@ const gameDefinitionsPart61: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Command & Conquer: Renegade（Command & Conquer: Renegade）于 2002 年推出，原作平台为 Windows / Mac。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["cnc-renegade-cncr-recomp"],
+    projectIds: ["cnc-renegade-cncr-recomp", "cnc-renegade-hhport-rngd"],
   },
   {
     slug: "magic-carpet-2",
@@ -9409,7 +9413,7 @@ const gameDefinitionsPart69: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《All-Pro Football 2K8》（2007）是 2K Sports 在没有 NFL 授权期间推出的主机橄榄球游戏，以传奇退役球星组队与自建球队经理模式为特色，延续 NFL 2K 系列的操作手感与战术体系。本条目收录其 Xbox 360 版向 iPhone 的原生重编译项目。",
-    projectIds: ["all-pro-football-2k8-apf2k8ios"],
+    projectIds: ["all-pro-football-2k8-apf2k8ios", "all-pro-football-2k8-alpines2k8recomp"],
   },
   {
     slug: "skylanders-superchargers",
@@ -10250,7 +10254,7 @@ const gameDefinitionsPart72: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《Homeworld: Remastered Collection》（家园：重制版合集，2015）收录了经典 3D 太空即时战略《Homeworld》与《Homeworld 2》的重制画面与玩法版本及经典原版。本条目对应其 Steam Mac 版到 Apple Silicon 原生 arm64 的移植。",
-    projectIds: ["homeworld-remastered-collect-homeworld-remastered-mac"],
+    projectIds: ["homeworld-remastered-collect-homeworld-remastered-mac", "homeworld-remastered-collect-hiigara"],
   },
   {
     slug: "raiden-trad",
@@ -11476,6 +11480,48 @@ const gameDefinitionsPart85: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart86: GameDefinition[] = [
+  {
+    slug: "rainbow-six-lockdown",
+    titleZh: "彩虹六号：锁定",
+    titleEn: "Tom Clancy's Rainbow Six: Lockdown",
+    series: "彩虹六号",
+    year: 2005,
+    console: "Xbox",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "育碧 2005 年初代 Xbox 战术射击《彩虹六号：锁定》（Tom Clancy's Rainbow Six: Lockdown，Xbox/PS2 主机独立作品）的原生 Windows 重编译方案：基于 Xbox XBE Recomp 在你电脑上从你的光盘 ISO 本地构建游戏代码，支持 16:9 宽屏与键鼠控制，严格 BYO 不含游戏文件。",
+    projectIds: ["rainbow-six-lockdown-r6lockdown-xbox2pc"],
+  },
+  {
+    slug: "star-wars-lightsaber-duels",
+    titleZh: "星球大战：克隆战争—光剑决斗",
+    titleEn: "Star Wars: The Clone Wars: Lightsaber Duels",
+    series: "星球大战",
+    year: 2008,
+    console: "Nintendo Wii",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "卢卡斯艺术 2008 年 Wii 独占光剑格斗游戏《星球大战：克隆战争—光剑决斗》的 Windows 原生静态重编译移植：用自备欧版光盘解包文件在你电脑本机把 main.dol 译为 C 编译，并将体感操作完整改为手柄键位，严格 BYO。",
+    projectIds: ["star-wars-lightsaber-duels-lightsaber-duels-pc-port"],
+  },
+  {
+    slug: "donkey-kong-nes",
+    titleZh: "咚奇刚（FC/NES）",
+    titleEn: "Donkey Kong",
+    series: "咚奇刚",
+    year: 1983,
+    console: "Nintendo Entertainment System",
+    category: "action",
+    icon: Banana,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "任天堂经典街机改编 FC/NES 家用机版《咚奇刚》（Donkey Kong，1983 年 FC 首发）的独立原生重编译移植：整合世界 Rev 1 与 Original Edition 两版 ROM，在你本地导入自备 .nes 游玩，支持回退、即时存档与 RetroAchievements，严格无 ROM 分发。",
+    projectIds: ["donkey-kong-nes-donkey-kong-nes-pc-port-by"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -12229,7 +12275,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a2a3a] via-[#0d151d] to-[#05080a]",
     blurb: "NDS 上的第一人称银河战士：以赏金猎人身份在多颗星球争夺远古力量，支持多人对战。",
-    projectIds: ["mph-recomp", "hunters-android", "metroid-prime-hunters-fermatarest"],
+    projectIds: ["mph-recomp", "hunters-android", "metroid-prime-hunters-fermatarest", "metroid-prime-hunters-fruity-prime"],
   },
   {
     slug: "splatoon-3",
@@ -13789,7 +13835,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#141c3d] via-[#0a0e1e] to-[#05060a]",
     blurb: "GBA 三部曲最后一作：双主角路线、分支转职与魔物遭遇，战棋节奏相对宽松。",
-    projectIds: ["sacred-stones-recomp", "fe8-pc-port", "sacred-stones-arilsonbc"],
+    projectIds: ["sacred-stones-recomp", "fe8-pc-port", "sacred-stones-arilsonbc", "sacred-stones-fire-emblem-ss-recomp"],
   },
   {
     slug: "buus-fury",
@@ -15934,7 +15980,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1a14] via-[#0d0d0a] to-[#050504]",
     blurb: "小岛秀夫的战术谍报经典，以无线电对话、心理战与电影化演出重新定义了潜入游戏。",
-    projectIds: ["mgs-recomp", "mgsone-recomp", "metal-gear-solid-spanish-recomp", "metal-gear-solid-leithsilver"],
+    projectIds: ["mgs-recomp", "mgsone-recomp", "metal-gear-solid-spanish-recomp", "metal-gear-solid-leithsilver", "metal-gear-solid-shadow-moses-web"],
   },
   {
     slug: "a-link-to-the-past",
@@ -15947,7 +15993,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#12352a] via-[#0a1a14] to-[#050807]",
     blurb: "SNES 上的系列巅峰，以光与暗两个海拉鲁、丰富的道具解谜与线性叙事奠定 2D 塞尔达模板。",
-    projectIds: ["moonpearl", "alttp-snes-recomp", "a-link-to-the-past-jimmyglasscock", "a-link-to-the-past-sp00nznet", "a-link-to-the-past-aitorcachero", "a-link-to-the-past-zelda3-android", "a-link-to-the-past-snesrev-zelda3", "alttp-dx-enhanced-pc"],
+    projectIds: ["moonpearl", "alttp-snes-recomp", "a-link-to-the-past-jimmyglasscock", "a-link-to-the-past-sp00nznet", "a-link-to-the-past-aitorcachero", "a-link-to-the-past-zelda3-android", "a-link-to-the-past-snesrev-zelda3", "alttp-dx-enhanced-pc", "a-link-to-the-past-alttp-recomp"],
   },
   {
     slug: "sonic-adventure-2-battle",
@@ -22681,7 +22727,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 360 版重编译，时之匕首回溯保留。",
-    projectIds: ["prince-of-persia-sands-of-time", "prince-of-persia-sands-of-time-metalsyntax", "prince-of-persia-sands-of-time-repop", "prince-of-persia-sands-of-ti-pop-sot-android"],
+    projectIds: ["prince-of-persia-sands-of-time", "prince-of-persia-sands-of-time-metalsyntax", "prince-of-persia-sands-of-time-repop", "prince-of-persia-sands-of-ti-pop-sot-android", "prince-of-persia-sands-of-ti-openjade"],
   },
   {
     slug: "crazy-taxi",
@@ -22824,7 +22870,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "Model 3 街机版重编译，四种赛道与天气保留。",
-    projectIds: ["sega-rally-2", "sega-rally-2-snicolast"],
+    projectIds: ["sega-rally-2", "sega-rally-2-snicolast", "sega-rally-2-rally2-recomp-android"],
   },
   {
     slug: "pt",
@@ -30390,7 +30436,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "军事模拟改编：从新兵训练到小队作战的真实流程。",
-    projectIds: ["americas-army-rise-of-a-soldier"],
+    projectIds: ["americas-army-rise-of-a-soldier", "americas-army-rise-of-a-sold-aaroas-xberecomp"],
   },
   {
     slug: "moh-rising-sun",
@@ -30572,7 +30618,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#241a2f] via-[#120d18] to-[#060508]",
     blurb: "Wolfenstein 引擎科幻 FPS：在月球基地清理异形。",
-    projectIds: ["blake-stone-planet-strike"],
+    projectIds: ["blake-stone-planet-strike", "blake-stone-planet-strike-bstone"],
   },
   {
     slug: "freestyle-bmx",
@@ -31989,7 +32035,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "侠盗猎车手初代：俯瞰视角的自由犯罪沙盒开山作。",
-    projectIds: ["grand-theft-auto", "grand-theft-auto-sp00nznet", "grand-theft-auto-benglut", "grand-theft-auto-alexbeavs-ps1-ports", "grand-theft-auto-gta1recomp"],
+    projectIds: ["grand-theft-auto", "grand-theft-auto-sp00nznet", "grand-theft-auto-benglut", "grand-theft-auto-alexbeavs-ps1-ports", "grand-theft-auto-gta1recomp", "grand-theft-auto-gta-classic-android"],
   },
   {
     slug: "pod-gold",
@@ -33003,7 +33049,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1f2a1a] via-[#0f150d] to-[#050706]",
     blurb: "游戏王：混沌力量：城之内卡组与决斗规则。",
-    projectIds: ["yugioh-joey-the-passion"],
+    projectIds: ["yugioh-joey-the-passion", "yugioh-joey-the-passion-yu-gi-oh-power-of-chaos-re"],
   },
   {
     slug: "dinopark-tycoon",
@@ -39165,7 +39211,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2001 年发售的动作冒险游戏，最初登陆 Game Boy Advance 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["wario-land-4-zaxaerith", "wario-land-4-gitsnup", "wario-land-4-eddykine", "wario-land-4-niecks90"],
+    projectIds: ["wario-land-4-zaxaerith", "wario-land-4-gitsnup", "wario-land-4-eddykine", "wario-land-4-niecks90", "wario-land-4-wario-land-4-vr"],
   },
   {
     slug: "porsche-challenge",
@@ -39893,7 +39939,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2007 年发售的动作冒险游戏，最初登陆 Nintendo DS 平台；本作通过反编译原生移植方式在 Windows、Linux、macOS 上原生运行。",
-    projectIds: ["hotel-dusk-room-215-usename00"],
+    projectIds: ["hotel-dusk-room-215-usename00", "hotel-dusk-room-215-hotel-dusk-recomp"],
   },
   {
     slug: "fossil-fighters-champions",
@@ -41583,7 +41629,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2000 年发售的动作冒险游戏，最初登陆 PlayStation 2 平台；本作通过静态重编译方式在 Windows、Linux 上原生运行。",
-    projectIds: ["timesplitters-s070808"],
+    projectIds: ["timesplitters-s070808", "timesplitters-dutyfree2000"],
   },
   {
     slug: "tintin-destination-adventure",
@@ -42012,7 +42058,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2001 年发售的角色扮演游戏，最初登陆 Game Boy Advance 平台；本作通过反编译原生移植方式在 macOS 上原生运行。",
-    projectIds: ["zoids-saga-jmacato"],
+    projectIds: ["zoids-saga-jmacato", "zoids-saga-re-zoids-saga"],
   },
   {
     slug: "rise-of-nations-extended-edition",
@@ -42714,7 +42760,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2001 年发售的动作冒险游戏，最初登陆 PlayStation 2 平台；本作通过静态重编译方式在 Linux 上原生运行。",
-    projectIds: ["gitaroo-man-erinxocon"],
+    projectIds: ["gitaroo-man-erinxocon", "gitaroo-man-piko-runtime"],
   },
   {
     slug: "taz-wanted",
@@ -43871,7 +43917,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2017 年发售的动作冒险游戏，最初登陆 PlayStation 4 平台；本作通过反编译原生移植方式在 Windows、Linux、Android 上原生运行。",
-    projectIds: ["sonic-mania-rsdkmodding"],
+    projectIds: ["sonic-mania-rsdkmodding", "sonic-mania-sonicmania-mobile"],
   },
   {
     slug: "max-payne-2",
@@ -45135,6 +45181,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart84,
 
   ...gameDefinitionsPart85,
+
+  ...gameDefinitionsPart86,
 ];
 
 export const games: Game[] = gameDefinitions
