@@ -9023,6 +9023,42 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "KimiKiss",
     description: "《君吻》（KimiKiss）恋爱冒险游戏重编译与原生移植项目汇总。",
   },
+
+  {
+    slug: "mx-offroad-series",
+    name: "MX 越野摩托",
+    description: "Rainbow Studios《MX》越野摩托系列重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "spy-hunter-series",
+    name: "Spy Hunter",
+    description: "Midway《Spy Hunter》特工赛车射击系列重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "battletoads-series",
+    name: "忍者蛙",
+    description: "《忍者蛙》（Battletoads）系列重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "desert-strike-series",
+    name: "Desert Strike",
+    description: "EA《Desert Strike》直升机突击系列重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "flashback-series",
+    name: "Flashback",
+    description: "Delphine《Flashback》电影化平台动作游戏重编译与移植项目汇总。",
+  },
+  {
+    slug: "cricket-series",
+    name: "Cricket",
+    description: "板球（Cricket）体育游戏重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "stray-series",
+    name: "Stray",
+    description: "《Stray》（迷失，猫咪赛博城市冒险）重编译与原生移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
