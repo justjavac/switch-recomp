@@ -3276,6 +3276,12 @@ const recentlyAdded: Record<string, string> = {
   "tiny-toon-adventures-acme-all-stars": "2026-12-26",
   "dungeon-keeper-2": "2026-12-26",
   "pitfall-the-lost-expedition": "2026-12-26",
+
+  "worms-united": "2026-12-26",
+  "mario-plus-rabbids-kingdom-battle": "2026-12-26",
+  "pokemon-battle-revolution": "2026-12-26",
+  "rainbow-islands": "2026-12-26",
+  "astonishia-story": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -11356,6 +11362,74 @@ const gameDefinitionsPart83: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart84: GameDefinition[] = [
+  {
+    slug: "worms-united",
+    titleZh: "百战天虫：联合版",
+    titleEn: "Worms United",
+    series: "百战天虫",
+    year: 1996,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Team17《Worms United》（1995–96 DOS 合集）32 位原程序静态译为 C 配原生 DOS/VGA/SB/CD-ROM 运行时的 Win 与 macOS 64 位版：直读自备 GOG 或 Steam 安装目录，超宽战场视野与高清缩放、CRT 滤镜。",
+    projectIds: ["worms-united-worms-united"],
+  },
+  {
+    slug: "mario-plus-rabbids-kingdom-battle",
+    titleZh: "马力欧+疯兔：王国之战",
+    titleEn: "Mario + Rabbids Kingdom Battle",
+    series: "Mario + Rabbids",
+    year: 2017,
+    console: "Nintendo Switch",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Switch《Mario + Rabbids Kingdom Battle》（1.9.5 版）ARM64 机器码译为 C 在玩家电脑本机编译成原生 x86-64 程序配 Vulkan 1.3：菜单/影片/存读档/探索/战斗可用且 1–4 世界关卡已起步检查，支持 DLSS/FSR/XeSS 与光追选项。",
+    projectIds: ["mario-plus-rabbids-kingdom-b-tacticbunnies"],
+  },
+  {
+    slug: "pokemon-battle-revolution",
+    titleZh: "宝可梦 对战革命",
+    titleEn: "Pokémon Battle Revolution",
+    series: "宝可梦",
+    year: 2007,
+    console: "Nintendo Wii",
+    category: "pokemon",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Wii《宝可梦 对战革命》（欧版 RPBP01 rev.0）PowerPC `main.dol` 在你的电脑本机译为 C 并用 GCC 编译成原生 Win 程序：道馆巨蛋、单双打 2v2、租借/好友战斗通行证与存读档全覆盖，支持 PC 局域网对战与四代 DS 存档导入。",
+    projectIds: ["pokemon-battle-revolution-pbr-pc-port"],
+  },
+  {
+    slug: "rainbow-islands",
+    titleZh: "彩虹岛",
+    titleEn: "Rainbow Islands",
+    series: "Rainbow Islands",
+    year: 1993,
+    console: "Sega Master System",
+    category: "action",
+    icon: Sparkles,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "世嘉 Master System 欧版《Rainbow Islands》（彩虹岛）Z80 代码本机译为 C 并用随包 Zig 编译为原生动态库的 Win/macOS/Linux 版：SHA-1 严格校验、离线构建，提供 2 万帧脚本哈希一致性对照工具。",
+    projectIds: ["rainbow-islands-arcus"],
+  },
+  {
+    slug: "astonishia-story",
+    titleZh: "阿斯托尼西亚物语",
+    titleEn: "Astonishia Story",
+    series: "Astonishia Story",
+    year: 2006,
+    console: "PlayStation Portable",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PSP 美版《Astonishia Story》1.02（ULUS-10083）经 PSPrism 在玩家电脑本机离线静态重编译为原生程序的 Linux 构建器版：自带编译器与依赖，ISO/CSO v1 严格 SHA-256 校验，支持地图缩放与即时存档。",
+    projectIds: ["astonishia-story-astonishia"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -11693,7 +11767,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#102c3a] via-[#08161d] to-[#05080a]",
     blurb: "云海之上的阿尔斯特，少年莱克斯与「天之圣杯」焰相遇，围绕乐园展开宏大的冒险。",
-    projectIds: ["xc2-recomp", "xc2-akshar", "xc2-ns2", "xenoblade-chronicles-2-nyx2sw", "xenoblade-chronicles-2-faisalkindi", "xenoblade-chronicles-2-duck912", "xenoblade-chronicles-2-leitoga", "xenoblade-chronicles-2-wharlewts"],
+    projectIds: ["xc2-recomp", "xc2-akshar", "xc2-ns2", "xenoblade-chronicles-2-nyx2sw", "xenoblade-chronicles-2-faisalkindi", "xenoblade-chronicles-2-duck912", "xenoblade-chronicles-2-leitoga", "xenoblade-chronicles-2-wharlewts", "xenoblade-chronicles-2-xc2-recomp-android"],
   },
   {
     slug: "pokemon-pokopia",
@@ -13071,7 +13145,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#2c1c12] via-[#160e09] to-[#070504]",
     blurb: "Bioware 的黑暗奇幻 CRPG：选择出身、招募同伴、在法环与贵族间周旋，结局随抉择分化。",
-    projectIds: ["dragon-age-origins-recomp", "dao-android-recomp"],
+    projectIds: ["dragon-age-origins-recomp", "dao-android-recomp", "dragon-age-origins-daorecomp"],
   },
   {
     slug: "resident-evil-4",
@@ -15905,7 +15979,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#1a2014] via-[#0d100a] to-[#050604]",
     blurb: "以浣熊市普通市民为主角的联机生存恐怖，八名角色各有专长，需合作在疫情中逃生。",
-    projectIds: ["re-outbreak-recomp", "open-outbreak-pc", "resident-evil-outbreak-sp00nznet"],
+    projectIds: ["re-outbreak-recomp", "open-outbreak-pc", "resident-evil-outbreak-sp00nznet", "resident-evil-outbreak-reo"],
   },
   {
     slug: "ffcc-echoes-of-time",
@@ -45011,6 +45085,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart82,
 
   ...gameDefinitionsPart83,
+
+  ...gameDefinitionsPart84,
 ];
 
 export const games: Game[] = gameDefinitions

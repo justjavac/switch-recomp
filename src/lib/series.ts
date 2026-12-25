@@ -9300,6 +9300,22 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Dungeon Keeper",
     description: "Bullfrog 经典策略《Dungeon Keeper》（地下城守护者）系列游戏的原生重编译与移植项目汇总。",
   },
+
+  {
+    slug: "mario-plus-rabbids",
+    name: "Mario + Rabbids",
+    description: "育碧与任天堂合作战术游戏《Mario + Rabbids》（马力欧+疯兔）系列的原生移植与静态重编译项目汇总。",
+  },
+  {
+    slug: "rainbow-islands",
+    name: "Rainbow Islands",
+    description: "Taito《Rainbow Islands》（彩虹岛）系列游戏的原生重编译与移植项目汇总。",
+  },
+  {
+    slug: "astonishia-story",
+    name: "Astonishia Story",
+    description: "Sonnori 经典 RPG《Astonishia Story》（阿斯托尼西亚物语）各版本的原生移植与静态重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

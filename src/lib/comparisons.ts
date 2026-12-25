@@ -7004,4 +7004,8 @@ export const projectNotes: Record<string, string> = {
   "final-fantasy-viii-memoria-ff8": "可玩：FFVIII 徽章 playable（基线英文 Steam 2013 Win x64），独立 C# 引擎读你自备安装目录数据（非重编译）；Remastered 与 FFVII 支持仍实验性",
   "echoes-of-wisdom-trirod": "测试版：承接已在库 EoWRecomp/LAS Recomp 链的延续仓库，纯工具包在本机 Build Game 编译代码与着色器；支持 1.0.0 与已测 1.1.0 更新，多处游戏内修复实测",
   "civilization-civ64": "可玩：1992 Win3.1 版文明重编译为原生 64 位程序，免 DOSBox/Wine/虚拟机；整局从字幕玩到结局可玩，须严格哈希 civ.exe，可切自备 DOS/Amiga 等画风",
+
+  "dragon-age-origins-daorecomp": "测试版：已在库 WhiteRecomp 同作者 XRC 重编译体系，本机 Clang 编译并手写替代全部 DLL；已实测达尔精灵起源与精灵遗迹战斗存读档，须自备 v1.05",
+  "xenoblade-chronicles-2-xc2-recomp-android": "测试版：已在库 AksharDP/xc2-recomp 的安卓移植分支，ARM64 静态译 C 用 NDK 原生编译；适配 8GB 统一内存掌机、Turnip 与 60 帧步进，须自备 NSP 本机构建",
+  "resident-evil-outbreak-reo": "实验性（alpha.2）：PS2Recomp 将你的美版 v2.00 ISO 本机重编译为原生 C++；Linux 实测达玩法与三种视角，但完整通关/存档/联机在 Linux 未验证",
 };
