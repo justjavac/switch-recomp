@@ -7129,4 +7129,7 @@ export const projectNotes: Record<string, string> = {
   "warcraft-ii-wargus": "基于 Stratagus 引擎的 Warcraft II 开源移植数据与启动器，官方 Windows 安装器内置引擎和 wartool 数据提取工具；玩法带轻微星际化改良",
   "jazz-jackrabbit-openjazz": "始于 2005 年的 GPL-2.0+ 经典《爵士兔》初代引擎重实现（438 星），支持共享版、CD 全集与多个圣诞版；注意它不兼容 Jazz Jackrabbit 2 数据",
   "tomba-tombi-decomp": "三个零售版本代码全部字节级配对成功的反编译（GCC+maspsx）及同源码原生移植，支持宽屏、144fps、9 国语言与 Steam 特别版替换运行",
+
+  "total-annihilation-nanolathe": "与库内 C++ 版 Open Annihilation 不同的另一条技术路线：用 Go 从零重写的 TA 引擎，战役/遭遇战/生存/联机官方称大体完整但仍标 beta；支持三套规则预设与现代 GPU 渲染器",
+  "simcity-2000-opensc2k": "用 Rust 写原生模拟/格式/渲染/音频库加 Godot 4.7 界面的《模拟城市2000》独立重实现（MIT），支持地图扩至 4096 格与导入多版本原版文件；v0.4.0 说明自动化测试未覆盖全平台完整游玩",
 };

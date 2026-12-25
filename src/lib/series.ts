@@ -9670,6 +9670,27 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "The Elder Scrolls",
     description: "Bethesda Softworks《上古卷轴》（The Elder Scrolls）系列的引擎重实现与原生移植项目。",
   },
+
+  {
+    slug: "ambermoon",
+    name: "Ambermoon",
+    description: "Thalion 1993 年经典奇幻 CRPG《Ambermoon》（琥珀之月）的开源重实现与现代移植项目。",
+  },
+  {
+    slug: "gothic",
+    name: "Gothic",
+    description: "Piranha Bytes《哥特王朝》（Gothic）系列角色扮演游戏的开源引擎重实现项目。",
+  },
+  {
+    slug: "victoria",
+    name: "Victoria",
+    description: "Paradox Development Studio《维多利亚》（Victoria）系列历史大战略游戏的引擎重实现与移植项目。",
+  },
+  {
+    slug: "zeus",
+    name: "Zeus",
+    description: "Impressions Games 古希腊题材城市建造经营游戏《宙斯：众神之王》（含资料片《波塞冬》）的开源引擎重实现项目。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

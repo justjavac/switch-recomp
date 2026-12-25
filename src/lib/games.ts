@@ -3397,6 +3397,12 @@ const recentlyAdded: Record<string, string> = {
   "magic-the-gathering-1997": "2026-12-26",
   "cry-of-fear": "2026-12-26",
   "the-elder-scrolls-arena": "2026-12-26",
+
+  "yuris-revenge": "2026-12-26",
+  "ambermoon": "2026-12-26",
+  "gothic-ii-night-of-the-raven": "2026-12-26",
+  "victoria-ii": "2026-12-26",
+  "zeus-master-of-olympus": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -12738,7 +12744,7 @@ const gameDefinitionsPart93: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Chris Taylor 领衔 Cavedog 于 1997 年打造的科幻即时战略神作，Arm 与 Core 两大阵营在数十颗星球上争夺金属与能量，以真实弹道、地形高度与庞大兵团会战著称。",
-    projectIds: ["total-annihilation-open-annihilation"],
+    projectIds: ["total-annihilation-open-annihilation", "total-annihilation-nanolathe"],
   },
   {
     slug: "chasm-the-rift",
@@ -12937,6 +12943,74 @@ const gameDefinitionsPart94: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Bethesda 于 1994 年在 MS-DOS 上推出的《上古卷轴》系列开山之作，以广袤的泰姆瑞尔大陆自由探索、地牢冒险与角色扮演开创第一人称开放世界 RPG 先河。",
     projectIds: ["the-elder-scrolls-arena-opentesarena"],
+  },
+];
+
+const gameDefinitionsPart95: GameDefinition[] = [
+  {
+    slug: "yuris-revenge",
+    titleZh: "红色警戒2：尤里的复仇",
+    titleEn: "Command & Conquer: Red Alert 2: Yuri's Revenge",
+    series: "命令与征服",
+    year: 2001,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Crown,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Westwood 于 2001 年推出的《红色警戒 2》资料片（与库内 RA2 本篇页区分），新增尤里心灵控制阵营、全面超级武器对抗与更疯狂的未来科技单位。",
+    projectIds: ["yuris-revenge-vera20k"],
+  },
+  {
+    slug: "ambermoon",
+    titleZh: "琥珀之月（Ambermoon）",
+    titleEn: "Ambermoon",
+    series: "Ambermoon",
+    year: 1993,
+    console: "Windows / Mac",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "德国 Thalion 于 1993 年在 Amiga 上推出的经典第一人称地牢与俯视世界混合视角奇幻 RPG（被誉为德国《魔法门》），讲述主角穿越魔法大陆对抗黑暗势力、揭开世界谜团的故事。",
+    projectIds: ["ambermoon-ambermoon-net"],
+  },
+  {
+    slug: "gothic-ii-night-of-the-raven",
+    titleZh: "哥特王朝2：夜之鸦",
+    titleEn: "Gothic II: Night of the Raven",
+    series: "Gothic",
+    year: 2003,
+    console: "Windows / Mac",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Piranha Bytes 于 2003 年为 Gothic II 推出的重磅资料片《夜之鸦》（Night of the Raven，与本体共同构成完整的科尔里纳斯岛冒险，库内此前没有 Gothic II 相关页面），新增神秘大陆与盗贼公会剧情。",
+    projectIds: ["gothic-ii-night-of-the-raven-opengothic"],
+  },
+  {
+    slug: "victoria-ii",
+    titleZh: "维多利亚2",
+    titleEn: "Victoria II",
+    series: "Victoria",
+    year: 2010,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Crown,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Paradox 于 2010 年推出的 19 世纪历史大战略游戏，从 1836 年到 1936 年精细模拟全球人口（Pop）、工业化、意识形态政党斗争与外交列强博弈（库内此前没有维多利亚2页面）。",
+    projectIds: ["victoria-ii-project-alice"],
+  },
+  {
+    slug: "zeus-master-of-olympus",
+    titleZh: "宙斯：众神之王",
+    titleEn: "Zeus: Master of Olympus",
+    series: "Zeus",
+    year: 2000,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Crown,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Impressions Games 于 2000 年推出的古希腊神话城市建造经典（《凯撒大帝》《法老》同团队作品），建设希腊城邦、供奉宙斯等奥林匹斯诸神、抵御海怪与外敌入侵，含资料片《波塞冬：亚特兰蒂斯之主》。",
+    projectIds: ["zeus-master-of-olympus-ezeus"],
   },
 ];
 
@@ -33570,7 +33644,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "模拟城市 2000：等距视角的城市规划经典。",
-    projectIds: ["simcity-2000", "simcity-2000-thomasbruninx"],
+    projectIds: ["simcity-2000", "simcity-2000-thomasbruninx", "simcity-2000-opensc2k"],
   },
   {
     slug: "doom-snes",
@@ -46617,6 +46691,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart93,
 
   ...gameDefinitionsPart94,
+
+  ...gameDefinitionsPart95,
 ];
 
 export const games: Game[] = gameDefinitions
