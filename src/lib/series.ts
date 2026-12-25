@@ -9059,6 +9059,67 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Stray",
     description: "《Stray》（迷失，猫咪赛博城市冒险）重编译与原生移植项目汇总。",
   },
+
+  {
+    slug: "pitfall-series",
+    name: "Pitfall",
+    description: "《Pitfall!》（陷阱历险 / 玛雅大冒险）系列重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "operation-flashpoint-series",
+    name: "Operation Flashpoint",
+    description: "Bohemia Interactive《闪点行动》（Operation Flashpoint）军事模拟射击系列移植项目汇总。",
+  },
+  {
+    slug: "drift-out-series",
+    name: "Drift Out",
+    description: "Visco《Drift Out》系列街机拉力赛车重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "microsoft-space-sim-series",
+    name: "Microsoft Space Simulator",
+    description: "Microsoft / Bruce Artwick《Space Simulator》太空飞行模拟移植项目汇总。",
+  },
+  {
+    slug: "hitman-series",
+    name: "杀手",
+    description: "IO Interactive《Hitman》（杀手）系列重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "mewgenics-series",
+    name: "Mewgenics",
+    description: "《Mewgenics》猫咪策略 RPG 重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "rainbow-six-series",
+    name: "彩虹六号",
+    description: "Tom Clancy's Rainbow Six（彩虹六号）系列重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "delta-force-series",
+    name: "三角洲部队",
+    description: "NovaLogic《Delta Force》（三角洲部队）系列重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "homeworld-series",
+    name: "Homeworld",
+    description: "Relic / Gearbox《Homeworld》（家园）即时战略系列重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "raiden-trad-series",
+    name: "Raiden Trad",
+    description: "SNES《Raiden Trad》（雷电 Trad）重编译与重制移植项目汇总。",
+  },
+  {
+    slug: "alex-kidd-series",
+    name: "Alex Kidd",
+    description: "Sega《Alex Kidd》系列重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "the-thing-series",
+    name: "The Thing",
+    description: "《The Thing》（怪形）改编恐怖射击游戏重编译与原生移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
