@@ -6996,4 +6996,12 @@ export const projectNotes: Record<string, string> = {
   "super-mario-3d-world-3dnew-world": "测试版：Switch 版 1.0.0/1.2.2 代码首次设置在 PC 本机静态重编译（LAS/PrimeRecomp 系）配 Vulkan，支持四人本地/在线合作与宽屏；安卓作者标实验性故只列桌面三平台",
   "super-mario-galaxy-2-supernova2": "测试版（v0.0.3）：Switch 版银河 2（1.2.0/1.4.0）代码本机重编译配 Vulkan，支持高帧插值、免体感指针与本地/RA 成就；须自备解包 exefs/romfs",
   "super-mario-all-stars-super-mario-all-stars-wii": "测试版：Wii 25 周年合辑（欧版 SVMP01）PowerPC 译 C 本机编译；明确实测初代 1-1 在 Win 与 Linux mini PC 稳定 50 fps，其余作品未完整测，须自备镜像编译",
+
+  "gran-turismo-4-gt4-revisited": "可玩：C++ 引擎重写物理/AI/赛制（非机器码重编译），直读你自备各版本 ISO/CHD 中的车辆赛道与菜单媒体；物理与 PS2 子程序及驾照演示纪录核对，支持 6 人在线对战、PS2 记忆卡导入导出与宽屏高帧率",
+  "nfs-underground-2-overbright": "测试版：Rust+wgpu 重写引擎，只读你自备 PC 1.2 版数据文件（不运行也不读取 SPEED2.EXE）；生涯/全赛制/自由漫游/改装与结局内容齐全，支持 4K 宽屏与可选 VR/联机",
+  "tears-of-the-kingdom-ultra-instinct-tears": "测试版：已在库 kuraeow/ultratears 的增强独立仓库，330 项设置、60–165 帧、DLSS/FSR/HDR 与 200+ 测试；须自备 1.4.3 dump 本机编译约半小时，仅 Windows",
+  "condemned-2-condemned-2-bloodshot-bloo": "测试版：Xbox360XEXRecomp 增强分支加键鼠与便携启动器；Prepare game 从你自备 ISO/解包盘与 TU 本机生成代码；作者注明完整战役通关与广泛硬件测试未完成",
+  "final-fantasy-viii-memoria-ff8": "可玩：FFVIII 徽章 playable（基线英文 Steam 2013 Win x64），独立 C# 引擎读你自备安装目录数据（非重编译）；Remastered 与 FFVII 支持仍实验性",
+  "echoes-of-wisdom-trirod": "测试版：承接已在库 EoWRecomp/LAS Recomp 链的延续仓库，纯工具包在本机 Build Game 编译代码与着色器；支持 1.0.0 与已测 1.1.0 更新，多处游戏内修复实测",
+  "civilization-civ64": "可玩：1992 Win3.1 版文明重编译为原生 64 位程序，免 DOSBox/Wine/虚拟机；整局从字幕玩到结局可玩，须严格哈希 civ.exe，可切自备 DOS/Amiga 等画风",
 };

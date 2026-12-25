@@ -3271,6 +3271,11 @@ const recentlyAdded: Record<string, string> = {
   "star-wars-episode-i-battle-for-naboo": "2026-12-26",
   "mario-power-tennis": "2026-12-26",
   "samurai-shodown-v-perfect": "2026-12-26",
+
+  "phantasy-star": "2026-12-26",
+  "tiny-toon-adventures-acme-all-stars": "2026-12-26",
+  "dungeon-keeper-2": "2026-12-26",
+  "pitfall-the-lost-expedition": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -11296,6 +11301,61 @@ const gameDefinitionsPart82: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart83: GameDefinition[] = [
+  {
+    slug: "phantasy-star",
+    titleZh: "梦幻之星",
+    titleEn: "Phantasy Star",
+    series: "梦幻之星",
+    year: 1987,
+    console: "Sega Master System",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "世嘉 Master System 初代《Phantasy Star》（1987）纯 C++ 重写引擎原生移植：运行时不含 Z80 解释器，ROM 仅作贴图地图文字音乐数据源；全流程英/葡可通关，支持宽屏、跨平台通用存档与多语言脚本。",
+    projectIds: ["phantasy-star-psmodern"],
+  },
+  {
+    slug: "tiny-toon-adventures-acme-all-stars",
+    titleZh: "兔八哥历险：ACME 全明星",
+    titleEn: "Tiny Toon Adventures: ACME All-Stars",
+    series: "Tiny Toon Adventures",
+    year: 1994,
+    console: "Sega Genesis",
+    category: "action",
+    icon: Star,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Konami 1994 年 Mega Drive 游戏《Tiny Toon Adventures: ACME All-Stars》68000 代码 AOT 静态译为 C 配手写硬件运行时：故事与全部独立模式已通关验证无崩溃，发行包在你本机首次 20–30 秒编译你的 ROM。",
+    projectIds: ["tiny-toon-adventures-acme-al-tiny-toon-acme-all-stars-n"],
+  },
+  {
+    slug: "dungeon-keeper-2",
+    titleZh: "地下城守护者 2",
+    titleEn: "Dungeon Keeper 2",
+    series: "Dungeon Keeper",
+    year: 1999,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Crown,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Bullfrog 1999 年《Dungeon Keeper 2》`DKII.EXE` 经 Rust 重编译器在玩家本机从 x86-32 提升为 C11 并编译为原生程序：启动器自动找 Steam/GOG 版一键准备，支持 Vulkan/OpenGL、宽屏与手柄附身模式。",
+    projectIds: ["dungeon-keeper-2-dk2-recomp"],
+  },
+  {
+    slug: "pitfall-the-lost-expedition",
+    titleZh: "Pitfall：迷失远征",
+    titleEn: "Pitfall: The Lost Expedition",
+    series: "Pitfall",
+    year: 2004,
+    console: "Xbox",
+    category: "action",
+    icon: Mountain,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "2004 年 Xbox 版《Pitfall: The Lost Expedition》游戏代码本机译为 C 编译原生运行（Vulkan/D3D12/Metal）：四个区版盘哈希识别并全代码段翻译，Win/Linux/macOS Apple Silicon 三端运行，作者路线图逐项标明已测与未测边界。",
+    projectIds: ["pitfall-the-lost-expedition-the-found-expedition"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -11334,7 +11394,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#2a2410] via-[#15130a] to-[#070706]",
     blurb: "《旷野之息》续作，加入究极手组装、倒转乾坤与天空群岛，把自由解谜推到新的高度。",
-    projectIds: ["totk-pc", "ultra-tears", "mac-native-games", "totk-weeping", "totk-droid", "totk-mobile", "totk-ios", "totk-linux", "totk-android", "totk-vulkan-pc", "tears-of-the-kingdom-ihaideez", "tears-of-the-kingdom-dittobyte", "tears-of-the-kingdom-multiplayermods", "tears-of-the-kingdom-totk-sw2-recomp", "tears-of-the-kingdom-totkdroid", "tears-of-the-kingdom-horimist", "tears-of-the-kingdom-tearsofthekingdomios"],
+    projectIds: ["totk-pc", "ultra-tears", "mac-native-games", "totk-weeping", "totk-droid", "totk-mobile", "totk-ios", "totk-linux", "totk-android", "totk-vulkan-pc", "tears-of-the-kingdom-ihaideez", "tears-of-the-kingdom-dittobyte", "tears-of-the-kingdom-multiplayermods", "tears-of-the-kingdom-totk-sw2-recomp", "tears-of-the-kingdom-totkdroid", "tears-of-the-kingdom-horimist", "tears-of-the-kingdom-tearsofthekingdomios", "tears-of-the-kingdom-ultra-instinct-tears"],
   },
   {
     slug: "super-mario-odyssey",
@@ -11672,7 +11732,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#2a1b3a] via-[#150d1d] to-[#070508]",
     blurb: "系列首次以塞尔达公主为主角：她借助「复制」能力造出物体与怪物，在没有林克的海拉鲁寻找真相。",
-    projectIds: ["eow-recomp", "retri-recomp"],
+    projectIds: ["eow-recomp", "retri-recomp", "echoes-of-wisdom-trirod"],
   },
   {
     slug: "mario-kart-world",
@@ -14818,7 +14878,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#101a2a] via-[#080f18] to-[#04060a]",
     blurb: "开放城市改装竞速，以街头赛事与深度车辆定制为核心。",
-    projectIds: ["nfsu2-recomp", "nfsu2-mac", "nfsu2-android-alt", "nfs-underground-2-th0mk", "nfs-underground-2-bastigamer128", "nfs-underground-2-sanyokkua", "nfs-underground-2-leonardo-ferioli", "nfs-underground-2-satriaranggaj", "nfs-underground-2-sasky828373", "nfs-underground-2-chaiwatsuksri2525-png", "nfs-underground-2-skin4ik123", "nfs-underground-2-chaiwatsuksri2525-png-2", "nfs-underground-2-daniiichan", "nfs-underground-2-lelios", "nfs-underground-2-mininxd", "nfs-underground-2-elmnt22", "nfs-underground-2-gangg111", "nfs-underground-2-icleyvin", "nfs-underground-2-haltcortez", "nfs-underground-2-undrgnd2", "nfs-underground-2-tebwritescode", "nfs-underground-2-keduzbyte", "nfs-underground-2-manuelpllull", "nfs-underground-2-nfsu2-linux", "nfs-underground-2-nfsu2-sw"],
+    projectIds: ["nfsu2-recomp", "nfsu2-mac", "nfsu2-android-alt", "nfs-underground-2-th0mk", "nfs-underground-2-bastigamer128", "nfs-underground-2-sanyokkua", "nfs-underground-2-leonardo-ferioli", "nfs-underground-2-satriaranggaj", "nfs-underground-2-sasky828373", "nfs-underground-2-chaiwatsuksri2525-png", "nfs-underground-2-skin4ik123", "nfs-underground-2-chaiwatsuksri2525-png-2", "nfs-underground-2-daniiichan", "nfs-underground-2-lelios", "nfs-underground-2-mininxd", "nfs-underground-2-elmnt22", "nfs-underground-2-gangg111", "nfs-underground-2-icleyvin", "nfs-underground-2-haltcortez", "nfs-underground-2-undrgnd2", "nfs-underground-2-tebwritescode", "nfs-underground-2-keduzbyte", "nfs-underground-2-manuelpllull", "nfs-underground-2-nfsu2-linux", "nfs-underground-2-nfsu2-sw", "nfs-underground-2-overbright"],
   },
   {
     slug: "bomberman-64-second-attack",
@@ -15910,7 +15970,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#101c2a] via-[#08101a] to-[#05070a]",
     blurb: "以佣兵学园与魔女战争为背景，采用 Junction 抽取与 G.F. 系统，配以王菲演唱的主题曲。",
-    projectIds: ["ff8-recomp-android", "ff8-lionheart", "final-fantasy-viii-alexbeavs-ps1-ports", "final-fantasy-viii-marusame00", "final-fantasy-viii-vs-sr-dev", "final-fantasy-viii-aitorcachero"],
+    projectIds: ["ff8-recomp-android", "ff8-lionheart", "final-fantasy-viii-alexbeavs-ps1-ports", "final-fantasy-viii-marusame00", "final-fantasy-viii-vs-sr-dev", "final-fantasy-viii-aitorcachero", "final-fantasy-viii-memoria-ff8"],
   },
   {
     slug: "devil-may-cry-3",
@@ -18484,7 +18544,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#140c0c] via-[#0a0606] to-[#040202]",
     blurb: "近战为主的惊悚动作续作，加入犯罪现场取证与连环杀手主线。",
-    projectIds: ["condemned2-recomp", "condemned-2-sbreland18", "condemned-2-tefmeister"],
+    projectIds: ["condemned2-recomp", "condemned-2-sbreland18", "condemned-2-tefmeister", "condemned-2-condemned-2-bloodshot-bloo"],
   },
   {
     slug: "donkey-kong-country",
@@ -19641,7 +19701,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "PS2 版重编译，面向手机构建。",
-    projectIds: ["gran-turismo-4", "gt4-regpu", "gt4-open-native", "gran-turismo-4-moesuito", "gran-turismo-4-gustavocanepa", "gran-turismo-4-gustavocanepa-2", "gran-turismo-4-f1natik", "gran-turismo-4-rangganugraha043-design"],
+    projectIds: ["gran-turismo-4", "gt4-regpu", "gt4-open-native", "gran-turismo-4-moesuito", "gran-turismo-4-gustavocanepa", "gran-turismo-4-gustavocanepa-2", "gran-turismo-4-f1natik", "gran-turismo-4-rangganugraha043-design", "gran-turismo-4-gt4-revisited"],
   },
   {
     slug: "ninja-blade",
@@ -30522,7 +30582,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "文明系列原点：从部落到太空的回合制帝国经营。",
-    projectIds: ["civilization", "civilization-sp00nznet", "civilization-junior-jones"],
+    projectIds: ["civilization", "civilization-sp00nznet", "civilization-junior-jones", "civilization-civ64"],
   },
   {
     slug: "xcom-ufo-defense",
@@ -44949,6 +45009,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart81,
 
   ...gameDefinitionsPart82,
+
+  ...gameDefinitionsPart83,
 ];
 
 export const games: Game[] = gameDefinitions

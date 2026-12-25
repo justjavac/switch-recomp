@@ -9289,6 +9289,17 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Deus Ex",
     description: "Ion Storm《Deus Ex》（杀出重围，2000）系列游戏的原生重实现、移植与静态重编译项目汇总。",
   },
+
+  {
+    slug: "tiny-toon-adventures",
+    name: "Tiny Toon Adventures",
+    description: "Konami《Tiny Toon Adventures》（兔八哥历险）系列游戏的原生移植与静态重编译项目汇总。",
+  },
+  {
+    slug: "dungeon-keeper",
+    name: "Dungeon Keeper",
+    description: "Bullfrog 经典策略《Dungeon Keeper》（地下城守护者）系列游戏的原生重编译与移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
