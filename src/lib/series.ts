@@ -8631,6 +8631,37 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Jeanne d'Arc",
     description: "Jeanne d'Arc相关游戏的原生移植与开源重实现项目汇总。",
   },
+
+  {
+    slug: "greg-hastings-series",
+    name: "Greg Hastings",
+    description: "Greg Hastings相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "gumshoe-series",
+    name: "Gumshoe",
+    description: "Gumshoe相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "mega-man-battle-network",
+    name: "Mega Man Battle Network",
+    description: "Mega Man Battle Network相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "rollercoaster-world-series",
+    name: "RollerCoaster World",
+    description: "RollerCoaster World相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "g-nome-series",
+    name: "G-Nome",
+    description: "G-Nome相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "tsumu-light-series",
+    name: "Tsumu Light",
+    description: "Tsumu Light相关游戏的原生移植与开源重实现项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
