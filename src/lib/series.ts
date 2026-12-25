@@ -9002,6 +9002,27 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "幽游白书",
     description: "《幽游白书》（Yu Yu Hakusho）改编游戏重编译与原生移植项目汇总。",
   },
+
+  {
+    slug: "boom-boom-rocket-series",
+    name: "Boom Boom Rocket",
+    description: "Xbox Live Arcade 音乐节奏烟花游戏《Boom Boom Rocket》重编译与移植项目汇总。",
+  },
+  {
+    slug: "swat-series",
+    name: "SWAT",
+    description: "《SWAT》特警战术射击系列重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "centurion-series",
+    name: "Centurion",
+    description: "DOS 经典战略游戏《Centurion: Defender of Rome》移植项目汇总。",
+  },
+  {
+    slug: "kimikiss-series",
+    name: "KimiKiss",
+    description: "《君吻》（KimiKiss）恋爱冒险游戏重编译与原生移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

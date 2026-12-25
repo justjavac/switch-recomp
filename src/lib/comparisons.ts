@@ -6864,4 +6864,14 @@ export const projectNotes: Record<string, string> = {
   "fight-night-round-3-fightnight3ios": "测试版：ios，需自备原版游戏文件",
   "fight-night-champion-fightnightround4-android-p": "实验性：android，需自备原版游戏文件",
   "nfs-carbon-nfsc-ios": "实验性：ios，需自备原版游戏文件",
+
+  "ssf2t-dos-remastered-ssf2t-linux-port": "测试版：linux，需自备原版游戏文件",
+  "zelda-ii-the-adventure-of-li-zelda-2-recomp": "测试版：macos，需自备原版游戏文件",
+  "breath-of-the-wild-sheikah-recomp": "测试版：windows，需自备原版游戏文件",
+  "final-fantasy-vi-finalfantasyvisnesrecomp": "测试版：windows，需自备原版游戏文件",
+  "super-mario-galaxy-smgwiirecomp": "实验性：windows，需自备原版游戏文件",
+  "mario-kart-wii-mkwwiirecomp": "实验性：windows，需自备原版游戏文件",
+  "rayman-origins-rowiirecomp": "实验性：windows，需自备原版游戏文件",
+  "new-super-mario-bros-wii-nsmbwwiirecomp": "实验性：windows，需自备原版游戏文件",
+  "bully-bullywiirecomp": "实验性：windows，需自备原版游戏文件",
 };
