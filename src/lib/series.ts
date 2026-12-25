@@ -9425,6 +9425,82 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Fate/stay night",
     description: "TYPE-MOON 经典视觉小说《Fate/stay night》2024 年《Fate/stay night REMASTERED》高清重制版的开源引擎重实现与原生移植项目汇总。",
   },
+
+  {
+    slug: "seiken-densetsu",
+    name: "圣剑传说",
+    description: "Square（现 Square Enix）圣剑传说（Seiken Densetsu / Mana）系列作品的原生重编译与无模拟重制项目汇总。",
+  },
+  {
+    slug: "onechanbara",
+    name: "Onechanbara",
+    description: "Tamsoft / D3 Publisher 美少女僵尸斩击动作系列《Onechanbara》（御姐玫瑰）的原生重编译与移植项目汇总。",
+  },
+  {
+    slug: "covert-action",
+    name: "Covert Action",
+    description: "MicroProse / Sid Meier 1990 年间谍题材策略动作游戏《Covert Action》的原生引擎重写与忠实重实现项目汇总。",
+  },
+  {
+    slug: "wizards-and-warriors",
+    name: "Wizards & Warriors",
+    description: "D.W. Bradley / Heuristic Park 2000 年第一人称小队角色扮演《Wizards & Warriors》（巫师与战士）的原生重写项目汇总。",
+  },
+  {
+    slug: "beyond-oasis",
+    name: "Beyond Oasis",
+    description: "Sega / Ancient 1994 年 Mega Drive / Genesis 动作角色扮演《Beyond Oasis》（欧版名 The Story of Thor）的原生重编译项目汇总。",
+  },
+  {
+    slug: "street-rod",
+    name: "Street Rod",
+    description: "California Dreams 1989 年 DOS 街头改装赛车《Street Rod》及其数据盘的原生重实现项目汇总。",
+  },
+  {
+    slug: "kether",
+    name: "Kether",
+    description: "Infogrames 1993 年 Philips CD-i 奇幻迷宫射击冒险《Kether》的静态重编译项目汇总。",
+  },
+  {
+    slug: "mutant-rampage",
+    name: "Mutant Rampage",
+    description: "Animation Magic 在 Philips CD-i 推出的街机风格清版动作格斗《Mutant Rampage: Bodyslam》的重编译项目汇总。",
+  },
+  {
+    slug: "the-7th-guest",
+    name: "The 7th Guest",
+    description: "Trilobyte 经典全动态影像解谜游戏《The 7th Guest》（第七位访客）各主机平台版本的原生重编译项目汇总。",
+  },
+  {
+    slug: "alien-gate",
+    name: "Alien Gate",
+    description: "SPC Vision 1993 年 Philips CD-i 太空射击游戏《Alien Gate》的原生重编译项目汇总。",
+  },
+  {
+    slug: "christmas-crisis",
+    name: "Christmas Crisis",
+    description: "Philips 1995 年 CD-i 圣诞题材街机动作游戏《Christmas Crisis》的原生重编译项目汇总。",
+  },
+  {
+    slug: "thunder-in-paradise",
+    name: "Thunder in Paradise",
+    description: "Schwartz Bonnan / Philips 1995 年 CD-i 互动影视与轨道射击游戏《Thunder in Paradise》的原生重编译项目汇总。",
+  },
+  {
+    slug: "voyeur",
+    name: "Voyeur",
+    description: "Philips POV 1993 年 CD-i 悬疑冒险游戏《Voyeur》（初代，非 Voyeur II）的原生重编译项目汇总。",
+  },
+  {
+    slug: "wacky-world-of-miniature-golf",
+    name: "Wacky World of Miniature Golf",
+    description: "Philips Sidewalk Studio 1993 年 CD-i 迷你高尔夫游戏《The Wacky World of Miniature Golf with Eugene Levy》的原生重编译项目汇总。",
+  },
+  {
+    slug: "zombie-dinos",
+    name: "Zombie Dinos",
+    description: "Philips POV 1992 年 CD-i 奇幻冒险游戏《Zombie Dinos from Planet Zeltoid》的原生重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

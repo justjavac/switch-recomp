@@ -7101,4 +7101,13 @@ export const projectNotes: Record<string, string> = {
   "aladdin-snes-aladdinsvhc": "可玩：全代码反编译成普通类型化 C 例程跑在自研无 CPU/PPU/DMA 模拟的原生引擎 nativeshvc 上（GPU 绘制），Aladdin Builder 读你美版 ROM 本地生成数据后独立运行，已通关实测",
   "test-drive-iii-test-drive-3-sdl3": "可玩：MIT 逐函数逆向用 C 重写（非模拟器），VGA 320×200 下标题/菜单/全部 5 车/2 条赛道全路段/警车/回放完整可玩，读你自备 TDIII.EXE 与 DAT 数据目录",
   "street-rod-2-streetrod2-enhanced": "可玩：MIT C/SDL3 原生移植（菜单/车库/规则忠于原作，非模拟器），自带原版模式一键切换，读你自备 SR.EXE 与 LIB/SR2_DATA 目录文件",
+
+  "disneys-atlantis-the-lost-em-atlantis-resurfaced": "测试版：美版 SCUS-94636 与欧版 SCES-03533 共用一个纯 C++ 程序（最终不含 psxrecomp 代码），自写 Vulkan 1.3 渲染与影片音频播放，14 关可跑、记忆卡互通；未人工全程通关",
+  "sneak-king-whopping-recompilation-col": "可玩（Xbox 360 版）：ReXGlue v0.12.0 重编译，Win DX12 与 Linux 原生 Vulkan，720p–4K、30–240fps 变速不变速、免着色器卡顿；需 Xbox 360 盘",
+  "the-suffering-ties-that-bind-the-suffering-ties-that-bi": "测试版：初代 Xbox 版在你的 PC 上本机重编译，加双人同屏全宽分屏合作（不支持在线联机）；zip 内置 LLVM 编译器免装 VS，严格核对 default.xbe 哈希，可选本地生成高清纹理与声音修复",
+  "vs-super-mario-bros-vs-super-mario-bros-ps5": "可玩：街机 6502 全 PRG 静态重编译，与解释器共 120,000 帧比对零差异零回退；支持 iNES 与 MAME suprmrio、DIP 面板与可选 All-Stars 画面",
+  "jetstrike-jetstrike-enhanced": "测试版：JetStrike DOS CD 版在作者 jetstrike-sdl3 忠实 C 移植之上的宽视野增强版（默认 640×360，原版视野仍逐像素一致），SDL3 原生非模拟，启动器可抓 14 条 CD 音轨",
+  "axelay-axelay-recomp-co-op": "测试版：SNES《Axelay》美版在你的电脑本机重编译为原生 Windows 版并加双人合作（共享生命池、中途加入、4 种镜头），启动器自带编译器现场构建；严格校验 CRC32 F812B533",
+  "quantum-redshift-quantum-redshift": "实验性：初代 Xbox 版用 XBE Recomp 重编译至 Win D3D12/XAudio2，实测进入比赛但兼容性仍在完善；需自备 default.xbe 与 SDK 本地生成代码",
+  "soul-blazer-quintet-recomp": "测试版（候选发布版）：打包增强 Soul Blazer 等三款 Quintet SNES 移植（本页对应 Soul Blazer 程序包），加宽屏、即时存档/回溯、MSU-1 音轨与摇杆/崩溃修复；需自备美版 ROM",
 };
