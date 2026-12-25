@@ -8252,6 +8252,87 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "JOJO 的奇妙冒险",
     description: "JOJO 的奇妙冒险相关游戏的原生移植与开源重实现项目汇总。",
   },
+
+  {
+    slug: "knights-contract",
+    name: "Knights Contract",
+    description: "Knights Contract相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "wasteland",
+    name: "废土",
+    description: "废土相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "lunar-franchise",
+    name: "Lunar",
+    description: "Lunar相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "asterix-obelix",
+    name: "Asterix & Obelix",
+    description: "Asterix & Obelix相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "mx-vs-atv",
+    name: "MX vs. ATV",
+    description: "MX vs. ATV相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "toca",
+    name: "TOCA",
+    description: "TOCA相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "lost",
+    name: "Lost",
+    description: "Lost相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "happy-wars",
+    name: "Happy Wars",
+    description: "Happy Wars相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "uncharted-waters",
+    name: "大航海时代",
+    description: "大航海时代相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "viper-racing",
+    name: "Viper Racing",
+    description: "Viper Racing相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "battle-chess",
+    name: "Battle Chess",
+    description: "Battle Chess相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "rengoku",
+    name: "Rengoku",
+    description: "Rengoku相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "super-meat-boy",
+    name: "Super Meat Boy",
+    description: "Super Meat Boy相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "blazing-star-series",
+    name: "Blazing Star",
+    description: "Blazing Star相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "bloody-roar-2",
+    name: "Bloody Roar",
+    description: "Bloody Roar相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "giga-wing",
+    name: "Giga Wing",
+    description: "Giga Wing相关游戏的原生移植与开源重实现项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
