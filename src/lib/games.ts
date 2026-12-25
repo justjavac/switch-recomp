@@ -3237,6 +3237,10 @@ const recentlyAdded: Record<string, string> = {
   "the-terminator-future-shock": "2026-12-25",
   "ridge-racer-unbounded": "2026-12-25",
   "import-tuner-challenge": "2026-12-25",
+
+  "race-driver-grid": "2026-12-25",
+  "espn-nfl-2k5": "2026-12-25",
+  "naruto-ultimate-ninja-3": "2026-12-25",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -10900,6 +10904,48 @@ const gameDefinitionsPart75: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2006 年 Xbox 360 独占夜间高速竞速《首都高バトル X》北美版 Import Tuner Challenge 的原生 PC 移植，自带多种 Vulkan 渲染器含光线追踪实验后端。",
     projectIds: ["import-tuner-challenge-itc-recomp"],
+  },
+];
+
+const gameDefinitionsPart76: GameDefinition[] = [
+  {
+    slug: "race-driver-grid",
+    titleZh: "超级房车赛：起点",
+    titleEn: "Race Driver: GRID",
+    series: "Race Driver: GRID",
+    year: 2008,
+    console: "Windows / Mac",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Codemasters《Race Driver: GRID》（2008）的开源引擎重实现 DRIG（Rust + Bevy），直读你电脑已安装的 Steam/GOG PC 版游戏数据，多数赛道与车辆已可竞速。",
+    projectIds: ["race-driver-grid-drig-race-driver"],
+  },
+  {
+    slug: "espn-nfl-2k5",
+    titleZh: "ESPN 橄榄球 2K5",
+    titleEn: "ESPN NFL 2K5",
+    series: "NFL",
+    year: 2004,
+    console: "Xbox",
+    category: "sports",
+    icon: Star,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "初代 Xbox 体育经典《ESPN NFL 2K5》（2004）基于 xboxrecomp 的 Windows 静态重编译 C 移植，本机从自备 XBE 编译，含战术编辑器与自建联机服务器。",
+    projectIds: ["espn-nfl-2k5-fourthdown"],
+  },
+  {
+    slug: "naruto-ultimate-ninja-3",
+    titleZh: "火影忍者：究极忍者 3",
+    titleEn: "Naruto: Ultimate Ninja 3",
+    series: "火影忍者",
+    year: 2008,
+    console: "PlayStation 2",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS2 美版《火影忍者：究极忍者 3》（SLUS-21727）静态重编译 C++ 版，图形由 PCSX2 图形模块单独 runner 绘制，启动器本机编译并支持 GekkoNet 回滚联机。",
+    projectIds: ["naruto-ultimate-ninja-3-ultimate-ninja-3-recompile"],
   },
 ];
 
@@ -23928,7 +23974,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "XBLA 多人合作恶魔城，重编译到 PC 运行。",
-    projectIds: ["castlevania-harmony-of-despair", "cvhd-decomp", "castlevania-harmony-of-despair-mpolizel", "castlevania-harmony-of-despair-dojutsu", "castlevania-harmony-of-despair-rashevskyv", "castlevania-harmony-of-despair-audrey-cn", "castlevania-harmony-of-despa-chod-rex"],
+    projectIds: ["castlevania-harmony-of-despair", "cvhd-decomp", "castlevania-harmony-of-despair-mpolizel", "castlevania-harmony-of-despair-dojutsu", "castlevania-harmony-of-despair-rashevskyv", "castlevania-harmony-of-despair-audrey-cn", "castlevania-harmony-of-despa-chod-rex", "castlevania-harmony-of-despa-harmonyrecomp"],
   },
   {
     slug: "worms-armageddon",
@@ -24149,7 +24195,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "Hyper Neo Geo 64 街机版，MIPS 静态重编译。",
-    projectIds: ["samurai-shodown-64", "samurai-shodown-64-quietclubgames"],
+    projectIds: ["samurai-shodown-64", "samurai-shodown-64-quietclubgames", "samurai-shodown-64-sixty-foursamurai"],
   },
   {
     slug: "rc-revenge-pro",
@@ -32781,7 +32827,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "深渊传说：传说系列十周年纪念 RPG。",
-    projectIds: ["tales-of-the-abyss", "tales-of-the-abyss-xador19"],
+    projectIds: ["tales-of-the-abyss", "tales-of-the-abyss-xador19", "tales-of-the-abyss-tales-of-the-abyss-karma-e"],
   },
   {
     slug: "atlantis-the-lost-tales",
@@ -34185,7 +34231,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "兽人格斗 4：人兽双形态的对战格斗。",
-    projectIds: ["bloody-roar-4"],
+    projectIds: ["bloody-roar-4", "bloody-roar-4-bloodyroar4-android"],
   },
   {
     slug: "spectral-force-chronicle",
@@ -36161,7 +36207,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#0e1a14] via-[#070d0a] to-[#030504]",
     blurb: "1999 年发售的模拟经营游戏，原版平台为 Dreamcast，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["seaman-artem03r"],
+    projectIds: ["seaman-artem03r", "seaman-seaman-dreamcast-pc-native"],
   },
   {
     slug: "croc-2",
@@ -44542,6 +44588,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart74,
 
   ...gameDefinitionsPart75,
+
+  ...gameDefinitionsPart76,
 ];
 
 export const games: Game[] = gameDefinitions

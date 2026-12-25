@@ -6939,4 +6939,10 @@ export const projectNotes: Record<string, string> = {
   "skylanders-imaginators-skylanderscoreoflight": "测试版：同一作者把六款 Xbox 360 重编译与五款 3DS 版整合的独立启动器仓库（非已收录的单作仓库），读自备盘安装并支持实体/USB 传送门",
   "final-fantasy-x-project-spira": "测试版：仅美版 SLUS-20312 ISO 本机离线生成编译（首建约 1 小时、40GB 空间），主程序/部分模块重编译而另 577 个场景模块走解释器表",
   "final-fantasy-tactics-a2-gri-project-ivalice-playtest": "测试版：NDS 美版 .nds 本机离线编译 ARM9/ARM7→C，标准双屏版作者推荐通关用，宽屏版实验，标题 Trade 菜单会卡死勿点",
+
+  "seaman-seaman-dreamcast-pc-native": "实验性：SH-4 提前译为 C 编成 Seaman.exe，安装器从你自备的美版光盘复制约 1GB 数据；支持 PC 麦克风语音识别对话，作者未附长周期养成通关记录",
+  "bloody-roar-4-bloodyroar4-android": "测试版：PS2Recomp 静态重编译为 ARM64 直读自备美版 SLUS-20795 ISO，Realme 真机战斗约 44–58 帧；影片不播、菜单仅巴西葡语、仅单机",
+  "castlevania-harmony-of-despa-harmonyrecomp": "测试版：ReXGlue 静态重编译 XBLA 本体与角色模块，安装器在你电脑本地编译 10–30 分钟；支持免 Xbox Live 最多 6 人联机合作与全 DLC",
+  "tales-of-the-abyss-tales-of-the-abyss-karma-e": "测试版：基于同页 Rebirth PC 0.7.0 的独立衍生仓库，直读自备美版 SLUS-21386 ISO；新增后备换人/Free Run/任务标记，两条新支线仍 WIP，仅列 Windows",
+  "samurai-shodown-64-sixty-foursamurai": "测试版：VR4300 经 N64Recomp 译为 C 配手写街机基板运行时，Setup 用内置编译器从你的 sams64/sams64_2 ROM 离线编译；作者称两作均可从头玩到尾",
 };

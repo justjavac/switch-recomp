@@ -9228,6 +9228,12 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "The Neverhood",
     description: "DreamWorks 经典定格粘土动画冒险游戏《The Neverhood》的原生重编译项目汇总。",
   },
+
+  {
+    slug: "race-driver-grid-series",
+    name: "Race Driver: GRID",
+    description: "Codemasters 赛车游戏《Race Driver: GRID》系列的开源引擎重实现与原生移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
