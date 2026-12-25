@@ -8662,6 +8662,112 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Tsumu Light",
     description: "Tsumu Light相关游戏的原生移植与开源重实现项目汇总。",
   },
+
+  {
+    slug: "dissidia-final-fantasy",
+    name: "最终幻想：纷争",
+    description: "《最终幻想：纷争》系列游戏的原生移植与静态重编译项目汇总。",
+  },
+  {
+    slug: "paranoia-scape-series",
+    name: "Paranoia Scape",
+    description: "《Paranoia Scape》相关游戏的原生移植项目汇总。",
+  },
+  {
+    slug: "wild-thornberrys-series",
+    name: "The Wild Thornberrys",
+    description: "The Wild Thornberrys 系列游戏的原生移植项目汇总。",
+  },
+  {
+    slug: "trag-series",
+    name: "T.R.A.G.",
+    description: "T.R.A.G. 相关游戏的原生移植项目汇总。",
+  },
+  {
+    slug: "zack-and-wiki-series",
+    name: "扎克与维基",
+    description: "《扎克与维基》相关游戏的原生移植项目汇总。",
+  },
+  {
+    slug: "carnevil-series",
+    name: "CarnEvil",
+    description: "街机游戏《CarnEvil》的原生移植项目汇总。",
+  },
+  {
+    slug: "hover-1995-series",
+    name: "Hover!",
+    description: "微软 1995 年《Hover!》相关原生移植项目汇总。",
+  },
+  {
+    slug: "mechcommander-series",
+    name: "机甲指挥官",
+    description: "机甲指挥官（MechCommander）系列游戏的静态重编译与原生移植汇总。",
+  },
+  {
+    slug: "gunman-chronicles-series",
+    name: "枪手编年史",
+    description: "《Gunman Chronicles》相关原生移植项目汇总。",
+  },
+  {
+    slug: "corridor-7-series",
+    name: "7 号走廊",
+    description: "《Corridor 7》相关静态重编译项目汇总。",
+  },
+  {
+    slug: "afterlife-1996-series",
+    name: "Afterlife",
+    description: "LucasArts《Afterlife》相关静态重编译项目汇总。",
+  },
+  {
+    slug: "despotism-3k-series",
+    name: "暴君 3K",
+    description: "《Despotism 3k》相关原生移植项目汇总。",
+  },
+  {
+    slug: "monster-truck-madness-series",
+    name: "怪兽卡车疯狂赛",
+    description: "Monster Truck Madness 系列相关静态重编译项目汇总。",
+  },
+  {
+    slug: "lumines-series",
+    name: "音乐方块",
+    description: "音乐方块（Lumines）系列游戏的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "marvel-vs-capcom-3",
+    name: "漫威 vs. 卡普空",
+    description: "《漫威 vs. 卡普空》（Marvel vs. Capcom）系列游戏的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "crysis",
+    name: "孤岛危机",
+    description: "《孤岛危机》（Crysis）系列游戏的静态重编译与原生移植项目汇总。",
+  },
+  {
+    slug: "narnia-series",
+    name: "纳尼亚传奇",
+    description: "《纳尼亚传奇》系列影视改编游戏的原生移植项目汇总。",
+  },
+  {
+    slug: "payday-series",
+    name: "收获日",
+    description: "《收获日》（Payday）系列游戏的原生移植项目汇总。",
+  },
+  {
+    slug: "terminator-series",
+    name: "终结者",
+    description: "《终结者》（Terminator）系列游戏的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "the-last-remnant-series",
+    name: "最后的神迹",
+    description: "《最后的神迹》（The Last Remnant）相关游戏的原生移植项目汇总。",
+  },
+  {
+    slug: "spec-ops-series",
+    name: "特殊行动",
+    description: "《特殊行动》（Spec Ops）系列游戏的原生移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

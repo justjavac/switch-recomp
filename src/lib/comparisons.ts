@@ -6704,4 +6704,7 @@ export const projectNotes: Record<string, string> = {
   "legend-of-sword-and-fairy-pal-saturn-recomp": "实验性：windows，需自备原版游戏文件",
   "tears-of-the-kingdom-horimist": "测试版：windows/linux，需自备原版游戏文件",
   "diablo-ii-iblis-engine": "测试版：windows/linux，需自备原版游戏文件",
+
+  "majoras-mask-3d-mm3d-pc": "实验性：windows/linux，需自备原版游戏文件",
+  "majoras-mask-3d-recomp-majoras-mask-3ds-an": "实验性：android/linux/macos，需自备原版游戏文件",
 };
