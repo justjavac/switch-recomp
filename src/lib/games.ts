@@ -3290,6 +3290,11 @@ const recentlyAdded: Record<string, string> = {
   "rainbow-six-lockdown": "2026-12-26",
   "star-wars-lightsaber-duels": "2026-12-26",
   "donkey-kong-nes": "2026-12-26",
+
+  "fatal-racing": "2026-12-26",
+  "woody-woodpecker-buzz-buzzard-park": "2026-12-26",
+  "warcraft-iii-the-frozen-throne": "2026-12-26",
+  "gradius": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -8179,7 +8184,7 @@ const gameDefinitionsPart65: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2009 年全效工作室（Ensemble Studios）开发的 Xbox 360 独占即时战略游戏《光环战争》，背景设定在《光环》正传二十余年前的星盟战争初期。本条目收录其 iPhone 原生重编译实验。",
-    projectIds: ["halo-wars-halowarsios"],
+    projectIds: ["halo-wars-halowarsios", "halo-wars-halowars-nx"],
   },
   {
     slug: "x-men-the-official-game",
@@ -10624,7 +10629,7 @@ const gameDefinitionsPart74: GameDefinition[] = [
     icon: Banana,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Virtual Boy 平台动作游戏《Virtual Boy Wario Land》的 V810 静态重编译预览版，原生宽屏可展现更多关卡场景，并可切换全彩显示。",
-    projectIds: ["virtual-boy-wario-land-wariolandvirtualboyrecomp"],
+    projectIds: ["virtual-boy-wario-land-wariolandvirtualboyrecomp", "virtual-boy-wario-land-wariolandvirtualboyrecomp-2"],
   },
   {
     slug: "sd-gundam-dimension-war",
@@ -11522,6 +11527,61 @@ const gameDefinitionsPart86: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart87: GameDefinition[] = [
+  {
+    slug: "fatal-racing",
+    titleZh: "致命赛车（Fatal Racing）",
+    titleEn: "Fatal Racing",
+    series: "Fatal Racing",
+    year: 1995,
+    console: "Windows / Mac",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Gremlin 1995 年 DOS 未来撞车特技竞速《Fatal Racing》（欧版名 Whiplash）的开源引擎移植 ROLLER：把原版 DOS 功能替换为 SDL3/WildMIDI 等现代原生库，自带 CI 逐像素回放快照测试；本机版首启读取你自备的 CUE/BIN 或 ISO 光盘镜像提取资源，不含商业素材。",
+    projectIds: ["fatal-racing-roller"],
+  },
+  {
+    slug: "woody-woodpecker-buzz-buzzard-park",
+    titleZh: "啄木鸟伍迪：逃离巴斯·巴斯德公园",
+    titleEn: "Woody Woodpecker: Escape from Buzz Buzzard Park",
+    series: "Woody Woodpecker",
+    year: 2001,
+    console: "Windows / Mac",
+    category: "action",
+    icon: Sparkles,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Eko Software / Cryo 2001 年 PC 3D 平台冒险《啄木鸟伍迪：逃离 Buzz Buzzard 公园》的 C 语言逆向引擎重实现：脚本虚拟机、资源格式与渲染全部用 C 重写，Windows/Linux/Android 原生包首次启动从你的光盘或 ISO 复制约 640MB 文件并逐文件核验，主战役完整可玩。",
+    projectIds: ["woody-woodpecker-buzz-buzzar-woodyre"],
+  },
+  {
+    slug: "warcraft-iii-the-frozen-throne",
+    titleZh: "魔兽争霸 III：冰封王座",
+    titleEn: "Warcraft III: The Frozen Throne",
+    series: "魔兽争霸",
+    year: 2003,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Sprout,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "暴雪 2003 年经典即时战略资料片《魔兽争霸 III：冰封王座》（Warcraft III: The Frozen Throne，1.26a 版本）针对 Apple Silicon Mac 的原生静态重编译：从你的原版安装程序在本机重编译 war3.exe 与 Game.dll 为 arm64 并用自写 Win32/D3D/Storm 运行库替换，无 Wine；支持完整 DotA 人机与局域网对战。",
+    projectIds: ["warcraft-iii-the-frozen-thro-refrozen"],
+  },
+  {
+    slug: "gradius",
+    titleZh: "宇宙巡航机（FC/NES）",
+    titleEn: "Gradius",
+    series: "Gradius",
+    year: 1985,
+    console: "Nintendo Entertainment System",
+    category: "action",
+    icon: Star,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Konami 1985 年 FC / 1986 年 NES 经典横向卷轴射击初代《宇宙巡航机》（Gradius）的 Windows 与 Linux 原生 Rust 重实现：逐帧对照原作核验、运行时无模拟器，首启从自备欧版 .nes 本地生成数据包即可游玩全 7 关、Boss、结局与二周目循环，含双人同屏/轮流与即时存读档。",
+    projectIds: ["gradius-gradius"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -12223,7 +12283,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#2a2410] via-[#15120a] to-[#070706]",
     blurb: "N64 平台的系列作品，集结多部机器人动画机体，以回合制战棋推进跨作品剧情。",
-    projectIds: ["srw64-recomp"],
+    projectIds: ["srw64-recomp", "super-robot-wars-64-superrobot-vietnamese"],
   },
   {
     slug: "angry-birds",
@@ -21258,7 +21318,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "实验性移植，联机功能有限。",
-    projectIds: ["splatoon-2", "splatoon-2-misformed", "splatoon-2-azlekayn"],
+    projectIds: ["splatoon-2", "splatoon-2-misformed", "splatoon-2-azlekayn", "splatoon-2-splattershot-web"],
   },
   {
     slug: "roll-away",
@@ -29474,7 +29534,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#241a2f] via-[#120d18] to-[#060508]",
     blurb: "史前棒槌冒险：原始人挥棒砸怪，藏满隐藏通道与奖励。",
-    projectIds: ["prehistorik-2", "prehistorik-2-zoliqua"],
+    projectIds: ["prehistorik-2", "prehistorik-2-zoliqua", "prehistorik-2-preh2"],
   },
   {
     slug: "time-gate",
@@ -36078,7 +36138,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1998 年发售的动作冒险游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["future-cop-l-a-p-d-alexbeavs-ps1-ports", "future-cop-l-a-p-d-future-rust-cop"],
+    projectIds: ["future-cop-l-a-p-d-alexbeavs-ps1-ports", "future-cop-l-a-p-d-future-rust-cop", "future-cop-l-a-p-d-re-futurecop"],
   },
   {
     slug: "destruction-derby-2",
@@ -45183,6 +45243,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart85,
 
   ...gameDefinitionsPart86,
+
+  ...gameDefinitionsPart87,
 ];
 
 export const games: Game[] = gameDefinitions

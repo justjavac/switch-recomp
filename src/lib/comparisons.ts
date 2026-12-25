@@ -7068,4 +7068,11 @@ export const projectNotes: Record<string, string> = {
   "nba-street-vol-2-streetball-revival": "测试版：Rust 自研引擎直接读你自备美版 PS2 ISO（SLUS-20651）的资源（非模拟器/重编译），公开行为对照 211 项中 168 项匹配",
   "cod-modern-warfare-2-iw4lj": "测试版：Rust + Bevy 引擎重写运行时（非重编译非模拟器），复制你 MW2 的 zone/main 文件夹即可；S23 实测可玩，PC 版较新实验",
   "new-super-mario-bros-nsmb-ds-vanillaplus-releas": "测试版：纯静态 ARM9/ARM7 代码本机离线编译（零 ROM 分发），支持单屏宽屏与双人本地战役合作；无麦克风与无线联机",
+
+  "virtual-boy-wario-land-wariolandvirtualboyrecomp-2": "可玩：静态重编译原生代码 + Rust 硬件层与 wgpu（非模拟器），本机转换器从你的 .vb ROM 生成 Win/Linux/Mac/Android 包",
+  "halo-wars-halowars-nx": "实验性：代码提前译为 C++ 本机编译（ReXGlue/renut 系，非模拟器），目前 Windows D3D12 实测菜单/教学开头/首关战斗/血谷遭遇战与存档，Switch 端尚未跑起来",
+  "super-robot-wars-64-superrobot-vietnamese": "可玩：N64Recomp + RT64 原生静态重编译（清单自评 playable），自备日版 Rev 0 ROM 本机构建；全英/简中/日文可切换与大量现代战棋界面",
+  "future-cop-l-a-p-d-re-futurecop": "测试版：Apache-2.0 自写 C++ 引擎读你 PC 版目录数据（不执行原 exe），Releases 安装器免管理员；v0.3.0 发布说明列明前 4 关可赢，缺音乐与引擎脚步声",
+  "prehistorik-2-preh2": "可玩：4,769 个基本块（99.3% 代码段）译为 C 函数本机编译，解释器仅兜底漏网与自修改代码；读你 PRE2.SQZ 目录，宽屏不改逻辑",
+  "splatoon-2-splattershot-web": "测试版：游戏代码静态重编译为 WASM 并用 WebGPU 绘制（无模拟器），在你电脑浏览器里导入自备 .nsp/.xci 与 prod.keys 后游玩，占 4–5GB 内存",
 };

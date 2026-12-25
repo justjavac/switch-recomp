@@ -9327,6 +9327,17 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Tearaway",
     description: "Media Molecule 创意平台游戏《Tearaway》（撕纸小邮差，PS Vita 原版）的原生静态重编译与移植项目汇总。",
   },
+
+  {
+    slug: "fatal-racing",
+    name: "Fatal Racing",
+    description: "Gremlin Graphics 1995 年 DOS 未来特技赛车《Fatal Racing》（欧版名《Whiplash》，与 2003 年 Xbox 同名动作游戏无关）的原生移植与重实现项目汇总。",
+  },
+  {
+    slug: "woody-woodpecker",
+    name: "Woody Woodpecker",
+    description: "Eko Software / Cryo 2001 年 PC 平台冒险游戏《Woody Woodpecker: Escape from Buzz Buzzard Park》（啄木鸟伍迪，区别于 PS1 同系列其他作品）的原生移植与引擎重实现项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
