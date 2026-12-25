@@ -8768,6 +8768,77 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "特殊行动",
     description: "《特殊行动》（Spec Ops）系列游戏的原生移植项目汇总。",
   },
+
+  {
+    slug: "pharaoh-series",
+    name: "法老王",
+    description: "Impressions 古埃及城市建造游戏《法老王》（Pharaoh）相关原生移植项目汇总。",
+  },
+  {
+    slug: "galaga",
+    name: "Galaga",
+    description: "《Galaga》（大蜜蜂 / 小蜜蜂）系列射击游戏的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "comic-jumper-series",
+    name: "Comic Jumper",
+    description: "《Comic Jumper》相关游戏的原生移植项目汇总。",
+  },
+  {
+    slug: "poker-smash-series",
+    name: "Poker Smash",
+    description: "Xbox Live Arcade 益智游戏《Poker Smash》的原生移植项目汇总。",
+  },
+  {
+    slug: "aladdin-snes-series",
+    name: "阿拉丁",
+    description: "迪士尼《阿拉丁》相关游戏的原生移植项目汇总。",
+  },
+  {
+    slug: "star-tropics-series",
+    name: "StarTropics",
+    description: "任天堂 NES《StarTropics》系列相关原生移植项目汇总。",
+  },
+  {
+    slug: "face-raiders-series",
+    name: "Face Raiders",
+    description: "3DS《Face Raiders》相关原生移植项目汇总。",
+  },
+  {
+    slug: "boktai-series",
+    name: "Boktai",
+    description: "《Boktai》（我们的太阳）系列相关原生重编译项目汇总。",
+  },
+  {
+    slug: "v-rally-series",
+    name: "V-Rally",
+    description: "V-Rally 拉力赛车系列相关原生移植项目汇总。",
+  },
+  {
+    slug: "gekido-series",
+    name: "Gekido",
+    description: "NAPS team《Gekido》系列清版动作游戏的原生重编译项目汇总。",
+  },
+  {
+    slug: "carnage-heart-series",
+    name: "杀戮之心",
+    description: "Artdink《Carnage Heart》机甲编程策略游戏的原生移植项目汇总。",
+  },
+  {
+    slug: "prism-arts-rally-series",
+    name: "Prism Arts Rally",
+    description: "Prism Arts 的 PS1 拉力赛车作品（Rally de Africa / Rally de Europe）原生重编译项目汇总。",
+  },
+  {
+    slug: "shaolin-ps1-series",
+    name: "Shaolin",
+    description: "1999 年 PS1 武术格斗游戏《Shaolin》的原生重编译项目汇总。",
+  },
+  {
+    slug: "disney-atlantis-series",
+    name: "迪士尼：亚特兰蒂斯",
+    description: "迪士尼《亚特兰蒂斯：失落的帝国》相关游戏的原生移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

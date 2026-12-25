@@ -6765,4 +6765,11 @@ export const projectNotes: Record<string, string> = {
   "fallout-2-vaultpad": "测试版：ios，需自备原版游戏文件",
   "unreal-tournament-utp": "测试版：ios，需自备原版游戏文件",
   "gta-2-theftpad": "实验性：ios，需自备原版游戏文件",
+
+  "wolfenstein-enemy-territory-etlegacy": "可玩：windows/linux/macos，需自备原版游戏文件",
+  "wolfenstein-enemy-territory-etpad": "测试版：macos/ios，需自备原版游戏文件",
+  "fallout-tactics-fallout-tactics-ce": "测试版：windows/linux/macos，需自备原版游戏文件",
+  "pokemon-mystery-dungeon-red-pokemonmysterydungeonredre": "测试版：windows，需自备原版游戏文件",
+  "link-between-worlds-albw": "实验性：windows，需自备原版游戏文件",
+  "dragon-quest-viii-dq8-3ds-recomp": "测试版：linux，需自备原版游戏文件",
 };
