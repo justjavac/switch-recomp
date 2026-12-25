@@ -6932,4 +6932,11 @@ export const projectNotes: Record<string, string> = {
   "albert-odyssey-pc-albertodyssey": "实验性：SH-2 主程序转 C++ 本机 clang 构建，实测片头至森林村，战斗与世界地图未达",
   "monster-hunter-tri-pc-monsterhunter3": "实验性：含 21 个 RSO 模块本地转 C++，实测进村与首个任务地图 30fps，但声音卡顿且未测存档",
   "mega-man-x-command-mission-pc-megamanxcm": "实验性：本地 DOL 转 C++ 50fps 有声游玩至开场后剧情，但尚无记忆卡支持不能存档",
+
+  "pokemon-yellow-gen1recomp": "测试版：手写 LÖVE2D/Lua 引擎移植 pret 逻辑，首次启动导入自备美版 ROM 校验解码（非机器码重编译），黄版属成熟主线",
+  "the-witcher-3-wild-hunt-wildhuntios": "测试版：Mac 本机经 NX 18 改写出 arm64 .ipa 并 AOT 翻 9,344 个着色器，iPhone Duo 实测 60fps，影片约 35fps 且发热降到 30",
+  "angry-birds-angry-birds-re-hatched-col": "测试版：ReXGlue 重编译 Xbox 360 Angry Birds Trilogy 与 Star Wars 两盘共四作，须导入自备 ISO 与 Title Update 2，Star Wars 多人按钮无效",
+  "skylanders-imaginators-skylanderscoreoflight": "测试版：同一作者把六款 Xbox 360 重编译与五款 3DS 版整合的独立启动器仓库（非已收录的单作仓库），读自备盘安装并支持实体/USB 传送门",
+  "final-fantasy-x-project-spira": "测试版：仅美版 SLUS-20312 ISO 本机离线生成编译（首建约 1 小时、40GB 空间），主程序/部分模块重编译而另 577 个场景模块走解释器表",
+  "final-fantasy-tactics-a2-gri-project-ivalice-playtest": "测试版：NDS 美版 .nds 本机离线编译 ARM9/ARM7→C，标准双屏版作者推荐通关用，宽屏版实验，标题 Trade 菜单会卡死勿点",
 };

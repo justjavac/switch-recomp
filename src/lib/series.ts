@@ -9207,6 +9207,27 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Ballistics",
     description: "Grin 开发的高速管道竞速游戏《Ballistics》的原生移植项目汇总。",
   },
+
+  {
+    slug: "deathrow-series",
+    name: "Deathrow",
+    description: "2002 年 Xbox 独占竞技格斗运动游戏《Deathrow》的原生静态重编译项目汇总。",
+  },
+  {
+    slug: "doraemon",
+    name: "哆啦A梦",
+    description: "藤子·F·不二雄《哆啦A梦（机器猫）》改编游戏的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "sneak-king-series",
+    name: "Sneak King",
+    description: "Burger King 系列广告游戏（Sneak King 等）的原生重编译项目汇总。",
+  },
+  {
+    slug: "the-neverhood-series",
+    name: "The Neverhood",
+    description: "DreamWorks 经典定格粘土动画冒险游戏《The Neverhood》的原生重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
