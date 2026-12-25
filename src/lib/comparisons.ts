@@ -7019,4 +7019,15 @@ export const projectNotes: Record<string, string> = {
   "legend-of-sword-and-fairy-sdlpal": "可玩：维护十余年的开源 SDL/C 仙剑初代重实现（GPL-3，不含原作数据），须自备正版数据放程序同目录（Linux/macOS 文件名小写），Linux MIDI 需 timidity",
   "monster-hunter-freedom-unite-freedomunbound": "测试版（Alpha 0.1.8）：PSPRecomp/PortableKit 重编译 MHFU，首启导入自备美版 ULUS-10391 ISO；村长任务实测到三星含狩猎存读档，完整通关未测只列 Win",
   "dune-2000-opend2k": "测试版：C++20 忠实重写原版 PC 规则（非 OpenRA），含三战役/多人/合作战役；直读自备 CD/ISO/安装目录或本机解包 Gruntmods 包（不执行安装器），Mac 包已公证",
+
+  "deus-ex-port-ex-machina": "可玩：Surreal Engine 分叉 DXEngine 引擎（非重编译），Linux 作者手工端到端通关一遍且全图加载，Win/Android 实机运行；须自备 1112fm 版游戏可从 GOG 离线包解包",
+  "command-conquer-tiberian-sun-opents": "可玩：EA 开源 C&C 源码与逆向重建的 C++ 引擎（非重编译），GDI/Nod/Firestorm 三战役/遭遇战/存读档全通关实测；解压进你自备 Steam/EA 安装目录运行，32/64 位存档不互通",
+  "pokemon-mystery-dungeon-expl-skypc": "测试版（Early alpha）：NDS ARM 码从你自备欧版 C2SP ROM 本机静态译 C 编译，melonDS 供外设层；标题/宝藏镇/最初数章可玩带声存档，未全程通关，严格核对 SHA-1",
+  "mx-unleashed-openmx": "实验性（限 Free Ride 自由骑行）：Rust 重写物理仿真并以 ps2-float 做到逐位一致，素材运行时读自备 SLUS-20767 ISO；支持自由骑/双翼机/8 人同屏与回滚联机，尚无 AI 比赛与生涯",
+  "corridor-7-alien-invasion-ec7wolf": "测试版：ECWolf 深度分叉源码重建原作规则（非模拟器），40 层+6 奖励层+原版结局已还原；安装器从你的 CD/镜像提取数据音轨影片，支持 Win/Linux/Android",
+  "paper-mario-color-splash-paintsplash": "ZeldaWWHDRecomp 系重编译，用自备 .wua 首次本机编译并核对 main.rpx SHA-256（美/日 v16、欧 v0）；Thor/Shield/Pixel/Win/Linux 多机实测",
+  "fire-emblem-awakening-3comp": "测试版：3dsrecomp/Zakuro 系重编译配设备端 Clang 在你的安卓掌机本机编译为原生 ARM64（不模拟 CPU）；觉醒美/欧版实测 16:9 与战斗 60 帧，须自备解密文件由 App 编译",
+  "the-elder-scrolls-adventures-cyrus": "测试版：Rust+Bevy 重写红卫引擎（非二进制重编译，区别于同作者 maiko），可开新局移动/战斗/交互与带缩略图存读档，全流程验收未过；须自备 GOG 安装目录",
+  "warcraft-iii-reign-of-chaos-open-realm": "测试版（alpha）：纯 C 重写 Quake2 式引擎（非重编译），读你自备经典版 MPQ（不支持重制版数据）；两作均有可玩战役关卡与四族建造，AI/寻路有差异未全关验收",
+  "jagged-alliance-2-ja2-stracciatella": "可玩：1999 铁血联盟 2 长期维护的源码移植分支，只读你自备安装目录的 JA2 数据；支持 8 种语言版本参数与独立配置，Win/Linux/macOS 均有预编译包",
 };

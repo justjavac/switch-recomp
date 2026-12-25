@@ -7993,7 +7993,7 @@ const gameDefinitionsPart65: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1994 年 Capstone 开发的 DOS 第一人称射击游戏《Corridor 7: Alien Invasion》，采用类 Wolfenstein 引擎讲述地下研究基地对抗外星生物的故事。本条目收录其 Win32/DOS 二进制早期静态提升版本。",
-    projectIds: ["corridor-7-alien-invasion-corridor7"],
+    projectIds: ["corridor-7-alien-invasion-corridor7", "corridor-7-alien-invasion-ec7wolf"],
   },
   {
     slug: "afterlife",
@@ -9883,7 +9883,7 @@ const gameDefinitionsPart71: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《MX Unleashed》（2004，初代 Xbox）是 Rainbow Studios《MX Superfly》的续作越野摩托竞速游戏，扩充了 Nationals、Supercross 与 Freestyle 赛事以及丰富的自由骑行地图与车辆物理表现。",
-    projectIds: ["mx-unleashed-mxunleashed-recompiled"],
+    projectIds: ["mx-unleashed-mxunleashed-recompiled", "mx-unleashed-openmx"],
   },
   {
     slug: "mx-vs-atv-unleashed",
@@ -11239,7 +11239,7 @@ const gameDefinitionsPart81: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2000 年《Deus Ex》（杀出重围 GOTY 版）用 Rust + Bevy 从零重写的引擎实现，读你自备正版安装的地图与素材游玩全部任务和三个结局；含最多 16 人合作与死斗联机、Classic/Modern 一键切换与 MOD 管理器。",
-    projectIds: ["deus-ex-dx-rust"],
+    projectIds: ["deus-ex-dx-rust", "deus-ex-port-ex-machina"],
   },
   {
     slug: "wipeout-pulse",
@@ -15778,7 +15778,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#141c3d] via-[#0a0e1e] to-[#05060a]",
     blurb: "3DS 上挽救系列的关键作：加入配对与子代系统、自由地图与休闲模式，剧情围绕伊里斯与邪龙。",
-    projectIds: ["fe-awakening-recomp"],
+    projectIds: ["fe-awakening-recomp", "fire-emblem-awakening-3comp"],
   },
   {
     slug: "medal-of-honor",
@@ -16363,7 +16363,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#10222a] via-[#08131a] to-[#05080a]",
     blurb: "《时之探险队 / 暗之探险队》的加强版，追加特别篇章与新迷宫，以宝可梦视角展开剧情。",
-    projectIds: ["pmd-sky-recomp"],
+    projectIds: ["pmd-sky-recomp", "pokemon-mystery-dungeon-expl-skypc"],
   },
   {
     slug: "darkwatch",
@@ -20614,7 +20614,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "含资料片火风暴，原生重编译。",
-    projectIds: ["command-conquer-tiberian-sun"],
+    projectIds: ["command-conquer-tiberian-sun", "command-conquer-tiberian-sun-opents"],
   },
   {
     slug: "james-pond-2-robocod",
@@ -33419,7 +33419,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "魔兽争霸 III：英雄与即时战略的标杆。",
-    projectIds: ["warcraft-iii-reign-of-chaos"],
+    projectIds: ["warcraft-iii-reign-of-chaos", "warcraft-iii-reign-of-chaos-open-realm"],
   },
   {
     slug: "aidyn-chronicles-the-first-mage",
@@ -39061,7 +39061,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1998 年发售的动作冒险游戏，最初登陆 Windows / Mac 平台；本作通过静态重编译方式在 Windows、Linux、macOS 上原生运行。",
-    projectIds: ["the-elder-scrolls-adventures-redguard-michidk"],
+    projectIds: ["the-elder-scrolls-adventures-redguard-michidk", "the-elder-scrolls-adventures-cyrus"],
   },
   {
     slug: "the-simpsons-hit-and-run",
@@ -43429,7 +43429,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1999 年发售的动作冒险游戏，最初登陆 Windows / Mac 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["jagged-alliance-2-norther85", "jagged-alliance-2-realtommygreen", "jagged-alliance-2-silasthegoldenwizard", "jagged-alliance-2-devurandom"],
+    projectIds: ["jagged-alliance-2-norther85", "jagged-alliance-2-realtommygreen", "jagged-alliance-2-silasthegoldenwizard", "jagged-alliance-2-devurandom", "jagged-alliance-2-ja2-stracciatella"],
   },
   {
     slug: "tom-clancy-s-ghost-recon-advanced-warfighter-2",
@@ -44118,7 +44118,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2016 年发售，收录平台上的原生移植与重编译项目。",
-    projectIds: ["paper-mario-color-splash-kaito-shirakumo"],
+    projectIds: ["paper-mario-color-splash-kaito-shirakumo", "paper-mario-color-splash-paintsplash"],
   },
 
   {
