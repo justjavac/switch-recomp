@@ -9794,6 +9794,37 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "The Treasures of Montezuma",
     description: "Alawar Entertainment 发行的阿兹特克主题经典三消游戏《蒙特祖玛的宝藏》系列的原生重编译项目。",
   },
+
+  {
+    slug: "lands-of-lore",
+    name: "Lands of Lore",
+    description: "Westwood Studios 奇幻第一人称角色扮演游戏《Lands of Lore》（魔法师传奇）系列的原生移植与重编译项目。",
+  },
+  {
+    slug: "extreme-assault",
+    name: "Extreme Assault",
+    description: "Blue Byte 1997 年推出的飞行与步行机甲动作射击游戏《Extreme Assault》的原生静态重编译项目。",
+  },
+  {
+    slug: "freelancer",
+    name: "Freelancer",
+    description: "Digital Anvil 开发、微软 2003 年发行的太空飞行模拟沙盒游戏《Freelancer》（自由枪骑兵）的原生重实现项目。",
+  },
+  {
+    slug: "sacred",
+    name: "Sacred",
+    description: "Ascaron 开发的经典暗黑风动作角色扮演游戏《Sacred》（圣域）及其资料片整合版本的原生重实现项目。",
+  },
+  {
+    slug: "startopia",
+    name: "StarTopia",
+    description: "Mucky Foot Productions 2001 年开发的太空空间站模拟经营游戏《StarTopia》的原生重实现项目。",
+  },
+  {
+    slug: "microsoft-flight-simulator",
+    name: "Microsoft Flight Simulator",
+    description: "微软飞行模拟系列的开山之作（1982 年 IBM PC 版，Bruce Artwick / subLOGIC 开发）的原生移植与重实现项目。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

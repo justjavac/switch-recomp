@@ -7162,4 +7162,7 @@ export const projectNotes: Record<string, string> = {
   "nfs-underground-re-nfsu": "从零编写的 C++17/Direct3D 9 新引擎读 PC 版数据：生涯 112 项赛事含序章与决赛可跑到片尾（自动机器人带车辆加强帮助），支持雨夜湿地反光/漂移/直线赛/改装",
   "n2o-nitrous-oxide-c20h25n3o": "N2O: Nitrous Oxide 反编译 C 直接原生编译的移植：单包含美版与欧版程序按盘自动选，支持 Redump zip 免解压读取与模拟器通用记忆卡格式，全流程可玩",
   "turok-rage-wars-monkeywars": "基于 RageWarsDecomp 全 5 区域卡带 100% byte-exact C 反编译直接编译的精确原生移植：支持宽屏、解锁帧率、原始鼠标输入与原生记忆卡存档，BYO 卡带 ROM",
+
+  "microsoft-flight-simulator-1-fs1-sdl3-port": "1982 年初代飞软每一个原始例程用 C 重写并在默认 Release 彻底移除 8086 解释器：完整含仪表无线电、雷达、编辑器与 Europe 1917 隐藏空战模式",
+  "microsoft-flight-simulator-1-fs1-enhanced": "在同一忠实 C 底座上把 3D 地形与座舱仪表全部用矢量按窗口尺寸重绘并平滑插帧：鼠标自由改键、内置启动器，一键 --classic 随时切回原像素画面",
 };
