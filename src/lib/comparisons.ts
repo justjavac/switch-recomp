@@ -7143,4 +7143,18 @@ export const projectNotes: Record<string, string> = {
   "zelda-the-wand-of-gamelon-zelda-wand-of-gamelon-pc": "与邪恶之面同引擎的 CD-i 塞尔达原生移植：SDL3 替代 CD-i 硬件层，支持全部五种语言光盘版本并自动选对应 exe；读取 .bin 镜像即玩，处早期开发阶段",
   "heavy-metal-fakk2-hmf2-rust": "原 Windows 程序静态翻译为 Rust + SDL3 运行时的跨平台版本：原生 Win 与 Linux AppImage，Hor+ 宽屏、EAX/A3D 音效恢复与 1.02 补丁安装器；需自备 1.02 版游戏",
   "x-men-legends-legends-classic": "路线独特的构建器：把 Xbox 初代 XML1 光盘内容移植到你 PC 版 XML2 的引擎上独立运行，支持 PC 版在线联机合作与续作 Mod；需同时拥有两作正版副本",
+
+  "ultima-vii-ultima7-decomp": "AI 辅助反编译并用 Borland C++ 2.0 逐字节验证的 U7 源码：提供忠实原版 Portable 与 QoL 增强 Modern 两套成品程序，同时支持黑门与巨蛇之岛",
+  "covert-action-covert-action-decomp": "用 C 源码逐字节重建 1990 年 Covert Action 各程序模块：官方 portable 包原生运行于 Win/Linux（可选零 Mod 纯净版或全 Mod 开关版），BYO FONTS.CV 目录",
+  "armored-core-nine-breaker-ninebreaker-pc": "非模拟器的新引擎重写装甲核心 Nine Breaker：首次启动从你的美/欧/日/韩 ISO 或 CHD 导入素材，支持 16 台 AC 对战、EOS 联机、回放器与涂装做旧",
+  "nfl-head-coach-09-nfl-head-coach-09-pc": "在你电脑上从美版 Xbox 360 光盘文件构建 PC 原生游戏：支持 1.0/1.2 双版本切换、4K/240fps、PS3 生涯迁移与 Xenia 存档导入，附详细排障报告",
+  "nfs2-se-apple-nfsiise": "Need for Speed II SE 上游跨平台原生 C++ 移植主仓（812 星）：Shader 化 Glide 渲染、力反馈方向盘、TCP 联机与六种语言，覆盖 Win/Linux/Android",
+  "tomba-2-the-evil-swine-retur-2tombi2decomp": "Tomba! 2 美版 SCUS-94454 的 matching 反编译与原生移植：整体 95.3% 代码逐字节匹配，官方 Win/Linux/Android 测试包支持光盘镜像及压缩盘读取",
+  "pokemon-hgss-nitro-native": "基于社区反编译 C 源码与自写 libntr/libntrsystem 及渲染/音频核心的原生重建：HG/SS 自动脚本已从开局通关至白银山赤红，五平台官方包",
+  "killzone-mercenary-nativ": "把美版 Killzone Mercenary（1.00/1.12）连同你的固件系统库 AOT 重编译为 Win/Linux/macOS 原生程序，支持鼠标瞄准、宽屏、Botzone 与 1.12 在线联机",
+  "legend-of-hero-tonma-irem-arcade-collection-rec": "把 Irem M72 基板四款 1988–1989 街机主程序 AOT 译为 C 编译：任意一款 MAME ROM 即可开局，全流程逐帧比对 MAME 0.289 通过，Win/Linux 官方便携包",
+  "mega-man-hippoman": "把洛克人 1–6 的 6502 代码逐例程译为 C 的六合一原生移植：消除精灵闪烁、16:9 宽屏、跨代 Mega Game 合体与 Boss 车轮战；运行需自备美版 ROM",
+  "top-gear-rally-coastline": "以 N64 Top Gear Rally 重建源码的菜单/车辆/赛道/音乐配 Boss Rally 的 C++ 比赛引擎与场景：Vulkan/Metal/D3D12 渲染，Win/Linux/macOS 官方包全齐",
+  "fatal-racing-roller-vr": "基于 FatalDecomp/ROLLER 的 OpenXR 座舱 VR 衍生版：自有光盘 FATDATA 拷入即可，在 SteamVR 与 Steam Frame 头显真机游玩验证，含舒适暗角与 HUD 布局",
+  "dragon-warrior-monsters-dwm-pc-port": "用 Rust 与 SDL2/FreeType/libgme 重实现 GBC 怪兽仙境初代：主线、门派关卡、战斗、配种、竞技场与结局存档均已实现；目前仅 Linux 安装器经实测",
 };

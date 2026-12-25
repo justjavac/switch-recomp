@@ -5823,7 +5823,7 @@ const gameDefinitionsPart60: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Armored Core: Nine Breaker（Armored Core: Nine Breaker）于 2005 年推出，原作平台为 PlayStation 2。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["armored-core-nine-breaker-acnb-decomp"],
+    projectIds: ["armored-core-nine-breaker-acnb-decomp", "armored-core-nine-breaker-ninebreaker-pc"],
   },
   {
     slug: "littlebigplanet-karting",
@@ -7616,7 +7616,7 @@ const gameDefinitionsPart64: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Capcom 1987 年 NES 平台动作开山作《Mega Man》（洛克人 1）。本条目收录基于 NESRecomp cycle 构建的原生 Windows 重编译版，附带武器快捷切换、宽屏 Mod 与角色/合作增强选项。",
-    projectIds: ["mega-man-megaman1nesrecomp"],
+    projectIds: ["mega-man-megaman1nesrecomp", "mega-man-hippoman"],
   },
   {
     slug: "dr-mario",
@@ -11663,7 +11663,7 @@ const gameDefinitionsPart87: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Gremlin 1995 年 DOS 未来撞车特技竞速《Fatal Racing》（欧版名 Whiplash）的开源引擎移植 ROLLER：把原版 DOS 功能替换为 SDL3/WildMIDI 等现代原生库，自带 CI 逐像素回放快照测试；本机版首启读取你自备的 CUE/BIN 或 ISO 光盘镜像提取资源，不含商业素材。",
-    projectIds: ["fatal-racing-roller"],
+    projectIds: ["fatal-racing-roller", "fatal-racing-roller-vr"],
   },
   {
     slug: "woody-woodpecker-buzz-buzzard-park",
@@ -12127,7 +12127,7 @@ const gameDefinitionsPart90: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1997 年 Nintendo 64 拉力竞速《Top Gear Rally》（顶级拉力赛）的全函数 100% 逐字节匹配反编译与完全原生移植：经 Rally Builder 在你的电脑上读取自备美/欧/日版卡带 ROM 本地构建，Windows 原生 Direct3D 12/11 渲染、macOS Metal 渲染，不模拟 N64 硬件。",
-    projectIds: ["top-gear-rally-brally"],
+    projectIds: ["top-gear-rally-brally", "top-gear-rally-coastline"],
   },
   {
     slug: "onechanbara-bikini-samurai-squad",
@@ -12153,7 +12153,7 @@ const gameDefinitionsPart90: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Sid Meier 1990 年 DOS 间谍策略动作经典《Sid Meier's Covert Action》的 C# 原生重写：从设置界面到特工生涯结束全流程可玩，兼容原版存档，支持四种原作声卡（MT-32 用自备 ROM）与可选 Amiga 版音乐音效、鼠标菜单与修复选项。",
-    projectIds: ["covert-action-covert-action-enhanced"],
+    projectIds: ["covert-action-covert-action-enhanced", "covert-action-covert-action-decomp"],
   },
   {
     slug: "wizards-and-warriors",
@@ -12682,7 +12682,7 @@ const gameDefinitionsPart93: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Origin 于 1992 年推出的电脑角色扮演里程碑，以无缝开放世界不列颠尼亚、细腻的昼夜作息 NPC 生态与探讨善恶本质的剧情著称。",
-    projectIds: ["ultima-vii-exult"],
+    projectIds: ["ultima-vii-exult", "ultima-vii-ultima7-decomp"],
   },
   {
     slug: "nox",
@@ -22629,7 +22629,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#101418] via-[#080a0c] to-[#030405]",
     blurb: "Xbox 360 版重编译，战术板与选秀保留。",
-    projectIds: ["nfl-head-coach-09"],
+    projectIds: ["nfl-head-coach-09", "nfl-head-coach-09-nfl-head-coach-09-pc"],
   },
   {
     slug: "mvp-baseball-2005",
@@ -25723,7 +25723,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "NDS 重制版移植，跟随宝可梦保留。",
-    projectIds: ["pokemon-hgss"],
+    projectIds: ["pokemon-hgss", "pokemon-hgss-nitro-native"],
   },
   {
     slug: "minecraft-xbox360",
@@ -28427,7 +28427,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "街机版静态重编译，需自备 ROM。",
-    projectIds: ["legend-of-hero-tonma"],
+    projectIds: ["legend-of-hero-tonma", "legend-of-hero-tonma-irem-arcade-collection-rec"],
   },
   {
     slug: "wwf-wrestlemania-the-arcade-game",
@@ -31924,7 +31924,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "90 年代超跑竞速：法拉利 F50 与迈凯伦 F1 的对决。",
-    projectIds: ["nfs2-se-apple"],
+    projectIds: ["nfs2-se-apple", "nfs2-se-apple-nfsiise"],
   },
   {
     slug: "el-chavo-kart",
@@ -35759,7 +35759,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "怪兽篇：收集与交配怪物的 DQ 外传。",
-    projectIds: ["dragon-warrior-monsters"],
+    projectIds: ["dragon-warrior-monsters", "dragon-warrior-monsters-dwm-pc-port"],
   },
   {
     slug: "super-punch-out",
@@ -40972,7 +40972,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1999 年发售的动作冒险游戏，最初登陆 PlayStation 平台；本作通过静态重编译方式在 Windows、Android 上原生运行。",
-    projectIds: ["tomba-2-the-evil-swine-return-dguillot-gh"],
+    projectIds: ["tomba-2-the-evil-swine-return-dguillot-gh", "tomba-2-the-evil-swine-retur-2tombi2decomp"],
   },
   {
     slug: "rock-n-roll-racing",
@@ -45535,7 +45535,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2013 年发售的动作冒险游戏，最初登陆 PlayStation 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["killzone-mercenary-tzeentchnet"],
+    projectIds: ["killzone-mercenary-tzeentchnet", "killzone-mercenary-nativ"],
   },
   {
     slug: "raiden-fighters-remix-collection",
