@@ -4210,7 +4210,7 @@ const gameDefinitionsPart55: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Bungie 于 2009 年为 Xbox 360 推出的《光环 3》独立资料片。故事与《光环 2》末段同步，玩家不再是斯巴达战士士官长，而是一名普通 ODST（地狱伞兵）特种兵，在新蒙巴萨上空遭遇突袭失散后落入敌占城市，于夜晚霓虹与雨水中独自寻找失散的队友并拼凑出先知舰队的撤退之谜，整体风格偏向压抑的都市黑色侦探片。",
-    projectIds: ["halo-3-odst-halo-3-odst"],
+    projectIds: ["halo-3-odst-halo-3-odst", "halo-3-odst-odst-reloaded"],
   },
   {
     slug: "mortal-kombat-snes",
@@ -5418,7 +5418,7 @@ const gameDefinitionsPart59: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "机甲战士（1989）（MechWarrior）于 1989 年推出，原作平台为 Windows / Mac。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["mechwarrior-1989-mechwarrior-sdl-port"],
+    projectIds: ["mechwarrior-1989-mechwarrior-sdl-port", "mechwarrior-1989-mech1989-recoded"],
   },
   {
     slug: "rugby-world-cup-2011",
@@ -7763,7 +7763,7 @@ const gameDefinitionsPart65: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1998 年发售的 N64 原作《塞尔达传说：时之笛》（区别于 3DS 重制版与 Switch 2 版本），确立了 3D 动作冒险游戏的 Z 注视锁定与语境操作范式。本条目收录面向 N64 原版 ROM 的原生重编译与移植项目。",
-    projectIds: ["ocarina-of-time-n64-harkinianpad"],
+    projectIds: ["ocarina-of-time-n64-harkinianpad", "ocarina-of-time-n64-shipwright-android"],
   },
   {
     slug: "majoras-mask-3d",
@@ -11130,7 +11130,7 @@ const gameDefinitionsPart78: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1996 年 Win95 机甲模拟经典《EarthSiege 2》两个主程序（界面壳 VSHELL 与战斗模拟 DBSIM）经 pcrecomp 整体重编译为原生 C 主机，第 1 关实机行走、转向、开火已验证。",
-    projectIds: ["earth-siege-2-earthsiege2-recomp"],
+    projectIds: ["earth-siege-2-earthsiege2-recomp", "earth-siege-2-herculan"],
   },
   {
     slug: "puyo-puyo",
@@ -11395,7 +11395,7 @@ const gameDefinitionsPart84: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Switch《Mario + Rabbids Kingdom Battle》（1.9.5 版）ARM64 机器码译为 C 在玩家电脑本机编译成原生 x86-64 程序配 Vulkan 1.3：菜单/影片/存读档/探索/战斗可用且 1–4 世界关卡已起步检查，支持 DLSS/FSR/XeSS 与光追选项。",
-    projectIds: ["mario-plus-rabbids-kingdom-b-tacticbunnies"],
+    projectIds: ["mario-plus-rabbids-kingdom-b-tacticbunnies", "mario-plus-rabbids-kingdom-b-xrabbids"],
   },
   {
     slug: "pokemon-battle-revolution",
@@ -13198,7 +13198,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#2c2a18] via-[#16150c] to-[#070705]",
     blurb: "系列人气高峰：141 特遣队在俄罗斯、巴西与华盛顿多地作战，多人模式与特种作战影响深远。",
-    projectIds: ["cod-mw2-recomp", "cod-modern-warfare-2-iw4l"],
+    projectIds: ["cod-mw2-recomp", "cod-modern-warfare-2-iw4l", "cod-modern-warfare-2-iw4lj"],
   },
   {
     slug: "ridge-racer-6",
@@ -15031,7 +15031,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a2a1a] via-[#0e160e] to-[#050805]",
     blurb: "俯视角 GTA，围绕毒品交易与家族恩怨展开。",
-    projectIds: ["chinatown-wars-psp-recomp", "gta-chinatown-wars-benji-paname"],
+    projectIds: ["chinatown-wars-psp-recomp", "gta-chinatown-wars-benji-paname", "gta-chinatown-wars-ctw-native"],
   },
   {
     slug: "nfs-underground-2",
@@ -17917,7 +17917,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#0e1810] via-[#070d08] to-[#030503]",
     blurb: "Ubisoft 4 人合作横版平台跳跃，Xbox 360→PC，也有 Switch 端口。",
-    projectIds: ["rayman-origins-recomp", "rayman-origins-hihoffff", "rayman-origins-edeegg", "rayman-origins-rowiirecomp"],
+    projectIds: ["rayman-origins-recomp", "rayman-origins-hihoffff", "rayman-origins-edeegg", "rayman-origins-rowiirecomp", "rayman-origins-raymanoriginspcrecomp"],
   },
   {
     slug: "burnout-dominator",
@@ -26302,7 +26302,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "保留原作玩法并现代化核心的原生重编译工程。",
-    projectIds: ["mechwarrior-3", "mechwarrior-3-sp00nznet"],
+    projectIds: ["mechwarrior-3", "mechwarrior-3-sp00nznet", "mechwarrior-3-mech3-re"],
   },
   {
     slug: "primal-rage",
@@ -28525,7 +28525,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1f2a1a] via-[#0f150d] to-[#050706]",
     blurb: "掌机起家的外传：被缩小的瑞奇在微观世界战斗，武器依旧夸张。",
-    projectIds: ["ratchet-size-matters"],
+    projectIds: ["ratchet-size-matters", "ratchet-size-matters-rac-its-how-you-use-it"],
   },
   {
     slug: "blitz-the-league",
@@ -32282,7 +32282,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#241a2f] via-[#120d18] to-[#060508]",
     blurb: "夜曲：1920 年代超自然调查的恐怖动作。",
-    projectIds: ["nocturne", "nocturne-knightstarbuilds", "nocturne-enzi"],
+    projectIds: ["nocturne", "nocturne-knightstarbuilds", "nocturne-enzi", "nocturne-nocturnedecomp"],
   },
   {
     slug: "shufflepuck-cafe",
@@ -32334,7 +32334,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "暗黑破坏神 II：刷装备与七职业的 ARPG 标杆。",
-    projectIds: ["diablo-ii", "diablo-ii-igorkonovalov", "diablo-ii-theandersmadsen", "diablo-ii-abyssengine", "diablo-ii-redivivus", "diablo-ii-iblis-engine", "diablo-ii-diablo-2-macos"],
+    projectIds: ["diablo-ii", "diablo-ii-igorkonovalov", "diablo-ii-theandersmadsen", "diablo-ii-abyssengine", "diablo-ii-redivivus", "diablo-ii-iblis-engine", "diablo-ii-diablo-2-macos", "diablo-ii-d2decomped"],
   },
   {
     slug: "star-wars-galactic-battlegrounds",
@@ -33751,7 +33751,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "NBA 街头 2：三对三街球与夸张扣篮。",
-    projectIds: ["nba-street-vol-2", "nba-street-vol-2-sbananz"],
+    projectIds: ["nba-street-vol-2", "nba-street-vol-2-sbananz", "nba-street-vol-2-streetball-revival"],
   },
   {
     slug: "dune-2000",
@@ -33829,7 +33829,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1f2a1a] via-[#0f150d] to-[#050706]",
     blurb: "穿越时空：平行世界的时空之轮续作。",
-    projectIds: ["chrono-cross", "chrono-cross-jdperos"],
+    projectIds: ["chrono-cross", "chrono-cross-jdperos", "chrono-cross-opencross"],
   },
   {
     slug: "carnage-heart-exa",
@@ -34609,7 +34609,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1f2a1a] via-[#0f150d] to-[#050706]",
     blurb: "五夜后宫：守夜人对抗发条玩偶的恐怖。",
-    projectIds: ["five-nights-at-freddys"],
+    projectIds: ["five-nights-at-freddys", "five-nights-at-freddys-fnaf-redone-again"],
   },
   {
     slug: "need-for-speed-most-wanted",
@@ -36039,7 +36039,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "1996 年发售的竞速游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["wipeout-xl-alexbeavs-ps1-ports", "wipeout-xl-njh-1001"],
+    projectIds: ["wipeout-xl-alexbeavs-ps1-ports", "wipeout-xl-njh-1001", "wipeout-xl-wipeout-xl-rewrite"],
   },
   {
     slug: "mega-man-maverick-hunter-x",
@@ -41551,7 +41551,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#141a0a] via-[#0a0e05] to-[#040602]",
     blurb: "2006 年发售的平台动作游戏，最初登陆 Nintendo DS 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["new-super-mario-bros-genissonemilio", "new-super-mario-bros-nsmb-windows-preview"],
+    projectIds: ["new-super-mario-bros-genissonemilio", "new-super-mario-bros-nsmb-windows-preview", "new-super-mario-bros-nsmb-ds-vanillaplus-releas"],
   },
   {
     slug: "tales-of-destiny",
