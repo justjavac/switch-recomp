@@ -18630,7 +18630,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#102a1a] via-[#08150d] to-[#050807]",
     blurb: "系列以多人对战为核心的外传，提供多种角色、武器与竞技场，支持四人分屏。",
-    projectIds: ["turok-rage-wars-recomp", "turok-rage-wars-johnsams165", "turok-rage-wars-artfulrascal8", "turok-rage-wars-johnsams165-2"],
+    projectIds: ["turok-rage-wars-recomp", "turok-rage-wars-johnsams165", "turok-rage-wars-artfulrascal8", "turok-rage-wars-johnsams165-2", "turok-rage-wars-monkeywars"],
   },
   {
     slug: "medievil-2",
@@ -20814,7 +20814,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a0f1a] via-[#05070e] to-[#020305]",
     blurb: "系列转向街头改装与夜景竞速的一作，奠定后续风格。",
-    projectIds: ["nfsu1-recomp", "nfs-underground-2-mpjsilva", "nfs-underground-2-haidegger22", "nfs-underground-dr-89", "nfs-underground-wannamingo", "nfs-underground-sanyokkua", "nfs-underground-ruslan-k", "nfs-underground-nfsu1-sw"],
+    projectIds: ["nfsu1-recomp", "nfs-underground-2-mpjsilva", "nfs-underground-2-haidegger22", "nfs-underground-dr-89", "nfs-underground-wannamingo", "nfs-underground-sanyokkua", "nfs-underground-ruslan-k", "nfs-underground-nfsu1-sw", "nfs-underground-re-nfsu"],
   },
   {
     slug: "road-rash-64",
@@ -27925,7 +27925,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "DOS 版静态重编译为原生 Windows 程序。",
-    projectIds: ["f-117a-nighthawk-2", "f-117a-nighthawk-2-kylofon"],
+    projectIds: ["f-117a-nighthawk-2", "f-117a-nighthawk-2-kylofon", "f-117a-nighthawk-2-f117-2"],
   },
   {
     slug: "outtrigger",
@@ -35764,7 +35764,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "N2O：隧道疾驰的轨道射击。",
-    projectIds: ["n2o-nitrous-oxide", "n2o-nitrous-oxide-adhd-tism", "n2o-nitrous-oxide-theeelyt"],
+    projectIds: ["n2o-nitrous-oxide", "n2o-nitrous-oxide-adhd-tism", "n2o-nitrous-oxide-theeelyt", "n2o-nitrous-oxide-c20h25n3o"],
   },
   {
     slug: "no-more-heroes-heroes-paradise",

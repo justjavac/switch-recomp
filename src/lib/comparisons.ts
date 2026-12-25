@@ -7157,4 +7157,9 @@ export const projectNotes: Record<string, string> = {
   "top-gear-rally-coastline": "以 N64 Top Gear Rally 重建源码的菜单/车辆/赛道/音乐配 Boss Rally 的 C++ 比赛引擎与场景：Vulkan/Metal/D3D12 渲染，Win/Linux/macOS 官方包全齐",
   "fatal-racing-roller-vr": "基于 FatalDecomp/ROLLER 的 OpenXR 座舱 VR 衍生版：自有光盘 FATDATA 拷入即可，在 SteamVR 与 Steam Frame 头显真机游玩验证，含舒适暗角与 HUD 布局",
   "dragon-warrior-monsters-dwm-pc-port": "用 Rust 与 SDL2/FreeType/libgme 重实现 GBC 怪兽仙境初代：主线、门派关卡、战斗、配种、竞技场与结局存档均已实现；目前仅 Linux 安装器经实测",
+
+  "f-117a-nighthawk-2-f117-2": "页内增强版 F117-2Enhanced 的上游忠实底座：原版程序逐函数 C 重实现于 SDL3 非模拟器，全战役与 AdLib 音效完整；限 MicroProse DOS 零售版非 GOG 版",
+  "nfs-underground-re-nfsu": "从零编写的 C++17/Direct3D 9 新引擎读 PC 版数据：生涯 112 项赛事含序章与决赛可跑到片尾（自动机器人带车辆加强帮助），支持雨夜湿地反光/漂移/直线赛/改装",
+  "n2o-nitrous-oxide-c20h25n3o": "N2O: Nitrous Oxide 反编译 C 直接原生编译的移植：单包含美版与欧版程序按盘自动选，支持 Redump zip 免解压读取与模拟器通用记忆卡格式，全流程可玩",
+  "turok-rage-wars-monkeywars": "基于 RageWarsDecomp 全 5 区域卡带 100% byte-exact C 反编译直接编译的精确原生移植：支持宽屏、解锁帧率、原始鼠标输入与原生记忆卡存档，BYO 卡带 ROM",
 };
