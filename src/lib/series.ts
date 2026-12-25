@@ -9234,6 +9234,22 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Race Driver: GRID",
     description: "Codemasters 赛车游戏《Race Driver: GRID》系列的开源引擎重实现与原生移植项目汇总。",
   },
+
+  {
+    slug: "zoids-assault-series",
+    name: "Zoids Assault",
+    description: "Tommy 机兽（Zoids）题材 Xbox 360 战略动作游戏《Zoids Assault》的原生移植与静态重编译项目汇总。",
+  },
+  {
+    slug: "red-asphalt-series",
+    name: "Red Asphalt",
+    description: "1998 年 PS1 战斗赛车游戏《Red Asphalt》的原生静态重编译与反编译移植项目汇总。",
+  },
+  {
+    slug: "eggs-of-steel-series",
+    name: "Eggs of Steel",
+    description: "PS1 动作解谜游戏《Eggs of Steel: Charlie's Eggcellent Adventure》的原生静态重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

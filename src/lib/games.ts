@@ -3241,6 +3241,13 @@ const recentlyAdded: Record<string, string> = {
   "race-driver-grid": "2026-12-25",
   "espn-nfl-2k5": "2026-12-25",
   "naruto-ultimate-ninja-3": "2026-12-25",
+
+  "tmnt-2-battle-nexus": "2026-12-25",
+  "need-for-speed-shift": "2026-12-25",
+  "zoids-assault": "2026-12-25",
+  "digimon-super-xros-wars-red": "2026-12-25",
+  "red-asphalt": "2026-12-25",
+  "eggs-of-steel": "2026-12-25",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -3888,7 +3895,7 @@ const gameDefinitionsPart55: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "EA Black Box 于 2008 年推出的《极品飞车》系列作品，玩家饰演潜入国际犯罪走私集团的卧底车手，在 Tri-City 海湾城市群通过地下竞速、运送赃车与激烈警匪追逐层层深入黑帮核心，配有真人演员出演的剧情影片。系列首次回归全程白天光照场景并加入英雄时刻慢动作特效；不同主机版本由不同团队开发，Wii/PS2 版与 PC/次世代版内容差异明显。",
-    projectIds: ["need-for-speed-undercover-nfs-undercover-mac", "need-for-speed-undercover-nfs-undercover-wii-to-pc", "need-for-speed-undercover-speedbreaker-undercover"],
+    projectIds: ["need-for-speed-undercover-nfs-undercover-mac", "need-for-speed-undercover-nfs-undercover-wii-to-pc", "need-for-speed-undercover-speedbreaker-undercover", "need-for-speed-undercover-undercover-ios"],
   },
   {
     slug: "blitz-the-league-ii",
@@ -5996,7 +6003,7 @@ const gameDefinitionsPart60: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "One Piece: Grand Adventure（One Piece: Grand Adventure）于 2006 年推出，原作平台为 Nintendo GameCube。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["one-piece-grand-adventure-opga-recomp"],
+    projectIds: ["one-piece-grand-adventure-opga-recomp", "one-piece-grand-adventure-grand-adventure-plus-recom"],
   },
 ];
 
@@ -7373,7 +7380,7 @@ const gameDefinitionsPart64: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "世嘉/Sonic Team 2002 年 GameCube 经典《Super Monkey Ball 2》（超级猴子球 2，美版 GM2E8P）。本条目收录由匹配反编译 C 代码编译的原生 PC 移植 SMB2，故事、挑战与大部分派对小游戏已可游玩。",
-    projectIds: ["super-monkey-ball-2-smb2-pc"],
+    projectIds: ["super-monkey-ball-2-smb2-pc", "super-monkey-ball-2-av-flipper-qilinrecomp"],
   },
   {
     slug: "ms-pac-man",
@@ -7620,7 +7627,7 @@ const gameDefinitionsPart64: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Capcom 2011 年 Wii 平台群像动作游戏《战国 BASARA 3 宴》（Sengoku Basara 3 Utage，日版 S3HJ08，为三代萨姆莱英雄系统的加强/娱乐向扩展）。本条目收录基于 WiiCompiled 生态的 Android arm64 静态重编译原生移植。",
-    projectIds: ["sengoku-basara-3-utage-basara-3-android", "sengoku-basara-3-utage-sb3utage-linux"],
+    projectIds: ["sengoku-basara-3-utage-basara-3-android", "sengoku-basara-3-utage-sb3utage-linux", "sengoku-basara-3-utage-sb3utage-indo"],
   },
   {
     slug: "g-nome",
@@ -8708,7 +8715,7 @@ const gameDefinitionsPart67: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2003 年 Infinity Ward 开发的初代《Call of Duty》，以多阵营视角与电影化步兵战役奠定了经典二战射击系列的基础。本条目收录其 Windows x86 程序静态重编译到 macOS 原生运行的版本（对应 2003 初代而非后续使命召唤续作）。",
-    projectIds: ["call-of-duty-2003-cod-vita"],
+    projectIds: ["call-of-duty-2003-cod-vita", "call-of-duty-2003-callofrecomp"],
   },
   {
     slug: "monopoly-1995",
@@ -10949,6 +10956,87 @@ const gameDefinitionsPart76: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart77: GameDefinition[] = [
+  {
+    slug: "tmnt-2-battle-nexus",
+    titleZh: "忍者神龟 2：Battle Nexus",
+    titleEn: "Teenage Mutant Ninja Turtles 2: Battle Nexus",
+    series: "忍者神龟",
+    year: 2004,
+    console: "Nintendo GameCube",
+    category: "action",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "GameCube 美版《忍者神龟 2：Battle Nexus》（GNIEA4）Nimbus Lifter 静态重编译原生版，Vulkan 渲染、支持三平台单文件启动器并自带洁净室优化内核。",
+    projectIds: ["tmnt-2-battle-nexus-tmnt2-gc-recomp"],
+  },
+  {
+    slug: "need-for-speed-shift",
+    titleZh: "极品飞车：变速",
+    titleEn: "Need for Speed: SHIFT",
+    series: "极品飞车",
+    year: 2009,
+    console: "Xbox 360",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Xbox 360 版《极品飞车：变速》（欧版 PAL）ReXGlue 静态重编译移植到 Windows 与 Android ARM64，需本机从你的 ISO 构建，首场生涯比赛与菜单在双平台已跑通。",
+    projectIds: ["need-for-speed-shift-projectshift"],
+  },
+  {
+    slug: "zoids-assault",
+    titleZh: "Zoids Assault（机兽突击）",
+    titleEn: "Zoids Assault",
+    series: "Zoids Assault",
+    year: 2008,
+    console: "Xbox 360",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Xbox 360 美版《Zoids Assault》（415407D1）ReXGlue 静态重编译原生 Windows 版，安装器下载工具链后在你的电脑上从你的光盘构建，已从新游戏打到第一关结尾并验证存读档。",
+    projectIds: ["zoids-assault-zoidsassaultrecomp"],
+  },
+  {
+    slug: "digimon-super-xros-wars-red",
+    titleZh: "数码宝贝物语：超级合体战争 红版",
+    titleEn: "Digimon Story: Super Xros Wars Red",
+    series: "数码宝贝",
+    year: 2011,
+    console: "Nintendo DS",
+    category: "rpg",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "NDS 日版独占《数码宝贝物语：超级合体战争 红版》（TLTJ）ndsrecomp 静态重编译 Windows 原生版，自带工具链离线从自备 ROM 本机构建，序章战斗与存读档已测。",
+    projectIds: ["digimon-super-xros-wars-red-digimon-super-xros-wars-re"],
+  },
+  {
+    slug: "red-asphalt",
+    titleZh: "Red Asphalt",
+    titleEn: "Red Asphalt",
+    series: "Red Asphalt",
+    year: 1998,
+    console: "PlayStation",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS1《Red Asphalt》（美版 SLUS-00282）PSXRecomp 静态重编译 + 函数级反编译替换混合项目，光盘 overlays 本机构建期 AOT 编成静态分片，比赛 60 帧。",
+    projectIds: ["red-asphalt-red-asphalt-recomp"],
+  },
+  {
+    slug: "eggs-of-steel",
+    titleZh: "Eggs of Steel",
+    titleEn: "Eggs of Steel: Charlie's Eggcellent Adventure",
+    series: "Eggs of Steel",
+    year: 1998,
+    console: "PlayStation",
+    category: "action",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS1 冷门动作解谜游戏《Eggs of Steel: Charlie's Eggcellent Adventure》（美版 SLUS-00751）psxrecomp 本机构建包，OpenBIOS 免 BIOS、光盘运行时读取关卡与影音。",
+    projectIds: ["eggs-of-steel-eggsofsteelrecomp"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -11338,7 +11426,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#102f4a] via-[#081828] to-[#05080b]",
     blurb: "Switch 2 首发竞速大作：赛道与开放世界连成一体，支持 24 人同场竞速，并可驾车在赛道之间自由穿行。",
-    projectIds: ["mkw-recomp", "mkw-thwomp", "mkw-kartnative", "mkw-kart-recomp", "mario-kart-world-zuancrisp", "mario-kart-world-vektorprime"],
+    projectIds: ["mkw-recomp", "mkw-thwomp", "mkw-kartnative", "mkw-kart-recomp", "mario-kart-world-zuancrisp", "mario-kart-world-vektorprime", "mario-kart-world-mariokartworldios"],
   },
   {
     slug: "xenoblade-chronicles-3",
@@ -11819,7 +11907,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#2f2410] via-[#181307] to-[#080704]",
     blurb: "N64 上最后一作《马力欧派对》，新增「故事模式」与决斗迷你游戏，最多四人同乐。",
-    projectIds: ["mp3-n64hub", "mp3-rainchus", "mario-party-3-jajdp"],
+    projectIds: ["mp3-n64hub", "mp3-rainchus", "mario-party-3-jajdp", "mario-party-3-mario-party-trinity-recomp"],
   },
   {
     slug: "animal-crossing-city-folk",
@@ -12443,7 +12531,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#33150f] via-[#1a0b08] to-[#080504]",
     blurb: "Wii 上的大乱斗：首次加入索尼克、斯内克等第三方斗士与亚空间使者剧情模式，支持四人同乐。",
-    projectIds: ["brawl-recomp", "smash-brawl-jajdp", "smash-brawl-renaetheraven", "smash-brawl-brennainorganic6937", "smash-brawl-sirwinstonchurchillthefirst", "smash-brawl-project-nexus"],
+    projectIds: ["brawl-recomp", "smash-brawl-jajdp", "smash-brawl-renaetheraven", "smash-brawl-brennainorganic6937", "smash-brawl-sirwinstonchurchillthefirst", "smash-brawl-project-nexus", "smash-brawl-h700-ports"],
   },
   {
     slug: "new-super-mario-bros-wii",
@@ -13795,7 +13883,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#12242a] via-[#091317] to-[#04080a]",
     blurb: "第三人称谍战射击，延续加布·洛根的特工行动与锁定射击系统。",
-    projectIds: ["syphon-filter-2-recomp", "syphon-filter-2-thypirate"],
+    projectIds: ["syphon-filter-2-recomp", "syphon-filter-2-thypirate", "syphon-filter-2-syphon-filter-collection"],
   },
   {
     slug: "klonoa-door-to-phantomile",
@@ -32515,7 +32603,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "星球大战：原力指挥官：星战即时战略。",
-    projectIds: ["star-wars-force-commander"],
+    projectIds: ["star-wars-force-commander", "star-wars-force-commander-focom-recomp"],
   },
   {
     slug: "x-wing-vs-tie-fighter",
@@ -34335,7 +34423,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "破碎的记忆：无战斗的心理恐怖重制。",
-    projectIds: ["silent-hill-shattered-memories", "silent-hill-shattered-memories-trejomonster"],
+    projectIds: ["silent-hill-shattered-memories", "silent-hill-shattered-memories-trejomonster", "silent-hill-shattered-memori-shatteredrecomp"],
   },
   {
     slug: "disneys-extreme-skate-adventure",
@@ -44590,6 +44678,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart75,
 
   ...gameDefinitionsPart76,
+
+  ...gameDefinitionsPart77,
 ];
 
 export const games: Game[] = gameDefinitions

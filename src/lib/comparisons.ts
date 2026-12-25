@@ -6945,4 +6945,16 @@ export const projectNotes: Record<string, string> = {
   "castlevania-harmony-of-despa-harmonyrecomp": "测试版：ReXGlue 静态重编译 XBLA 本体与角色模块，安装器在你电脑本地编译 10–30 分钟；支持免 Xbox Live 最多 6 人联机合作与全 DLC",
   "tales-of-the-abyss-tales-of-the-abyss-karma-e": "测试版：基于同页 Rebirth PC 0.7.0 的独立衍生仓库，直读自备美版 SLUS-21386 ISO；新增后备换人/Free Run/任务标记，两条新支线仍 WIP，仅列 Windows",
   "samurai-shodown-64-sixty-foursamurai": "测试版：VR4300 经 N64Recomp 译为 C 配手写街机基板运行时，Setup 用内置编译器从你的 sams64/sams64_2 ROM 离线编译；作者称两作均可从头玩到尾",
+
+  "super-monkey-ball-2-av-flipper-qilinrecomp": "实验性：PowerPC 提前译为 C++23 + Vulkan 1.3，无解释器；SMB2 剧情十世界至字幕与 12 派对小游戏在 Windows 无窗口脚本测试中跑通，发布包为早期测试版",
+  "one-piece-grand-adventure-grand-adventure-plus-recom": "测试版：美版 Grand Adventure 光盘在你 PC 上译 C 编译，装好后脱离光盘运行；菜单与 Versus 对战已测，未打穿全部模式，雾效与声音混响暂缺",
+  "star-wars-force-commander-focom-recomp": "测试版：基于 pcrecomp 在本地从你的双 CD 与官方 1.1 补丁编译；战役关卡/机库访问/关卡过渡/遭遇战胜利与存读档已测，全流程战役尚未通关",
+  "call-of-duty-2003-callofrecomp": "测试版：四个 PC 1.5 模块全部 AOT 译为 ARM64 原生代码；仅限西班牙语豪华版 1.5 四个文件精确 SHA-256，浏览器本地打包导入，菜单/存读档/训练与斯大林格勒已测，战役未全通",
+  "mario-party-3-mario-party-trinity-recomp": "测试版：以 MP3 原生重编译为主体、内嵌 MP1/MP2 各自重编译代码同台运行，须自备美版三款 ROM 的精确 SHA-1；MP3 流程从头玩到尾不出游戏，非模拟器",
+  "syphon-filter-2-syphon-filter-collection": "测试版：基于 Alexbeav/psxrecomp 的 setup-host 模式本机从三张美版光盘生成编译（用开源 OpenBIOS 免 BIOS），三款均原生完整运行，1:1 原始鼠标瞄准，SF2 自动换盘已实测",
+  "silent-hill-shattered-memori-shatteredrecomp": "测试版：Wii 欧版盘程序提前译为原生代码配新 Vulkan 渲染器，作者已从头玩到尾通关（仅自己一台 PC 测过）；安装器从你的 PAL ISO/WBFS 拷入资源，非模拟器",
+  "sengoku-basara-3-utage-sb3utage-indo": "测试版：Wii 日版 S3HJ08 提前重编译为 C++ 原生程序配 Vulkan GX 渲染，手机不跑模拟器；剧情/自由战斗/天下统一全流程已测，6 款真机帧率表齐全，支持印尼/英语补丁与双人联机",
+  "mario-kart-world-mariokartworldios": "测试版：NX 18 改写 Switch 2 版 1.8.0 并 AOT 译 11,601 着色器到 Metal；须 Mac 用自备 dump 与 prod.keys 构建，iPhone Duo 实测热机 30/温热 54 FPS",
+  "smash-brawl-h700-ports": "测试版：gekko-recomp + Starlet 路线，RG CubeXX 真机实测双人 35–60 帧/四人约 30 帧；在掌机首次启动从自备美版 rev1 Zstandard .rvz 本机翻译，无 CPU 模拟不超频",
+  "need-for-speed-undercover-undercover-ios": "测试版：XenonRecomp AOT C++ 配自写 Metal 运行时（同 prostreet-ios 作者）；须美版 360 ISO+必需 TU3 与手柄，支持多款 PC 大修 MOD",
 };
