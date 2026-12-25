@@ -8880,6 +8880,67 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Hello Kitty",
     description: "Sanrio《Hello Kitty》（凯蒂猫）相关游戏的原生移植与重编译项目汇总。",
   },
+
+  {
+    slug: "linda-cubed-series",
+    name: "Linda³",
+    description: "Linda³（Linda Cube）系列 PS1 重编译项目汇总。",
+  },
+  {
+    slug: "dolphin-blue-series",
+    name: "Dolphin Blue",
+    description: "Sammy Atomiswave 街机《Dolphin Blue》重编译项目汇总。",
+  },
+  {
+    slug: "uefa-champions-league-series",
+    name: "UEFA Champions League",
+    description: "UEFA 欧洲冠军联赛官方游戏重编译项目汇总。",
+  },
+  {
+    slug: "deadly-tide-series",
+    name: "Deadly Tide",
+    description: "微软 1996 年水上载具射击游戏《Deadly Tide》重编译项目汇总。",
+  },
+  {
+    slug: "traffic-giant-series",
+    name: "Traffic Giant",
+    description: "JoWooD 交通模拟游戏《Traffic Giant》重编译项目汇总。",
+  },
+  {
+    slug: "industry-giant-series",
+    name: "Industry Giant",
+    description: "JoWooD《Industry Giant》系列经营模拟游戏重编译项目汇总。",
+  },
+  {
+    slug: "biker-mice-series",
+    name: "Biker Mice",
+    description: "《火星鼠骑士》（Biker Mice from Mars）改编游戏重编译项目汇总。",
+  },
+  {
+    slug: "quantum-theory-series",
+    name: "Quantum Theory",
+    description: "Tecmo 射击游戏《Quantum Theory》重编译项目汇总。",
+  },
+  {
+    slug: "ilomilo-series",
+    name: "ilomilo",
+    description: "可爱解谜游戏《ilomilo》移动版重编译项目汇总。",
+  },
+  {
+    slug: "indiana-jones-series",
+    name: "Indiana Jones",
+    description: "夺宝奇兵（Indiana Jones）系列游戏原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "asuka-120-series",
+    name: "Asuka 120%",
+    description: "《Asuka 120%》（飞鸟120%）系列美少女格斗游戏重编译项目汇总。",
+  },
+  {
+    slug: "racing-battle-series",
+    name: "Racing Battle",
+    description: "Genki《Racing Battle: C1 Grand Prix》重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
