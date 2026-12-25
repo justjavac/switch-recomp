@@ -6918,4 +6918,18 @@ export const projectNotes: Record<string, string> = {
   "shadowrun-shadowrun-snes-c": "测试版：windows/linux，需自备原版游戏文件",
   "mega-man-x-megamanxsnesrecomp-macos-l": "可玩：windows/linux/macos，需自备原版游戏文件",
   "final-fantasy-resonance-echorecomp": "测试版：linux，需自备原版游戏文件",
+
+  "tetris-the-grand-master-tgm-decomp": "测试版：全部函数字节匹配反编译，PC 版支持 runahead；作者说明当前只有 macOS 充分测过",
+  "tetris-the-grand-master-tgmrecomp": "实验性：ZN-2 早期 PoC 玩家，带预翻译代码但必须同时选 tgmj、BIOS 与 QSound 固件才能运行",
+  "mega-man-x5-mmx5": "测试版：Linux x86_64 图形启动器本机编译 PSXRecomp 版 X5，需自备美版 SLUS-01334 BIN/CUE",
+  "cadence-of-hyrule-cadence-pc-recomp": "实验性：自备 1.0.0 本体+1.5.0 更新 NSP/XCI 与 prod.keys 本机编成 C++ 原生 exe，仅测 Win 60fps 到达玩法",
+  "midtown-madness-2-crazycity-insanity": "测试版：C++17 洁净室重写 MM2 规则的原生 Linux 引擎（非模拟器/非指令重编译），读自备 MM2 目录",
+  "die-hard-trilogy-psx-trilogy-recomp": "实验性：PSXRecomp 六版本运行时合集，预翻译代码随包但不带镜像，须导入自备 CUE/CHD/ISO 光盘",
+  "dead-or-alive-2-ultimate-shizzo2u": "测试版：自备 Xbox DOA Ultimate 2 号碟本地约 10 分钟构建，Win 全剧情实测，Mac/Linux 60fps 渲染已测",
+  "f-zero-f-zeroforever": "测试版：SNES F-Zero 大型授权赛道合集增强移植，Win/Linux/Android 均在启动器选自备美版 ROM",
+  "fire-emblem-fortunes-weave-emblemweave": "测试版：Rust 启动器本机从自备 Switch 2 dump 提前编译后原生游玩（Win 与原生 Linux，无模拟器）",
+  "james-bond-nightfire-nightfirexboxpcversion": "测试版：Xbox 美版 ISO 首启在本机编译游戏代码，D3D12 原生运行，全驾驶关高帧与鼠标菜单",
+  "albert-odyssey-pc-albertodyssey": "实验性：SH-2 主程序转 C++ 本机 clang 构建，实测片头至森林村，战斗与世界地图未达",
+  "monster-hunter-tri-pc-monsterhunter3": "实验性：含 21 个 RSO 模块本地转 C++，实测进村与首个任务地图 30fps，但声音卡顿且未测存档",
+  "mega-man-x-command-mission-pc-megamanxcm": "实验性：本地 DOL 转 C++ 50fps 有声游玩至开场后剧情，但尚无记忆卡支持不能存档",
 };

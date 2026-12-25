@@ -31,5 +31,7 @@ export function shortConsole(console: GameConsole) {
     .replace("PlayStation", "PS1")
     .replace("Sega Saturn", "Saturn")
     .replace("Sega Master System", "Master System")
-    .replace("Sega Game Gear", "Game Gear");
+    .replace("Sega Game Gear", "Game Gear")
+    .replace("Virtual Boy", "VB")
+    .replace("Philips CD-i", "CD-i");
 }

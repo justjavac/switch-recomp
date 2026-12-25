@@ -7,12 +7,14 @@ import {
   Monitor,
   Mountain,
   Music,
+  PartyPopper,
   Smartphone,
   Star,
   Sword,
   Swords,
   Tablet,
   Terminal,
+  Trophy,
   WandSparkles,
   type LucideIcon,
 } from "lucide-react";
@@ -57,6 +59,8 @@ export const categories: {
   { id: "racing", label: "竞速", icon: Car },
   { id: "rhythm", label: "音乐节奏", icon: Music },
   { id: "simulation", label: "生活模拟", icon: Leaf },
+  { id: "sports", label: "体育", icon: Trophy },
+  { id: "party", label: "派对", icon: PartyPopper },
 ];
 
 export const platforms: {

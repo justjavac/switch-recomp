@@ -9136,6 +9136,77 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Cobra",
     description: "街机光枪掩护射击游戏《Cobra: The Arcade》重编译与移植项目汇总。",
   },
+
+  {
+    slug: "action-man-series",
+    name: "Action Man",
+    description: "Action Man 玩具改编游戏的原生移植与静态重编译项目汇总。",
+  },
+  {
+    slug: "dark-sun-series",
+    name: "Dark Sun",
+    description: "SSI 经典奇幻桌游改编 RPG《Dark Sun》系列的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "nightmare-ned-series",
+    name: "Nightmare Ned",
+    description: "迪士尼 1997 年 PC 动作冒险游戏《Nightmare Ned》的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "eyetoy-series",
+    name: "EyeToy",
+    description: "PlayStation 2 摄像头外设 EyeToy 系列游戏的原生重编译项目汇总。",
+  },
+  {
+    slug: "simcopter-series",
+    name: "SimCopter",
+    description: "Maxis 经典直升机模拟游戏《SimCopter》的原生静态重编译项目汇总。",
+  },
+  {
+    slug: "virtua-nba",
+    name: "Virtua NBA",
+    description: "世嘉 NAOMI 街机篮球游戏《Virtua NBA》的原生静态重编译项目汇总。",
+  },
+  {
+    slug: "lord-of-apocalypse-series",
+    name: "Lord of Apocalypse",
+    description: "Square Enix 动作角色扮演游戏《Lord of Apocalypse》的原生重编译项目汇总。",
+  },
+  {
+    slug: "demolition-man",
+    name: "Demolition Man",
+    description: "电影改编射击游戏《Demolition Man》3DO 版本的原生重编译项目汇总。",
+  },
+  {
+    slug: "hydlide",
+    name: "Hydlide",
+    description: "《Hydlide（海德丽德）》系列作品的原生重编译项目汇总。",
+  },
+  {
+    slug: "victorious",
+    name: "Victorious",
+    description: "Nickelodeon 剧集改编游戏《Victorious》的原生移植项目汇总。",
+  },
+  {
+    slug: "super-solvers",
+    name: "Super Solvers",
+    description: "The Learning Company 经典教育益智游戏《Super Solvers》系列的原生静态重编译项目汇总。",
+  },
+  {
+    slug: "hard-truck",
+    name: "Hard Truck",
+    description: "SoftLab-NSK《Hard Truck（硬核卡车）》系列的原生移植项目汇总。",
+  },
+  {
+    slug: "redneck-racing",
+    name: "Redneck Racing",
+    description: "Rage Games 越野竞速游戏《Off-Road: Redneck Racing》的原生移植项目汇总。",
+  },
+  {
+    slug: "ballistics-series",
+    name: "Ballistics",
+    description: "Grin 开发的高速管道竞速游戏《Ballistics》的原生移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
