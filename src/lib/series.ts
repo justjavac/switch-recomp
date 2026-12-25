@@ -8126,6 +8126,132 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Advanced V.G.",
     description: "TGL 在 PlayStation 平台推出的美少女格斗游戏《Advanced V.G.》系列相关重编译项目。",
   },
+
+  {
+    slug: "lufia-series",
+    name: "四狂神战记",
+    description: "四狂神战记相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "london-seirei-tanteidan",
+    name: "伦敦精灵侦探团",
+    description: "伦敦精灵侦探团相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "amped",
+    name: "Amped",
+    description: "Amped相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "test-drive-2",
+    name: "Test Drive",
+    description: "Test Drive相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "ncaa-basketball",
+    name: "NCAA Basketball",
+    description: "NCAA Basketball相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "2xtreme-series",
+    name: "2Xtreme",
+    description: "2Xtreme相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "floigan-bros",
+    name: "Floigan Bros.",
+    description: "Floigan Bros.相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "montezuma",
+    name: "Montezuma",
+    description: "Montezuma相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "nascar-franchise",
+    name: "NASCAR",
+    description: "NASCAR相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "burgertime",
+    name: "BurgerTime",
+    description: "BurgerTime相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "dragons-lair",
+    name: "Dragon's Lair",
+    description: "Dragon's Lair相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "gyruss",
+    name: "Gyruss",
+    description: "Gyruss相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "lode-runner-series",
+    name: "Lode Runner",
+    description: "Lode Runner相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "martian-panic",
+    name: "Martian Panic",
+    description: "Martian Panic相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "pooyan",
+    name: "Pooyan",
+    description: "Pooyan相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "dead-block",
+    name: "Dead Block",
+    description: "Dead Block相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "policenauts",
+    name: "Policenauts",
+    description: "Policenauts相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "joe-montana",
+    name: "Joe Montana",
+    description: "Joe Montana相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "madden-nfl-2",
+    name: "Madden NFL",
+    description: "Madden NFL相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "anno-franchise",
+    name: "纪元",
+    description: "纪元相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "mechwarrior-2",
+    name: "MechWarrior",
+    description: "MechWarrior相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "rugby-world-cup",
+    name: "Rugby World Cup",
+    description: "Rugby World Cup相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "grand-slam-tennis",
+    name: "大满贯网球",
+    description: "大满贯网球相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "super-stardust",
+    name: "Super Stardust",
+    description: "Super Stardust相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "jojos-bizarre-adventure",
+    name: "JOJO 的奇妙冒险",
+    description: "JOJO 的奇妙冒险相关游戏的原生移植与开源重实现项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
