@@ -3403,6 +3403,12 @@ const recentlyAdded: Record<string, string> = {
   "gothic-ii-night-of-the-raven": "2026-12-26",
   "victoria-ii": "2026-12-26",
   "zeus-master-of-olympus": "2026-12-26",
+
+  "blood": "2026-12-26",
+  "arx-fatalis": "2026-12-26",
+  "ballance": "2026-12-26",
+  "worms-2": "2026-12-26",
+  "machines-wired-for-war": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -13011,6 +13017,74 @@ const gameDefinitionsPart95: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Impressions Games 于 2000 年推出的古希腊神话城市建造经典（《凯撒大帝》《法老》同团队作品），建设希腊城邦、供奉宙斯等奥林匹斯诸神、抵御海怪与外敌入侵，含资料片《波塞冬：亚特兰蒂斯之主》。",
     projectIds: ["zeus-master-of-olympus-ezeus"],
+  },
+];
+
+const gameDefinitionsPart96: GameDefinition[] = [
+  {
+    slug: "blood",
+    titleZh: "血祭（Blood）",
+    titleEn: "Blood",
+    series: "Blood",
+    year: 1997,
+    console: "Windows / Mac",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Monolith 于 1997 年用 Build 引擎开发的经典邪典第一人称射击游戏（库内此前只有 Blood Wake 等其它含 Blood 字样游戏而无本作页面），主角亡灵枪手 Caleb 向邪教主宰 Tchernobog 复仇。",
+    projectIds: ["blood-nblood"],
+  },
+  {
+    slug: "arx-fatalis",
+    titleZh: "地城迷踪（Arx Fatalis）",
+    titleEn: "Arx Fatalis",
+    series: "Arx Fatalis",
+    year: 2002,
+    console: "Windows / Mac",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Arkane Studios 于 2002 年推出的第一人称地牢奇幻 RPG，以主角 Am-Shaegar 在地下矿井王国苏醒后失忆探索、手势绘制符文施法与自由制作物品著称，被视为《Underworld》精神续作。",
+    projectIds: ["arx-fatalis-arxlibertatis"],
+  },
+  {
+    slug: "ballance",
+    titleZh: "平衡球（Ballance）",
+    titleEn: "Ballance",
+    series: "Ballance",
+    year: 2004,
+    console: "Windows / Mac",
+    category: "action",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Cyparade 开发、Atari 于 2004 年发行的经典 3D 物理平衡滚球游戏（库内此前没有收录），操控一颗小球在悬空轨道机关间变换木球、石球、纸球三种材质滚向终点，考验平衡与物理惯性。",
+    projectIds: ["ballance-ballanced"],
+  },
+  {
+    slug: "worms-2",
+    titleZh: "百战天虫2",
+    titleEn: "Worms 2",
+    series: "百战天虫",
+    year: 1997,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Team17 于 1997 年推出的经典 2D 回合制虫虫炮术对战游戏第二作（与库内《百战天虫：联合版》《Armageddon》等条目区分），粉红虫子用火箭筒、香蕉炸弹与羊炸弹互相轰飞。",
+    projectIds: ["worms-2-opencan"],
+  },
+  {
+    slug: "machines-wired-for-war",
+    titleZh: "机器战争（Machines: Wired for War）",
+    titleEn: "Machines: Wired for War",
+    series: "Machines",
+    year: 1999,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Crown,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Acclaim 于 1999 年推出的全 3D 即时战略游戏（库内此前没有收录），摒弃采集农民采矿农民微操，改用第一人称可驾驶的机械单位与全局战术指令相结合的机器人战争玩法。",
+    projectIds: ["machines-wired-for-war-machines"],
   },
 ];
 
@@ -28639,7 +28713,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "80 年代赛车游戏代表：横跨美国公路躲避警车，画面在当年极为惊艳。",
-    projectIds: ["test-drive-ii", "test-drive-ii-smart-pickle", "test-drive-ii-kylofon"],
+    projectIds: ["test-drive-ii", "test-drive-ii-smart-pickle", "test-drive-ii-kylofon", "test-drive-ii-testdrive2-enhanced"],
   },
   {
     slug: "jet-moto-2",
@@ -46693,6 +46767,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart94,
 
   ...gameDefinitionsPart95,
+
+  ...gameDefinitionsPart96,
 ];
 
 export const games: Game[] = gameDefinitions

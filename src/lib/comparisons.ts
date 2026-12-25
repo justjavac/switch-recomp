@@ -7132,4 +7132,6 @@ export const projectNotes: Record<string, string> = {
 
   "total-annihilation-nanolathe": "与库内 C++ 版 Open Annihilation 不同的另一条技术路线：用 Go 从零重写的 TA 引擎，战役/遭遇战/生存/联机官方称大体完整但仍标 beta；支持三套规则预设与现代 GPU 渲染器",
   "simcity-2000-opensc2k": "用 Rust 写原生模拟/格式/渲染/音频库加 Godot 4.7 界面的《模拟城市2000》独立重实现（MIT），支持地图扩至 4096 格与导入多版本原版文件；v0.4.0 说明自动化测试未覆盖全平台完整游玩",
+
+  "test-drive-ii-testdrive2-enhanced": "同作者在 test-drive-2-sdl3 基础上的增强分支：原生 C 重写 TD2EGA.EXE 非模拟器，4 倍分辨率重绘 60fps 与 3 倍视距、图形启动器及内置地图飞行查看器；BYO DOS 文件",
 };

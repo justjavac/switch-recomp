@@ -9691,6 +9691,27 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Zeus",
     description: "Impressions Games 古希腊题材城市建造经营游戏《宙斯：众神之王》（含资料片《波塞冬》）的开源引擎重实现项目。",
   },
+
+  {
+    slug: "blood",
+    name: "Blood",
+    description: "Monolith Productions 1997 年 Build 引擎邪典射击游戏《Blood》（血祭）的原生移植与重实现项目。",
+  },
+  {
+    slug: "arx-fatalis",
+    name: "Arx Fatalis",
+    description: "Arkane Studios 第一人称奇幻角色扮演游戏《Arx Fatalis》（地城迷踪）的开源引擎移植项目。",
+  },
+  {
+    slug: "ballance",
+    name: "Ballance",
+    description: "Cyparade / Atari 经典 3D 物理滚球解谜游戏《Ballance》（平衡球）的开源运行时重实现与移植项目。",
+  },
+  {
+    slug: "machines",
+    name: "Machines",
+    description: "Acclaim 1999 年 3D 即时战略游戏《Machines: Wired for War》的开源引擎移植与社区维护项目。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
