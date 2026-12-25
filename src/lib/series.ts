@@ -8454,6 +8454,97 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Tales of Phantasia",
     description: "Tales of Phantasia相关游戏的原生移植与开源重实现项目汇总。",
   },
+
+  {
+    slug: "thrill-kill-series",
+    name: "Thrill Kill",
+    description: "Thrill Kill相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "danganronpa",
+    name: "弹丸论破",
+    description: "弹丸论破相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "date-a-live",
+    name: "约会大作战",
+    description: "约会大作战相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "kung-fu-panda",
+    name: "功夫熊猫",
+    description: "功夫熊猫相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "gradius-2",
+    name: "Gradius",
+    description: "Gradius相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "fracture-game",
+    name: "Fracture",
+    description: "Fracture相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "godzilla-franchise",
+    name: "哥斯拉",
+    description: "哥斯拉相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "pulseman",
+    name: "Pulseman",
+    description: "Pulseman相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "ready-2-rumble",
+    name: "Ready 2 Rumble",
+    description: "Ready 2 Rumble相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "vexx-series",
+    name: "Vexx",
+    description: "Vexx相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "roadkill-game",
+    name: "RoadKill",
+    description: "RoadKill相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "darkwing-duck-series",
+    name: "怪鸭历险记",
+    description: "怪鸭历险记相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "scar-racing",
+    name: "SCAR",
+    description: "SCAR相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "jet-set-radio-2",
+    name: "Jet Set Radio",
+    description: "Jet Set Radio相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "bodycount",
+    name: "Bodycount",
+    description: "Bodycount相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "nba-street-2",
+    name: "NBA Street",
+    description: "NBA Street相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "fifa-street",
+    name: "FIFA Street",
+    description: "FIFA Street相关游戏的原生移植与开源重实现项目汇总。",
+  },
+  {
+    slug: "rogue-trip",
+    name: "Rogue Trip",
+    description: "Rogue Trip相关游戏的原生移植与开源重实现项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
