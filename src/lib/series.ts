@@ -9753,6 +9753,47 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Pray for Death",
     description: "Lightshock Software 开发、Virgin Interactive 于 1996 年发行的 DOS/主机格斗游戏《Pray for Death》的原生重实现与重制项目。",
   },
+
+  {
+    slug: "clayfighter",
+    name: "ClayFighter",
+    description: "Interplay 出品的经典粘土定格动画风格斗游戏《ClayFighter》系列的原生移植与重实现项目。",
+  },
+  {
+    slug: "a2-racer",
+    name: "A2 Racer",
+    description: "荷兰 Davilex Games 开发的经典荷兰公路赛车《A2 Racer》系列的原生移植与引擎重实现项目。",
+  },
+  {
+    slug: "go-vacation",
+    name: "Go Vacation",
+    description: "Bandai Namco 2011 年在 Wii 推出的度假村运动与聚会游戏《Go Vacation》的原生重实现项目。",
+  },
+  {
+    slug: "wii-music",
+    name: "Wii Music",
+    description: "任天堂 2008 年在 Wii 推出的体感音乐演奏游戏《Wii Music》的原生重实现项目。",
+  },
+  {
+    slug: "courier-crisis",
+    name: "Courier Crisis",
+    description: "1997 年 PlayStation 摩托快递员动作游戏《Courier Crisis》的静态重编译项目。",
+  },
+  {
+    slug: "steel-reign",
+    name: "Steel Reign",
+    description: "1997 年索尼在 PlayStation 发行的坦克动作射击游戏《Steel Reign》的反编译与原生移植项目。",
+  },
+  {
+    slug: "bionic-commando",
+    name: "Bionic Commando",
+    description: "Capcom《Bionic Commando》（生化尖兵）系列的重制与原生移植项目。",
+  },
+  {
+    slug: "the-treasures-of-montezuma",
+    name: "The Treasures of Montezuma",
+    description: "Alawar Entertainment 发行的阿兹特克主题经典三消游戏《蒙特祖玛的宝藏》系列的原生重编译项目。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
