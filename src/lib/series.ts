@@ -9316,6 +9316,17 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Astonishia Story",
     description: "Sonnori 经典 RPG《Astonishia Story》（阿斯托尼西亚物语）各版本的原生移植与静态重编译项目汇总。",
   },
+
+  {
+    slug: "landstalker",
+    name: "Landstalker",
+    description: "Climax / Sega 经典 MD 动作 RPG《Landstalker》（光之继承者 / 兰德斯塔克）的原生移植与重编译项目汇总。",
+  },
+  {
+    slug: "tearaway",
+    name: "Tearaway",
+    description: "Media Molecule 创意平台游戏《Tearaway》（撕纸小邮差，PS Vita 原版）的原生静态重编译与移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

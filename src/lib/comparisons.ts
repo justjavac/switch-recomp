@@ -7008,4 +7008,15 @@ export const projectNotes: Record<string, string> = {
   "dragon-age-origins-daorecomp": "测试版：已在库 WhiteRecomp 同作者 XRC 重编译体系，本机 Clang 编译并手写替代全部 DLL；已实测达尔精灵起源与精灵遗迹战斗存读档，须自备 v1.05",
   "xenoblade-chronicles-2-xc2-recomp-android": "测试版：已在库 AksharDP/xc2-recomp 的安卓移植分支，ARM64 静态译 C 用 NDK 原生编译；适配 8GB 统一内存掌机、Turnip 与 60 帧步进，须自备 NSP 本机构建",
   "resident-evil-outbreak-reo": "实验性（alpha.2）：PS2Recomp 将你的美版 v2.00 ISO 本机重编译为原生 C++；Linux 实测达玩法与三种视角，但完整通关/存档/联机在 Linux 未验证",
+
+  "future-cop-l-a-p-d-future-rust-cop": "测试版：Cranelift 首次启动一次性编译为原生码并缓存（非边玩边 JIT），Rust 重写系统层；须自备美/德/法 PC 版光盘，支持分屏双人合作与网络联机",
+  "pod-gold-rust-pod-gold": "测试版：WPOD3DFX.EXE 首启经 Cranelift 编译并缓存 compiled.bin 后续直载；OpenGL 渲染与 HD 宽屏修正，须自备严格哈希的 Glide 版 cue+bin 音轨盘，主测 Win",
+  "dark-sun-shattered-lands-dark-sun-shattered-lands-e": "测试版：C# 重写全部 1,861 玩法函数并回放比对原版（33 区域/55 战斗回放全达），手工实测到竞技场；只读自备 DOS 1.10 目录且原版存档互通，免装 .NET",
+  "hotel-mario-hotel-mario-static-recomp": "测试版：CD-i 68000 代码 110/113 KB AOT 译 C 配 D3D11；第 1 关全流程验证、3×3 万帧随机输入零错且 1 万帧位级一致，后续旅馆未测，须自备 CD-i 镜像",
+  "dragon-ball-z-infinite-world-dragon-ball-z-infinite-wor": "测试版：转换器在本机用 Zig 把自备 PS2 ISO 译为 C 编译成原生码（源承 Vita 重编译），Thor/Win/Mac 原生运行；骁龙 8 Gen 2 实测 1080p 对战 60 帧",
+  "descent-3-descent3": "测试版：官方 GPL 开源引擎整合 1.5 补丁三平台原生版（非重编译），不含素材；从自备 GOG/Steam v1.4+ 复制 .hog 与 missions 即可运行，跨平台影片建议 Win 素材",
+  "michael-jacksons-moonwalker-moondancer": "测试版：街机 FD1094 代码静态译 C 链入原生程序（Musashi 仅兜底），素材运行读你自备 mwalk.zip；已修通第 1–2 关卡点，Retroid Pocket 6 实测满帧",
+  "legend-of-sword-and-fairy-sdlpal": "可玩：维护十余年的开源 SDL/C 仙剑初代重实现（GPL-3，不含原作数据），须自备正版数据放程序同目录（Linux/macOS 文件名小写），Linux MIDI 需 timidity",
+  "monster-hunter-freedom-unite-freedomunbound": "测试版（Alpha 0.1.8）：PSPRecomp/PortableKit 重编译 MHFU，首启导入自备美版 ULUS-10391 ISO；村长任务实测到三星含狩猎存读档，完整通关未测只列 Win",
+  "dune-2000-opend2k": "测试版：C++20 忠实重写原版 PC 规则（非 OpenRA），含三战役/多人/合作战役；直读自备 CD/ISO/安装目录或本机解包 Gruntmods 包（不执行安装器），Mac 包已公证",
 };

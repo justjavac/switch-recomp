@@ -3282,6 +3282,10 @@ const recentlyAdded: Record<string, string> = {
   "pokemon-battle-revolution": "2026-12-26",
   "rainbow-islands": "2026-12-26",
   "astonishia-story": "2026-12-26",
+
+  "landstalker": "2026-12-26",
+  "littlebigplanet-ps-vita": "2026-12-26",
+  "tearaway": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -10447,7 +10451,7 @@ const gameDefinitionsPart74: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "SSI 1993 年经典 DOS 奇幻角色扮演游戏 Dark Sun: Shattered Lands 的静态重编译版本，自带运行时环境免 DOSBox，同一窗口支持两部曲与队伍继承。",
-    projectIds: ["dark-sun-shattered-lands-darksun-recompiled"],
+    projectIds: ["dark-sun-shattered-lands-darksun-recompiled", "dark-sun-shattered-lands-dark-sun-shattered-lands-e"],
   },
   {
     slug: "nightmare-ned",
@@ -10642,7 +10646,7 @@ const gameDefinitionsPart74: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Philips CD-i 平台知名衍生作《Hotel Mario》（1994）的静态重编译研究预览，真实重编译 CD-RTOS 系统引导游戏，需自备 BIOS 与美版光盘镜像。",
-    projectIds: ["hotel-mario-hotelmariorecomp"],
+    projectIds: ["hotel-mario-hotelmariorecomp", "hotel-mario-hotel-mario-static-recomp"],
   },
   {
     slug: "need-for-speed",
@@ -10840,7 +10844,7 @@ const gameDefinitionsPart75: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "PS2《龙珠 Z：无限世界》（2008）的 PS2Recomp 原生 PC 移植，包内自带编译工具本机离线构建欧版光盘，菜单与 Dragon Duel 战斗已可玩。",
-    projectIds: ["dragon-ball-z-infinite-world-dbziw-recomp"],
+    projectIds: ["dragon-ball-z-infinite-world-dbziw-recomp", "dragon-ball-z-infinite-world-dragon-ball-z-infinite-wor"],
   },
   {
     slug: "deathrow",
@@ -11427,6 +11431,48 @@ const gameDefinitionsPart84: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "PSP 美版《Astonishia Story》1.02（ULUS-10083）经 PSPrism 在玩家电脑本机离线静态重编译为原生程序的 Linux 构建器版：自带编译器与依赖，ISO/CSO v1 严格 SHA-256 校验，支持地图缩放与即时存档。",
     projectIds: ["astonishia-story-astonishia"],
+  },
+];
+
+const gameDefinitionsPart85: GameDefinition[] = [
+  {
+    slug: "landstalker",
+    titleZh: "光之继承者",
+    titleEn: "Landstalker",
+    series: "Landstalker",
+    year: 1992,
+    console: "Sega Genesis",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Climax 1992 年 MD 动作 RPG《Landstalker》经 genrecomp 将 68000 代码在你电脑本机译为 C 并用随包 Zig 编译成原生程序：支持 16:9 真实地图边缘扩展与丰富光影/镜头开关，main 分支在实体 Steam Deck 上实测验证，须自备美/欧版 ROM。",
+    projectIds: ["landstalker-project-friday"],
+  },
+  {
+    slug: "littlebigplanet-ps-vita",
+    titleZh: "小小大星球 PS Vita",
+    titleEn: "LittleBigPlanet PS Vita",
+    series: "小小大星球",
+    year: 2012,
+    console: "PlayStation Vita",
+    category: "action",
+    icon: Sparkles,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS Vita《LittleBigPlanet PS Vita》欧版（PCSF00021 + 1.22）经 Nativ 静态重编译为 ARM 原生程序，支持 AYN Thor 双屏与 Windows Vulkan 原生 PC 版，跨 Thor 与 PC 的 Dive In 联机已实机验证；须自备游戏包、更新包、本机授权文件与索尼官方固件。",
+    projectIds: ["littlebigplanet-ps-vita-littlebigplanet-vita"],
+  },
+  {
+    slug: "tearaway",
+    titleZh: "撕纸小邮差",
+    titleEn: "Tearaway",
+    series: "Tearaway",
+    year: 2013,
+    console: "PlayStation Vita",
+    category: "action",
+    icon: WandSparkles,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS Vita 原版《Tearaway》（撕纸小邮差，欧版 PCSF00476）经 Nativ 静态重编译为 ARM 原生代码并在你的 Mac 本机构建安卓 APK 与资源包（因含游戏代码官方刻意不发成品 APK）；AYN Thor Pro 实测 2 倍分辨率 30 帧跑通开场与首关。",
+    projectIds: ["tearaway-tearaway-vita"],
   },
 ];
 
@@ -15069,7 +15115,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a2414] via-[#0e130b] to-[#050604]",
     blurb: "PSP 上的系列集大成作，追加 G 级任务与随从猫系统。",
-    projectIds: ["mhforever", "mhfu-recomp", "monster-hunter-freedom-unite-kiridor123", "monster-hunter-freedom-unite-dwebb-ux", "monster-hunter-freedom-unite-project-cuga", "monster-hunter-freedom-unite-mhfu-decomp"],
+    projectIds: ["mhforever", "mhfu-recomp", "monster-hunter-freedom-unite-kiridor123", "monster-hunter-freedom-unite-dwebb-ux", "monster-hunter-freedom-unite-project-cuga", "monster-hunter-freedom-unite-mhfu-decomp", "monster-hunter-freedom-unite-freedomunbound"],
   },
   {
     slug: "god-of-war-ghost-of-sparta",
@@ -26743,7 +26789,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "华语 RPG 的起点：李逍遥与赵灵儿的宿命之旅，用诗词与回合制战斗写尽侠与情。",
-    projectIds: ["legend-of-sword-and-fairy", "legend-of-sword-and-fairy-nunchuk", "legend-of-sword-and-fairy-pal-saturn-recomp"],
+    projectIds: ["legend-of-sword-and-fairy", "legend-of-sword-and-fairy-nunchuk", "legend-of-sword-and-fairy-pal-saturn-recomp", "legend-of-sword-and-fairy-sdlpal"],
   },
   {
     slug: "cyberpunk-2077",
@@ -31956,7 +32002,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "POD：外星工业赛道的未来竞速。",
-    projectIds: ["pod-gold"],
+    projectIds: ["pod-gold", "pod-gold-rust-pod-gold"],
   },
   {
     slug: "strike-gunner-stg",
@@ -33672,7 +33718,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "沙丘 2000：香料战争题材的即时战略。",
-    projectIds: ["dune-2000", "dune-2000-alexbeavs-ps1-ports", "dune-2000-norther85", "dune-2000-nurbsn", "dune-2000-iillaa"],
+    projectIds: ["dune-2000", "dune-2000-alexbeavs-ps1-ports", "dune-2000-norther85", "dune-2000-nurbsn", "dune-2000-iillaa", "dune-2000-opend2k"],
   },
   {
     slug: "micro-machines-v3",
@@ -34478,7 +34524,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "月球漫步者：以舞步救人的 MD 动作。",
-    projectIds: ["michael-jacksons-moonwalker"],
+    projectIds: ["michael-jacksons-moonwalker", "michael-jacksons-moonwalker-moondancer"],
   },
   {
     slug: "the-incredibles",
@@ -35986,7 +36032,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1998 年发售的动作冒险游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["future-cop-l-a-p-d-alexbeavs-ps1-ports"],
+    projectIds: ["future-cop-l-a-p-d-alexbeavs-ps1-ports", "future-cop-l-a-p-d-future-rust-cop"],
   },
   {
     slug: "destruction-derby-2",
@@ -44801,7 +44847,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Outrage Entertainment 于 1999 年推出的六自由度太空/矿井射击游戏，支持室外与地面环境切换。Piccu Engine 基于公开源码改善操作与显示兼容性。",
-    projectIds: ["descent-3-piccuengine"],
+    projectIds: ["descent-3-piccuengine", "descent-3-descent3"],
   },
   {
     slug: "kingdom-hearts-chain-of-memories",
@@ -45087,6 +45133,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart83,
 
   ...gameDefinitionsPart84,
+
+  ...gameDefinitionsPart85,
 ];
 
 export const games: Game[] = gameDefinitions
