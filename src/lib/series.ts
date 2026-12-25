@@ -9629,6 +9629,47 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Kenshi",
     description: "Lo-Fi Games 开放世界沙盒 RPG《Kenshi》的引擎重实现与扩展项目。",
   },
+
+  {
+    slug: "bugdom",
+    name: "Bugdom",
+    description: "Pangea Software 经典 3D 昆虫动作冒险游戏《Bugdom》的官方授权再发行与移植项目。",
+  },
+  {
+    slug: "cro-mag-rally",
+    name: "Cro-Mag Rally",
+    description: "Pangea Software 2000 年原始人主题街机赛车游戏《Cro-Mag Rally》的官方授权现代移植项目。",
+  },
+  {
+    slug: "otto-matic",
+    name: "Otto Matic",
+    description: "Pangea Software 2001 年太空机器人动作冒险游戏《Otto Matic》的官方授权现代移植项目。",
+  },
+  {
+    slug: "mighty-mike",
+    name: "Mighty Mike",
+    description: "Pangea Software 经典玩具店动作射击游戏（原名 Power Pete）的官方授权现代移植项目。",
+  },
+  {
+    slug: "billy-frontier",
+    name: "Billy Frontier",
+    description: "Pangea Software 2003 年“太空西部牛仔”动作街机游戏《Billy Frontier》的官方授权现代移植项目。",
+  },
+  {
+    slug: "marathon",
+    name: "Marathon",
+    description: "Bungie《Marathon》科幻第一人称射击系列（Marathon、Marathon 2、Marathon Infinity）的开源引擎与现代移植项目。",
+  },
+  {
+    slug: "cry-of-fear",
+    name: "Cry of Fear",
+    description: "Team Psykskallar 心理恐怖射击游戏《Cry of Fear》的反编译重建与修复增强项目。",
+  },
+  {
+    slug: "the-elder-scrolls",
+    name: "The Elder Scrolls",
+    description: "Bethesda Softworks《上古卷轴》（The Elder Scrolls）系列的引擎重实现与原生移植项目。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

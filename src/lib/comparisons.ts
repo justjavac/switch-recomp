@@ -7125,4 +7125,8 @@ export const projectNotes: Record<string, string> = {
   "doritos-crash-course-crashcourserecomp": "实验性：多力多滋障碍赛 ReXGlue 重编译到 PC，含 City Lights 与多人；需自备游戏 TU1 与 City Lights（不支持 TU2），按文档 CMake 本机编译",
 
   "kings-field-iv-holyland": "基于 kfiv-decomp 的 PS2 原生 PC 移植，三桌面平台可从开头玩到通关；支持宽屏、60+ fps、随时存读档与小地图，仍有已知 z-fighting 闪烁",
+
+  "warcraft-ii-wargus": "基于 Stratagus 引擎的 Warcraft II 开源移植数据与启动器，官方 Windows 安装器内置引擎和 wartool 数据提取工具；玩法带轻微星际化改良",
+  "jazz-jackrabbit-openjazz": "始于 2005 年的 GPL-2.0+ 经典《爵士兔》初代引擎重实现（438 星），支持共享版、CD 全集与多个圣诞版；注意它不兼容 Jazz Jackrabbit 2 数据",
+  "tomba-tombi-decomp": "三个零售版本代码全部字节级配对成功的反编译（GCC+maspsx）及同源码原生移植，支持宽屏、144fps、9 国语言与 Steam 特别版替换运行",
 };
