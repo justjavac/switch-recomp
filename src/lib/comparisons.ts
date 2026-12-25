@@ -7123,4 +7123,6 @@ export const projectNotes: Record<string, string> = {
   "neo-drift-out-neodriftenhanced": "可玩：移植到 Godot 4.7 的手写 GDScript 反编译（程序本身脱离翻译码独立运行，经 MAME 对拍），你只需把 neodrift.zip 和 neogeo.zip 放到程序旁首启本地生成素材",
   "tenchu-return-from-darkness-tenchu-native": "测试版：独立 Rust 引擎从你的 Xbox 光盘 ISO/XISO（仅限美/亚版 41560026）读取数据运行，三条故事线共 5.2 万余 tick 与参考实现一致；同一启动器亦支持两款 PS1 天诛盘",
   "doritos-crash-course-crashcourserecomp": "实验性：多力多滋障碍赛 ReXGlue 重编译到 PC，含 City Lights 与多人；需自备游戏 TU1 与 City Lights（不支持 TU2），按文档 CMake 本机编译",
+
+  "kings-field-iv-holyland": "基于 kfiv-decomp 的 PS2 原生 PC 移植，三桌面平台可从开头玩到通关；支持宽屏、60+ fps、随时存读档与小地图，仍有已知 z-fighting 闪烁",
 };

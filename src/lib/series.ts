@@ -9578,6 +9578,57 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Moon Patrol",
     description: "Irem 1982 年街机月球车射击《Moon Patrol》的原生重制项目汇总。",
   },
+
+  {
+    slug: "locomotion",
+    name: "Locomotion",
+    description: "Chris Sawyer's Locomotion 交通模拟游戏的引擎重实现与增强移植。",
+  },
+  {
+    slug: "might-and-magic",
+    name: "Might and Magic",
+    description: "New World Computing《魔法门》（Might and Magic）正统角色扮演游戏的开源引擎重实现与移植项目。",
+  },
+  {
+    slug: "nox",
+    name: "Nox",
+    description: "Westwood Studios 2000 年动作角色扮演游戏《Nox》的开源引擎重实现与扩展。",
+  },
+  {
+    slug: "x-com",
+    name: "X-COM",
+    description: "Mythos Games / MicroProse《X-COM》系列外星防御策略游戏的开源引擎重实现与重编译项目。",
+  },
+  {
+    slug: "one-must-fall",
+    name: "One Must Fall",
+    description: "Diversions Entertainment《One Must Fall》机器人格斗系列的开源引擎重实现与移植。",
+  },
+  {
+    slug: "gabriel-knight",
+    name: "盖伯瑞尔骑士",
+    description: "Sierra On-Line《盖伯瑞尔骑士》（Gabriel Knight）悬疑冒险系列的重实现与重编译项目。",
+  },
+  {
+    slug: "septerra-core",
+    name: "Septerra Core",
+    description: "Monolith Productions 1999 年回合制 RPG《Septerra Core》的静态重编译移植。",
+  },
+  {
+    slug: "total-annihilation",
+    name: "横扫千军",
+    description: "Cavedog《横扫千军》（Total Annihilation）经典即时战略游戏的引擎重实现项目。",
+  },
+  {
+    slug: "chasm-the-rift",
+    name: "Chasm: The Rift",
+    description: "ActionForms 1997 年第一人称射击游戏《Chasm: The Rift》的引擎重实现项目。",
+  },
+  {
+    slug: "kenshi",
+    name: "Kenshi",
+    description: "Lo-Fi Games 开放世界沙盒 RPG《Kenshi》的引擎重实现与扩展项目。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
