@@ -7110,4 +7110,17 @@ export const projectNotes: Record<string, string> = {
   "axelay-axelay-recomp-co-op": "测试版：SNES《Axelay》美版在你的电脑本机重编译为原生 Windows 版并加双人合作（共享生命池、中途加入、4 种镜头），启动器自带编译器现场构建；严格校验 CRC32 F812B533",
   "quantum-redshift-quantum-redshift": "实验性：初代 Xbox 版用 XBE Recomp 重编译至 Win D3D12/XAudio2，实测进入比赛但兼容性仍在完善；需自备 default.xbe 与 SDK 本地生成代码",
   "soul-blazer-quintet-recomp": "测试版（候选发布版）：打包增强 Soul Blazer 等三款 Quintet SNES 移植（本页对应 Soul Blazer 程序包），加宽屏、即时存档/回溯、MSU-1 音轨与摇杆/崩溃修复；需自备美版 ROM",
+
+  "supaplex-open-supaplex": "可玩：1:1 C/SDL 重写 Supaplex（GPLv3），附带版权方已作为免费软件发行的原版资源并保留原作者权利，自带手柄友好适配与录像回放演示，Win/Linux/macOS 官方包齐全",
+  "supaplex-supaplex-android": "测试版：基于 OpenSupaplex 的 Android 版（GPL-3.0），APK 零素材，首启本地导入你的 DOS 文件夹或官方免费 ZIP，带关卡中途存档",
+  "betrayal-at-krondor-bakgl": "实验性：C++23/OpenGL 重实现克朗多的背叛，露营/章节/商店/法术/任务/世界地图等可玩但战斗系统仍在开发中（作者明确未含战斗）；读你原版 4 个核心文件",
+  "betrayal-at-krondor-bakagain": "测试版：Unity/C# 独立重实现（非 BaKGL 分支），作者明确全游戏每一章都能玩到结局；零原文件打包，首启指向你自备正版 KRONDOR.001 目录，Win/Linux/Android 原生包与 Mod 支持",
+  "star-wars-jedi-knight-dark-f-openjkdf2": "可玩：DF2 逐函数 C 重实现 64 位原生版（SDL2/OpenGL 3.3，不模拟 DOS），需自备正版 JK.EXE 与 gob 资源；144FPS、IPv6 联机与 jkgfxmod 支持",
+  "dungeon-keeper-2-flame": "测试版：把 DK2 v1.70 部分函数重编译进 Flame.dll 并反编译 PATCH.dll 挂钩替换原函数（非全量独立 exe）；修单人/多人与战役卡关，注意默认存档联机与原版不互通",
+  "shaun-white-snowboarding-sws-recomp-release": "测试版：Xbox 360 版 ReXGlue 在你的电脑本地从你的零售光盘 ISO 生成 C++ 并编译为原生 x86-64，全四座雪山与商店可跑、1440p+FXAA+16x；有已知流式声音短暂断续",
+  "top-gear-3000-top-gear-3k-revival": "测试版（0.11 早期版）：游戏逻辑转为可读 C 跑在自写 SNES 硬件层上，读你美版 ROM；开源核心为原版界面，官方包另含闭源免费增强界面；支持 2P 分屏与 4 视角 VS",
+  "test-drive-testdrive-enhanced": "可玩：基于同作者 test-drive-sdl3 忠实 C 重实现之上的增强版，道路以最高 1280×800 默认 4 倍分辨率多线程 60fps 绘制，还可选择性混入原版 Amiga 盘特性",
+  "neo-drift-out-neodriftenhanced": "可玩：移植到 Godot 4.7 的手写 GDScript 反编译（程序本身脱离翻译码独立运行，经 MAME 对拍），你只需把 neodrift.zip 和 neogeo.zip 放到程序旁首启本地生成素材",
+  "tenchu-return-from-darkness-tenchu-native": "测试版：独立 Rust 引擎从你的 Xbox 光盘 ISO/XISO（仅限美/亚版 41560026）读取数据运行，三条故事线共 5.2 万余 tick 与参考实现一致；同一启动器亦支持两款 PS1 天诛盘",
+  "doritos-crash-course-crashcourserecomp": "实验性：多力多滋障碍赛 ReXGlue 重编译到 PC，含 City Lights 与多人；需自备游戏 TU1 与 City Lights（不支持 TU2），按文档 CMake 本机编译",
 };

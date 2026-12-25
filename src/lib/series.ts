@@ -9501,6 +9501,27 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Zombie Dinos",
     description: "Philips POV 1992 年 CD-i 奇幻冒险游戏《Zombie Dinos from Planet Zeltoid》的原生重编译项目汇总。",
   },
+
+  {
+    slug: "supaplex",
+    name: "Supaplex",
+    description: "Elmer Productions 1991 年 DOS 经典动作解谜《Supaplex》（滚石类推箱/Infotron 收集解谜）的开源重实现与移植汇总。",
+  },
+  {
+    slug: "betrayal-at-krondor",
+    name: "Betrayal at Krondor",
+    description: "Sierra / Dynamix 1993 年经典奇幻角色扮演《Betrayal at Krondor》（基于雷蒙·费斯特《魔法师》小说世界的中土奇幻 CRPG）的引擎重实现项目汇总。",
+  },
+  {
+    slug: "badman",
+    name: "Badman",
+    description: "Acquire / Sony 推出的 PSP 地下城建造策略游戏《勇者别嚣张》（Holy Invasion of Privacy, Badman!）系列的原生重编译项目汇总。",
+  },
+  {
+    slug: "gish",
+    name: "Gish",
+    description: "Cryptic Sea 与 Edmund McMillen 2004 年物理平台解谜《Gish》的开源引擎移植与社区数据重制项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

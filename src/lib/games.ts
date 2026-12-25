@@ -3349,6 +3349,12 @@ const recentlyAdded: Record<string, string> = {
   "voyeur": "2026-12-26",
   "the-wacky-world-of-miniature-golf": "2026-12-26",
   "zombie-dinos-from-planet-zeltoid": "2026-12-26",
+
+  "supaplex": "2026-12-26",
+  "betrayal-at-krondor": "2026-12-26",
+  "dungeon-keeper": "2026-12-26",
+  "holy-invasion-of-privacy-badman": "2026-12-26",
+  "gish": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -4113,7 +4119,7 @@ const gameDefinitionsPart55: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Wanako Games 开发、微软于 2010 年在 Xbox Live Arcade 免费发行的平台障碍竞速游戏（类似电视闯关节目 Wipeout 的化身版本），玩家操控自己的 Xbox 360 Avatar 在美国、欧洲与日本三个国家共 15 个大型障碍关卡中跑跳、攀爬与躲避摆锤，支持最多 4 人本地或 Xbox Live 同场竞技。",
-    projectIds: ["doritos-crash-course-nacho-recomp"],
+    projectIds: ["doritos-crash-course-nacho-recomp", "doritos-crash-course-crashcourserecomp"],
   },
   {
     slug: "doritos-crash-course-2",
@@ -10183,7 +10189,7 @@ const gameDefinitionsPart72: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《Neo Drift Out: New Technology》（Visco，1996，Neo Geo MVS 街机基板）是经典俯视视角拉力赛车街机游戏，以漂移手感、检查点限时与车型升级改装著称。本条目收录其 68000 静态重编译原生版。",
-    projectIds: ["neo-drift-out-neodriftout"],
+    projectIds: ["neo-drift-out-neodriftout", "neo-drift-out-neodriftenhanced"],
   },
   {
     slug: "the-simpsons-virtual-springfield",
@@ -11163,7 +11169,7 @@ const gameDefinitionsPart78: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1997 年 PC 经典《星球大战绝地武士：黑暗原力 II》基于 OpenJKDF2 C 语言引擎重实现的 iPhone/iPad 移植，读你自备的 Steam/GOG 游戏文件，含触控与原力/光剑战斗及多人合作。",
-    projectIds: ["star-wars-jedi-knight-dark-f-openjkdf2-ios"],
+    projectIds: ["star-wars-jedi-knight-dark-f-openjkdf2-ios", "star-wars-jedi-knight-dark-f-openjkdf2"],
   },
   {
     slug: "tokyo-bus-guide",
@@ -11273,7 +11279,7 @@ const gameDefinitionsPart80: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Xbox 360 版《Shaun White Snowboarding》（支持零售版与 Target 限量版及 Target 专属山）ReXGlue 本机重编译 Windows 原生版，含 5K 画质档与 40 份滚动存档自动备份。",
-    projectIds: ["shaun-white-snowboarding-sw-snowboarding-recomp"],
+    projectIds: ["shaun-white-snowboarding-sw-snowboarding-recomp", "shaun-white-snowboarding-sws-recomp-release"],
   },
 ];
 
@@ -11412,7 +11418,7 @@ const gameDefinitionsPart83: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Bullfrog 1999 年《Dungeon Keeper 2》`DKII.EXE` 经 Rust 重编译器在玩家本机从 x86-32 提升为 C11 并编译为原生程序：启动器自动找 Steam/GOG 版一键准备，支持 Vulkan/OpenGL、宽屏与手柄附身模式。",
-    projectIds: ["dungeon-keeper-2-dk2-recomp"],
+    projectIds: ["dungeon-keeper-2-dk2-recomp", "dungeon-keeper-2-flame"],
   },
   {
     slug: "pitfall-the-lost-expedition",
@@ -12028,7 +12034,7 @@ const gameDefinitionsPart89: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Accolade / Distinctive Software 1987 年街机式公路竞速经典《Test Drive》（系列开山之作，DOS VGA 前身的 EGA/CGA/Hercules 版与 Commodore Amiga 版）的忠实 C 语言 SDL3 重实现：四种版本各自独立原生可执行文件并配一个统一启动器，运行时只读你自备原版文件，精准还原 1987 年 PC 驾驶节拍。",
-    projectIds: ["test-drive-test-drive-sdl3"],
+    projectIds: ["test-drive-test-drive-sdl3", "test-drive-testdrive-enhanced"],
   },
 ];
 
@@ -12305,6 +12311,74 @@ const gameDefinitionsPart90: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Philips POV 1992 年 CD-i 奇幻喜剧冒险《Zombie Dinos from Planet Zeltoid》（泽尔托行星的僵尸恐龙）的 68000 静态重编译 Windows 版：含 10 槽即时存档、60fps 对象平滑与 Cartoon HD 滤镜，原汁原味还原“说话先点打断再点选择”的原版指针交互。",
     projectIds: ["zombie-dinos-from-planet-zel-zombie-dinos-static-recomp"],
+  },
+];
+
+const gameDefinitionsPart91: GameDefinition[] = [
+  {
+    slug: "supaplex",
+    titleZh: "超级像素方块（Supaplex）",
+    titleEn: "Supaplex",
+    series: "Supaplex",
+    year: 1991,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Blocks,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Elmer Productions 1991 年 DOS 解谜经典《Supaplex》（扮演小机器人 Murphy 收集 Infotron、闪避落石与电路虫）的开源重实现汇总：收录 1:1 C/SDL 重实现 OpenSupaplex 官方多桌面平台版，以及基于它严格 BYO 导入自带文件并支持关卡中途手动存档的 Android 移植。",
+    projectIds: ["supaplex-open-supaplex", "supaplex-supaplex-android"],
+  },
+  {
+    slug: "betrayal-at-krondor",
+    titleZh: "克朗多的背叛（Betrayal at Krondor）",
+    titleEn: "Betrayal at Krondor",
+    series: "Betrayal at Krondor",
+    year: 1993,
+    console: "Windows / Mac",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Sierra / Dynamix 1993 年奇幻 CRPG 经典《Betrayal at Krondor》的引擎重实现汇总：收录基于 OpenGL/C++ 的重实现 BaKGL（世界探索与剧情等系统可用、战斗仍在开发中）与 Unity/C# 全章节可通关的 BaK-Again，两者均从你自己的原版游戏文件读取数据。",
+    projectIds: ["betrayal-at-krondor-bakgl", "betrayal-at-krondor-bakagain"],
+  },
+  {
+    slug: "dungeon-keeper",
+    titleZh: "地下城守护者（Dungeon Keeper 初代）",
+    titleEn: "Dungeon Keeper",
+    series: "Dungeon Keeper",
+    year: 1997,
+    console: "Windows / Mac",
+    category: "simulation",
+    icon: Crown,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Bullfrog 1997 年传奇地下城经营模拟《Dungeon Keeper》（初代，非 1999 年二代）的开源重实现 KeeperFX：全代码库已从反编译重写完成，支持更高分辨率与帧率、现代多人联机、Mod/战役与手柄，从你自己的光盘或 GOG/Steam/EA 版复制原版数据运行。",
+    projectIds: ["dungeon-keeper-keeperfx"],
+  },
+  {
+    slug: "holy-invasion-of-privacy-badman",
+    titleZh: "勇者别嚣张（PSP 美版 Badman）",
+    titleEn: "Holy Invasion of Privacy, Badman! What Did I Do to Deserve This?",
+    series: "Badman",
+    year: 2009,
+    console: "PlayStation Portable",
+    category: "simulation",
+    icon: WandSparkles,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PSP 地下城建造策略游戏《Holy Invasion of Privacy, Badman!》（日版《勇者别嚣张》北美版，2009）的 PSPRecomp 静态重编译 Windows 与 Android 版：在你的 PC 上或手机本机把自备美版 UMD ISO 的 MIPS 代码译为 C++ 并编译成原生程序，严格 SHA-256 验盘。",
+    projectIds: ["holy-invasion-of-privacy-bad-badman-recompiled"],
+  },
+  {
+    slug: "gish",
+    titleZh: "沥青小子（Gish）",
+    titleEn: "Gish",
+    series: "Gish",
+    year: 2004,
+    console: "Windows / Mac",
+    category: "action",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Cryptic Sea / Edmund McMillen 2004 年物理平台解谜《Gish》（操控弹性沥青团弹跳变形闯关）的开源引擎 FreeGish：内置社区新关卡免费数据包开箱即玩，也可导入你自己原版 Gish 素材目录游玩原关卡，支持本地多人合作战役。",
+    projectIds: ["gish-freegish"],
   },
 ];
 
@@ -26399,7 +26473,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 版静态重编译进行中，潜行与忍具系统保留。",
-    projectIds: ["tenchu-return-from-darkness"],
+    projectIds: ["tenchu-return-from-darkness", "tenchu-return-from-darkness-tenchu-native"],
   },
   {
     slug: "phantasy-star-nova",
@@ -37254,7 +37328,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "1995 年发售的竞速游戏，原版平台为 Super Nintendo，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["top-gear-3000-machinegun3"],
+    projectIds: ["top-gear-3000-machinegun3", "top-gear-3000-top-gear-3k-revival"],
   },
   {
     slug: "extreme-g",
@@ -45977,6 +46051,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart89,
 
   ...gameDefinitionsPart90,
+
+  ...gameDefinitionsPart91,
 ];
 
 export const games: Game[] = gameDefinitions
