@@ -8075,6 +8075,57 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "异形风暴",
     description: "异形风暴相关游戏的原生移植与开源重实现项目汇总。",
   },
+
+  {
+    slug: "dance-central",
+    name: "Dance Central",
+    description: "Harmonix 推出的 Xbox Kinect 体感舞蹈游戏系列，本系列收录其 Milo 引擎反编译与跨平台原生移植项目。",
+  },
+  {
+    slug: "barnyard",
+    name: "疯狂农庄",
+    description: "根据派拉蒙与尼克动画电影改编的游戏《Barnyard（疯狂农庄）》相关的引擎反编译与重实现项目。",
+  },
+  {
+    slug: "de-blob",
+    name: "de Blob",
+    description: "Blue Tongue Entertainment 开发的色彩动作平台游戏《de Blob（颜料宝贝）》系列相关的引擎重实现与反编译项目。",
+  },
+  {
+    slug: "matterfall",
+    name: "Matterfall",
+    description: "Housemarque 开发的 PS4 横版弹幕射击游戏《Matterfall》相关的原生 PC 移植项目。",
+  },
+  {
+    slug: "fuel",
+    name: "Fuel",
+    description: "Asobo Studio 开发的开放世界越野竞速游戏《FUEL（2009）》相关的 PC 反编译项目。",
+  },
+  {
+    slug: "hot-shots-golf",
+    name: "大众高尔夫",
+    description: "索尼日本工作室推出的 Everybody's Golf（大众高尔夫 / 热射高尔夫）体育系列相关移植项目。",
+  },
+  {
+    slug: "dreams-to-reality",
+    name: "Dreams to Reality",
+    description: "Cryo Interactive 于 1997 年推出的奇幻冒险游戏《Dreams to Reality》相关重编译移植项目。",
+  },
+  {
+    slug: "singularity",
+    name: "Singularity",
+    description: "Raven Software 开发的 FPS 游戏《Singularity（奇点，2010）》相关的重编译与跨平台移植项目。",
+  },
+  {
+    slug: "full-spectrum-warrior",
+    name: "Full Spectrum Warrior",
+    description: "Pandemic Studios 开发的战术小队指挥射击游戏《Full Spectrum Warrior》系列相关的原生移植项目。",
+  },
+  {
+    slug: "advanced-vg",
+    name: "Advanced V.G.",
+    description: "TGL 在 PlayStation 平台推出的美少女格斗游戏《Advanced V.G.》系列相关重编译项目。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
