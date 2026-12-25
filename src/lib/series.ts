@@ -9364,6 +9364,67 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Banished",
     description: "Shining Rock Software 2014 年中世纪城市生存建造《Banished》（放逐之城）的开源原生引擎重实现项目汇总。",
   },
+
+  {
+    slug: "darklands",
+    name: "Darklands",
+    description: "MicroProse 1992 年十五世纪德意志背景硬核开放世界角色扮演游戏《Darklands》（圣徒、炼金术、女巫与强盗骑士）的原生引擎重实现项目汇总。",
+  },
+  {
+    slug: "eye-of-the-beholder",
+    name: "Eye of the Beholder",
+    description: "Westwood / SSI 1991–1993 年经典第一人称地下城角色扮演《Eye of the Beholder》（魔眼杀机）三部曲（I–III）的原生引擎重建与移植项目汇总。",
+  },
+  {
+    slug: "gunstar-heroes",
+    name: "Gunstar Heroes",
+    description: "Treasure 1993 年 Mega Drive / Genesis 经典横版动作射击《Gunstar Heroes》（火枪英雄）的原生重实现与移植项目汇总。",
+  },
+  {
+    slug: "gunship",
+    name: "Gunship",
+    description: "MicroProse 1991 年经典武装直升机战斗模拟《Gunship 2000》的原生重实现与现代化移植项目汇总。",
+  },
+  {
+    slug: "aces-of-the-pacific",
+    name: "Aces of the Pacific",
+    description: "Dynamix / Sierra 1992 年二战太平洋空战飞行模拟经典《Aces of the Pacific》的原生引擎移植与画面增强项目汇总。",
+  },
+  {
+    slug: "simfarm",
+    name: "SimFarm",
+    description: "Maxis 1993 年《模拟城市》姊妹篇农场经营模拟《SimFarm》的开源原生引擎重实现项目汇总。",
+  },
+  {
+    slug: "crusader-of-centy",
+    name: "Crusader of Centy",
+    description: "Atlus / Sega 1994 年 Mega Drive / Genesis 动作角色扮演游戏《Crusader of Centy》（日版 Shin Souseiki Ragnacenty、欧版 Soleil）的原生静态重编译项目汇总。",
+  },
+  {
+    slug: "greendog",
+    name: "Greendog",
+    description: "Sega 1992 年 Mega Drive / Genesis 横版动作冒险《Greendog: The Beached Surfer Dude!》（加勒比海岛冲浪少年动作游戏）的原生静态重编译项目汇总。",
+  },
+  {
+    slug: "tfx",
+    name: "TFX",
+    description: "Digital Image Design 开发、Ocean Software 1993 年发行的 DOS 超音速战机飞行模拟《TFX（Tactical Fighter Experiment）》的原生重编译与画面增强项目汇总（与 EF2000 等 DID 其它作品区分）。",
+  },
+  {
+    slug: "solomons-key",
+    name: "Solomon's Key",
+    description: "Tecmo 在 NES / FC 上推出的推箱子冰块解谜游戏所罗门之钥系列（本作为系列第二代，美版名 Fire 'n Ice、欧版名 Solomon's Key 2）的原生引擎重实现项目汇总。",
+  },
+  {
+    slug: "witch-on-the-holy-night",
+    name: "魔法使之夜",
+    description: "TYPE-MOON 视觉小说《魔法使之夜》（Witch on the Holy Night / Mahoutsukai no Yoru，2012 年初版与 2022 年 Switch 高清版）的原生引擎移植项目汇总。",
+  },
+  {
+    slug: "fate-stay-night",
+    name: "Fate/stay night",
+    description: "TYPE-MOON 经典视觉小说《Fate/stay night》2024 年《Fate/stay night REMASTERED》高清重制版的开源引擎重实现与原生移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

@@ -7087,4 +7087,18 @@ export const projectNotes: Record<string, string> = {
   "age-of-empires-ii-openaok": "测试版：MIT 从零重写确定性定点引擎读你 1999 原版 CD 数据（不支持征服者/HD/DE），含战役/编辑器/局域网 TCP 同步对战",
   "soldier-of-fortune-openmerc": "实验性：基于 Yamagi Quake II 净室重写 SoF 引擎，全 75 张地图加载渲染、32 关战役可进入但 AI/脚本/部分武器逻辑尚未完成",
   "pokemon-sword-shield-galar-native-android": "测试版：ARM64 代码直接在手机 CPU 运行、原生 Vulkan 渲染（无模拟器）；仅支持自备 1.3.2 剑/盾与密钥，实测限定高通 Adreno GPU 机型",
+
+  "donkey-kong-country-returns-unbarreled": "测试版：游戏代码 AOT 重编译为原生代码并 Vulkan 绘制（无模拟器），首启在你的 PC 上用自备 exefs/romfs 本地编译 30–60 分钟，之后独立游玩支持 60/120fps、双人联机与体感",
+  "donkey-kong-country-returns-country-box": "可玩（Linux/Deck）：代码在本机转 C 并编译成原生 Linux 程序，支持 Returns HD 1.0.0/1.1.0 自备 exefs+romfs",
+  "darklands-darklands-plus": "可玩：382 个源文件与 MSVC 6.00A 原字节匹配的反编译底座，首启在你电脑上从你的 DARKLAND.EXE 本机编译 darklands_game.dll 原生运行（不用 DOSBox）",
+  "darklands-walpurgis": "可玩：C# 从零重写 Darklands 483.07 游戏逻辑（运行时无 x86 模拟、不用 DOSBox），与原版函数对照数万用例校验，含三种规则预设、Mod 工坊与多语言包，Win/Linux 原生包",
+  "eye-of-the-beholder-eob": "可玩：I/II/III 三代 DOS 程序反编译为可移植 C 并链成一个 64 位原生可执行文件（EOB3 AESOP 脚本跑在新写 VM 上，无 DOS 模拟），本机读你自有安装目录，附双视图自动地图与队伍传承",
+  "eye-of-the-beholder-thirdeye": "实验性：从零 C++ 重写 Westwood AESOP/16 与 AESOP/32 字节码引擎，读你自备 EOB3（EYE.RES）或 Dungeon Hack 原版数据（非 DOS 模拟）",
+  "duke-nukem-techbot": "可玩：全三集玩法代码按手写结构化 C 重构并逐帧状态/像素对照验证（Original 模式），可选 Enhanced 宽屏/手柄/即时存档，读你自备含 DN1.EXE 目录，附 Shrapnel 关卡编辑器",
+  "duke-nukem-re-duke": "测试版：纯 HTML + 原生 JS 重写引擎直接读你本地原版数据文件（不读/不运行 .exe、无模拟器、不上传文件）；网页版通过 Open game folder 本地选目录导入即可玩",
+  "banished-unbanished": "测试版：纯 Rust 新引擎（无游戏代码/素材），读你 Steam 版 WinData 目录，全建筑/工具/贸易/灾难/教程/成就与 BanishedKit 模组可用，支持浏览器本地游玩与房间码联机",
+  "atomic-bomberman-open-atomic-bomberman-97": "可玩：MIT 净室 C++20 确定性重写（20Hz 整数内核 golden-hash 测试），运行时读你自备安装目录的 ANI/PCX 等原文件；单 exe 免依赖，支持局域网与公网大厅码联机",
+  "aladdin-snes-aladdinsvhc": "可玩：全代码反编译成普通类型化 C 例程跑在自研无 CPU/PPU/DMA 模拟的原生引擎 nativeshvc 上（GPU 绘制），Aladdin Builder 读你美版 ROM 本地生成数据后独立运行，已通关实测",
+  "test-drive-iii-test-drive-3-sdl3": "可玩：MIT 逐函数逆向用 C 重写（非模拟器），VGA 320×200 下标题/菜单/全部 5 车/2 条赛道全路段/警车/回放完整可玩，读你自备 TDIII.EXE 与 DAT 数据目录",
+  "street-rod-2-streetrod2-enhanced": "可玩：MIT C/SDL3 原生移植（菜单/车库/规则忠于原作，非模拟器），自带原版模式一键切换，读你自备 SR.EXE 与 LIB/SR2_DATA 目录文件",
 };
