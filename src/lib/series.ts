@@ -9712,6 +9712,47 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Machines",
     description: "Acclaim 1999 年 3D 即时战略游戏《Machines: Wired for War》的开源引擎移植与社区维护项目。",
   },
+
+  {
+    slug: "drakan",
+    name: "Drakan",
+    description: "Surreal Software 开发的《Drakan》动作冒险系列（含初代 PC 与 PS2 续作）的原生移植与重实现项目。",
+  },
+  {
+    slug: "battle-isle",
+    name: "Battle Isle",
+    description: "Blue Byte 经典回合制战术系列 Battle Isle（战争岛）及其外传作品的原生移植与重实现项目。",
+  },
+  {
+    slug: "z-bitmap-brothers",
+    name: "Z",
+    description: "The Bitmap Brothers 于 1996 年推出的快节奏即时战略游戏《Z》的原生移植与重实现项目。",
+  },
+  {
+    slug: "gruntz",
+    name: "Gruntz",
+    description: "Monolith Productions 1999 年动作解谜游戏《Gruntz》的原生引擎重实现项目。",
+  },
+  {
+    slug: "silver",
+    name: "Silver",
+    description: "Spiral House 开发、Infogrames 1999 年发行的动作角色扮演游戏《Silver》（银色幻想）的原生重实现项目。",
+  },
+  {
+    slug: "heavy-gear",
+    name: "Heavy Gear",
+    description: "Activision 根据 Dream Pod 9 机甲桌游改编的《Heavy Gear》机甲模拟射击系列原生移植与重实现项目。",
+  },
+  {
+    slug: "it-came-from-the-desert",
+    name: "It Came from the Desert",
+    description: "Cinemaware 于 1989 年在 Amiga 首发的 B 级科幻怪兽电影风动作冒险游戏《It Came from the Desert》的原生重实现项目。",
+  },
+  {
+    slug: "pray-for-death",
+    name: "Pray for Death",
+    description: "Lightshock Software 开发、Virgin Interactive 于 1996 年发行的 DOS/主机格斗游戏《Pray for Death》的原生重实现与重制项目。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

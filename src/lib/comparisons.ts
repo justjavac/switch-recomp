@@ -7134,4 +7134,13 @@ export const projectNotes: Record<string, string> = {
   "simcity-2000-opensc2k": "用 Rust 写原生模拟/格式/渲染/音频库加 Godot 4.7 界面的《模拟城市2000》独立重实现（MIT），支持地图扩至 4096 格与导入多版本原版文件；v0.4.0 说明自动化测试未覆盖全平台完整游玩",
 
   "test-drive-ii-testdrive2-enhanced": "同作者在 test-drive-2-sdl3 基础上的增强分支：原生 C 重写 TD2EGA.EXE 非模拟器，4 倍分辨率重绘 60fps 与 3 倍视距、图形启动器及内置地图飞行查看器；BYO DOS 文件",
+
+  "magic-the-gathering-1997-pentamoor": "DevilutionX 式原生移植：本机从你的 v1.0 光盘 ISO 把机器码提升为 C 再编译，配 SDL2 运行时；官方包仅含运行时与安装器，另支持实验性 2.15 资料片，覆盖 Win/Linux/macOS",
+  "aces-of-the-pacific-aces-of-the-pacific-sdl3": "同作者忠实底座版：INTRO/PS/AP 三程序逆向 C 重写于 SDL3 单进程运行，原生 320×200 VGA 与 AdLib/SB 音效；仅支持 CD 1.2 版（含 WWII: 1946）放入 Game 目录",
+  "street-rod-street-rod-sdl3": "同作者忠实底座版：1989 DOS 初代 VGA 16 色完整 C 重实现于 SDL3，含车库改装/对手赌注/警察/结局；官方版权方免费放出原版文件，放 Game 目录即可",
+  "tom-clancys-rainbow-six-sherman": "静态重编译 1998 彩虹六号 v1.04 及 Eagle Watch 资料片：本机 Setup 把 x86 译为 C 编译，Win D3D11 与 Linux/SteamOS OpenGL 原生运行，支持联机与 MOD",
+  "link-the-faces-of-evil-link-faces-of-evil-pc": "基于反编译 C 代码的 CD-i 原生移植：SDL3 重写视频/声音/光盘/指针层，免 BIOS；放入 2352 扇区 .bin 光盘镜像即玩，可与魔杖光盘联动换主角，早期阶段",
+  "zelda-the-wand-of-gamelon-zelda-wand-of-gamelon-pc": "与邪恶之面同引擎的 CD-i 塞尔达原生移植：SDL3 替代 CD-i 硬件层，支持全部五种语言光盘版本并自动选对应 exe；读取 .bin 镜像即玩，处早期开发阶段",
+  "heavy-metal-fakk2-hmf2-rust": "原 Windows 程序静态翻译为 Rust + SDL3 运行时的跨平台版本：原生 Win 与 Linux AppImage，Hor+ 宽屏、EAX/A3D 音效恢复与 1.02 补丁安装器；需自备 1.02 版游戏",
+  "x-men-legends-legends-classic": "路线独特的构建器：把 Xbox 初代 XML1 光盘内容移植到你 PC 版 XML2 的引擎上独立运行，支持 PC 版在线联机合作与续作 Mod；需同时拥有两作正版副本",
 };
