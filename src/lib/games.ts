@@ -3266,6 +3266,11 @@ const recentlyAdded: Record<string, string> = {
   "shinobido-2": "2026-12-26",
   "deus-ex": "2026-12-26",
   "wipeout-pulse": "2026-12-26",
+
+  "socom-fireteam-bravo": "2026-12-26",
+  "star-wars-episode-i-battle-for-naboo": "2026-12-26",
+  "mario-power-tennis": "2026-12-26",
+  "samurai-shodown-v-perfect": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -11236,6 +11241,61 @@ const gameDefinitionsPart81: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart82: GameDefinition[] = [
+  {
+    slug: "socom-fireteam-bravo",
+    titleZh: "SOCOM：美国海军海豹突击队 火线小组",
+    titleEn: "SOCOM: U.S. Navy SEALs: Fireteam Bravo",
+    series: "SOCOM",
+    year: 2005,
+    console: "PlayStation Portable",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PSP 美版《SOCOM: Fireteam Bravo》（UCUS-98615 v1.01）经 PSPRecomp AOT 静态重编译为 x64 原生 Windows 程序（D3D12 渲染、免模拟器），ISO 只读导入，含鼠标直瞄、宽屏与 12 槽即时存档。",
+    projectIds: ["socom-fireteam-bravo-rea-socom-fireteam-bravo"],
+  },
+  {
+    slug: "star-wars-episode-i-battle-for-naboo",
+    titleZh: "星球大战前传 1：纳布之战",
+    titleEn: "Star Wars: Episode I - Battle for Naboo",
+    series: "星球大战",
+    year: 2000,
+    console: "Nintendo 64",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Factor 5 的 N64《Star Wars: Battle for Naboo》（2000 美版）N64Recomp 静态重编译 + RT64 原生移植：两段 MIPS 主代码全重编译，菜单与任务可打到结算画面，支持宽屏、本地多人与 RT64 材质包。",
+    projectIds: ["star-wars-episode-i-battle-f-naboorecomp"],
+  },
+  {
+    slug: "mario-power-tennis",
+    titleZh: "马力欧网球力量",
+    titleEn: "New Play Control! Mario Power Tennis",
+    series: "马力欧网球",
+    year: 2009,
+    console: "Nintendo Wii",
+    category: "sports",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Wii《New Play Control! 马力欧网球》（欧版 RMAP01）PowerPC 代码静态译为 C 配 wii-recomp 运行时的 Win/Linux 原生版：两台真机实测 Exhibition 单打比赛 60 fps 且画面与 Dolphin 对比一致。",
+    projectIds: ["mario-power-tennis-mario-power-tennis-native"],
+  },
+  {
+    slug: "samurai-shodown-v-perfect",
+    titleZh: "侍魂 V Perfect",
+    titleEn: "Samurai Shodown V Perfect",
+    series: "侍魂",
+    year: 2020,
+    console: "Arcade",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "SNK《Samurai Shodown V Perfect》（MVS 集 samsh5pf）68000 程序本机静态译为 C 配 neogeorecomp 板级运行时：整局对战压力测试 99.999% 原生块覆盖、Musashi 总线级 171 万区块零差异验证，须自备游戏与 BIOS ROM 本机构建。",
+    projectIds: ["samurai-shodown-v-perfect-samurai-shodown-v-perfect"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -13588,7 +13648,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#3a1414] via-[#1c0a0a] to-[#080505]",
     blurb: "3D 马力欧的掌机回归：固定视角箱庭关卡搭配狸猫装、回旋镖装等变身，围绕旗杆冲刺。",
-    projectIds: ["sm3dl-recomp", "super-mario-3d-land-starboard-nx", "super-mario-3d-land-cyberbonzo", "super-mario-3d-land-cristiandva45-prog"],
+    projectIds: ["sm3dl-recomp", "super-mario-3d-land-starboard-nx", "super-mario-3d-land-cyberbonzo", "super-mario-3d-land-cristiandva45-prog", "super-mario-3d-land-3dnewland"],
   },
   {
     slug: "smt4",
@@ -19165,7 +19225,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#2a1206] via-[#150903] to-[#080402]",
     blurb: "四款马力欧合集的 SNES 原生重编译。",
-    projectIds: ["super-mario-all-stars", "super-mario-all-stars-darhkfox", "super-mario-all-stars-sanket-kankariya", "super-mario-all-stars-simplepsyduck", "super-mario-all-stars-moumal8", "super-mario-all-stars-bentley734", "super-mario-all-stars-amazingcodebases"],
+    projectIds: ["super-mario-all-stars", "super-mario-all-stars-darhkfox", "super-mario-all-stars-sanket-kankariya", "super-mario-all-stars-simplepsyduck", "super-mario-all-stars-moumal8", "super-mario-all-stars-bentley734", "super-mario-all-stars-amazingcodebases", "super-mario-all-stars-super-mario-all-stars-wii"],
   },
   {
     slug: "futurama-the-game",
@@ -28525,7 +28585,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1b2b3a] via-[#0d161f] to-[#050809]",
     blurb: "银河续作：耀西加入、关卡更密集，重力玩法发挥到极致。",
-    projectIds: ["super-mario-galaxy-2", "super-mario-galaxy-2-lucas-blip-png", "super-mario-galaxy-2-fermatarest", "super-mario-galaxy-2-smgcommunity", "super-mario-galaxy-2-dxrmy", "super-mario-galaxy-2-sirwinstonchurchillthefirst", "super-mario-galaxy-2-tangerineturtle1", "super-mario-galaxy-2-supernova"],
+    projectIds: ["super-mario-galaxy-2", "super-mario-galaxy-2-lucas-blip-png", "super-mario-galaxy-2-fermatarest", "super-mario-galaxy-2-smgcommunity", "super-mario-galaxy-2-dxrmy", "super-mario-galaxy-2-sirwinstonchurchillthefirst", "super-mario-galaxy-2-tangerineturtle1", "super-mario-galaxy-2-supernova", "super-mario-galaxy-2-supernova2"],
   },
   {
     slug: "mass-effect",
@@ -34349,7 +34409,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "3D 世界：四人同乐的立体平台跳跃。",
-    projectIds: ["super-mario-3d-world", "super-mario-3d-world-vfjoo888", "super-mario-3d-world-sm3dw-recomp", "super-mario-3d-world-sirwinstonchurchillthefirst"],
+    projectIds: ["super-mario-3d-world", "super-mario-3d-world-vfjoo888", "super-mario-3d-world-sm3dw-recomp", "super-mario-3d-world-sirwinstonchurchillthefirst", "super-mario-3d-world-3dnew-world"],
   },
   {
     slug: "legaia-2-duel-saga",
@@ -44887,6 +44947,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart80,
 
   ...gameDefinitionsPart81,
+
+  ...gameDefinitionsPart82,
 ];
 
 export const games: Game[] = gameDefinitions

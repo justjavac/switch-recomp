@@ -6991,4 +6991,9 @@ export const projectNotes: Record<string, string> = {
   "digimon-world-dmon-1-bevy-public-v1": "实验性：Rust+Bevy 重写引擎解释光盘脚本（不跑 PS1 机器码）；241 图与结局已实现但作者注明主要脚本验证、无真人全程通关，须自备 SLES-02914 BIN",
   "pangya-fantasy-golf-pangya-port": "可玩（离线主体）：约 1.1 万 MIPS 函数译为 C 配自写 PSP 系统层；剧情/巡回/18 角色/全球场可玩且集显全速，仅 Linux 原生，须自备美版 ISO 本机编译",
   "pro-evolution-soccer-6-pes6androidport": "测试版：PSP 欧版代码 AOT 译为安卓 ARM64 原生码，脚本保证 APK 无 ISO/ELF/EBOOT；真机 3× 整场约 60 帧，含可关智利补丁与跨帧率联机",
+
+  "super-mario-3d-land-3dnewland": "测试版：3DS ARM 代码译为 C++ 配自写 3DS 服务/PICA200 渲染免系统文件，启动器本机编译自备解密 dump；支持双人本地/联机，安卓端需 PC 辅助构建且无联机",
+  "super-mario-3d-world-3dnew-world": "测试版：Switch 版 1.0.0/1.2.2 代码首次设置在 PC 本机静态重编译（LAS/PrimeRecomp 系）配 Vulkan，支持四人本地/在线合作与宽屏；安卓作者标实验性故只列桌面三平台",
+  "super-mario-galaxy-2-supernova2": "测试版（v0.0.3）：Switch 版银河 2（1.2.0/1.4.0）代码本机重编译配 Vulkan，支持高帧插值、免体感指针与本地/RA 成就；须自备解包 exefs/romfs",
+  "super-mario-all-stars-super-mario-all-stars-wii": "测试版：Wii 25 周年合辑（欧版 SVMP01）PowerPC 译 C 本机编译；明确实测初代 1-1 在 Win 与 Linux mini PC 稳定 50 fps，其余作品未完整测，须自备镜像编译",
 };
