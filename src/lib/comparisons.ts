@@ -7199,4 +7199,13 @@ export const projectNotes: Record<string, string> = {
   "daggerfall-daggerpad": "Daggerfall Unity 的 iPad 原生 Metal 重构版，IL2CPP 不支持 C# 代码 Mod；已测建角色与 tutorial 地牢存档，无键盘时文本输入未完善",
   "sonic-r-sonic-r": "针对 1998 PC 版 SONICR.EXE 反编译重建的跨平台 C 引擎，单人行为与原程序高度一致，支持 4 手柄分屏与跨 Dreamcast 联机；Win 有静态包",
   "command-conquer-red-alert-ratouch": "Vanilla Conquer 引擎 iPad 公开 alpha，免重编直接侧载未签名 IPA 导入 Steam 2229840 数据；证据以盟军战役与模拟器测试为主",
+
+  "star-wars-jedi-knight-ii-jed-jk2mv": "专注多人对战客户端与服务端，支持 1.02/1.03/1.04 三版本共存；需自备正版 JK2 资源，非单人剧情移植。",
+  "star-wars-jedi-knight-ii-jed-jkxr": "基于 OpenJK 的 Quest/Pico VR 原生移植，支持单人剧情与光剑体感；需自备四个 pk3 并用 Companion App 启动。",
+  "super-mario-strikers-strikers-android-port": "GameCube decomp+Aurora 安卓原生版，ARM64 Vulkan 无模拟器；需自备美/欧/日版镜像，THP 过场与联机暂缺。",
+  "diddy-kong-racing-diddykongracing": "1,716 个游戏函数 100% 写成 C，Remastered 真 60Hz 原生多平台版；一键构建器需美版 NDYE ROM。",
+  "godzilla-2014-minustwo": "PS4 x86-64 原生加载运行时 + shadPS4 图形核心，支持美欧版与日语配音、自建私服联机；无 CPU 模拟。",
+  "marathon-alephone-android": "Bungie 开源引擎 Aleph One 的安卓移植，三部曲分包 APK 可在线联机；注意触控无屏幕图标与 NDK 版本限制。",
+  "super-mario-bros-smb": "从自有 NES ROM 重编译为结构化 C 与 Wasm，支持 8 款 FC 游戏与三种重绘主题；仓库不附生成代码。",
+  "burnout-3-takedown-burnout-3-takedown-android": "初代 Xbox 美版静态重编译原生安卓版，非模拟器；支持自定义音乐、Mod 包、布局编辑器与手柄震动。",
 };

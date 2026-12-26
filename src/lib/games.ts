@@ -3475,6 +3475,14 @@ const recentlyAdded: Record<string, string> = {
   "aliens-versus-predator": "2026-12-26",
   "marvels-spider-man": "2026-12-26",
   "rain-world": "2026-12-26",
+
+  "persona-4-golden": "2026-12-26",
+  "minecraft-xbox-one-edition": "2026-12-26",
+  "unreal-tournament-2004": "2026-12-26",
+  "star-wars-jedi-knight-ii-jedi-outcast": "2026-12-26",
+  "the-adventures-of-elliot": "2026-12-26",
+  "sega-touring-car-championship": "2026-12-26",
+  "modnation-racers": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -4018,7 +4026,7 @@ const gameDefinitionsPart55: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "任天堂于 1985 年在 FC/NES 上推出的横版平台跳跃奠基之作，马力欧穿越蘑菇王国 8 个风格迥异的世界拯救碧姬公主，以跳跃顶砖、蘑菇成长、火球花与隐藏金币屋定义了现代平台游戏的关卡语言。本页收录将原版 6502 代码重编译或反编译为 C 的原生桌面移植项目，均需自备原版 ROM。",
-    projectIds: ["super-mario-bros-supermariobrosnesrecomp", "super-mario-bros-smb-vanilla", "super-mario-bros-supermariobros-win11-rea"],
+    projectIds: ["super-mario-bros-supermariobrosnesrecomp", "super-mario-bros-smb-vanilla", "super-mario-bros-supermariobros-win11-rea", "super-mario-bros-smb"],
   },
   {
     slug: "super-mario-bros-2",
@@ -6912,7 +6920,7 @@ const gameDefinitionsPart62: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "哥斯拉（2014）（Godzilla）于 2014 年推出，原作平台为 PlayStation 4。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["godzilla-2014-godzilla-pc"],
+    projectIds: ["godzilla-2014-godzilla-pc", "godzilla-2014-minustwo"],
   },
   {
     slug: "wcw-mayhem",
@@ -12975,7 +12983,7 @@ const gameDefinitionsPart94: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Bungie 于 1994 年在 Mac 上推出的科幻第一人称射击经典（与后来《光环》《命运》一脉相承的前身作品），在 UESC Marathon 殖民飞船上对抗外星 Pfhor 种族入侵。",
-    projectIds: ["marathon-alephone"],
+    projectIds: ["marathon-alephone", "marathon-alephone-android"],
   },
   {
     slug: "magic-the-gathering-1997",
@@ -13939,6 +13947,100 @@ const gameDefinitionsPart103: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《雨世界》（Rain World）基于你自己 Steam PC v1.11.8 副本的 Android ARM64 原生移植，用 Unity 2020.3 加 64 位 Mono 运行时驱动，支持 Downpour/The Watcher DLC、PC 模组与 BepInEx 代码插件、类手柄触控与手机屏幕适配。",
     projectIds: ["rain-world-rainworldandroid"],
+  },
+];
+
+const gameDefinitionsPart104: GameDefinition[] = [
+  {
+    slug: "persona-4-golden",
+    titleZh: "女神异闻录 4：黄金版",
+    titleEn: "Persona 4 Golden",
+    series: "女神异闻录",
+    year: 2023,
+    console: "Nintendo Switch",
+    category: "rpg",
+    icon: Crown,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "将 Switch 版《女神异闻录4：黄金版》（1.0.0，Title ID `010062B01525C000`）的 AArch64 代码用 LASRecomp 提前提升为 C 并编译为 iPhone/iPad 原生 ARM64 应用，配 NVN-on-Metal 渲染器与手机端导入器。",
+    projectIds: ["persona-4-golden-p4g-ios"],
+  },
+  {
+    slug: "minecraft-xbox-one-edition",
+    titleZh: "我的世界 Xbox One 版",
+    titleEn: "Minecraft: Xbox One Edition",
+    series: "我的世界",
+    year: 2014,
+    console: "iOS / Android",
+    category: "simulation",
+    icon: Blocks,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "把 2014 年发售的遗产主机版《Minecraft: Xbox One Edition》的 x86-64 游戏代码提前翻译为 C 并原生编译到 iOS/iPadOS（ARM64），DXBC 着色器转 Metal，无模拟器解释器。",
+    projectIds: ["minecraft-xbox-one-edition-mcxone-ios"],
+  },
+  {
+    slug: "unreal-tournament-2004",
+    titleZh: "虚幻竞技场 2004",
+    titleEn: "Unreal Tournament 2004",
+    series: "虚幻竞技场",
+    year: 2004,
+    console: "Windows / Mac",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "借助获 Epic 批准的 OldUnreal 3374 补丁所附 Apple Silicon arm64 原生引擎模块，将其 Mach-O 平台重标记为 iOS 并链接 iOS 库运行《虚幻竞技场 2004》，无模拟器、无 JIT。",
+    projectIds: ["unreal-tournament-2004-ut2004-ios"],
+  },
+  {
+    slug: "star-wars-jedi-knight-ii-jedi-outcast",
+    titleZh: "星球大战绝地武士 II：绝地弃子",
+    titleEn: "Star Wars Jedi Knight II: Jedi Outcast",
+    series: "星球大战",
+    year: 2002,
+    console: "Windows / Mac",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Raven Software 2002 年经典第一人称/光剑动作游戏《绝地武士 II：绝地弃子》（Jedi Outcast）的开源引擎实现：JK2MV 专注现代多人对战客户端与服务器，JK XR 提供 Meta Quest / Pico 4 原生 VR 移植。",
+    projectIds: ["star-wars-jedi-knight-ii-jed-jk2mv", "star-wars-jedi-knight-ii-jed-jkxr"],
+  },
+  {
+    slug: "the-adventures-of-elliot",
+    titleZh: "The Adventures of Elliot: The Millennium Tales",
+    titleEn: "The Adventures of Elliot: The Millennium Tales",
+    series: "The Adventures of Elliot",
+    year: 2026,
+    console: "Nintendo Switch 2",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "把 Square Enix 2026 年 HD-2D 动作 RPG《The Adventures of Elliot: The Millennium Tales》的 Switch 2 版（1.1.0，Title ID `0400B6302227E000`）ARM64 代码与着色器提前重编译为 x86-64 PC 原生程序，支持 4K 与超宽屏。",
+    projectIds: ["the-adventures-of-elliot-aoer"],
+  },
+  {
+    slug: "sega-touring-car-championship",
+    titleZh: "世嘉房车锦标赛",
+    titleEn: "Sega Touring Car Championship",
+    series: "Sega Touring Car Championship",
+    year: 1997,
+    console: "Sega Saturn",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "将 Sega Saturn 美版《Sega Touring Car Championship》的 SH-2 程序逐函数手工移植为现代 C++，原生 Direct3D 12 渲染、支持 60Hz 真步进与宽屏 HD，无需模拟器或 BIOS。",
+    projectIds: ["sega-touring-car-championshi-supra"],
+  },
+  {
+    slug: "modnation-racers",
+    titleZh: "ModNation Racers",
+    titleEn: "ModNation Racers",
+    series: "ModNation",
+    year: 2010,
+    console: "PlayStation 3",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "把 PS3 独占 UGC 卡丁车游戏《ModNation Racers》（1.11 版）的原始可执行程序翻译成 C 并在你本机编译为 Windows / Linux 原生游戏，配套活跃的非官方社区服务器与 1.3 万件作品档案库。",
+    projectIds: ["modnation-racers-mnr-pc-public"],
   },
 ];
 
@@ -16827,7 +16929,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#3a1a10] via-[#1d0d08] to-[#080504]",
     blurb: "以高速碰撞与「击溃」机制闻名的竞速游戏，收录大量赛道与车辆。",
-    projectIds: ["burnout-3-recomp", "burnout3-pc", "burnout3-decomp", "burnout-3-takedown-u0rhs", "burnout-3-takedown-sp00nznet", "burnout-3-takedown-aribrilliantsyah", "burnout-3-takedown-recomplicated", "burnout-3-takedown-b3t-xberecomp"],
+    projectIds: ["burnout-3-recomp", "burnout3-pc", "burnout3-decomp", "burnout-3-takedown-u0rhs", "burnout-3-takedown-sp00nznet", "burnout-3-takedown-aribrilliantsyah", "burnout-3-takedown-recomplicated", "burnout-3-takedown-b3t-xberecomp", "burnout-3-takedown-burnout-3-takedown-android"],
   },
   {
     slug: "black",
@@ -17711,7 +17813,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#2a2010] via-[#151008] to-[#070604]",
     blurb: "Rare 打造的 N64 竞速冒险：赛车、飞机与气垫船三条路线，搭配开放世界与 Boss 战。",
-    projectIds: ["dkr-recomp", "diddy-recomp", "diddy-kong-racing-sp00nznet", "diddy-kong-racing-rojafrogmedia", "diddy-kong-racing-ch1nguya", "diddy-kong-racing-jajdp", "diddy-kong-racing-navjack", "diddy-kong-racing-andrewnakas", "diddy-kong-racing-anoni111", "diddy-kong-racing-joopdejager", "diddy-kong-racing-bruceleeto", "diddy-kong-racing-elliotttate", "diddy-kong-racing-barrelpad"],
+    projectIds: ["dkr-recomp", "diddy-recomp", "diddy-kong-racing-sp00nznet", "diddy-kong-racing-rojafrogmedia", "diddy-kong-racing-ch1nguya", "diddy-kong-racing-jajdp", "diddy-kong-racing-navjack", "diddy-kong-racing-andrewnakas", "diddy-kong-racing-anoni111", "diddy-kong-racing-joopdejager", "diddy-kong-racing-bruceleeto", "diddy-kong-racing-elliotttate", "diddy-kong-racing-barrelpad", "diddy-kong-racing-diddykongracing"],
   },
   {
     slug: "metroid-samus-returns",
@@ -21000,7 +21102,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#141418] via-[#0a0a0e] to-[#040405]",
     blurb: "马力欧系列的暴力足球，必杀射门与粗野犯规并存。",
-    projectIds: ["strikers-pc", "sms-strikers-recomp", "super-mario-strikers-yannicksuter", "super-mario-strikers-ylports", "super-mario-strikers-tomasguzman2609-crypto", "super-mario-strikers-penguinjanator", "super-mario-strikers-zbastian22", "super-mario-strikers-chrissotraidis", "super-mario-strikers-chrissotraidis-2", "super-mario-strikers-jbcgames", "super-mario-strikers-strikers-quest-mr"],
+    projectIds: ["strikers-pc", "sms-strikers-recomp", "super-mario-strikers-yannicksuter", "super-mario-strikers-ylports", "super-mario-strikers-tomasguzman2609-crypto", "super-mario-strikers-penguinjanator", "super-mario-strikers-zbastian22", "super-mario-strikers-chrissotraidis", "super-mario-strikers-chrissotraidis-2", "super-mario-strikers-jbcgames", "super-mario-strikers-strikers-quest-mr", "super-mario-strikers-strikers-android-port"],
   },
   {
     slug: "monster-hunter-portable-3rd",
@@ -47637,6 +47739,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart102,
 
   ...gameDefinitionsPart103,
+
+  ...gameDefinitionsPart104,
 ];
 
 export const games: Game[] = gameDefinitions

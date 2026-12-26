@@ -9873,6 +9873,22 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "雨世界",
     description: "Videocult 开发、Akupara Games 等发行的生态系统生存平台游戏 Rain World（雨世界）及其原生移植与模组项目汇总。",
   },
+
+  {
+    slug: "the-adventures-of-elliot",
+    name: "The Adventures of Elliot",
+    description: "Square Enix 与 Claytechworks 推出的 HD-2D 动作角色扮演游戏《The Adventures of Elliot: The Millennium Tales》相关移植与重编译项目。",
+  },
+  {
+    slug: "sega-touring-car-championship",
+    name: "Sega Touring Car Championship",
+    description: "世嘉 1990 年代街机与 Sega Saturn 平台房车竞速作品《Sega Touring Car Championship》相关原生移植项目。",
+  },
+  {
+    slug: "modnation",
+    name: "ModNation",
+    description: "索尼发行、以强大用户生成内容（赛道、角色与卡丁车编辑分享）闻名的卡丁车竞速游戏 ModNation 系列。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
