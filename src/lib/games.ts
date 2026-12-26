@@ -8599,7 +8599,7 @@ const gameDefinitionsPart66: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2008 年 TT Games 以乐高积木风格改编《印第安纳·琼斯》老三部曲的电影动作冒险游戏，支持双人合作解谜与角色能力切换。本条目收录将 Windows 版重编译到 Apple Silicon Mac 原生运行的工程。",
-    projectIds: ["lego-indiana-jones-original-indyrecomp"],
+    projectIds: ["lego-indiana-jones-original-indyrecomp", "lego-indiana-jones-original-lij1"],
   },
   {
     slug: "doom-the-dark-ages",
@@ -11643,7 +11643,7 @@ const gameDefinitionsPart84: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Wii《宝可梦 对战革命》（欧版 RPBP01 rev.0）PowerPC `main.dol` 在你的电脑本机译为 C 并用 GCC 编译成原生 Win 程序：道馆巨蛋、单双打 2v2、租借/好友战斗通行证与存读档全覆盖，支持 PC 局域网对战与四代 DS 存档导入。",
-    projectIds: ["pokemon-battle-revolution-pbr-pc-port"],
+    projectIds: ["pokemon-battle-revolution-pbr-pc-port", "pokemon-battle-revolution-pbr-decomp"],
   },
   {
     slug: "rainbow-islands",
@@ -12866,7 +12866,7 @@ const gameDefinitionsPart93: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Chris Taylor 领衔 Cavedog 于 1997 年打造的科幻即时战略神作，Arm 与 Core 两大阵营在数十颗星球上争夺金属与能量，以真实弹道、地形高度与庞大兵团会战著称。",
-    projectIds: ["total-annihilation-open-annihilation", "total-annihilation-nanolathe"],
+    projectIds: ["total-annihilation-open-annihilation", "total-annihilation-nanolathe", "total-annihilation-byte-tactics"],
   },
   {
     slug: "chasm-the-rift",
@@ -13080,7 +13080,7 @@ const gameDefinitionsPart95: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Westwood 于 2001 年推出的《红色警戒 2》资料片（与库内 RA2 本篇页区分），新增尤里心灵控制阵营、全面超级武器对抗与更疯狂的未来科技单位。",
-    projectIds: ["yuris-revenge-vera20k", "yuris-revenge-redalert2-modern"],
+    projectIds: ["yuris-revenge-vera20k", "yuris-revenge-redalert2-modern", "yuris-revenge-ra2-decomp"],
   },
   {
     slug: "ambermoon",
@@ -13148,7 +13148,7 @@ const gameDefinitionsPart96: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Monolith 于 1997 年用 Build 引擎开发的经典邪典第一人称射击游戏（库内此前只有 Blood Wake 等其它含 Blood 字样游戏而无本作页面），主角亡灵枪手 Caleb 向邪教主宰 Tchernobog 复仇。",
-    projectIds: ["blood-nblood"],
+    projectIds: ["blood-nblood", "blood-blood-re"],
   },
   {
     slug: "arx-fatalis",
@@ -15955,7 +15955,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#2a1230] via-[#150918] to-[#070408]",
     blurb: "以洛夫克拉夫特式恐怖为底色的 GC 独占：跨越两千年的多角色章节，理智值下降时游戏会「欺骗」玩家。",
-    projectIds: ["eternal-darkness-recomp", "eternal-darkness-the-stone-and-rock"],
+    projectIds: ["eternal-darkness-recomp", "eternal-darkness-the-stone-and-rock", "eternal-darkness-eternal-darkness-decompile"],
   },
   {
     slug: "skies-of-arcadia-legends",
@@ -23508,7 +23508,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "N64 3D 化恶魔城，重编译并支持宽屏。",
-    projectIds: ["castlevania-64", "castlevania-64-dankzonestudios"],
+    projectIds: ["castlevania-64", "castlevania-64-dankzonestudios", "castlevania-64-cv64"],
   },
   {
     slug: "haze",
@@ -26693,7 +26693,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Music,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "DC 版移植到 PSP，涂鸦与音乐完整。",
-    projectIds: ["jet-set-radio", "jet-set-radio-consolesplayingconsoles", "jet-set-radio-8bitplusuk", "jet-set-radio-jgr-recomp"],
+    projectIds: ["jet-set-radio", "jet-set-radio-consolesplayingconsoles", "jet-set-radio-8bitplusuk", "jet-set-radio-jgr-recomp", "jet-set-radio-jet-set-radio"],
   },
   {
     slug: "animal-crossing",
@@ -27018,7 +27018,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "N64 高速竞速，重编译后支持 60 帧。",
-    projectIds: ["f-zero-x", "fzx-recomp", "f-zero-x-zorkats", "f-zero-x-chrissotraidis"],
+    projectIds: ["f-zero-x", "fzx-recomp", "f-zero-x-zorkats", "f-zero-x-chrissotraidis", "f-zero-x-fzerox"],
   },
   {
     slug: "avp-arcade",
@@ -27512,7 +27512,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#101418] via-[#080a0c] to-[#030405]",
     blurb: "N64 版重编译，球场与角色成长系统保留。",
-    projectIds: ["mario-golf", "mario-golf-jebsmartt"],
+    projectIds: ["mario-golf", "mario-golf-jebsmartt", "mario-golf-mariogolf64"],
   },
   {
     slug: "lego-batman",
@@ -30164,7 +30164,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "N64 经典的掌机重制：新增耀西、路易吉与瓦力欧，加入触摸小游戏与 150 星。",
-    projectIds: ["super-mario-64-ds", "sm64ds-enhanced-pc", "super-mario-64-ds-mstan", "super-mario-64-ds-ronyxdumb"],
+    projectIds: ["super-mario-64-ds", "sm64ds-enhanced-pc", "super-mario-64-ds-mstan", "super-mario-64-ds-ronyxdumb", "super-mario-64-ds-sm64ds-decomp"],
   },
   {
     slug: "test-drive-ii",
@@ -39069,7 +39069,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "1996 年发售的竞速游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["wipeout-xl-alexbeavs-ps1-ports", "wipeout-xl-njh-1001", "wipeout-xl-wipeout-xl-rewrite"],
+    projectIds: ["wipeout-xl-alexbeavs-ps1-ports", "wipeout-xl-njh-1001", "wipeout-xl-wipeout-xl-rewrite", "wipeout-xl-wipeout-xl-decomp"],
   },
   {
     slug: "mega-man-maverick-hunter-x",

@@ -7386,4 +7386,17 @@ export const projectNotes: Record<string, string> = {
   "street-fighter-iii-3rd-strik-sfiii3-cps3-decomp": "CPS3 三度冲击 sfiii3nr1 反编译：10,066 个 C 例程字节全中、prog.bin 与八 SIMM 全过，重制 SHC 5.0r26 兼容 Fightcade，AGPL-3.0。",
   "pokemon-black-white-aletheia": "NDS 宝可梦黑白反编译：35,197 函数与 3,396,468 字节全 100% 并用 mwldarm 原链接器链接一致，支持 12 张语种卡带，三平台构建；src 不授许可。",
   "x-com-apocalypse-reverseapoc": "DOS X-COM 启示录（Steam/GOG 安装后版本）字节匹配反编译：Watcom C 10.6 + Docker，为页内 OpenApoc 提供原逻辑与 AI 考据；早期进度按严格字节计。",
+
+  "mario-golf-mariogolf64": "N64 马里奥高尔夫 2,040 函数 100% 匹配：同一源码树可出 KMC 匹配 ROM、libdragon 现代 ROM 与 SDL_GPU 原生 PC/Android 移植。",
+  "total-annihilation-byte-tactics": "初代横扫千军 Steam 3.1 版 TotalA.exe 反编译：3,267 函数与 850,853 字节 100% 匹配 VC++ 5.0 SP3，附可玩链接与 playtest。",
+  "yuris-revenge-ra2-decomp": "红警 2 尤里的复仇资料片 gamemd.exe 1.001 反编译：19,347/19,353 函数字节匹配，普通链接已在 Proton 下实测通关遭遇战。",
+  "pokemon-battle-revolution-pbr-decomp": "Wii 宝可梦对战革命欧版 RPBP01 r0 反编译：代码字节 21.05%（6,410/13,890 函数），战斗引擎 68.6%，wibo 三平台构建 main.dol。",
+  "blood-blood-re": "nukeykt 对 DOS 血祭的多版本匹配反编译：覆盖 17 个游戏版本与 9 个 MAPEDIT 版本，Watcom 10.6 + TASM 3.1 构建，GPL-2.0+ 与 Build 许可并存。",
+  "super-mario-64-ds-sm64ds-decomp": "NDS 超级马力欧 64 DS 欧版反编译：11,389 函数 100% 匹配（含 107 个手写汇编原语），mwccarm 2004/b56 钉死工具链，MIT 许可。",
+  "wipeout-xl-wipeout-xl-decomp": "PS1 Wipeout XL/2097 美欧日三版可执行文件 SHA-1 匹配重建（仅 PsyQ 库保留汇编），另附 MSVC 4.20 PC 版逐函数比对；无 LICENSE。",
+  "eternal-darkness-eternal-darkness-decompile": "GameCube 永恒黑暗美版 GEDE01 r0 反编译：代码字节 55.01%、函数 76.52%，objdiff 100% 与整 DOL SHA-1 双门禁，MIT 许可。",
+  "jet-set-radio-jet-set-radio": "Dreamcast 街头涂鸦美/日/欧三区代码 100% 字节构建（C 口径 99.2%），另附 GCC 16.2 + Shine 宽屏增强版与无盘测试，MIT 限列明文件。",
+  "lego-indiana-jones-original-lij1": "乐高夺宝奇兵 2008 Steam 版 LEGOIndy.exe 匹配反编译（需 Steamless 脱壳）：MSVC 2005 SP1 逐函数比对，精确匹配 4.018%，GPL-3.0。",
+  "f-zero-x-fzerox": "N64 F-Zero X 匹配反编译：US/JP 字节 97.67%（函数分别 2,060/2,063 与 2,061/2,064），IDO 7.1 + libultra 5.3 构建，CC0-1.0。",
+  "castlevania-64-cv64": "N64 恶魔城美版 v1.0 反编译：LZKN64 解压与再压缩双哈希闭环，Docker/CMake 构建，因硬编码地址暂不适合大型 Mod，无 LICENSE。",
 };
