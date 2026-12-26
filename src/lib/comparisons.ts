@@ -7264,4 +7264,13 @@ export const projectNotes: Record<string, string> = {
   "doritos-crash-course-2-crash-course-2-static-reco": "合并社区两个 MIT 离线补丁免 Xbox LIVE 启动；需精确 TU2 文件与原版 XBLA 数据本地构建，目前 Release 为空，RX 6750 XT 实测 1440p 60 帧。",
   "need-for-speed-most-wanted-nfsmw-android-2": "fork 自页内 PC 重编译上游，Windows 端 Builder 重编 speed.exe v1.3 与 d3dx9_26 打签 APK；触控/HUD 编辑器重做，需自备数据。",
   "crazy-taxi-refare": "DolRecomp+ModernGekko 静态重编 GameCube GCTE51 rev0 main.dol，ReFare.app 拖 ISO 本地编译；M3 Pro 街机轮次满速，未公证需隐私设置放行。",
+
+  "superman-returns-superman-returns-pc": "基于页内上游 superman_returns_recomp 的增强分支：一键 Builder 本地重编美版 Xbox 360 游戏，支持可选光追/DLSS 与纹理 Mod；alpha 阶段仅单人有限硬件测试。",
+  "wwf-wrestlemania-the-arcade-wwfnative-builder": "TMS34010 与 ADSP-2105 双程序重编 arm64 C++；Builder 从 rev 1.30 ROM 造签 APK，支持双机对战。",
+  "mortal-kombat-vs-dc-universe-mkvsdcrex": "ReXGlue 静态重编译 Xbox 360 版为原生 PC 码，自走 DX12 渲染而非 GPU 模拟；还原欧版两个终结技与隐藏 Boss、支持角色 Mod 包；需光盘 ISO 加 TU1。",
+  "midnight-club-los-angeles-xbox-recomp": "ReXGlue 译约 2.98 万函数为 arm64 库（Vulkan+AAudio）；实机游戏 45–52 FPS，仅源码构建且限 ARMv8.2/Adreno。",
+  "moh-rising-sun-moh-rising-sun-mac-enhance": "DolRecomp 静态重编美版 GC 双光盘 GR8E69 为 Apple Silicon ARM64 模块；Metal 渲染、宽屏高分辨率、直瞄鼠标与 AI/计分修正，30 帧基准 9 关短回放达标。",
+  "pokemon-xd-xd-recomp": "主线基于 DonovanMontoya 完成版 matching decomp 的 C/C++ 源码本地编译原生游戏（旧机器码重编译版退居 legacy 分支）；Linux 脚本已通关至字幕，三平台可构建试玩。",
+  "monster-hunter-freedom-unite-psprecomp-research": "PSPRecomp MHFU 档案：静态重编主模块与 298 覆盖层到 Windows DX12；autopilot 到字幕，支持 8× 分辨率。",
+  "pokemon-rumble-rumbleranch": "RumbleRecomp 的玩法扩展 fork：双 WAD 构建出真实牧场枢纽、四招式战斗与在线串门合作；PC 单人功能经实机与 10 分钟同步浸泡验证，跨网联机与 Mac 同步仍有多项未测。",
 };

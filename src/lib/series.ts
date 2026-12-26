@@ -9954,6 +9954,27 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Ignition",
     description: "1997 年俯视视角赛车游戏 Ignition（德版 Bleifuss Fun）的静态重编译与多平台移植项目汇总。",
   },
+
+  {
+    slug: "evil-night",
+    name: "Evil Night",
+    description: "Konami 1998 年街机恐怖光枪射击游戏 Evil Night（日版 Hell Night）的原生重编译与相关移植项目汇总。",
+  },
+  {
+    slug: "sega-bass-fishing",
+    name: "Sega Bass Fishing",
+    description: "世嘉经典钓鱼游戏 Sega Bass Fishing（日版 Get Bass）系列及其原生重编译与移植项目汇总。",
+  },
+  {
+    slug: "pure",
+    name: "Pure",
+    description: "Black Rock Studio 开发的 ATV 全地形车特技竞速游戏 Pure（2008）的原生重编译与移植项目汇总。",
+  },
+  {
+    slug: "kunio-kun",
+    name: "热血高校",
+    description: "Technos Japan 开发的国夫君 / 热血高校（Kunio-kun / Nekketsu Koukou）系列 FC 游戏及其静态重编译移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

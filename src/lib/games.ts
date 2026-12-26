@@ -3514,6 +3514,12 @@ const recentlyAdded: Record<string, string> = {
   "super-dragon-ball-z": "2026-12-26",
   "tetris-the-grand-master-ace": "2026-12-26",
   "sonic-lost-world": "2026-12-26",
+
+  "evil-night": "2026-12-26",
+  "sega-bass-fishing": "2026-12-26",
+  "pure": "2026-12-26",
+  "the-darkness-ii": "2026-12-26",
+  "nekketsu-soccer-hen": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -14428,6 +14434,74 @@ const gameDefinitionsPart109: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart110: GameDefinition[] = [
+  {
+    slug: "evil-night",
+    titleZh: "Evil Night（地狱之夜）",
+    titleEn: "Evil Night",
+    series: "Evil Night",
+    year: 1998,
+    console: "Arcade",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Konami 1998 年基于自研 M2 街机基板推出的三人恐怖光枪射击游戏《Evil Night》（日版名 Hell Night），由 ReNight 用自研 PowerPC 翻译器静态重编译到 Windows。",
+    projectIds: ["evil-night-renight"],
+  },
+  {
+    slug: "sega-bass-fishing",
+    titleZh: "世嘉钓鱼",
+    titleEn: "Sega Bass Fishing",
+    series: "Sega Bass Fishing",
+    year: 1999,
+    console: "Dreamcast",
+    category: "sports",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "世嘉 1999 年在北美发行的 Dreamcast 钓鱼模拟经典《Sega Bass Fishing》美版（MK-51006），通过 dcrecomp 将 SH-4 代码静态重编译为原生 Windows OpenGL 程序。",
+    projectIds: ["sega-bass-fishing-sbf-pc"],
+  },
+  {
+    slug: "pure",
+    titleZh: "Pure",
+    titleEn: "Pure",
+    series: "Pure",
+    year: 2008,
+    console: "Windows / Mac",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Black Rock Studio 开发、迪士尼 2008 年发行的全地形四轮摩托车（ATV）特技竞速游戏《Pure》PC 版，由 ATV's Freestyle 静态重编译为 Android ARM64 原生程序。",
+    projectIds: ["pure-atv-s-freestyle"],
+  },
+  {
+    slug: "the-darkness-ii",
+    titleZh: "黑暗 2",
+    titleEn: "The Darkness II",
+    series: "黑暗",
+    year: 2012,
+    console: "Xbox 360",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Digital Extremes 开发、2K Games 于 2012 年发行的黑暗超能力第一人称射击游戏《The Darkness II》Xbox 360 版，由玩家通过 ReXGlue 静态重编译在 Linux 原生运行。",
+    projectIds: ["the-darkness-ii-darkness-2-recomp"],
+  },
+  {
+    slug: "nekketsu-soccer-hen",
+    titleZh: "热血高校躲避球部：足球篇",
+    titleEn: "Nekketsu Koukou Dodgeball-bu: Soccer Hen",
+    series: "热血高校",
+    year: 1990,
+    console: "Nintendo Entertainment System",
+    category: "sports",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Technos Japan 1990 年在红白机（FC）发行的经典校园足球游戏《熱血高校ドッジボール部 サッカー編》日版，经 NESRecomp 静态重编译为原生 Windows 程序。",
+    projectIds: ["nekketsu-soccer-hen-nekketsu-soccer-recomp"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -15987,7 +16061,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#2a1430] via-[#150a18] to-[#070508]",
     blurb: "开放世界街头竞速：在洛杉矶的夜景中自由巡游、即兴约战，改装车辆并躲避警察追捕。",
-    projectIds: ["midnight-club-la-recomp", "larecomp", "midnight-club-los-angeles-shad0w77-code", "midnight-club-los-angeles-zarif98", "midnight-club-los-angeles-beemercodes", "midnight-club-los-angeles-luisxl15", "midnight-club-los-angeles-swordberry", "midnight-club-los-angeles-contatg", "midnight-club-los-angeles-mcla-recomp", "midnight-club-los-angeles-mclarecomp-native", "midnight-club-los-angeles-rusty-mcla", "midnight-club-los-angeles-mcla-4ios"],
+    projectIds: ["midnight-club-la-recomp", "larecomp", "midnight-club-los-angeles-shad0w77-code", "midnight-club-los-angeles-zarif98", "midnight-club-los-angeles-beemercodes", "midnight-club-los-angeles-luisxl15", "midnight-club-los-angeles-swordberry", "midnight-club-los-angeles-contatg", "midnight-club-los-angeles-mcla-recomp", "midnight-club-los-angeles-mclarecomp-native", "midnight-club-los-angeles-rusty-mcla", "midnight-club-los-angeles-mcla-4ios", "midnight-club-los-angeles-xbox-recomp"],
   },
   {
     slug: "ninja-gaiden-2",
@@ -18067,7 +18141,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a2414] via-[#0e130b] to-[#050604]",
     blurb: "PSP 上的系列集大成作，追加 G 级任务与随从猫系统。",
-    projectIds: ["mhforever", "mhfu-recomp", "monster-hunter-freedom-unite-kiridor123", "monster-hunter-freedom-unite-dwebb-ux", "monster-hunter-freedom-unite-project-cuga", "monster-hunter-freedom-unite-mhfu-decomp", "monster-hunter-freedom-unite-freedomunbound"],
+    projectIds: ["mhforever", "mhfu-recomp", "monster-hunter-freedom-unite-kiridor123", "monster-hunter-freedom-unite-dwebb-ux", "monster-hunter-freedom-unite-project-cuga", "monster-hunter-freedom-unite-mhfu-decomp", "monster-hunter-freedom-unite-freedomunbound", "monster-hunter-freedom-unite-psprecomp-research"],
   },
   {
     slug: "god-of-war-ghost-of-sparta",
@@ -22409,7 +22483,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "跨界格斗，Xbox 360 版重编译。",
-    projectIds: ["mortal-kombat-vs-dc-universe"],
+    projectIds: ["mortal-kombat-vs-dc-universe", "mortal-kombat-vs-dc-universe-mkvsdcrex"],
   },
   {
     slug: "virtua-cop-3",
@@ -22968,7 +23042,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 360 版实验性重编译。",
-    projectIds: ["superman-returns", "superman-returns-retrogameworld", "superman-returns-loliver1823", "superman-returns-darkuni", "superman-returns-petermtps"],
+    projectIds: ["superman-returns", "superman-returns-retrogameworld", "superman-returns-loliver1823", "superman-returns-darkuni", "superman-returns-petermtps", "superman-returns-superman-returns-pc"],
   },
   {
     slug: "far-cry-instincts-predator",
@@ -25984,7 +26058,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "GC 上的暗黑洛奇亚外传，原生移植。",
-    projectIds: ["pokemon-xd", "pokemon-xd-imyourhuckleberryponcho", "pokemon-xd-marlincollmoor"],
+    projectIds: ["pokemon-xd", "pokemon-xd-imyourhuckleberryponcho", "pokemon-xd-marlincollmoor", "pokemon-xd-xd-recomp"],
   },
   {
     slug: "smash-4-wii-u",
@@ -29650,7 +29724,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "Wolf Unit 街机版由 TMS34010 反汇编重写为 C。",
-    projectIds: ["wwf-wrestlemania-the-arcade-game"],
+    projectIds: ["wwf-wrestlemania-the-arcade-game", "wwf-wrestlemania-the-arcade-wwfnative-builder"],
   },
   {
     slug: "ketsui",
@@ -33355,7 +33429,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1f2a1a] via-[#0f150d] to-[#050706]",
     blurb: "二战太平洋战场：珍珠港到菲律宾的战役与舰炮操作。",
-    projectIds: ["moh-rising-sun", "moh-rising-sun-lifewillbeokay"],
+    projectIds: ["moh-rising-sun", "moh-rising-sun-lifewillbeokay", "moh-rising-sun-moh-rising-sun-mac-enhance"],
   },
   {
     slug: "yugioh-dawn-of-destiny",
@@ -47513,7 +47587,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2009 年登陆 WiiWare 的动作 RPG 衍生作，操控玩具风格的宝可梦在关卡中割草战斗并收集同伴。RumbleRecomp 提供基于自有游戏数据的 Windows 静态重编译版。",
-    projectIds: ["pokemon-rumble-rumblerecomp"],
+    projectIds: ["pokemon-rumble-rumblerecomp", "pokemon-rumble-rumbleranch"],
   },
   {
     slug: "steel-battalion",
@@ -48135,6 +48209,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart108,
 
   ...gameDefinitionsPart109,
+
+  ...gameDefinitionsPart110,
 ];
 
 export const games: Game[] = gameDefinitions
