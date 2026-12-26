@@ -3961,7 +3961,7 @@ const gameDefinitionsPart54: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "New World Computing 于 1996 年推出的回合制奇幻策略经典（副标题 The Succession Wars，王位继承战争），玩家建设城堡城镇、招募英雄与奇幻兵种在大地图上占矿行军，通过七格回合制会战争夺王位。",
-    projectIds: ["heroes-of-might-and-magic-ii-fheroes2"],
+    projectIds: ["heroes-of-might-and-magic-ii-fheroes2", "heroes-of-might-and-magic-ii-homm2-decomp"],
   },
   {
     slug: "heroes-of-might-and-magic-iii",
@@ -3974,7 +3974,7 @@ const gameDefinitionsPart54: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1999 年发售的回合制奇幻策略系列巅峰之作（副标题 The Restoration of Erathia，埃拉西亚的光复），围绕埃拉西亚王位继承与城堡、亡灵、地下城等多阵营对抗展开，以城建招募、英雄培养和经典战棋回合战斗闻名。",
-    projectIds: ["heroes-of-might-and-magic-iii-vcmi"],
+    projectIds: ["heroes-of-might-and-magic-iii-vcmi", "heroes-of-might-and-magic-ii-homm3-decomp"],
   },
   {
     slug: "caesar-iii",
@@ -4013,7 +4013,7 @@ const gameDefinitionsPart54: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1997 年发售的第一人称 3D 自由探索动作冒险游戏，玩家生活在开放的乐高岛上自由驾驶各类载具探索街区，完成送披萨、水上摩托竞速等趣味任务，并把越狱的反派 Brickster 重新抓回监狱。",
-    projectIds: ["lego-island-isle-portable"],
+    projectIds: ["lego-island-isle-portable", "lego-island-isle"],
   },
   {
     slug: "rollercoaster-tycoon-2",
@@ -4341,7 +4341,7 @@ const gameDefinitionsPart55: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Apogee Software 于 1993 年发行的 MS-DOS 横版动作射击经典：毁灭公爵正在宣传自己的畅销书《Why I'm So Great》时被邪恶的外星 Rigelatins 星人掳走，被激怒的公爵挣脱牢笼，手持霰弹枪、火焰喷射器与火箭筒横扫四个章节，杀回地球复仇。相比初代加入丰富的载具驾驶段落、机关陷阱与爆破场景互动。",
-    projectIds: ["duke-nukem-ii-rigelengine"],
+    projectIds: ["duke-nukem-ii-rigelengine", "duke-nukem-ii-duke2reconstructed"],
   },
   {
     slug: "rollercoaster-tycoon",
@@ -17619,7 +17619,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1c1c2a] via-[#101018] to-[#060608]",
     blurb: "Dreamcast 的第三人称动作冒险，结合射击、摩托追逐与解谜。",
-    projectIds: ["headhunter-recomp"],
+    projectIds: ["headhunter-recomp", "headhunter-openheadhunter"],
   },
   {
     slug: "splinter-cell-double-agent",
@@ -19595,7 +19595,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1a14] via-[#0d0d0a] to-[#050504]",
     blurb: "系列第二作，以法国抵抗组织成员为主角，在二战欧洲执行潜入、爆破与狙击任务。",
-    projectIds: ["moh-underground-recomp"],
+    projectIds: ["moh-underground-recomp", "moh-underground-mohu-decomp"],
   },
   {
     slug: "dino-crisis",
@@ -20271,7 +20271,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#140e1a] via-[#0a070e] to-[#030205]",
     blurb: "Atlus 为 Dreamcast 打造的暗黑幻想 RPG，以灵魂与身体分离为核心设定的独特作品。",
-    projectIds: ["despiria-recomp"],
+    projectIds: ["despiria-recomp", "despiria-despiria-decomp"],
   },
   {
     slug: "army-men-sarges-heroes",
@@ -24587,7 +24587,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS2 版重编译，射影机操作保留。",
-    projectIds: ["fatal-frame-iv"],
+    projectIds: ["fatal-frame-iv", "fatal-frame-iv-reipan"],
   },
   {
     slug: "mirrors-edge",
@@ -34571,7 +34571,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#1f2a1a] via-[#0f150d] to-[#050706]",
     blurb: "模拟人生 2 外传：在荒岛从零建立营地。",
-    projectIds: ["sims-2-castaway", "sims-2-castaway-yunophilia", "sims-2-castaway-ceoxander", "sims-2-castaway-castaways-recompiled"],
+    projectIds: ["sims-2-castaway", "sims-2-castaway-yunophilia", "sims-2-castaway-ceoxander", "sims-2-castaway-castaways-recompiled", "sims-2-castaway-castaway-decomp"],
   },
   {
     slug: "harvest-moon-a-wonderful-life",
@@ -35910,7 +35910,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "宝可梦 Let's Go 皮卡丘：关都地区抓捕与养成。",
-    projectIds: ["pokemon-lets-go-pikachu", "pokemon-lets-go-pikachu-pokemonletsgo", "pokemon-lets-go-pikachu-cerulean", "pokemon-lets-go-pikachu-lgp-build-kit"],
+    projectIds: ["pokemon-lets-go-pikachu", "pokemon-lets-go-pikachu-pokemonletsgo", "pokemon-lets-go-pikachu-cerulean", "pokemon-lets-go-pikachu-lgp-build-kit", "pokemon-lets-go-pikachu-letsgo-pc"],
   },
   {
     slug: "uniracers",
@@ -38939,7 +38939,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2006 年发售的角色扮演游戏，原版平台为 PlayStation Portable，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["yu-gi-oh-gx-tag-force-artknighty", "yu-gi-oh-gx-tag-force-tagforceredux"],
+    projectIds: ["yu-gi-oh-gx-tag-force-artknighty", "yu-gi-oh-gx-tag-force-tagforceredux", "yu-gi-oh-gx-tag-force-tagforce-decomp"],
   },
   {
     slug: "x-men-mutant-academy-2",
@@ -47936,7 +47936,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2004 年登陆 GBA 的动作卡牌 RPG，以卡牌组合驱动索拉在忘却之城的冒险。ReKHCoM 基于匹配反编译成果在桌面与移动平台原生构建运行。",
-    projectIds: ["kingdom-hearts-chain-of-memories-rekhcom", "kingdom-hearts-chain-of-memo-kingdomheartschainofmemori", "kingdom-hearts-chain-of-memo-kh-recomp"],
+    projectIds: ["kingdom-hearts-chain-of-memories-rekhcom", "kingdom-hearts-chain-of-memo-kingdomheartschainofmemori", "kingdom-hearts-chain-of-memo-kh-recomp", "kingdom-hearts-chain-of-memo-kh-com-recomp"],
   },
   {
     slug: "space-rangers-hd-a-war-apart",

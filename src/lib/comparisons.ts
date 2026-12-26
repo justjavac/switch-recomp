@@ -7324,4 +7324,17 @@ export const projectNotes: Record<string, string> = {
   "timesplitters-future-perfect-timesplitters-fp-ps2-decom": "PS2 TimeSplitters: Future Perfect 逐字节反编译：9,080 函数匹配且重构 ELF 哈希与原版完全一致，隔离网络沙盒编译，MIT 许可。",
   "vagrant-story-rood-reverse": "PS1 放浪冒险谭逐字节反编译：徽章实测代码/链接/模糊匹配均 100%，make 逐文件 diff 校验并可用 mkpsxiso 重打包光盘镜像，CC0 许可。",
   "tomodachi-collection-tc-decomp": "NDS 朋友收藏日版 CCUJ 反编译：ROM 重建与 ARM9/111 覆盖层首轮反汇编完成、19 函数匹配 C，4,844 文件解包成 PNG/TSV/WAV，工具文档按 MIT 处理。",
+
+  "moh-underground-mohu-decomp": "PS1 荣誉勋章地下抵抗美版 SLUS-01270 反编译：4 个可执行文件 2,407 个游戏函数全 C 且 100% 逐字节匹配，CC0 1.0，附改版移位工具链。",
+  "headhunter-openheadhunter": "世嘉 DC 猎头者 OpenHeadHunter：非模拟非机翻的可读 C11 重建引擎，Disc 1 全部关卡可启动且 54 处关卡切换经无头验证，MIT 许可。",
+  "pokemon-lets-go-pikachu-letsgo-pc": "Switch 皮卡丘 Let’s Go 静态重编译到原生 Windows：单文件 exe 直接读自备 NSP 与密钥，Vulkan 渲染与 60 帧模式，早期流程已验证，MIT 许可。",
+  "fatal-frame-iv-reipan": "欧版 Project Zero 3（SLES-53825）原生 PC 移植：Win/Linux 正式包，越肩/第一人称视角、鼠标灵视相机、日配英字与 7 种存档互转。",
+  "lego-island-isle": "经典 LEGO Island 1.1 英文版完整反编译：CONFIG.EXE、ISLE.EXE、LEGO1.DLL 全反编译并用原版 MSVC 4.2 经 ReproBit 逐字节重现，LGPL-3.0。",
+  "duke-nukem-ii-duke2reconstructed": "Duke Nukem II 基于反汇编重现的 16 位 C/汇编源码：用 Borland/Turbo C++ 3.0 构建经 LZEXE 压缩后与原版 SHA-256 完全一致，GPL-2.0。",
+  "heroes-of-might-and-magic-ii-homm2-decomp": "HoMM II Gold 2.1 Buka 版游戏 HMM2PL.exe（1,727 函数）与编辑器 EDT2PL.exe（832 函数）全部逐字节一致，CC0 1.0，Nix + Wine 工具链。",
+  "heroes-of-might-and-magic-ii-homm3-decomp": "HoMM III Complete 4.0 英文版主程序与地图/战役编辑器 C++ 反编译：VC6 SP3 构建逐字节与原版一致，CC0 1.0，分支链清晰并附简体中文分支。",
+  "sims-2-castaway-castaway-decomp": "Wii 美/欧版与 PS2 NTSC-U/PAL 四版全部游戏与引擎代码 100% 匹配并链接：美 Wii 光盘自带 DWARF1 调试符号，零资源零汇编，支持 Win/Linux/macOS 构建。",
+  "yu-gi-oh-gx-tag-force-tagforce-decomp": "PSP 游戏王卡片力量 1 美版反编译与 Linux 原生移植：99.0% 代码匹配，支持 PPSSPP 贴图 Mod，GPL-3.0。",
+  "kingdom-hearts-chain-of-memo-kh-com-recomp": "GBA 王国之心记忆之链欧版基于 gbarecomp 的 ARM/Thumb 静态重编译：自带 BIOS 重编译与 HLE/LLE 切换，SRAM 存档可运行，PolyForm 非商业许可。",
+  "despiria-despiria-decomp": "DC 日版 deSPIRIA 反编译：1,289/1,372 游戏函数由 C 链接匹配（96.66%），Hitachi SHC 5.1 构建，仅限原版日盘。",
 };
