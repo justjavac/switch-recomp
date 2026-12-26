@@ -3520,6 +3520,8 @@ const recentlyAdded: Record<string, string> = {
   "pure": "2026-12-26",
   "the-darkness-ii": "2026-12-26",
   "nekketsu-soccer-hen": "2026-12-26",
+
+  "new-legends": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -7217,7 +7219,7 @@ const gameDefinitionsPart62: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "超级马力欧派对：空前盛会（Super Mario Party Jamboree）于 2024 年推出，原作平台为 Nintendo Switch。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["super-mario-party-jamboree-openjamboree", "super-mario-party-jamboree-smpj-dicebreaker"],
+    projectIds: ["super-mario-party-jamboree-openjamboree", "super-mario-party-jamboree-smpj-dicebreaker", "super-mario-party-jamboree-super-mario-party-jamboree"],
   },
   {
     slug: "rogue-trip-vacation-2012",
@@ -7860,7 +7862,7 @@ const gameDefinitionsPart64: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "任天堂 2003 年 GameCube 轻松模拟作品《Pokémon Channel》（宝可梦频道，美版 GPAE01）。本条目收录基于 mstan gcnllr 引擎的 Windows 原生静态重编译版，支持宽屏与内置 e-Reader 扫描交互窗口。",
-    projectIds: ["pokemon-channel-pokemonchannelgcnrecomp"],
+    projectIds: ["pokemon-channel-pokemonchannelgcnrecomp", "pokemon-channel-pkmnchannelrecomp"],
   },
   {
     slug: "pokemon-crystal",
@@ -10419,7 +10421,7 @@ const gameDefinitionsPart72: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《Mewgenics》是以猫咪繁育、遗传性状与职业项圈装备搭配为核心的回合制战棋 Roguelike 游戏。本条目收录将其 Steam PC 版可执行程序静态重编译到 Android ARM64 的自构建项目。",
-    projectIds: ["mewgenics-mewgatitos", "mewgenics-mewgenics-android"],
+    projectIds: ["mewgenics-mewgatitos", "mewgenics-mewgenics-android", "mewgenics-mewgenics-recomp"],
   },
   {
     slug: "tom-clancys-rainbow-six",
@@ -14502,6 +14504,22 @@ const gameDefinitionsPart110: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart111: GameDefinition[] = [
+  {
+    slug: "new-legends",
+    titleZh: "New Legends",
+    titleEn: "New Legends",
+    series: "New Legends",
+    year: 2002,
+    console: "Xbox",
+    category: "action",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "THQ 于 2002 年发行的初代 Xbox 动作游戏 New Legends，经静态重编译在 Windows 上通过 Vulkan 原生运行。",
+    projectIds: ["new-legends-new-legends-recomp"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -15931,7 +15949,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#3a1410] via-[#1d0a08] to-[#080504]",
     blurb: "系列难度巅峰：30 名赛车手在高速赛道上以毫秒级操作过弯，附赠街机版 AX 与自定义车库。",
-    projectIds: ["f-zero-gx-recomp", "f-zero-gx-karamzov123", "f-zero-gx-pipyakas", "f-zero-gx-rayanht", "f-zero-gx-piconet-live", "f-zero-gx-mabec-games", "f-zero-gx-jacerle"],
+    projectIds: ["f-zero-gx-recomp", "f-zero-gx-karamzov123", "f-zero-gx-pipyakas", "f-zero-gx-rayanht", "f-zero-gx-piconet-live", "f-zero-gx-mabec-games", "f-zero-gx-jacerle", "f-zero-gx-project-zero"],
   },
   {
     slug: "mario-kart-double-dash",
@@ -20507,7 +20525,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#10100e] via-[#080807] to-[#030302]",
     blurb: "Konami 寂静岭系列的大胆作品：主角 Henry 困在 302 房，房间成了通往不同噩梦的传送门。",
-    projectIds: ["sh4-xbox-recomp", "silent-hill-4-phoenixd123", "silent-hill-4-sh4-nx"],
+    projectIds: ["sh4-xbox-recomp", "silent-hill-4-phoenixd123", "silent-hill-4-sh4-nx", "silent-hill-4-silent-hill-4-the-room-rem"],
   },
   {
     slug: "dark-souls-iii",
@@ -24225,7 +24243,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "街机版重编译，限时救援玩法保留。",
-    projectIds: ["emergency-call-ambulance"],
+    projectIds: ["emergency-call-ambulance", "emergency-call-ambulance-siren603"],
   },
   {
     slug: "splatoon-2",
@@ -29204,7 +29222,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#2a1206] via-[#150903] to-[#080402]",
     blurb: "Switch 版重编译到 PC，需自备游戏副本。",
-    projectIds: ["new-super-mario-bros-u-deluxe"],
+    projectIds: ["new-super-mario-bros-u-deluxe", "new-super-mario-bros-u-delux-nsmbud-recomp"],
   },
   {
     slug: "wwe-wrestlemania-x8",
@@ -30244,7 +30262,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "系列口碑巅峰：种田、养畜、恋爱与节日，一年四季的慢生活。",
-    projectIds: ["harvest-moon-back-to-nature", "harvest-moon-back-to-nature-ghazifardhan", "harvest-moon-back-to-nature-alexbeavs-ps1-ports", "harvest-moon-back-to-nature-shereneeeee", "harvest-moon-back-to-nature-ramarivansyah", "harvest-moon-back-to-nature-hmbtn-refarmed", "harvest-moon-back-to-nature-harvest-moon-back-to-natur"],
+    projectIds: ["harvest-moon-back-to-nature", "harvest-moon-back-to-nature-ghazifardhan", "harvest-moon-back-to-nature-alexbeavs-ps1-ports", "harvest-moon-back-to-nature-shereneeeee", "harvest-moon-back-to-nature-ramarivansyah", "harvest-moon-back-to-nature-hmbtn-refarmed", "harvest-moon-back-to-nature-harvest-moon-back-to-natur", "harvest-moon-back-to-nature-harvest-moon-btn-psx-recom"],
   },
   {
     slug: "db-raging-blast-2",
@@ -31076,7 +31094,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Music,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "跟着节拍按键的说唱游戏：面条师傅帕拉帕再度挑战即兴押韵。",
-    projectIds: ["parappa-the-rapper-2", "parappa-the-rapper-2-vyzroh"],
+    projectIds: ["parappa-the-rapper-2", "parappa-the-rapper-2-vyzroh", "parappa-the-rapper-2-parappa2-recomp"],
   },
   {
     slug: "raptor-call-of-the-shadows",
@@ -35457,7 +35475,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "恐龙战队电影版：电影剧情改编的格斗动作。",
-    projectIds: ["mmpr-the-movie"],
+    projectIds: ["mmpr-the-movie", "mmpr-the-movie-mmpr-movie-snes2pc"],
   },
   {
     slug: "captain-toad-treasure-tracker",
@@ -40774,7 +40792,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2000 年发售的动作冒险游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["tom-and-jerry-in-house-trap-alexbeavs-ps1-ports"],
+    projectIds: ["tom-and-jerry-in-house-trap-alexbeavs-ps1-ports", "tom-and-jerry-in-house-trap-tomjerryrecomp"],
   },
   {
     slug: "trap-gunner",
@@ -48211,6 +48229,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart109,
 
   ...gameDefinitionsPart110,
+
+  ...gameDefinitionsPart111,
 ];
 
 export const games: Game[] = gameDefinitions

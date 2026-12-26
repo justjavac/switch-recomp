@@ -9975,6 +9975,12 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "热血高校",
     description: "Technos Japan 开发的国夫君 / 热血高校（Kunio-kun / Nekketsu Koukou）系列 FC 游戏及其静态重编译移植项目汇总。",
   },
+
+  {
+    slug: "new-legends",
+    name: "New Legends",
+    description: "THQ 2002 年初代 Xbox 动作游戏 New Legends 的 Windows 静态重编译项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

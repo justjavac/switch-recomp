@@ -7273,4 +7273,16 @@ export const projectNotes: Record<string, string> = {
   "pokemon-xd-xd-recomp": "主线基于 DonovanMontoya 完成版 matching decomp 的 C/C++ 源码本地编译原生游戏（旧机器码重编译版退居 legacy 分支）；Linux 脚本已通关至字幕，三平台可构建试玩。",
   "monster-hunter-freedom-unite-psprecomp-research": "PSPRecomp MHFU 档案：静态重编主模块与 298 覆盖层到 Windows DX12；autopilot 到字幕，支持 8× 分辨率。",
   "pokemon-rumble-rumbleranch": "RumbleRecomp 的玩法扩展 fork：双 WAD 构建出真实牧场枢纽、四招式战斗与在线串门合作；PC 单人功能经实机与 10 分钟同步浸泡验证，跨网联机与 Mac 同步仍有多项未测。",
+
+  "silent-hill-4-silent-hill-4-the-room-rem": "9,848/9,848 函数 x86→C 重编为 x64 原生库，DX12 渲染、全关卡可玩、真 60 帧与 DLSS/FSR 补帧；仅支持 GOG 版安装目录，RTX 4070 上测过。",
+  "mewgenics-mewgenics-recomp": "x86 静态翻译到 macOS ARM64 原生运行（Metal 图形）；BYO 固定版本双文件 SHA-256，未翻译站点经解释兜底，实测进度见正文。",
+  "harvest-moon-back-to-nature-harvest-moon-btn-psx-recom": "PS1 美版牧场物语 BTN 静态重编到 macOS：954 入口种子表与离线覆盖层编译，含少量解释器安全网，实测 1,475 函数 0 调度漏失。",
+  "emergency-call-ambulance-siren603": "自研 core603 板级模型+新写 Vulkan 渲染器，支持 4:3 到 32:9 与街机原声；四个案子脚本通关对比 Supermodel，v0.1.0 预发布需自备 eca.zip。",
+  "tom-and-jerry-in-house-trap-tomjerryrecomp": "PAL SLES-03181 经 psxrecomp 本地重编译为 Windows 程序，默认 OpenBIOS 免商业 BIOS；支持 1–4 人分屏/联机、超宽屏真视野、新角色服装与关卡文本编辑器。",
+  "new-super-mario-bros-u-delux-nsmbud-recomp": "自研 Rust 静态工具把 Switch 32 位 ARM 游戏代码译成 C++ 在本机安装时编译，配原生 Vulkan 运行时与 FSR 1.0；世界 1 全程及世界 2 开头已实测通关。",
+  "parappa-the-rapper-2-parappa2-recomp": "自研 Python 工具同时重编 EE 主码、VU1 微码与 7 个声音 IOP 模块；测试机器人全 8 关+结局字幕通关，59.94 帧声音钟同步，但尚无人耳听音验证。",
+  "mmpr-the-movie-mmpr-movie-snes2pc": "2,745 个 65816 函数静态译 C，47 分钟全流程 169,286 帧与参考模拟器内存/画面/调色板/精灵全部逐帧匹配（无限血录制），支持回退与加速，0.3% 回退解释器。",
+  "pokemon-channel-pkmnchannelrecomp": "Rust 全栈重写 GameCube 静态重编译：Cranelift 直出机器码无 C 中间层；欧版 CRC32 58ae95aa，Linux 实测到第 2 天并存读档。",
+  "super-mario-party-jamboree-super-mario-party-jamboree": "142 模块 AArch64 AOT 重编译，NVN on Vulkan；Linux AppImage 本地构建；脚本跑通 1 块棋盘整局与 112 个小游戏启动，真人手柄未测。",
+  "f-zero-gx-project-zero": "C decomp 重建 F-Zero GX 原生 PC 版：4,813 函数全清理、GP/剧情/计时全模式；限美版 rev0 盘，Win/Linux 官方包可玩。",
 };
