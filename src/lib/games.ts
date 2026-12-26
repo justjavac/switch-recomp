@@ -3483,6 +3483,13 @@ const recentlyAdded: Record<string, string> = {
   "the-adventures-of-elliot": "2026-12-26",
   "sega-touring-car-championship": "2026-12-26",
   "modnation-racers": "2026-12-26",
+
+  "minority-report-everybody-runs": "2026-12-26",
+  "xenon-2-megablast": "2026-12-26",
+  "william-shatners-tekwar": "2026-12-26",
+  "ultra-street-fighter-iv": "2026-12-26",
+  "sewer-shark": "2026-12-26",
+  "aliens-a-comic-book-adventure": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -3822,7 +3829,7 @@ const gameDefinitionsPart51: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Shin'en 于 2025 年 6 月 5 日为 Nintendo Switch 2 发售的首发未来竞速游戏，延续系列双色极性切换加速与跳跃机制，并加入将两辆赛车融合为一辆新车的 Fusion 系统。 本条目新增 FZFr 静态重编译分支（同时提供 Windows 安装器与 Linux AppImage），与已有的 Windows Vulkan 重编译版本形成双实现对比。",
-    projectIds: ["fast-fusion-hcc35980", "fast-fusion-fzfr"],
+    projectIds: ["fast-fusion-hcc35980", "fast-fusion-fzfr", "fast-fusion-slowseparation"],
   },
   {
     slug: "guitar-hero-smash-hits",
@@ -3887,7 +3894,7 @@ const gameDefinitionsPart51: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "GarageGames 于 2003 年推出的滚球闯关游戏，玩家操纵弹力玻璃球在悬浮平台上滚动、弹跳并寻找捷径，凭借物理手感与关卡设计积累了大量核心玩家。",
-    projectIds: ["marble-blast-gold-openmbg"],
+    projectIds: ["marble-blast-gold-openmbg", "marble-blast-gold-mbhaxe"],
   }
 ];
 
@@ -12506,7 +12513,7 @@ const gameDefinitionsPart91: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Cryptic Sea / Edmund McMillen 2004 年物理平台解谜《Gish》（操控弹性沥青团弹跳变形闯关）的开源引擎 FreeGish：内置社区新关卡免费数据包开箱即玩，也可导入你自己原版 Gish 素材目录游玩原关卡，支持本地多人合作战役。",
-    projectIds: ["gish-freegish"],
+    projectIds: ["gish-freegish", "gish-gish"],
   },
 ];
 
@@ -14044,6 +14051,87 @@ const gameDefinitionsPart104: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart105: GameDefinition[] = [
+  {
+    slug: "minority-report-everybody-runs",
+    titleZh: "少数派报告：Everybody Runs",
+    titleEn: "Minority Report: Everybody Runs",
+    series: "Minority Report",
+    year: 2002,
+    console: "Xbox",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "将 2002 年 Treyarch 开发的初代 Xbox 版《Minority Report: Everybody Runs》静态重编译为 Windows x64 原生程序（Direct3D 12），附带可选越肩射击操控与原生 PC 设置。",
+    projectIds: ["minority-report-everybody-ru-minorityreporteverybodyrun"],
+  },
+  {
+    slug: "xenon-2-megablast",
+    titleZh: "Xenon 2: Megablast",
+    titleEn: "Xenon 2: Megablast",
+    series: "Xenon",
+    year: 1989,
+    console: "Windows / Mac",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "将 1989 年 Bitmap Brothers 的 Amiga 经典射击《Xenon 2: Megablast》的 68000 程序在用户本机静态编译为原生代码（无 CPU 解释器），带来双人同屏共飞、16:9 宽屏与 Bomb the Bass 主题曲自动同步。",
+    projectIds: ["xenon-2-megablast-xenon2-enhanced-recomp"],
+  },
+  {
+    slug: "william-shatners-tekwar",
+    titleZh: "William Shatner's TekWar",
+    titleEn: "William Shatner's TekWar",
+    series: "TekWar",
+    year: 1995,
+    console: "Windows / Mac",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "JonoF 基于 Build 引擎（jfbuild）与 Les Bird 发布的 Capstone 源码制作的原生 SDL2 源码移植，支持 Windows、Linux 与 macOS，可开 Polymost 真 3D OpenGL 渲染；需自备原版 TekWar 资源与源码编译。",
+    projectIds: ["william-shatners-tekwar-jftekwar"],
+  },
+  {
+    slug: "ultra-street-fighter-iv",
+    titleZh: "终极街头霸王 4",
+    titleEn: "Ultra Street Fighter IV",
+    series: "街头霸王",
+    year: 2014,
+    console: "Steam",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "把 Steam 版《Ultra Street Fighter IV》（USF4）的 `SSFIV.exe` 与 `cryptopp.dll` 共 44,564 个 x86-32 函数静态重编译为 C 并编译成 Linux x86-64 / Android ARM64 原生程序；D3D9 转 Vulkan 1.1，全部 28 个舞台无异常、支持 60 FPS。",
+    projectIds: ["ultra-street-fighter-iv-ultrastreetfighterivpcreco"],
+  },
+  {
+    slug: "sewer-shark",
+    titleZh: "下水道鲨鱼",
+    titleEn: "Sewer Shark",
+    series: "Sewer Shark",
+    year: 1994,
+    console: "3DO",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "把 3DO 版《Sewer Shark》（Digital Pictures 真人 FMV 轨道射击经典）光盘上的 ARM60 程序用自写重编译器提前译为 C 并编译成原生 Windows `SewerShark.exe`，以自写 C 运行时替代 3DO Portfolio 系统；需自备欧版 3DO 光盘。",
+    projectIds: ["sewer-shark-sewer-shark-pc-native"],
+  },
+  {
+    slug: "aliens-a-comic-book-adventure",
+    titleZh: "异形：漫画冒险",
+    titleEn: "Aliens: A Comic Book Adventure",
+    series: "异形",
+    year: 1995,
+    console: "Windows / Mac",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "将 Cryo 1995 年 DOS 图形冒险游戏《Aliens: A Comic Book Adventure》1.03US 程序经自写 x86 静态重编译器译为 C，配自写 DOS/DPMI/PMODE 运行时原生运行于 Windows；需自备两张 CD 与官方 1.03 补丁（英版）。",
+    projectIds: ["aliens-a-comic-book-adventur-aliens-comic-book-adventur"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -14082,7 +14170,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#2a2410] via-[#15130a] to-[#070706]",
     blurb: "《旷野之息》续作，加入究极手组装、倒转乾坤与天空群岛，把自由解谜推到新的高度。",
-    projectIds: ["totk-pc", "ultra-tears", "mac-native-games", "totk-weeping", "totk-droid", "totk-mobile", "totk-ios", "totk-linux", "totk-android", "totk-vulkan-pc", "tears-of-the-kingdom-ihaideez", "tears-of-the-kingdom-dittobyte", "tears-of-the-kingdom-multiplayermods", "tears-of-the-kingdom-totk-sw2-recomp", "tears-of-the-kingdom-totkdroid", "tears-of-the-kingdom-horimist", "tears-of-the-kingdom-tearsofthekingdomios", "tears-of-the-kingdom-ultra-instinct-tears"],
+    projectIds: ["totk-pc", "ultra-tears", "mac-native-games", "totk-weeping", "totk-droid", "totk-mobile", "totk-ios", "totk-linux", "totk-android", "totk-vulkan-pc", "tears-of-the-kingdom-ihaideez", "tears-of-the-kingdom-dittobyte", "tears-of-the-kingdom-multiplayermods", "tears-of-the-kingdom-totk-sw2-recomp", "tears-of-the-kingdom-totkdroid", "tears-of-the-kingdom-horimist", "tears-of-the-kingdom-tearsofthekingdomios", "tears-of-the-kingdom-ultra-instinct-tears", "tears-of-the-kingdom-skywardtears"],
   },
   {
     slug: "super-mario-odyssey",
@@ -14407,7 +14495,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1b2a12] via-[#0d1509] to-[#050805]",
     blurb: "N64 经典在 Switch 2 上的全新重制：林克拔起大师之剑，穿梭过去与未来，阻止加侬多夫夺取三角力量。",
-    projectIds: ["oot-recomp", "oot-echora", "oot-ios", "oot-greenkid", "oot-pc-recomp", "oot-hookshot", "oot-relink", "oot-jonbdev", "oot-vulkan-pc", "oot-pc-vulkan", "oot-asahi", "ocarina-of-time-harbourmasters", "ocarina-of-time-unkn0wnali4n", "ocarina-of-time-jabroni1kanobi", "ocarina-of-time-jabroni1kanobi-2", "ocarina-of-time-zeldaret", "ocarina-of-time-z2442", "ocarina-of-time-n64dx", "ocarina-of-time-mf0wzi", "ocarina-of-time-asadsi", "ocarina-of-time-sacrappy", "ocarina-of-time-fantatanked", "ocarina-of-time-asadsi-2", "ocarina-of-time-andrewnakas", "ocarina-of-time-rebelancap", "ocarina-of-time-nx2navi", "ocarina-of-time-oot2026-pc-recomp", "ocarina-of-time-yeetshot", "ocarina-of-time-zport"],
+    projectIds: ["oot-recomp", "oot-echora", "oot-ios", "oot-greenkid", "oot-pc-recomp", "oot-hookshot", "oot-relink", "oot-jonbdev", "oot-vulkan-pc", "oot-pc-vulkan", "oot-asahi", "ocarina-of-time-harbourmasters", "ocarina-of-time-unkn0wnali4n", "ocarina-of-time-jabroni1kanobi", "ocarina-of-time-jabroni1kanobi-2", "ocarina-of-time-zeldaret", "ocarina-of-time-z2442", "ocarina-of-time-n64dx", "ocarina-of-time-mf0wzi", "ocarina-of-time-asadsi", "ocarina-of-time-sacrappy", "ocarina-of-time-fantatanked", "ocarina-of-time-asadsi-2", "ocarina-of-time-andrewnakas", "ocarina-of-time-rebelancap", "ocarina-of-time-nx2navi", "ocarina-of-time-oot2026-pc-recomp", "ocarina-of-time-yeetshot", "ocarina-of-time-zport", "ocarina-of-time-oot-mastersword"],
   },
   {
     slug: "echoes-of-wisdom",
@@ -15681,7 +15769,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a2340] via-[#0d1222] to-[#05070b]",
     blurb: "十五周年纪念作，索尼克、暗影与银刺三条线交织，因读取与物理问题成为系列争议之作。",
-    projectIds: ["sonic-2006-recomp", "sonic-2006-mymes1", "sonic-2006-gdpro835", "sonic-2006-re-sonic06demo"],
+    projectIds: ["sonic-2006-recomp", "sonic-2006-mymes1", "sonic-2006-gdpro835", "sonic-2006-re-sonic06demo", "sonic-2006-marathonrecomp-android"],
   },
   {
     slug: "sonic-colors",
@@ -28018,7 +28106,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS4 版静态重编译，Apple Silicon 与 Metal 原生渲染。",
-    projectIds: ["bloodborne", "bloodborne-deadinside28", "bloodborne-yharnam-hunters", "bloodborne-bloodborne-native", "bloodborne-bettercodegoblin", "bloodborne-ifjy", "bloodborne-godlyfast", "bloodborne-thiago-stein", "bloodborne-wixeria", "bloodborne-bhuaysan", "bloodborne-ayozetr", "bloodborne-saeedshow", "bloodborne-lucao019", "bloodborne-mojahedabushawish", "bloodborne-bmy", "bloodborne-bloodborne-pc-vulkan"],
+    projectIds: ["bloodborne", "bloodborne-deadinside28", "bloodborne-yharnam-hunters", "bloodborne-bloodborne-native", "bloodborne-bettercodegoblin", "bloodborne-ifjy", "bloodborne-godlyfast", "bloodborne-thiago-stein", "bloodborne-wixeria", "bloodborne-bhuaysan", "bloodborne-ayozetr", "bloodborne-saeedshow", "bloodborne-lucao019", "bloodborne-mojahedabushawish", "bloodborne-bmy", "bloodborne-bloodborne-pc-vulkan", "bloodborne-bbhost"],
   },
   {
     slug: "persona-5-royal",
@@ -32477,7 +32565,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "初代重制：新增零装甲潜行段落与更顺滑的跳跃。",
-    projectIds: ["metroid-zero-mission", "metroid-zero-mission-metroidret", "metroid-zero-mission-hikarilucy", "metroid-zero-mission-ltschmiddy", "metroid-zero-mission-app-blo", "metroid-zero-mission-mzm-reprimed"],
+    projectIds: ["metroid-zero-mission", "metroid-zero-mission-metroidret", "metroid-zero-mission-hikarilucy", "metroid-zero-mission-ltschmiddy", "metroid-zero-mission-app-blo", "metroid-zero-mission-mzm-reprimed", "metroid-zero-mission-metroid-zm-recomp"],
   },
   {
     slug: "avatar-last-airbender",
@@ -47741,6 +47829,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart103,
 
   ...gameDefinitionsPart104,
+
+  ...gameDefinitionsPart105,
 ];
 
 export const games: Game[] = gameDefinitions

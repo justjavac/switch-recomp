@@ -9889,6 +9889,27 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "ModNation",
     description: "索尼发行、以强大用户生成内容（赛道、角色与卡丁车编辑分享）闻名的卡丁车竞速游戏 ModNation 系列。",
   },
+
+  {
+    slug: "minority-report",
+    name: "Minority Report",
+    description: "改编自菲利普·迪克同名小说与斯皮尔伯格电影《少数派报告》（Minority Report）的跨平台动作游戏相关移植项目。",
+  },
+  {
+    slug: "xenon",
+    name: "Xenon",
+    description: "The Bitmap Brothers 于 1989 年开创的 Xenon 系列垂直卷轴射击游戏及其原生静态重编译与增强移植项目。",
+  },
+  {
+    slug: "tekwar",
+    name: "TekWar",
+    description: "改编自 William Shatner 同名科幻小说的 Capstone Software 1995 年 Build 引擎 FPS《TekWar》相关源码移植项目。",
+  },
+  {
+    slug: "sewer-shark",
+    name: "Sewer Shark",
+    description: "Digital Pictures 于 1992 年推出的经典真人实拍 FMV 轨道射击游戏《Sewer Shark》相关原生移植项目。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

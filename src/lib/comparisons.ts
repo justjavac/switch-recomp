@@ -7208,4 +7208,13 @@ export const projectNotes: Record<string, string> = {
   "marathon-alephone-android": "Bungie 开源引擎 Aleph One 的安卓移植，三部曲分包 APK 可在线联机；注意触控无屏幕图标与 NDK 版本限制。",
   "super-mario-bros-smb": "从自有 NES ROM 重编译为结构化 C 与 Wasm，支持 8 款 FC 游戏与三种重绘主题；仓库不附生成代码。",
   "burnout-3-takedown-burnout-3-takedown-android": "初代 Xbox 美版静态重编译原生安卓版，非模拟器；支持自定义音乐、Mod 包、布局编辑器与手柄震动。",
+
+  "bloodborne-bbhost": "PS4 1.09 x86-64 代码直接在 PC CPU 上原生跑、660 个系统导入全部重实现，GCN 着色器提升为 SPIR-V/HLSL；含自建私服联机。",
+  "sonic-2006-marathonrecomp-android": "Xbox 360 版 Sonic 2006 静态重编译 C++ + SPIR-V 在安卓 Vulkan 原生运行，内置 Turnip 驱动与触控编辑器；可能有画面伪影/卡顿。",
+  "metroid-zero-mission-metroid-zm-recomp": "基于 metroidret/mzm 反编译 C 代码直接编译原生 ARM64/x86-64，BYO 三区域独立 APK 且绝不内置 ROM；支持宽屏与地图副屏。",
+  "marble-blast-gold-mbhaxe": "Haxe 编写的全平台移植（物理源自 OpenMBU），含回放、倒带与触屏操控；支持 Win/Mac/Linux/Android/iOS，MBG 版 Release 为 1.1.15。",
+  "gish-gish": "基于 GPLv2 开源 Gish 源码与 SDL2/OpenAL 的安卓移植，选目录导入自有游戏数据；APK 为旧版 targetSdk 14，新系统安装需注意。",
+  "fast-fusion-slowseparation": "Switch 2 版 Fast Fusion 1.4.0/1.0.0 ARM64 模块离线提升为 C 并本地编为 x86-64 原生程序；比赛锁 60 FPS，支持四人分屏，无在线联机。",
+  "tears-of-the-kingdom-skywardtears": "基于 Switch 2 Edition v1.4.3 的 ARM64 AOT 提升为 C 再编 x86-64 原生程序，天空/地表/地底可玩；支持 Win/Linux/Steam Deck，无在线服务。",
+  "ocarina-of-time-oot-mastersword": "Rust 编写的 ARM64→LLVM IR 提升器将 OoT 1.1.3/1.1.1 在本地编译为原生 x86-64 程序；Vulkan 1.4/1.3 与多种超分插帧可选。",
 };
