@@ -3816,7 +3816,7 @@ const gameDefinitionsPart51: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "登陆 Nintendo Switch 2 的马力欧网球系列新作，强调高速球场对抗与特殊击球机制，收录冒险、锦标赛与多种本地多人玩法。 除 Windows 版重编译外，本条目现新增一套面向 Linux 的独立静态重编译实现（提供 Linux AppImage，尚处实验阶段）。",
-    projectIds: ["mario-tennis-fever-rafael", "mario-tennis-fever-linux-recomp"],
+    projectIds: ["mario-tennis-fever-rafael", "mario-tennis-fever-linux-recomp", "mario-tennis-fever-mtf-shadowracket"],
   },
   {
     slug: "fast-fusion",
@@ -13392,7 +13392,7 @@ const gameDefinitionsPart98: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1997 年登陆 PlayStation 的摩托快递员开放城市动作游戏《Courier Crisis: The Saga of the Modern Fatalist》：在五个街区城市里骑摩托限时送货、应对帮派与路况。",
-    projectIds: ["courier-crisis-couriercrisisrecomp"],
+    projectIds: ["courier-crisis-couriercrisisrecomp", "courier-crisis-courier-crisis-recomp"],
   },
   {
     slug: "star-wars-masters-of-teras-kasi",
@@ -14391,7 +14391,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#3b1a3b] via-[#1d0d1d] to-[#080509]",
     blurb: "2D 马力欧的全新作：借助「惊奇花」让关卡与角色发生古怪变化，并首次加入大象、泡泡等变身。",
-    projectIds: ["wonder-recomp", "super-wonders", "super-mario-bros-wonder-alanyangcn", "super-mario-bros-wonder-wondershot"],
+    projectIds: ["wonder-recomp", "super-wonders", "super-mario-bros-wonder-alanyangcn", "super-mario-bros-wonder-wondershot", "super-mario-bros-wonder-smbwonderbloom"],
   },
   {
     slug: "mario-kart-8-deluxe",
@@ -14495,7 +14495,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1b2a12] via-[#0d1509] to-[#050805]",
     blurb: "N64 经典在 Switch 2 上的全新重制：林克拔起大师之剑，穿梭过去与未来，阻止加侬多夫夺取三角力量。",
-    projectIds: ["oot-recomp", "oot-echora", "oot-ios", "oot-greenkid", "oot-pc-recomp", "oot-hookshot", "oot-relink", "oot-jonbdev", "oot-vulkan-pc", "oot-pc-vulkan", "oot-asahi", "ocarina-of-time-harbourmasters", "ocarina-of-time-unkn0wnali4n", "ocarina-of-time-jabroni1kanobi", "ocarina-of-time-jabroni1kanobi-2", "ocarina-of-time-zeldaret", "ocarina-of-time-z2442", "ocarina-of-time-n64dx", "ocarina-of-time-mf0wzi", "ocarina-of-time-asadsi", "ocarina-of-time-sacrappy", "ocarina-of-time-fantatanked", "ocarina-of-time-asadsi-2", "ocarina-of-time-andrewnakas", "ocarina-of-time-rebelancap", "ocarina-of-time-nx2navi", "ocarina-of-time-oot2026-pc-recomp", "ocarina-of-time-yeetshot", "ocarina-of-time-zport", "ocarina-of-time-oot-mastersword"],
+    projectIds: ["oot-recomp", "oot-echora", "oot-ios", "oot-greenkid", "oot-pc-recomp", "oot-hookshot", "oot-relink", "oot-jonbdev", "oot-vulkan-pc", "oot-pc-vulkan", "oot-asahi", "ocarina-of-time-harbourmasters", "ocarina-of-time-unkn0wnali4n", "ocarina-of-time-jabroni1kanobi", "ocarina-of-time-jabroni1kanobi-2", "ocarina-of-time-zeldaret", "ocarina-of-time-z2442", "ocarina-of-time-n64dx", "ocarina-of-time-mf0wzi", "ocarina-of-time-asadsi", "ocarina-of-time-sacrappy", "ocarina-of-time-fantatanked", "ocarina-of-time-asadsi-2", "ocarina-of-time-andrewnakas", "ocarina-of-time-rebelancap", "ocarina-of-time-nx2navi", "ocarina-of-time-oot2026-pc-recomp", "ocarina-of-time-yeetshot", "ocarina-of-time-zport", "ocarina-of-time-oot-mastersword", "ocarina-of-time-heylisten"],
   },
   {
     slug: "echoes-of-wisdom",
@@ -14612,7 +14612,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#122a4a] via-[#0a1526] to-[#05080b]",
     blurb: "Switch 2 上的《星际火狐》重制：福克斯·麦克劳德率领星际火狐小队，在 3D 空战与地面战中对抗安德罗斯军团。",
-    projectIds: ["space-animals-recomp", "starfox-vulkan", "star-fox-starfox-enhanced", "star-fox-arwing", "star-fox-spaceanimalsrecomp-3d"],
+    projectIds: ["space-animals-recomp", "starfox-vulkan", "star-fox-starfox-enhanced", "star-fox-arwing", "star-fox-spaceanimalsrecomp-3d", "star-fox-sunhound"],
   },
   {
     slug: "splatoon-raiders",
@@ -18486,7 +18486,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1a2a] via-[#0d0d15] to-[#050508]",
     blurb: "系列首次以自定义角色与多人联机为核心，围绕堕天使与星之结晶展开冒险。",
-    projectIds: ["dq9-recompiled", "dragon-quest-ix-dqix", "dragon-quest-ix-dq9-remastered", "dragon-quest-ix-jiplay"],
+    projectIds: ["dq9-recompiled", "dragon-quest-ix-dqix", "dragon-quest-ix-dq9-remastered", "dragon-quest-ix-jiplay", "dragon-quest-ix-dqix-enhanced"],
   },
   {
     slug: "castlevania-dawn-of-sorrow",
@@ -26195,7 +26195,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "PS1 版静态重编译，双碟赛事与调校保留。",
-    projectIds: ["gran-turismo-2", "gt2-multi", "gt2-decomp", "gran-turismo-2-vulob1", "gran-turismo-2-vulob1-2", "gran-turismo-2-phantasmproject", "gran-turismo-2-orcastrike777", "gran-turismo-2-subhanhabib", "gran-turismo-2-librehaptics"],
+    projectIds: ["gran-turismo-2", "gt2-multi", "gt2-decomp", "gran-turismo-2-vulob1", "gran-turismo-2-vulob1-2", "gran-turismo-2-phantasmproject", "gran-turismo-2-orcastrike777", "gran-turismo-2-subhanhabib", "gran-turismo-2-librehaptics", "gran-turismo-2-gt2-multiplayer"],
   },
   {
     slug: "gran-turismo-6",
@@ -26611,7 +26611,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "CPS2 清版动作，移植到土星再回流 PC。",
-    projectIds: ["avp-arcade", "avp-arcade-recomp"],
+    projectIds: ["avp-arcade", "avp-arcade-recomp", "avp-arcade-alien-vs-predator-capcom-a"],
   },
   {
     slug: "pokemon-platinum",
@@ -29874,7 +29874,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "系列口碑巅峰：种田、养畜、恋爱与节日，一年四季的慢生活。",
-    projectIds: ["harvest-moon-back-to-nature", "harvest-moon-back-to-nature-ghazifardhan", "harvest-moon-back-to-nature-alexbeavs-ps1-ports", "harvest-moon-back-to-nature-shereneeeee", "harvest-moon-back-to-nature-ramarivansyah", "harvest-moon-back-to-nature-hmbtn-refarmed"],
+    projectIds: ["harvest-moon-back-to-nature", "harvest-moon-back-to-nature-ghazifardhan", "harvest-moon-back-to-nature-alexbeavs-ps1-ports", "harvest-moon-back-to-nature-shereneeeee", "harvest-moon-back-to-nature-ramarivansyah", "harvest-moon-back-to-nature-hmbtn-refarmed", "harvest-moon-back-to-nature-harvest-moon-back-to-natur"],
   },
   {
     slug: "db-raging-blast-2",
@@ -30550,7 +30550,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "恶魔城 3D 格斗外传：系列角色跨时代对战，场景可互动。",
-    projectIds: ["castlevania-judgment"],
+    projectIds: ["castlevania-judgment", "castlevania-judgment-pc-castlevaniajudgment"],
   },
   {
     slug: "twisted-metal-2",
@@ -30953,7 +30953,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "星之海洋系列 3D 化一作：双主角线与实时战斗，宇宙冒险规模宏大。",
-    projectIds: ["star-ocean-3"],
+    projectIds: ["star-ocean-3", "star-ocean-3-starocean3-recomp"],
   },
   {
     slug: "splinter-cell-blacklist",
@@ -32955,7 +32955,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1f2a1a] via-[#0f150d] to-[#050706]",
     blurb: "卡洛斯地区首作：Mega 进化与 3D 化战斗。",
-    projectIds: ["pokemon-x", "pokemon-x-jhounson77"],
+    projectIds: ["pokemon-x", "pokemon-x-jhounson77", "pokemon-x-pokemon-x-native"],
   },
   {
     slug: "resident-evil-2",
@@ -44226,7 +44226,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1998 年发售的动作冒险游戏，最初登陆 PlayStation 平台；本作通过静态重编译方式在 Windows、Linux、macOS 上原生运行。",
-    projectIds: ["ehrgeiz-god-bless-the-ring-alexbeavs-ps1-ports", "ehrgeiz-god-bless-the-ring-codalilitari"],
+    projectIds: ["ehrgeiz-god-bless-the-ring-alexbeavs-ps1-ports", "ehrgeiz-god-bless-the-ring-codalilitari", "ehrgeiz-god-bless-the-ring-airgiz-recomp"],
   },
   {
     slug: "timesplitters",
@@ -46150,7 +46150,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2000 年发售的动作冒险游戏，最初登陆 PlayStation 平台；本作通过反编译原生移植方式在 Windows 上原生运行。",
-    projectIds: ["spyro-year-of-the-dragon-themobycollective"],
+    projectIds: ["spyro-year-of-the-dragon-themobycollective", "spyro-year-of-the-dragon-spyro3-recomp"],
   },
   {
     slug: "spyro-2-riptos-rage",
