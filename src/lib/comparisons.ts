@@ -7310,4 +7310,18 @@ export const projectNotes: Record<string, string> = {
   "robotron-64-robotron64": "N64 Robotron 64 美版 NRXE 反编译进行中：1,437 个 C 函数逐字节匹配并带成对执行审计；非 PC 原生游戏，未报虚高百分比。",
   "mario-party-5-marioparty5": "马力欧派对 5 美版 GP5E01 Rev0 反编译（DOL+REL 模块）；支持多光盘格式本地拆包、ninja 一键构建与 objdiff 联动。",
   "fate-unlimited-codes-fate-unlimited-codes-jp": "PS2 格斗 Fate/UC 日版 SLPM_551.08 反编译：2,495/3,745 函数字节匹配（指令占 20.9%），CC0 零游戏资产，非 PC 游戏。",
+
+  "rock-band-3-slopband3": "ReXGlue 静态重编译 X360 摇滚乐队 3：支持 Win/Linux 预编译包、TU5 或 RB3 Deluxe、3.2 万曲库与 Clone Hero 曲目，独立联机。",
+  "ogre-battle-64-ob64-another-world": "基于页内 lfarroco 重编译的 Ogre Battle 64 大型强化版：敌军实时调兵、兵种重平衡、鼠标指挥、Lua/JSON Mod，限美版 Rev A ROM。",
+  "naruto-ultimate-ninja-5-un5-recomp": "基于 PS2Recomp 的欧版 SLES-55605 原生 Windows 重编译：CRC 全盘整盘校验启动器、高分辨率与贴图包，60/120fps 与宽屏标实验性。",
+  "pilotwings-64-thermik-recomp": "面向 Linux 与 Steam Deck 的 Pilotwings 64 欧版 PAL N64Recomp 静态重编译：双人分屏、大厅码联机、Classic/Modern 画面切换，限欧版 ROM。",
+  "saturn-bomberman-pc-saturnbomberman": "基于 saturn-recomp 的 Saturn Bomberman 静态重编译：Linux 参考平台逐字节对等，Win/Mac/Android 验证帧与状态一致，支持 12 人多插器与联机。",
+  "street-fighter-iii-3sx": "由 PS2 逐字节反编译发展来的原生 C 移植（非重编译非模拟）：Win/macOS/Linux 滚动预发布版，GekkoNet 回滚联机与街机一致性校验工具。",
+  "kirby-nightmare-in-dream-lan-knidl": "GBA 星之卡比梦之泉豪华版代码已 100% 反编译还原（剩余 0 字节未反编译），Docker 构建通过 SHA-1 比对且支持移位修改测试，非 PC 游戏。",
+  "mario-strikers-charged-mscharged-decomp": "Wii 马力欧足球强力冲锋逐字节反编译：美/欧 Rev1/欧 Rev2/日/韩五版全部 100% 代码与 100% 源链接，CC0 许可，支持九种镜像直接构建。",
+  "ratchet-up-your-arsenal-rac3-decomp": "PS2 瑞奇与叮当 3 matching decomp：报告 8,222,792 字节代码与 20,033 函数全部匹配、2,188 单元全源链接；GPL-3.0，严格按文件锁编译选项。",
+  "omega-boost-omegaboost-decomp": "PS1 Omega Boost 美版 matching decomp：实测代码 89.88%、函数 96.78% 匹配，自动下载 old-gcc 工具链，PsyQ 4.4 头文件自备，MIT 许可。",
+  "timesplitters-future-perfect-timesplitters-fp-ps2-decom": "PS2 TimeSplitters: Future Perfect 逐字节反编译：9,080 函数匹配且重构 ELF 哈希与原版完全一致，隔离网络沙盒编译，MIT 许可。",
+  "vagrant-story-rood-reverse": "PS1 放浪冒险谭逐字节反编译：徽章实测代码/链接/模糊匹配均 100%，make 逐文件 diff 校验并可用 mkpsxiso 重打包光盘镜像，CC0 许可。",
+  "tomodachi-collection-tc-decomp": "NDS 朋友收藏日版 CCUJ 反编译：ROM 重建与 ARM9/111 覆盖层首轮反汇编完成、19 函数匹配 C，4,844 文件解包成 PNG/TSV/WAV，工具文档按 MIT 处理。",
 };

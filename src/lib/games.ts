@@ -6936,7 +6936,7 @@ const gameDefinitionsPart62: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "星之卡比：梦之泉豪华版（Kirby: Nightmare in Dream Land）于 2002 年推出，原作平台为 Game Boy Advance。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["kirby-nightmare-in-dream-lan-kirbynightmareindreamlandr"],
+    projectIds: ["kirby-nightmare-in-dream-lan-kirbynightmareindreamlandr", "kirby-nightmare-in-dream-lan-knidl"],
   },
   {
     slug: "fracture",
@@ -16852,7 +16852,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#12303a] via-[#0a1820] to-[#05090b]",
     blurb: "N64 首发飞行模拟：滑翔机、火箭背包与旋翼机挑战，在迷你美国地图上自由翱翔。",
-    projectIds: ["pilotwings-64-recomp", "pilotwings-64-noahvl", "pilotwings-64-n64decomp", "pilotwings-64-boricuapab"],
+    projectIds: ["pilotwings-64-recomp", "pilotwings-64-noahvl", "pilotwings-64-n64decomp", "pilotwings-64-boricuapab", "pilotwings-64-thermik-recomp"],
   },
   {
     slug: "sacred-stones",
@@ -17372,7 +17372,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#241a12] via-[#130d09] to-[#070504]",
     blurb: "松野泰己执导的暗黑动作 RPG，以武器合成与部位破坏系统闻名。",
-    projectIds: ["vagrant-story-recomp", "vagrant-story-noprompt", "vagrant-story-mobius", "vagrant-story-aligothenburg", "vagrant-story-jeschete", "vagrant-story-jv-1054", "vagrant-story-vagrant-story-reimagined"],
+    projectIds: ["vagrant-story-recomp", "vagrant-story-noprompt", "vagrant-story-mobius", "vagrant-story-aligothenburg", "vagrant-story-jeschete", "vagrant-story-jv-1054", "vagrant-story-vagrant-story-reimagined", "vagrant-story-rood-reverse"],
   },
   {
     slug: "final-fantasy-tactics",
@@ -21363,7 +21363,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "TimeSplitters 系列第三作，以时间穿越关卡与地图编辑器著称。",
-    projectIds: ["tsfp-recomp", "timesplitters-future-perfect-neilseligmann", "timesplitters-future-perfect-thedoffman", "timesplitters-future-perfect-lmplied", "timesplitters-future-perfect-tsfp-native"],
+    projectIds: ["tsfp-recomp", "timesplitters-future-perfect-neilseligmann", "timesplitters-future-perfect-thedoffman", "timesplitters-future-perfect-lmplied", "timesplitters-future-perfect-tsfp-native", "timesplitters-future-perfect-timesplitters-fp-ps2-decom"],
   },
   {
     slug: "nba-hangtime",
@@ -22338,7 +22338,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "N64 战术 RPG 重编译，保留部队编成系统。",
-    projectIds: ["ogre-battle-64"],
+    projectIds: ["ogre-battle-64", "ogre-battle-64-ob64-another-world"],
   },
   {
     slug: "fifa-09",
@@ -27993,7 +27993,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "PS2 版静态重编译，移植到 Switch 与 macOS。",
-    projectIds: ["naruto-ultimate-ninja-5", "nun5-recomp", "naruto-ultimate-ninja-5-lisvindanu", "naruto-ultimate-ninja-5-naruto-recomp"],
+    projectIds: ["naruto-ultimate-ninja-5", "nun5-recomp", "naruto-ultimate-ninja-5-lisvindanu", "naruto-ultimate-ninja-5-naruto-recomp", "naruto-ultimate-ninja-5-un5-recomp"],
   },
   {
     slug: "formula-one-05",
@@ -28604,7 +28604,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS2 版由玩家光盘重建的原生 PC 移植，附带画质增强。",
-    projectIds: ["ratchet-up-your-arsenal"],
+    projectIds: ["ratchet-up-your-arsenal", "ratchet-up-your-arsenal-rac3-decomp"],
   },
   {
     slug: "pandoras-tower",
@@ -30619,7 +30619,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Music,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "音乐游戏巅峰：键盘、真实吉他贝斯与鼓全支持，曲库庞大。",
-    projectIds: ["rock-band-3", "rock-band-3-freeqaz", "rock-band-3-freeqaz-2", "rock-band-3-dietslack", "rock-band-3-darkrta", "rock-band-3-carlallen"],
+    projectIds: ["rock-band-3", "rock-band-3-freeqaz", "rock-band-3-freeqaz-2", "rock-band-3-dietslack", "rock-band-3-darkrta", "rock-band-3-carlallen", "rock-band-3-slopband3"],
   },
   {
     slug: "skylanders-imaginators",
@@ -31113,7 +31113,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1b2b3a] via-[#0d161f] to-[#050809]",
     blurb: "马力欧足球的 Wii 续作：带电击球与超级射门，节奏比前作更火爆。",
-    projectIds: ["mario-strikers-charged", "mario-strikers-charged-lancesweatpants", "mario-strikers-charged-blackandblue95", "mario-strikers-charged-hderick", "mario-strikers-charged-sirwinstonchurchillthefirst"],
+    projectIds: ["mario-strikers-charged", "mario-strikers-charged-lancesweatpants", "mario-strikers-charged-blackandblue95", "mario-strikers-charged-hderick", "mario-strikers-charged-sirwinstonchurchillthefirst", "mario-strikers-charged-mscharged-decomp"],
   },
   {
     slug: "parappa-the-rapper-2",
@@ -33531,7 +33531,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "炸弹人系列巅峰：十人混战与丰富坐骑。",
-    projectIds: ["saturn-bomberman", "saturn-bomberman-mauriciosuporte"],
+    projectIds: ["saturn-bomberman", "saturn-bomberman-mauriciosuporte", "saturn-bomberman-pc-saturnbomberman"],
   },
   {
     slug: "daytona-usa-deluxe",
@@ -38081,7 +38081,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "街霸 III：格挡与连段的 2D 格斗巅峰。",
-    projectIds: ["street-fighter-iii", "street-fighter-iii-manya3084", "street-fighter-iii-jacki3chun"],
+    projectIds: ["street-fighter-iii", "street-fighter-iii-manya3084", "street-fighter-iii-jacki3chun", "street-fighter-iii-3sx"],
   },
   {
     slug: "sensible-world-of-soccer",
@@ -44308,7 +44308,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2009 年发售的动作冒险游戏，最初登陆 Nintendo DS 平台；本作通过反编译原生移植方式在 Linux、macOS 上原生运行。",
-    projectIds: ["tomodachi-collection-manta89640"],
+    projectIds: ["tomodachi-collection-manta89640", "tomodachi-collection-tc-decomp"],
   },
   {
     slug: "frogger-beyond",
@@ -47181,7 +47181,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1999 年发售，收录平台上的原生移植与重编译项目。",
-    projectIds: ["omega-boost-omegakatana92"],
+    projectIds: ["omega-boost-omegakatana92", "omega-boost-omegaboost-decomp"],
   },
   {
     slug: "paper-mario-color-splash",
