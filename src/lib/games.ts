@@ -6059,7 +6059,7 @@ const gameDefinitionsPart60: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "瓦力欧大陆 3（Wario Land 3）于 2000 年推出，原作平台为 Game Boy。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["wario-land-3-warioland3recomp"],
+    projectIds: ["wario-land-3-warioland3recomp", "wario-land-3-warioland3"],
   },
   {
     slug: "mx-vs-atv-alive",
@@ -7735,7 +7735,7 @@ const gameDefinitionsPart64: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "任天堂 1990 年 NES 益智经典《Dr. Mario》（马力欧医生，非 N64 的 Dr. Mario 64）。本条目收录 nesrecomp 生态的静态重编译版，标题、选项菜单与清病毒玩法均正常并附音乐播放。",
-    projectIds: ["dr-mario-drmarionesrecomp"],
+    projectIds: ["dr-mario-drmarionesrecomp", "dr-mario-dr-mario-disassembly"],
   },
   {
     slug: "gumshoe",
@@ -11643,7 +11643,7 @@ const gameDefinitionsPart84: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Wii《宝可梦 对战革命》（欧版 RPBP01 rev.0）PowerPC `main.dol` 在你的电脑本机译为 C 并用 GCC 编译成原生 Win 程序：道馆巨蛋、单双打 2v2、租借/好友战斗通行证与存读档全覆盖，支持 PC 局域网对战与四代 DS 存档导入。",
-    projectIds: ["pokemon-battle-revolution-pbr-pc-port", "pokemon-battle-revolution-pbr-decomp"],
+    projectIds: ["pokemon-battle-revolution-pbr-pc-port", "pokemon-battle-revolution-pbr-decomp", "pokemon-battle-revolution-pokerevo"],
   },
   {
     slug: "rainbow-islands",
@@ -15422,7 +15422,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#2f2410] via-[#181307] to-[#080704]",
     blurb: "N64 上最后一作《马力欧派对》，新增「故事模式」与决斗迷你游戏，最多四人同乐。",
-    projectIds: ["mp3-n64hub", "mp3-rainchus", "mario-party-3-jajdp", "mario-party-3-mario-party-trinity-recomp"],
+    projectIds: ["mp3-n64hub", "mp3-rainchus", "mario-party-3-jajdp", "mario-party-3-mario-party-trinity-recomp", "mario-party-3-marioparty3"],
   },
   {
     slug: "animal-crossing-city-folk",
@@ -15864,7 +15864,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#251a3a] via-[#120d1e] to-[#060409]",
     blurb: "系列公认巅峰：阿鲁卡多探索倒置城堡，以装备、使魔与地图完成度定义「银河城」玩法。",
-    projectIds: ["sotn-symphony", "sotn-nocturne", "sotn-saturn", "castlevania-symphony-of-the-night-nagaa95", "castlevania-symphony-of-the-night-rashevskyv", "castlevania-symphony-of-the-night-bluesentinelsec", "castlevania-symphony-of-the-night-jv-1054", "castlevania-symphony-of-the-night-guhclemente"],
+    projectIds: ["sotn-symphony", "sotn-nocturne", "sotn-saturn", "castlevania-symphony-of-the-night-nagaa95", "castlevania-symphony-of-the-night-rashevskyv", "castlevania-symphony-of-the-night-bluesentinelsec", "castlevania-symphony-of-the-night-jv-1054", "castlevania-symphony-of-the-night-guhclemente", "castlevania-symphony-of-the-sotn-decomp"],
   },
   {
     slug: "lost-odyssey",
@@ -20674,7 +20674,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#1a0a0a] via-[#0e0505] to-[#060202]",
     blurb: "GBA 红/绿初代复刻，同一 repo 内 FireRed + LeafGreen 双变体通过 add_gba_variant CMake 函数生成。",
-    projectIds: ["fire-red-leaf-green-recomp", "fire-red-leaf-green-notaxeltv", "fire-red-leaf-green-capituloextra2026-del", "fire-red-leaf-green-felipendelicia", "fire-red-leaf-green-pokerecomp"],
+    projectIds: ["fire-red-leaf-green-recomp", "fire-red-leaf-green-notaxeltv", "fire-red-leaf-green-capituloextra2026-del", "fire-red-leaf-green-felipendelicia", "fire-red-leaf-green-pokerecomp", "fire-red-leaf-green-pokefirered"],
   },
   {
     slug: "pokemon-scarlet-violet",
@@ -22793,7 +22793,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#0a1410] via-[#050a08] to-[#020403]",
     blurb: "GBA 原创塞尔达，重编译并支持宽屏。",
-    projectIds: ["zelda-the-minish-cap", "zelda-the-minish-cap-hayatog", "zelda-the-minish-cap-raposomiguel50", "zelda-the-minish-cap-andrepianco", "zelda-the-minish-cap-genissonemilio", "zelda-the-minish-cap-argoxdevs", "zelda-the-minish-cap-matguitarist", "zelda-the-minish-cap-anibalzarate117"],
+    projectIds: ["zelda-the-minish-cap", "zelda-the-minish-cap-hayatog", "zelda-the-minish-cap-raposomiguel50", "zelda-the-minish-cap-andrepianco", "zelda-the-minish-cap-genissonemilio", "zelda-the-minish-cap-argoxdevs", "zelda-the-minish-cap-matguitarist", "zelda-the-minish-cap-anibalzarate117", "zelda-the-minish-cap-tmc"],
   },
   {
     slug: "sonic-the-hedgehog-2",
@@ -23222,7 +23222,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#0a1410] via-[#050a08] to-[#020403]",
     blurb: "GC 原版重编译，cel-shading 渲染保留。",
-    projectIds: ["wind-waker", "wind-waker-pc-native", "wind-waker-deepsea", "wind-waker-mstan", "wind-waker-coye2", "wind-waker-ww", "wind-waker-switchwaker"],
+    projectIds: ["wind-waker", "wind-waker-pc-native", "wind-waker-deepsea", "wind-waker-mstan", "wind-waker-coye2", "wind-waker-ww", "wind-waker-switchwaker", "wind-waker-tww"],
   },
   {
     slug: "skyward-sword-hd",
@@ -23651,7 +23651,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#2a1206] via-[#150903] to-[#080402]",
     blurb: "GBA 版《马力欧 3》重编译，e-Reader 关卡可解锁。",
-    projectIds: ["super-mario-advance-4"],
+    projectIds: ["super-mario-advance-4", "super-mario-advance-4-sma4-disasm"],
   },
   {
     slug: "warioware-twisted",
@@ -24795,7 +24795,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#2a1206] via-[#150903] to-[#080402]",
     blurb: "GBA 版《马力欧世界》重编译。",
-    projectIds: ["super-mario-advance-2"],
+    projectIds: ["super-mario-advance-2", "super-mario-advance-2-sma2-disasm"],
   },
   {
     slug: "road-trip",
@@ -40044,7 +40044,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1997 年发售的动作冒险游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["resident-evil-director-s-cut-alexbeavs-ps1-ports"],
+    projectIds: ["resident-evil-director-s-cut-alexbeavs-ps1-ports", "resident-evil-director-s-cut-resident-evil-directors-cu"],
   },
   {
     slug: "tenchu-2-birth-of-the-stealth-assassins",
@@ -47442,7 +47442,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "以动画版皮卡丘搭档为主题的初代特别版（1998 年日版首发），皮卡丘会跟随主角行动。该项目提供 Game Boy 版的静态重编译桌面运行方案。",
-    projectIds: ["pokemon-yellow-pokemonyellowrecomp", "pokemon-yellow-gen1recomp"],
+    projectIds: ["pokemon-yellow-pokemonyellowrecomp", "pokemon-yellow-gen1recomp", "pokemon-yellow-pokeyellow"],
   },
   {
     slug: "sega-superstars-tennis",

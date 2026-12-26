@@ -7451,4 +7451,17 @@ export const projectNotes: Record<string, string> = {
   "mario-party-marioparty": "初代马力欧派对美版反编译：617 个 .c 源码配 KMC GCC 2.7.2 与现代 mips-linux-gnu 工具链，splat 现场拆分底包并逐字节 diff 校验。",
   "kirby-air-ride-kar": "Kirby Air Ride 美版/韩版（DOL 同哈希）工程：默认用 MWCC 1.3.2 与 1.0 编译、1.1 链接器混编并核 SHA-1，SysDolphin 部分 C 化。",
   "sacred-stones-fireemblem8u": "圣魔之光石美版 GBA 工程（245 星，活跃维护）：372 个 .c 与 371 个 .s 混合构建 fireemblem8.gba 并核 SHA-1，附一键脚本与战斗动画增量清理。",
+
+  "wario-land-3-warioland3": "瓦力欧大陆 3 反汇编：双哈希目标并附 VC 补丁，RGBDS 工具链从源码直接重建卡带镜像，无需底包，含高尔夫小游戏工具链与 RLE 压缩开关说明。",
+  "super-mario-advance-2-sma2-disasm": "GBA 超级马力欧 Advance 2 美版反汇编：基于 Armips 可逐字节匹配整盘 ROM，附底包哈希与 exportbin 提取流程，单卡多人伪 ROM 区尚未完全解明。",
+  "super-mario-advance-4-sma4-disasm": "GBA 超级马力欧 Advance 4 美版 Rev 1 反汇编：Armips 汇编，支持 GBA 零售版与 Wii U 虚拟主机版双目标，附 Python 辅助脚本，单卡多人区待解明。",
+  "resident-evil-director-s-cut-resident-evil-directors-cu": "PS1 生化危机导演剪辑版 DualShock 震动版反编译：13 个程序文件共 2,430 个函数 100% C 字节匹配，基于 GCC 2.6.3 与 PsyQ，五步构建完整光盘。",
+  "dr-mario-dr-mario-disassembly": "FC/NES 马力欧医生 ASM6f 反汇编：内嵌图形切片无需外部底包，支持日美 Rev A 等版本切换；默认开启优化与 bug 修复，需改配置才逐字节匹配原版。",
+  "pokemon-yellow-pokeyellow": "pret 宝可梦黄版反汇编：RGBDS 1.0.5 重建三个目标并核 roms.sha1，含皮卡丘跟随与冲浪小游戏模块，独立链接配置处理皮卡丘叫声采样。",
+  "fire-red-leaf-green-pokefirered": "pret 宝可梦火红叶绿 GBA 反编译：支持 6 个官方 ROM 目标（含 Switch 特供版），默认 make 不核哈希需用 make compare，支持 MODERN=1 现代 GCC。",
+  "pokemon-battle-revolution-pokerevo": "pret 宝可梦对战革命 Wii 反编译：目标 PAL 欧版 1.0，用 CodeWarrior GC/3.0 编译，807 个汇编文件配 18 个 C/C++ 文件，编译器需社区渠道获取。",
+  "mario-party-3-marioparty3": "马力欧派对 3 美版 N64 反编译：583 个 C 文件，IDO_CC 与 mips 现代 GCC 双编译器，内置 MOD 注入管线，注意根目录与 tools 下 install.sh 分工不同。",
+  "wind-waker-tww": "zeldaret 风之杖 GameCube 反编译：总体代码进度 80.23%（DOL 88.69%），支持全部 GC 版本含日版店头演示盘，dtk 与 wibo 1.1.0，CC0-1.0 许可。",
+  "zelda-the-minish-cap-tmc": "zeldaret 缩小帽 GBA 反编译：支持 3 零售版加 2 官方试玩版共 5 个哈希目标，CMake 自研工具配合 agbcc；CUSTOM 非空即开启，未附 LICENSE。",
+  "castlevania-symphony-of-the-sotn-decomp": "月下夜想曲反编译：代码进度 72.27%，支持 us、hd、pspeu、saturn 四版本，Python/Go/Rust 工具链配小端 mipsel，AGPL-3.0，官方 PC 移植未完成。",
 };
