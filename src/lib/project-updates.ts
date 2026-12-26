@@ -6839,7 +6839,7 @@ export const projectUpdates: Record<string, string> = {
   "rhemfur/psg1-recomp": "2026-12-24",
   "ribeirogustav/downhill-revived-ios": "2026-11-21",
   "ricardopiresqa/dkc2-reforge": "2026-11-16",
-  "richenberg/yorae-project": "2026-12-22",
+  "richenberg/yorae-breath-of-fire-iv-recomp": "2026-12-25",
   "rickdgray/MegaManLegendsDecomp": "2026-12-15",
   "ricky074game/marioparty9": "2026-10-14",
   "rickyegl/TPHDRecomp": "2026-11-29",

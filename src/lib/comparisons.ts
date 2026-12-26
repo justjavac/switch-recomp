@@ -5393,7 +5393,7 @@ export const projectNotes: Record<string, string> = {
   "star-wars-battlefront-ii-mjolnir245": "Win / Mac / iOS，反编译原生移植，Metal 渲染",
   "wcw-nwo-revenge-soulsdweeb212": "Win / Linux，反编译原生移植，D3D12 渲染",
   "blinx-the-time-sweeper-firetoad72": "Android，静态重编译原生移植，Vulkan 渲染",
-  "breath-of-fire-4-richenberg": "Win / Linux / Mac / Android，静态重编译原生移植，Vulkan 渲染",
+  "breath-of-fire-4-richenberg": "Win / Linux，Odin 静态重编译原生移植，Vulkan 宽屏与 HD-2D（Yorae）",
   "stunt-race-fx-preseznik": "Win，反编译原生移植",
   "tyrian-2000-modusmundi": "Win / Linux / Mac，反编译原生移植",
   "burnout-paradise-rayhanorigin": "Android，反编译原生移植，Vulkan 渲染",
