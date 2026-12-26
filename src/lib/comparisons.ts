@@ -7191,7 +7191,7 @@ export const projectNotes: Record<string, string> = {
   "vangers-vangers": "GPLv3 官方引擎源码（持续维护的 master），Fostral 数据已 CC BY-SA 开源、其余地图音效纹理仍需你的 Steam/GOG 版数据；按新 SDL3 CI 构建",
   "vangers-vange-rs": "Rust+wgpu 重写的 Vangers 引擎，重点在渲染方式（光步进/体素/三角网格）与战车物理实验；非完整战役复刻，主要玩 road 驾驶场景",
   "star-wars-jedi-knight-jedi-a-openjk-shin": "OpenJK 增强分支，默认 Vulkan 1.2 渲染、支持光追与 4K 抗锯齿；Windows/Linux 用原版数据本机部署，光追限 RT 显卡，Movie Duels 类改 exe 的 Mod 不可用",
-  "a2-racer-ii-a2racer2-re": "SDL2+OpenGL 从零重写，Linux 原生运行且菜单逐像素比对原版；需荷兰 v1.01 的 spel.dat 与 RCS.IMG，本机 CMake 构建无预编译包",
+  "a2-racer-ii-a2racer2-re": "SDL2+OpenGL 纯 C 重写引擎，Linux 原生运行并附网页版；需荷兰 v1.01 数据；仓库现名 NL-Retro-Decomps/a2racer2（原 a2racer2-re），MIT 许可",
   "disgaea-3-disgaea3-absence-of-detent": "基于 Project Nativ 重编译 PSV 版 PCSB00098 1.01，Windows 实测、60 fps 与 21:9 宽屏；Android 仅在一台 Odin 2 Portal 实测属实验性",
   "guitar-hero-rocks-the-80s-prj-gd-engine": "净室重实现非静态重编译，经 Guitar Dream Universal Launcher 读取 PS2 版 SLUS_215.86 ISO；完成度自报 93%，鼓与人声未做、贝斯部分完成",
   "plants-vs-zombies-re-plants-vs-zombies": "将 DirectDraw/D3D7 换成 SDL2+OpenGL 并支持 WebP/Opus/zstd；Win/Linux 标 Works，首次启动有全屏拉伸小问题",

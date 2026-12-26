@@ -1831,7 +1831,7 @@ export const projectUpdates: Record<string, string> = {
   "NJH-1001/SexyParoRecomp": "2026-09-04",
   "NJH-1001/UmJamLamRecomp": "2026-09-26",
   "NJH-1001/Wipeout2K97XL": "2026-10-23",
-  "NL-Retro-Decomps/a2racer2-re": "2026-12-26",
+  "NL-Retro-Decomps/a2racer2": "2026-12-26",
   "NSMBW-Community/NSMBW-Decomp": "2026-12-23",
   "NaGaa95/abc_nx": "2026-12-03",
   "NaGaa95/acpc_nx": "2026-12-18",
