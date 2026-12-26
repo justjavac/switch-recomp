@@ -7300,4 +7300,14 @@ export const projectNotes: Record<string, string> = {
   "virtua-fighter-2-vf2rekomped": "ReXGlue 重编 2012 X360 XBLA 版 VF2 到 Win x64 + D3D12：真 16:9/21:9 全背景、4K、自定义对战；内层仍含官方 Model 2 模拟层。",
   "minecraft-xbox360-minecraft-xbox360-decompil": "X360 版 MC 最终 TU75 XenonRecomp 静态译 x86-64 C++ 跑 Linux Vulkan：世界创建/存读与小游戏大厅可玩，部分内核导入仍桩接。",
   "atv-offroad-fury-2-atvof2-recomp": "PS2 四轮摩托越野 2 美版 v2.00 全 8,934 个 EE 函数重编到 Linux Vulkan：实测 60 帧菜单与 FMV，赛道实测未声明。",
+
+  "zelda-oracle-of-ages-oracles-decomp": "双神谕 Ages/Seasons 双合一 C 原生移植：导入自备美/欧 ROM，支持宽屏、即时存档、RetroAchievements 与副屏。",
+  "blasto-blasto-port": "基于反编译规则用新引擎与 Lua 重写 Blasto：全关卡双结局齐、14 种界面语言、内置关卡编辑器；真人未通关、Win 仅 Wine 测。",
+  "gta-v-fivepocket": "X360 版 GTA V 双光盘（Install+Play）本地重编 PowerPC 与着色器为手机原生包：iPad mini 与 AYN Thor 稳 30 帧，公测 Alpha。",
+  "star-ocean-the-second-story-shattered-stars": "星之海洋 2 全程序手工重写 C++20（含两张盘、全 85 结局、主机字节级兼容记忆卡）：双盘全图扫描零崩溃，内建多人随机。",
+  "castlevania-harmony-of-despa-harmony-of-despair-resurre": "X360 绝望和声 PPC 重编为原生 Win + D3D11：全 DLC、跨作品新角色与武器扩展、自建联机大厅；BYO 需 18 文件与全 DLC。",
+  "excitebike-64-excitebike64": "N64 Excitebike 64 旅馆 LodgeNet / 美版 Rev1 / 欧版三版 ROM 100% 逐字节重建；SN64 编译器需自备，非 PC 原生游戏。",
+  "robotron-64-robotron64": "N64 Robotron 64 美版 NRXE 反编译进行中：1,437 个 C 函数逐字节匹配并带成对执行审计；非 PC 原生游戏，未报虚高百分比。",
+  "mario-party-5-marioparty5": "马力欧派对 5 美版 GP5E01 Rev0 反编译（DOL+REL 模块）；支持多光盘格式本地拆包、ninja 一键构建与 objdiff 联动。",
+  "fate-unlimited-codes-fate-unlimited-codes-jp": "PS2 格斗 Fate/UC 日版 SLPM_551.08 反编译：2,495/3,745 函数字节匹配（指令占 20.9%），CC0 零游戏资产，非 PC 游戏。",
 };

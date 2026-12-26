@@ -9981,6 +9981,12 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "New Legends",
     description: "THQ 2002 年初代 Xbox 动作游戏 New Legends 的 Windows 静态重编译项目汇总。",
   },
+
+  {
+    slug: "until-dawn",
+    name: "Until Dawn",
+    description: "2015 年 PS4 互动恐怖游戏 Until Dawn（直到黎明）的 PC 原生重编译与非官方移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

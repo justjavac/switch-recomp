@@ -3522,6 +3522,9 @@ const recentlyAdded: Record<string, string> = {
   "nekketsu-soccer-hen": "2026-12-26",
 
   "new-legends": "2026-12-26",
+
+  "until-dawn": "2026-12-26",
+  "custom-robo-arena": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -14520,6 +14523,35 @@ const gameDefinitionsPart111: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart112: GameDefinition[] = [
+  {
+    slug: "until-dawn",
+    titleZh: "直到黎明",
+    titleEn: "Until Dawn",
+    series: "Until Dawn",
+    year: 2015,
+    console: "PlayStation 4",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Supermassive Games 2015 年出品的互动恐怖电影游戏 Until Dawn（直到黎明），经原生重编译与自定义 Vulkan 渲染在 Windows 上直接运行原 PS4 版。",
+    projectIds: ["until-dawn-untildawn-pc"],
+  },
+  {
+    slug: "custom-robo-arena",
+    titleZh: "Custom Robo Arena（自定义机器人竞技场）",
+    titleEn: "Custom Robo Arena",
+    series: "组装机器人",
+    year: 2006,
+    console: "Nintendo DS",
+    category: "action",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Noise 开发、任天堂 2006 年发行的 NDS 机器人动作对战游戏 Custom Robo Arena，经 Rust 行为重写脱离模拟器读取自备美版卡带 ROM 原生运行。",
+    projectIds: ["custom-robo-arena-hadron-releases"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -16651,7 +16683,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#123a2a] via-[#0a1d15] to-[#050b08]",
     blurb: "洛圣都三人组的故事：麦克、富兰克林与崔佛在开放世界里策划抢劫，线上模式另行延续。",
-    projectIds: ["gtav-recomp", "gta5-360-pc", "gta-v-fleurat", "gta-v-resantos", "gta-v-gtavios"],
+    projectIds: ["gtav-recomp", "gta5-360-pc", "gta-v-fleurat", "gta-v-resantos", "gta-v-gtavios", "gta-v-fivepocket"],
   },
   {
     slug: "demon-souls",
@@ -27441,7 +27473,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "N64 越野竞速，静态重编译并支持浏览器运行。",
-    projectIds: ["excitebike-64"],
+    projectIds: ["excitebike-64", "excitebike-64-excitebike64"],
   },
   {
     slug: "virtual-pro-wrestling-64",
@@ -27545,7 +27577,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "XBLA 多人合作恶魔城，重编译到 PC 运行。",
-    projectIds: ["castlevania-harmony-of-despair", "cvhd-decomp", "castlevania-harmony-of-despair-mpolizel", "castlevania-harmony-of-despair-dojutsu", "castlevania-harmony-of-despair-rashevskyv", "castlevania-harmony-of-despair-audrey-cn", "castlevania-harmony-of-despa-chod-rex", "castlevania-harmony-of-despa-harmonyrecomp"],
+    projectIds: ["castlevania-harmony-of-despair", "cvhd-decomp", "castlevania-harmony-of-despair-mpolizel", "castlevania-harmony-of-despair-dojutsu", "castlevania-harmony-of-despair-rashevskyv", "castlevania-harmony-of-despair-audrey-cn", "castlevania-harmony-of-despa-chod-rex", "castlevania-harmony-of-despa-harmonyrecomp", "castlevania-harmony-of-despa-harmony-of-despair-resurre"],
   },
   {
     slug: "worms-armageddon",
@@ -27675,7 +27707,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "N64 双摇杆射击，重编译后支持多平台。",
-    projectIds: ["robotron-64"],
+    projectIds: ["robotron-64", "robotron-64-robotron64"],
   },
   {
     slug: "sakura-wars-so-long-my-love",
@@ -30626,7 +30658,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "Fate 衍生格斗：圣杯战争角色混战，必杀演出与令咒系统。",
-    projectIds: ["fate-unlimited-codes", "fate-unlimited-codes-andreyvdl", "fate-unlimited-codes-elprogramadorloco-arch"],
+    projectIds: ["fate-unlimited-codes", "fate-unlimited-codes-andreyvdl", "fate-unlimited-codes-elprogramadorloco-arch", "fate-unlimited-codes-fate-unlimited-codes-jp"],
   },
   {
     slug: "dirge-of-cerberus",
@@ -37724,7 +37756,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "大地之章：以时之竖琴改写过去的解谜。",
-    projectIds: ["zelda-oracle-of-ages", "zelda-oracle-of-ages-mstan", "zelda-oracle-of-ages-sp00nznet"],
+    projectIds: ["zelda-oracle-of-ages", "zelda-oracle-of-ages-mstan", "zelda-oracle-of-ages-sp00nznet", "zelda-oracle-of-ages-oracles-decomp"],
   },
   {
     slug: "zelda-oracle-of-seasons",
@@ -39804,7 +39836,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1998 年发售的动作冒险游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["blasto-alexbeavs-ps1-ports", "blasto-fmil95", "blasto-damprelli"],
+    projectIds: ["blasto-alexbeavs-ps1-ports", "blasto-fmil95", "blasto-damprelli", "blasto-blasto-port"],
   },
   {
     slug: "fear-effect-2-retro-helix",
@@ -40142,7 +40174,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1996 年发售的角色扮演游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["star-ocean-the-second-story-alexbeavs-ps1-ports", "star-ocean-the-second-story-oceanic-stars-decomp"],
+    projectIds: ["star-ocean-the-second-story-alexbeavs-ps1-ports", "star-ocean-the-second-story-oceanic-stars-decomp", "star-ocean-the-second-story-shattered-stars"],
   },
   {
     slug: "broken-sword-ii-the-smoking-mirror",
@@ -46447,7 +46479,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#141a0a] via-[#0a0e05] to-[#040602]",
     blurb: "2003 年发售的平台动作游戏，最初登陆 Nintendo GameCube 平台；本作通过反编译原生移植方式在 Windows、Linux、macOS 上原生运行。",
-    projectIds: ["mario-party-5-zeranemesis", "mario-party-5-mp5"],
+    projectIds: ["mario-party-5-zeranemesis", "mario-party-5-mp5", "mario-party-5-marioparty5"],
   },
   {
     slug: "fury-of-the-furries",
@@ -48231,6 +48263,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart110,
 
   ...gameDefinitionsPart111,
+
+  ...gameDefinitionsPart112,
 ];
 
 export const games: Game[] = gameDefinitions
