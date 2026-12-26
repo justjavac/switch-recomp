@@ -9927,6 +9927,12 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "瓦尔哈拉骑士",
     description: "《瓦尔哈拉骑士》（Valhalla Knights）系列游戏的原生重编译与移植项目汇总。",
   },
+
+  {
+    slug: "vay",
+    name: "Vay",
+    description: "《Vay》（Sega CD / Mega-CD 奇幻角色扮演游戏）的原生重编译与移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

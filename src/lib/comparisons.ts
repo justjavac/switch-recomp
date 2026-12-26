@@ -7249,4 +7249,12 @@ export const projectNotes: Record<string, string> = {
   "n3-ninety-nine-nights-ninety-nine-nights-recomp": "ReXGlue 0.15 AOT 重编译美/欧版 Xbox 360 初代至 Win/Linux，内置游戏内 Video 菜单与 4K/SSAA；仅 Inphyy 首关实测，后续关卡未测。",
   "final-fantasy-mystic-quest-finalfantasymysticquestwid": "基于 SNESRecomp 重编译美版 SNES ROM 为 Linux AppImage，16:9 真宽屏、120/240Hz 插帧、防闪光护眼菜单齐全；需 glibc 2.43+，非商业许可。",
   "space-cadet-pinball-fulltilt-recomp": "pcrecomp 把 Win95 Full Tilt! 光盘四个程序译为 C，含 Space Cadet 完整 1,822 函数，三桌脚本测试可玩；需 Full Tilt! 光盘非 XP 自带版。",
+
+  "final-fantasy-origins-finalfantasy1originseasyon": "psxrecomp 译合集内 FF1 为原生码，AppImage 内置 MIT OpenBIOS；只玩 FF1 不玩 FF2，需 glibc 2.43+，覆盖层有瞬时解释兜底。",
+  "ncaa-basketball-10-ncaabb-forever": "ReXGlue AOT 配差分验证反编译 C 替换至 Linux x86-64，完整比赛可打到终场；无头长测均帧 18–21fps 低于 30 上限，仅认美版 454108C3 基础盘。",
+  "super-mario-party-jamboree-smpj-dicebreaker": "Pure-Rust st-recomp 译 3 个 NSO 与 110 个 .nro 模块为原生码；限 Switch 2 版 v2.4.0 含 Jamboree TV，未声明全通关。",
+  "wii-sports-sportsrecomp": "DolRecomp 静态译 PowerPC 为 C 再用自带 GCC 本地编译，五项运动核心机制与 NAND 存档测通、联机万场零失步；限美版 RSPE01 rev1，需 DolphinTool。",
+  "wii-play-playrecomp": "DolRecomp 译 Wii Play 主程序为 C 本地原生编译，九个小游戏流程与存读档经脚本测通、Tanks 联机零失步；限美版 RHAE01 rev1，真 Wiimote 整局与白金奖牌未测。",
+  "split-second-pc-decomp-ssv": "pcrecomp 将欧版 PC DVD 版 x86 译 C 编为 ARM64 安卓原生；支持 Season/LAN/分屏与两个 DLC，0.1-dev 实验版，Pixel 10a 约 60 帧。",
+  "bioshock-2-pc-decomp-bs2": "x86 提前重编译加 Win32 兼容层移植 GOG Classic 1.5.0.019 至安卓 ARM64，四种渲染后端；0.1-dev 战役覆盖有限，Vulkan 偶缺件。",
 };

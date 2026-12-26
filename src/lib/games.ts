@@ -3502,6 +3502,9 @@ const recentlyAdded: Record<string, string> = {
   "kof-xiii": "2026-12-26",
   "extreme-pinball": "2026-12-26",
   "micro-machines-2": "2026-12-26",
+
+  "vay": "2026-12-26",
+  "wii-sports-resort": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -5370,7 +5373,7 @@ const gameDefinitionsPart59: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "NCAA Basketball 10（NCAA Basketball 10）于 2009 年推出，原作平台为 Xbox 360。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["ncaa-basketball-10-college-basketball-10-reco"],
+    projectIds: ["ncaa-basketball-10-college-basketball-10-reco", "ncaa-basketball-10-ncaabb-forever"],
   },
   {
     slug: "shrek-treasure-hunt",
@@ -7199,7 +7202,7 @@ const gameDefinitionsPart62: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "超级马力欧派对：空前盛会（Super Mario Party Jamboree）于 2024 年推出，原作平台为 Nintendo Switch。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["super-mario-party-jamboree-openjamboree"],
+    projectIds: ["super-mario-party-jamboree-openjamboree", "super-mario-party-jamboree-smpj-dicebreaker"],
   },
   {
     slug: "rogue-trip-vacation-2012",
@@ -14277,6 +14280,35 @@ const gameDefinitionsPart107: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Codemasters 与 Supersonic Software 1995 年推出的 DOS CD 俯视角玩具车竞速《Micro Machines 2》特别版（含赛道建造器与 CD 音轨音乐）；本页收录 pcrecomp 原生 Windows 重编译，支持最多 4 人本地手柄同屏各控各车与鼠标编辑赛道。",
     projectIds: ["micro-machines-2-mm2-recomp"],
+  },
+];
+
+const gameDefinitionsPart108: GameDefinition[] = [
+  {
+    slug: "vay",
+    titleZh: "Vay",
+    titleEn: "Vay",
+    series: "Vay",
+    year: 1994,
+    console: "Sega Genesis",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "SIMS 于 1993 年在 Mega-CD 首发、Working Designs 于 1994 年发行美版的 Sega CD 角色扮演游戏 Vay（本页 console 按站内 Sega CD 作品惯例归入 Sega Genesis 项下，源为美版光盘）；本页收录 68000 代码静态重编译的原生 Linux 护眼增强版。",
+    projectIds: ["vay-vayrecomp-easyontheeyes"],
+  },
+  {
+    slug: "wii-sports-resort",
+    titleZh: "Wii 运动度假胜地",
+    titleEn: "Wii Sports Resort",
+    series: "Wii 系列",
+    year: 2009,
+    console: "Nintendo Wii",
+    category: "sports",
+    icon: Crown,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "任天堂 2009 年在 Wii 平台推出的体感运动合集《Wii Sports Resort》（Wii 运动度假胜地），以南国度假岛为舞台收录 12 项运动并充分发挥 MotionPlus 动感强化器的精细动作感应；本页收录将美版光盘程序静态重编译为 Windows 原生程序的实现。",
+    projectIds: ["wii-sports-resort-resortrecomp"],
   },
 ];
 
@@ -25381,7 +25413,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Android ARM64 静态重编译，质体系统保留。",
-    projectIds: ["bioshock-2", "bioshock-2-duckynerdball", "bioshock-2-snap888"],
+    projectIds: ["bioshock-2", "bioshock-2-duckynerdball", "bioshock-2-snap888", "bioshock-2-pc-decomp-bs2"],
   },
   {
     slug: "portal-2",
@@ -30659,7 +30691,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "体感时代的国民游戏：保龄球、网球与拳击，几秒钟就能上手。",
-    projectIds: ["wii-sports", "wii-sports-osolili", "wii-sports-qilin1066", "wii-sports-wuhucompiled"],
+    projectIds: ["wii-sports", "wii-sports-osolili", "wii-sports-qilin1066", "wii-sports-wuhucompiled", "wii-sports-sportsrecomp"],
   },
   {
     slug: "battalion-wars-2",
@@ -34247,7 +34279,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "九款体感小游戏合集：乒乓球、射气球与找 Mii。",
-    projectIds: ["wii-play", "wii-play-zarif98", "wii-play-nikman800"],
+    projectIds: ["wii-play", "wii-play-zarif98", "wii-play-nikman800", "wii-play-playrecomp"],
   },
   {
     slug: "pokepark-wii",
@@ -36470,7 +36502,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#2a1a2a] via-[#150d15] to-[#070507]",
     blurb: "分裂第二秒：以引爆环境取胜的竞速。",
-    projectIds: ["split-second", "split-second-gaetanvigner", "split-second-metalsyntax"],
+    projectIds: ["split-second", "split-second-gaetanvigner", "split-second-metalsyntax", "split-second-pc-decomp-ssv"],
   },
   {
     slug: "wwe-raw-2",
@@ -41956,7 +41988,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2002 年发售的动作冒险游戏，最初登陆 PlayStation 平台；本作通过静态重编译方式在 Windows、Linux、macOS 上原生运行。",
-    projectIds: ["final-fantasy-origins-alexbeavs-ps1-ports"],
+    projectIds: ["final-fantasy-origins-alexbeavs-ps1-ports", "final-fantasy-origins-finalfantasy1originseasyon"],
   },
   {
     slug: "wario-land-4",
@@ -47983,6 +48015,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart106,
 
   ...gameDefinitionsPart107,
+
+  ...gameDefinitionsPart108,
 ];
 
 export const games: Game[] = gameDefinitions
