@@ -7425,4 +7425,17 @@ export const projectNotes: Record<string, string> = {
   "fallout-3-f3-decomp": "Fallout 3 PC 1.7.0.3 反编译（VC++ 2005 SP1）：范围内 63,681/63,682 函数字节一致，其中 17,041 个过严格规则，CC0 仅源码。",
   "pokemon-mystery-dungeon-expl-pmd-sky": "pret 空之探险队反编译：MWCC 2.0/sp2p2 与 NitroSDK 构建美欧日 NDS ROM 并核 SHA-1，含 main/sub/filesystem 与非匹配目标。",
   "spirit-tracks-st": "zeldaret 手工反编译《Spirit Tracks》：支持 eur（默认）/jp/usa/eur1 四版本，dsd 工具链构建 NDS ROM，代码约 14.74%，CC0。",
+
+  "secret-of-mana-som-decomp": "SNES 美版 v1.0（2 MiB HiROM）匹配源码：make setup 后还原原版，C 代码 96.6% 经差分模糊测试核验，GPL-3.0；可玩原生版在姊妹仓。",
+  "crash-bandicoot-xs-crashbandicootxs-decomp": "古惑狼 XS（美版 Huge Adventure）GBA 反编译已完成：2062 函数与数据 100% 匹配、无需 ROM 构建，make PLATFORM=pc 可编 Linux 原生版。",
+  "dragon-quest-v-ds-dqv-decomp": "DQV DS 欧版匹配反编译（dsd 驱动）：src 下有 867 个 .cpp，MWCC sp2p2 与库 sp1p5 双版本混编，Ninja 自动重配置，可选 ARM7 BIOS。",
+  "donkey-kong-gb-94-dkgbdisasm": "大金刚 94（GB 日美同版，SGB 增强）反汇编：按 bank 组织的 .asm 经 RGBDS 0.5.2 汇编重建原版 ROM，自带压缩工具；2022 年后维护停滞。",
+  "wario-world-wwdcmp": "Wario World 美版（GameCube GWWE01）早期反汇编：22 MB 单文件 text 段汇编可重汇编并由 dtk 校验 DOL 哈希，C 化刚起步；支持 Linux/WSL 构建。",
+  "metroid-metroid-decomp": "NES《银河战士》美版的 Rust 重制与反编译：BYO-ROM 提取资产包，cargo 直接编桌面原生 game-pc；2,247 项测试通过，全收集 TAS 逐帧对拍仍在攻坚。",
+  "pokemon-platinum-pokeplatinum": "pret 宝可梦白金 DS 反编译：MetroSkrew 配 MWCC sp2p2 与 Meson/Ninja 构建美版 Rev1 或 Rev0 并核 SHA-1，支持 GDB 调试构建。",
+  "pikmin-pikmin": "projectPiki 初代皮克敏完整匹配反编译：支持美欧日 5 个零售版与 3 个试玩演示版共 8 版本，默认美版 Rev1 代码 100% 匹配，CC0-1.0 许可。",
+  "pikmin-2-pikmin2": "皮克敏 2 完整匹配反编译（5 版本，代码 100%）：需用 Dolphin 提取系统数据放入 orig，--non-matching 模式全 C++ 编译可改 Mod，CC0-1.0 许可。",
+  "sonic-advance-2-sa2": "索尼克 Advance 1/2 反编译：支持 5 个 SA2 GBA 版本及 SA1 构建，make sdl 或 sdl_win32 可编 426x240 宽屏 PC 版；严禁 LLM 提交。",
+  "phantom-hourglass-ph": "zeldaret 手工反编译《幻影沙漏》：支持欧版与美版，代码进度实测 2.82%，dsd 0.11 与 MWCC sp1p5 已配好 62 个 overlay，CC0-1.0 需自备 ROM。",
+  "wii-sports-ogws": "doldecomp 的 Wii Sports 反编译：支持美版 Rev0/Rev1，用 MWCC GC/3.0a5 系编译器与预编译头，代码 36.29%、数据 37.73%，CC0-1.0。",
 };

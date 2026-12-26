@@ -4669,7 +4669,7 @@ const gameDefinitionsPart56: GameDefinition[] = [
     icon: Banana,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "任天堂于 1994 年在 Game Boy 推出的《Donkey Kong》（俗称 Donkey Kong '94，注意与街机版续关无关的全新作品）：前两关复刻街机原始场景后马力欧展开长达百余关的解谜平台冒险，需要用翻滚、冲刺、倒立接桶、拔取弹簧道具等方式突破钥匙门关卡营救宝琳（Pauline）。在 Super Game Boy 外设下运行可启用专属彩色边框与加强调色板，并具备专为掌机设计的纯黑白优化图形模式。",
-    projectIds: ["donkey-kong-gb-94-dk94-sgb"],
+    projectIds: ["donkey-kong-gb-94-dk94-sgb", "donkey-kong-gb-94-dkgbdisasm"],
   },
   {
     slug: "final-fantasy-nes",
@@ -7248,7 +7248,7 @@ const gameDefinitionsPart62: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "古惑狼：终极冒险（Huge Adventure）（Crash Bandicoot: The Huge Adventure）于 2002 年推出，原作平台为 Game Boy Advance。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["crash-bandicoot-xs-n-larged-xs"],
+    projectIds: ["crash-bandicoot-xs-n-larged-xs", "crash-bandicoot-xs-crashbandicootxs-decomp"],
   },
 ];
 
@@ -7709,7 +7709,7 @@ const gameDefinitionsPart64: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "任天堂 1986 年 NES 动作探索经典《Metroid》（密特罗德/银河战士初代）。本条目收录 mstan 使用 nesrecomp 构建的原生 x64 重编译版，并提供可选的相邻房间宽屏扩展 Mod。",
-    projectIds: ["metroid-metroidnesrecomp"],
+    projectIds: ["metroid-metroidnesrecomp", "metroid-metroid-decomp"],
   },
   {
     slug: "mega-man",
@@ -10661,7 +10661,7 @@ const gameDefinitionsPart73: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《Dragon Quest V: Hand of the Heavenly Bride》（勇者斗恶龙 V：天空的新娘）NDS 版是天空三部曲第二作的 DS 重制版本，以跨越三代人的命运、怪物伙伴加入与触屏操作著称（与 2004 年 PS2 原版不同平台版本）。本条目对应 NDS 欧版程序的 PC 反编译原生版。",
-    projectIds: ["dragon-quest-v-ds-dqv-recompiled"],
+    projectIds: ["dragon-quest-v-ds-dqv-recompiled", "dragon-quest-v-ds-dqv-decomp"],
   },
 ];
 
@@ -12220,7 +12220,7 @@ const gameDefinitionsPart90: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1993 年 SNES 经典动作角色扮演《Secret of Mana》（圣剑传说 2）的全量逐字节反编译与无处理器模拟原生重制项目：基于类型化 C 源码跑在自研 nativeshvc 引擎上，由 Secret of Mana Builder 在你电脑上读取自备美版 ROM 本地编译，支持英日双语切换、宽屏、New Game + 与局域网三人联机。",
-    projectIds: ["secret-of-mana-secretofmana"],
+    projectIds: ["secret-of-mana-secretofmana", "secret-of-mana-som-decomp"],
   },
   {
     slug: "top-gear-rally",
@@ -16436,7 +16436,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#3a3010] via-[#1d1808] to-[#080704]",
     blurb: "瓦力欧的 3D 平台动作：用拳击与抛摔对抗怪物，在四个世界收集宝物赎回被夺走的城堡。",
-    projectIds: ["wario-world-recomp"],
+    projectIds: ["wario-world-recomp", "wario-world-wwdcmp"],
   },
   {
     slug: "star-fox-assault",
@@ -18568,7 +18568,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#12352a] via-[#0a1a14] to-[#050807]",
     blurb: "《风之杖》的 DS 续作，以触屏操控帆船与回旋镖，并围绕海王神殿的时间限制展开冒险。",
-    projectIds: ["phantom-hourglass-recomp", "phantom-tracks", "phantom-hourglass-linkfarore", "phantom-hourglass-juevan"],
+    projectIds: ["phantom-hourglass-recomp", "phantom-tracks", "phantom-hourglass-linkfarore", "phantom-hourglass-juevan", "phantom-hourglass-ph"],
   },
   {
     slug: "project-gotham-racing-2",
@@ -26472,7 +26472,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "GC 首作原生移植，皮克敏调度与昼夜循环保留。",
-    projectIds: ["pikmin", "pikmin-macos-ios", "pikmin-ant0-blase", "pikmin-nelsonj1031", "pikmin-opennectar-portmaster"],
+    projectIds: ["pikmin", "pikmin-macos-ios", "pikmin-ant0-blase", "pikmin-nelsonj1031", "pikmin-opennectar-portmaster", "pikmin-pikmin"],
   },
   {
     slug: "kh-358-2",
@@ -27044,7 +27044,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "NDS 版原生移植，反转世界与战斗区保留。",
-    projectIds: ["pokemon-platinum", "pokemon-platinum-mathibraps", "pokemon-platinum-platinum"],
+    projectIds: ["pokemon-platinum", "pokemon-platinum-mathibraps", "pokemon-platinum-platinum", "pokemon-platinum-pokeplatinum"],
   },
   {
     slug: "pokemon-hgss",
@@ -28240,7 +28240,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "GC 版原生移植，双人合作与洞窟探索保留。",
-    projectIds: ["pikmin-2", "pikmin-2-producdevity", "pikmin-2-magikarp", "pikmin-2-spaceship"],
+    projectIds: ["pikmin-2", "pikmin-2-producdevity", "pikmin-2-magikarp", "pikmin-2-spaceship", "pikmin-2-pikmin2"],
   },
   {
     slug: "super-smash-bros",
@@ -30931,7 +30931,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "体感时代的国民游戏：保龄球、网球与拳击，几秒钟就能上手。",
-    projectIds: ["wii-sports", "wii-sports-osolili", "wii-sports-qilin1066", "wii-sports-wuhucompiled", "wii-sports-sportsrecomp"],
+    projectIds: ["wii-sports", "wii-sports-osolili", "wii-sports-qilin1066", "wii-sports-wuhucompiled", "wii-sports-sportsrecomp", "wii-sports-ogws"],
   },
   {
     slug: "battalion-wars-2",
@@ -33011,7 +33011,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "GBA 索尼克巅峰：高速关卡与五位可玩角色。",
-    projectIds: ["sonic-advance-2", "sonic-advance-2-boraeskicioglu"],
+    projectIds: ["sonic-advance-2", "sonic-advance-2-boraeskicioglu", "sonic-advance-2-sa2"],
   },
   {
     slug: "pokemon-black-2",
