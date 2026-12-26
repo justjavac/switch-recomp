@@ -7399,4 +7399,17 @@ export const projectNotes: Record<string, string> = {
   "lego-indiana-jones-original-lij1": "乐高夺宝奇兵 2008 Steam 版 LEGOIndy.exe 匹配反编译（需 Steamless 脱壳）：MSVC 2005 SP1 逐函数比对，精确匹配 4.018%，GPL-3.0。",
   "f-zero-x-fzerox": "N64 F-Zero X 匹配反编译：US/JP 字节 97.67%（函数分别 2,060/2,063 与 2,061/2,064），IDO 7.1 + libultra 5.3 构建，CC0-1.0。",
   "castlevania-64-cv64": "N64 恶魔城美版 v1.0 反编译：LZKN64 解压与再压缩双哈希闭环，Docker/CMake 构建，因硬编码地址暂不适合大型 Mod，无 LICENSE。",
+
+  "deadly-tide-deadly-tide-decomp": "1996 年 Deadly Tide 逆向重写的新 C11 引擎：Win/Linux/macOS 原生与网页 WASM 运行，支持 60fps 运动插帧与录像，MIT。",
+  "ignition-ignition": "1997 年 Ignition（IGN_WIN.EXE）的 C99 重实现：锦标赛、分屏与局域网联机可玩，四大平台附 v0.6.2 包，GPL-3.0。",
+  "freelancer-freelancer-decomp": "2003 年自由枪骑兵重建：VS2022 v143 编译客户端与引擎 DLL，Release 1.0 可直接覆盖原版目录，Unlicense。",
+  "recoil-recoil-1999-recompile": "1999 年坦克射击 Recoil（限 1999-01-29 版）重建：4,678 函数证字节一致，附安装器，GPL-3.0+。",
+  "viewtiful-joe-viewtiful-joe-decomp": "GameCube 美版幻视乔 GVJE08 反编译：代码字节 99.998%、5,662/5,665 函数匹配，数据 13.76%，CC0 含第三方条款。",
+  "devil-kings-devil-kings-decomp": "PS2 美版 Devil Kings 自有代码 5,507 函数全 C/C++：81 文件中 78 个逐字节一致，Docker 构建，CC0-1.0。",
+  "geist-geist-decompiled": "GameCube 美版 Geist GITE01 反编译：216 个库文件全源码匹配，游戏代码 6,218/7,151 函数匹配，CC0-1.0。",
+  "hey-you-pikachu-hey-you-pikachu-decomp": "N64 美版皮卡丘你说话呀反编译：Nix 钉死 IDO 5.3 构建整 ROM 字节一致（11/23 场景全匹配），附脚本解码器。",
+  "motocross-madness-2-motocross-madness-2-decomp": "Motocross Madness 2 匹配重建：VC6 SP3 下 193 单元全链接，普查字节 74.4% 严格一致，无 LICENSE。",
+  "galaxy-angel-ii-galaxy-angel-ii-decompilat": "银河天使 II 三部曲渐进源码替换：98.33% 函数已合并，锁步与腐坏对照验证，须配开发分支，GPL-3.0。",
+  "widget-workshop-widget-workshop-decomp": "Widget Workshop Win95 匹配反编译：Borland C++ 4.52 与 TLINK32 考证，复现主线 17.67% 字节，Apache-2.0。",
+  "tomba-2-tomba2-decomp": "PS1 Tomba! 2 美版 MIT splat 配置、符号地图与笔记：三内存槽装载链清晰（命名 12.9%，C 尚 0%），供 psx-tomba 使用。",
 };

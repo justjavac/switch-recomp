@@ -6608,7 +6608,7 @@ const gameDefinitionsPart61: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Hey You! Pikachu（皮卡丘你说话呀）（Hey You! Pikachu）于 1998 年推出，原作平台为 Nintendo 64。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["hey-you-pikachu-hey-you-pikachu-recompiled"],
+    projectIds: ["hey-you-pikachu-hey-you-pikachu-recompiled", "hey-you-pikachu-hey-you-pikachu-decomp"],
   },
   {
     slug: "borderlands",
@@ -9346,7 +9346,7 @@ const gameDefinitionsPart68: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《Deadly Tide》（Rainbow Studios / 微软，1996）是一款科幻水上轨道射击游戏，玩家驾驶武装快艇在近海、港口与地下设施航道中高速穿行，摧毁外星机械敌军、收集武器升级并挑战巨型 Boss。",
-    projectIds: ["deadly-tide-deadlytiderecomp"],
+    projectIds: ["deadly-tide-deadlytiderecomp", "deadly-tide-deadly-tide-decomp"],
   },
   {
     slug: "traffic-giant",
@@ -11863,7 +11863,7 @@ const gameDefinitionsPart88: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Rainbow Studios 2000 年 PC 越野摩托竞速《Motocross Madness 2》的 Rust 从零引擎重实现 OpenMCM2：macOS Metal、Windows DX12/Vulkan、Linux Vulkan 与浏览器原生运行，既读你自备 MM2 安装或光盘数据，也提供完整原创 Free Pack 赛道与车辆素材，含职业巡回赛、赛道编辑器、怪兽卡车与自由驾驶彩蛋。",
-    projectIds: ["motocross-madness-2-openmcm2"],
+    projectIds: ["motocross-madness-2-openmcm2", "motocross-madness-2-motocross-madness-2-decomp"],
   },
   {
     slug: "sid-meiers-simgolf",
@@ -13547,7 +13547,7 @@ const gameDefinitionsPart99: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Digital Anvil 开发、微软 2003 年发行的传奇太空飞行沙盒 RPG：太空牛仔 Trent 在 Sirius 星区自由贸易、接赏金任务与卷入星际阴谋，鼠标点选式太空飞行手感独步一时。",
-    projectIds: ["freelancer-re-freelancer"],
+    projectIds: ["freelancer-re-freelancer", "freelancer-freelancer-decomp"],
   },
   {
     slug: "sacred-gold",
@@ -13654,7 +13654,7 @@ const gameDefinitionsPart100: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Maxis 1995 年发行的“科学玩具（Software Toys for Kids）”沙盒：像《不可思议的机器》一样用逻辑、数字、科学、声音、时间、输入与显示零件接线搭建会运转的小装置，并挑战解谜关卡。Gadget Generator 把 Win95 版程序非匹配反编译到 Rust，内置全新绘制的免费替代素材包，无光盘也能直接玩。",
-    projectIds: ["widget-workshop-gadgetgenerator"],
+    projectIds: ["widget-workshop-gadgetgenerator", "widget-workshop-widget-workshop-decomp"],
   },
   {
     slug: "delta-force-black-hawk-down",
@@ -14396,7 +14396,7 @@ const gameDefinitionsPart109: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "UDS 开发、Virgin Interactive 1997 年发行的俯视视角街机小赛车游戏《Ignition》（德版又名 Bleifuss Fun），通过 SR/SR-SDK 静态重编译支持三个原版程序。",
-    projectIds: ["ignition-ignition-recomp"],
+    projectIds: ["ignition-ignition-recomp", "ignition-ignition"],
   },
   {
     slug: "super-dragon-ball-z",
@@ -17697,7 +17697,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#16241c] via-[#0b1310] to-[#040706]",
     blurb: "可附身敌人与物件的 FPS，GameCube 独占的异色之作。",
-    projectIds: ["geist-recomp"],
+    projectIds: ["geist-recomp", "geist-geist-decompiled"],
   },
   {
     slug: "digimon-rumble-arena-2",
@@ -20102,7 +20102,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0e0e] via-[#0f0707] to-[#050202]",
     blurb: "四叶草工作室打造的风格化横版动作，电影感的 VFX 技能让普通玩家拥有成为超级英雄的体验。",
-    projectIds: ["viewtiful-joe-recomp"],
+    projectIds: ["viewtiful-joe-recomp", "viewtiful-joe-viewtiful-joe-decomp"],
   },
   {
     slug: "illbleed",
@@ -23196,7 +23196,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS1 续作重编译，任务系统完整。",
-    projectIds: ["tomba-2"],
+    projectIds: ["tomba-2", "tomba-2-tomba2-decomp"],
   },
   {
     slug: "call-of-duty-black-ops-3",
@@ -27980,7 +27980,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "PS2 三部曲原生移植，含 VR 支持。",
-    projectIds: ["galaxy-angel-ii"],
+    projectIds: ["galaxy-angel-ii", "galaxy-angel-ii-galaxy-angel-ii-decompilat"],
   },
   {
     slug: "naruto-ultimate-ninja-5",
@@ -35169,7 +35169,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "后坐力：驾驶未来坦克在废土上碾碎一切。",
-    projectIds: ["recoil"],
+    projectIds: ["recoil", "recoil-recoil-1999-recompile"],
   },
   {
     slug: "simcity-2000",
@@ -42891,7 +42891,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2005 年发售的动作冒险游戏，最初登陆 PlayStation 2 平台；本作通过静态重编译方式在 Windows、Android 上原生运行。",
-    projectIds: ["devil-kings-davvidmac"],
+    projectIds: ["devil-kings-davvidmac", "devil-kings-devil-kings-decomp"],
   },
   {
     slug: "front-mission-3",
