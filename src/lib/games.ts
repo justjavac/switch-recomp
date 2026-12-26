@@ -3604,7 +3604,7 @@ const gameDefinitionsPart51: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1990 年发售的元祖洛克人第三作，首次引入滑行移动、机器狗 Rush 与杰洛（Blues）相关剧情，后半段还有威利城堡连战。",
-    projectIds: ["mega-man-3-mstan"],
+    projectIds: ["mega-man-3-mstan", "mega-man-3-megaman3-disassembly-ca65"],
   },
   {
     slug: "mega-man-4",
@@ -4133,7 +4133,7 @@ const gameDefinitionsPart55: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Konami 于 1987 年推出的经典动作射击游戏（最初街机版后移植 FC/NES，欧洲版名 Probotector），讲述地球海军陆战队员比尔·雷泽与兰斯·比恩深入外星红色猎鹰组织海岛基地，使用机关枪、散射弹与激光炮摧毁异形核心。FC 版在横向卷轴之外穿插第三人称纵深基地关卡，以极高难度与双人合作成为一代玩家的集体记忆。",
-    projectIds: ["contra-contrarecomp"],
+    projectIds: ["contra-contrarecomp", "contra-nes-contra-us"],
   },
   {
     slug: "shantae",
@@ -7696,7 +7696,7 @@ const gameDefinitionsPart64: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "任天堂 1986 年 Famicom/NES 动作冒险开山之作《The Legend of Zelda》（塞尔达传说初代）。本条目收录 NESRecomp 作者 mstan 维护的官方旗舰重编译项目，支持美版原版与 Rev A 双版本卡带并带完整存档系统。",
-    projectIds: ["the-legend-of-zelda-legendofzeldanesrecomp"],
+    projectIds: ["the-legend-of-zelda-legendofzeldanesrecomp", "the-legend-of-zelda-zelda1-disassembly"],
   },
   {
     slug: "metroid",
@@ -7878,7 +7878,7 @@ const gameDefinitionsPart64: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Game Freak 的 Game Boy Color 经典《宝可梦 水晶版》（Pokémon Crystal，第二世代资料片）。本条目收录基于 mstan gbcllr 框架的原生静态重编译版，支持横竖屏自适应的城都大地图视野扩展。",
-    projectIds: ["pokemon-crystal-pokemoncrystalrecomp", "pokemon-crystal-pokemon-crystal"],
+    projectIds: ["pokemon-crystal-pokemoncrystalrecomp", "pokemon-crystal-pokemon-crystal", "pokemon-crystal-pokecrystal"],
   },
   {
     slug: "rollercoaster-world",
@@ -15292,7 +15292,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#3a1a2a] via-[#1d0d15] to-[#080506]",
     blurb: "卡比系列初代：在梦之国普普普大陆夺回被偷走的食物与星星，短小轻快的关卡奠定了系列基础。",
-    projectIds: ["kirby-dream-land-recomp"],
+    projectIds: ["kirby-dream-land-recomp", "kirby-dream-land-kirbydreamland"],
   },
   {
     slug: "metroid-prime-hunters",
@@ -15396,7 +15396,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#33290f] via-[#1a1507] to-[#080704]",
     blurb: "系列首作：四人掷骰走棋盘、争夺星星，穿插 50 多个迷你游戏，奠定了派对游戏的模板。",
-    projectIds: ["mp1-n64hub", "mario-party-jajdp", "mario-party-8cee", "mario-party-jcoker85"],
+    projectIds: ["mp1-n64hub", "mario-party-jajdp", "mario-party-8cee", "mario-party-jcoker85", "mario-party-marioparty"],
   },
   {
     slug: "mario-party-2",
@@ -16007,7 +16007,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#3a1730] via-[#1d0b18] to-[#080509]",
     blurb: "卡比骑乘飞行器竞速：Air Ride、City Trial 与 Top Ride 三种模式，靠吸取能力与载具切换取胜。",
-    projectIds: ["kirby-air-ride-recomp", "kirby-air-ride-kirbyar-decomp-public"],
+    projectIds: ["kirby-air-ride-recomp", "kirby-air-ride-kirbyar-decomp-public", "kirby-air-ride-kar"],
   },
   {
     slug: "god-of-war",
@@ -16865,7 +16865,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#141c3d] via-[#0a0e1e] to-[#05060a]",
     blurb: "GBA 三部曲最后一作：双主角路线、分支转职与魔物遭遇，战棋节奏相对宽松。",
-    projectIds: ["sacred-stones-recomp", "fe8-pc-port", "sacred-stones-arilsonbc", "sacred-stones-fire-emblem-ss-recomp"],
+    projectIds: ["sacred-stones-recomp", "fe8-pc-port", "sacred-stones-arilsonbc", "sacred-stones-fire-emblem-ss-recomp", "sacred-stones-fireemblem8u"],
   },
   {
     slug: "buus-fury",
@@ -18646,7 +18646,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1a2a] via-[#0d0d15] to-[#050508]",
     blurb: "系列首次采用章节制叙事，依次讲述不同主角的故事，最终汇聚成勇者的旅程。",
-    projectIds: ["dqiv-recompiled", "dragon-quest-iv-shigarui"],
+    projectIds: ["dqiv-recompiled", "dragon-quest-iv-shigarui", "dragon-quest-iv-dqiv-decomp"],
   },
   {
     slug: "crash-of-the-titans",
@@ -43749,7 +43749,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#141a0a] via-[#0a0e05] to-[#040602]",
     blurb: "2005 年发售的平台动作游戏，最初登陆 Nintendo GameCube 平台；本作通过静态重编译方式在 Windows、Linux、macOS 上原生运行。",
-    projectIds: ["mario-party-7-vyzroh"],
+    projectIds: ["mario-party-7-vyzroh", "mario-party-7-marioparty7"],
   },
   {
     slug: "worms-world-party",
@@ -44230,7 +44230,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2003 年发售的动作冒险游戏，最初登陆 Game Boy Advance 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["fire-emblem-mstan"],
+    projectIds: ["fire-emblem-mstan", "fire-emblem-fe7-us"],
   },
   {
     slug: "onimusha-3-demon-siege",
@@ -47429,7 +47429,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Game Freak 初代宝可梦 RPG 之一的海外蓝版本，玩家扮演训练家收集宝可梦挑战道馆。本条目聚焦将其反汇编/反编译成果移植到 Windows 的重编译项目。",
-    projectIds: ["pokemon-red-and-blue-pokemonredandbluerecomp", "pokemon-blue-version-pokemon"],
+    projectIds: ["pokemon-red-and-blue-pokemonredandbluerecomp", "pokemon-blue-version-pokemon", "pokemon-blue-version-pokered"],
   },
   {
     slug: "pokemon-yellow",

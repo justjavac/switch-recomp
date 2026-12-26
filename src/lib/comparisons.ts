@@ -7438,4 +7438,17 @@ export const projectNotes: Record<string, string> = {
   "sonic-advance-2-sa2": "索尼克 Advance 1/2 反编译：支持 5 个 SA2 GBA 版本及 SA1 构建，make sdl 或 sdl_win32 可编 426x240 宽屏 PC 版；严禁 LLM 提交。",
   "phantom-hourglass-ph": "zeldaret 手工反编译《幻影沙漏》：支持欧版与美版，代码进度实测 2.82%，dsd 0.11 与 MWCC sp1p5 已配好 62 个 overlay，CC0-1.0 需自备 ROM。",
   "wii-sports-ogws": "doldecomp 的 Wii Sports 反编译：支持美版 Rev0/Rev1，用 MWCC GC/3.0a5 系编译器与预编译头，代码 36.29%、数据 37.73%，CC0-1.0。",
+
+  "contra-nes-contra-us": "Contra 美版 NES 注释反汇编，另可构建欧版机器人版 Probotector：cc65 汇编并用 SHA-512 核验，自带 Mesen 调试符号、FCEUX 标签与 17 篇机制文档。",
+  "the-legend-of-zelda-zelda1-disassembly": "初代塞尔达美版 PRG0 ca65 反汇编：PowerShell 构建按 bins.xml 从底包提取 48 段共约 44KB 资产，链接后与原版逐字节比对；2021 年后未更新。",
+  "mega-man-3-megaman3-disassembly-ca65": "洛克人 3 美版（MMC3，256KB PRG+128KB CHR）ca65 注释反汇编：约 3,310 个标签已语义化并附引擎与数据手册，可另编 NSFe 音乐文件，MIT 许可。",
+  "kirby-dream-land-kirbydreamland": "初代星之卡比（Game Boy）反汇编：无需自备原版 ROM 即可从源码与本地工具重建美欧版、日版 V1.0、日版 V1.1 三张卡带并通过 SHA-1 校验。",
+  "fire-emblem-fe7-us": "GBA《Fire Emblem》（烈火之剑美版）反汇编与部分 C 反编译：用定制 old_agbcc 配合 iconv UTF-8 转 CP932 编码编译，自备底包切片拼接并核 SHA-1。",
+  "mario-party-7-marioparty7": "Mario Party 7 美版早期反编译（GP7E01）：基于 dtk 与 MWCC GC/2.6，登记主 DOL 加 129 个 REL 哈希，src 仅 2 个 C 文件，CC0-1.0。",
+  "pokemon-blue-version-pokered": "pret 宝可梦红蓝 GB 反汇编（5 千星标杆仓）：用 RGBDS 1.0.5 重建红版、蓝版、蓝版调试 ROM 及两份 3DS 虚拟主机补丁并核 SHA-1，未附 LICENSE。",
+  "pokemon-crystal-pokecrystal": "pret 宝可梦水晶 GBC 反汇编：用 RGBDS 1.0.5 重建美欧 V1.0、美欧 V1.1 与澳版零售卡带、两个调试变体及 VC 补丁共 6 个哈希目标。",
+  "dragon-quest-iv-dqiv-decomp": "DQ IV DS 欧版匹配反编译（dsd v0.10.2 驱动）：src 下 603 个 .cpp，游戏代码用 MWCC sp2p2 而库用 sp1p2，支持 m2ctx 与 Ninja 自动重配置。",
+  "mario-party-marioparty": "初代马力欧派对美版反编译：617 个 .c 源码配 KMC GCC 2.7.2 与现代 mips-linux-gnu 工具链，splat 现场拆分底包并逐字节 diff 校验。",
+  "kirby-air-ride-kar": "Kirby Air Ride 美版/韩版（DOL 同哈希）工程：默认用 MWCC 1.3.2 与 1.0 编译、1.1 链接器混编并核 SHA-1，SysDolphin 部分 C 化。",
+  "sacred-stones-fireemblem8u": "圣魔之光石美版 GBA 工程（245 星，活跃维护）：372 个 .c 与 371 个 .s 混合构建 fireemblem8.gba 并核 SHA-1，附一键脚本与战斗动画增量清理。",
 };
