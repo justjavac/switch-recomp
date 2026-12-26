@@ -7165,4 +7165,19 @@ export const projectNotes: Record<string, string> = {
 
   "microsoft-flight-simulator-1-fs1-sdl3-port": "1982 年初代飞软每一个原始例程用 C 重写并在默认 Release 彻底移除 8086 解释器：完整含仪表无线电、雷达、编辑器与 Europe 1917 隐藏空战模式",
   "microsoft-flight-simulator-1-fs1-enhanced": "在同一忠实 C 底座上把 3D 地形与座舱仪表全部用矢量按窗口尺寸重绘并平滑插帧：鼠标自由改键、内置启动器，一键 --classic 随时切回原像素画面",
+
+  "sacred-gold-sacred-native": "本机翻译原版 exe 的原生运行时：仅英文 GOG 2.28（Steam 加密不支持），Mac/Linux 原生运行",
+  "sacred-gold-opensacred": "Rust/Bevy 自研引擎：支持英文 GOG 或 Steam 2.28，首启转换素材；暂无手柄、联机与原存档兼容",
+  "guitar-hero-2-guitar-hero-ii-pc": "Xbox 360 版 GH2 源码包本机重编译：需下 gh2pc-source 包自行构建；需指定零售 360 dump，非 GH2 Deluxe",
+  "yuris-revenge-redalert2-modern": "反编译源码现代 clang 原生编译 YR：需英文 1.006/1.001 原版目录；YR 仍属预览且无公网联机",
+  "extreme-assault-openassault": "OpenGL 3.3 原生重写引擎：读原版 DATA/DATA.SFX 不用 DOSBox；含 Android 版，UDP 联机暂限命令行",
+  "desert-strike-desert-strike": "把 DOS CD 或 Genesis 版重编译为 64 位原生程序（非 SNES ROM）：本机编译，支持宽屏与 Roland 音乐",
+  "armored-core-v-venide": "PS3 美版 BLUS30516 + 01.03 更新静态重编译为原生 C++：首启借 RPCS3 解密并读固件 MP3 解码器",
+  "doom-the-dark-ages-mactech-8-recomp": "ARM64 本机 AOT + 原生 Metal 4/光追转换器：仅限指定 Steam 构建且需全程 Steam 在线登录",
+  "killzone-shadow-fall-killzone-shadowfall-pc": "Lesca 上游 Windows 原生移植：整战役可通、1:1 鼠标直瞄、Radmin VPN 多人测试；非 OWL 增强分叉",
+  "god-of-war-iii-remastered-gow3rehooked": "GOW3 shadPS4 原开发者独立维护的性能向 Win/Linux 移植：需 01.02 dump，含 AVX1 旧 U 构建",
+  "z-bitmap-brothers-openz": "Unity 6 全自制 3D 重制：20 关红蓝双方战役+过场结局完整，无需原版文件；目前为单人战役",
+  "twisted-metal-iii-nativetm": "五款 PS1 Twisted Metal 本机译为 C 编译（本页对应 III 美版 SCUS-94249）：真宽屏与跨作车辆导入",
+  "oddworld-abes-oddysee-alive-reversing": "PC 版引擎逆向重实现（AO/AE 全流程可通）：直接放进游戏目录运行；读 PC 版数据非 PS1 镜像",
+  "singularity-alyx-ml-singularity-macos": "PC GOG 版 Singularity 在你 Mac 本机静态重编译：D3D9→Metal、XAudio2→CoreAudio；仅限 GOG 指定文件",
 };

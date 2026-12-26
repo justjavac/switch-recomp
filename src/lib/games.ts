@@ -5139,7 +5139,7 @@ const gameDefinitionsPart58: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Raven Software 于 2010 年开发的科幻 FPS，玩家携带时间操控装置 TMD 在苏联孤岛卡托加 12 号改变过去与现在。本条目收录将 PC GOG 版可执行文件重编译并移植到 Android ARM64 的方案。",
-    projectIds: ["singularity-singularity-recompiled"],
+    projectIds: ["singularity-singularity-recompiled", "singularity-alyx-ml-singularity-macos"],
   },
   {
     slug: "guitar-hero-aerosmith",
@@ -6344,7 +6344,7 @@ const gameDefinitionsPart61: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "杀戮地带：暗影坠落（Killzone: Shadow Fall）于 2013 年推出，原作平台为 PlayStation 4。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["killzone-shadow-fall-killzone-shadowfall-owl"],
+    projectIds: ["killzone-shadow-fall-killzone-shadowfall-owl", "killzone-shadow-fall-killzone-shadowfall-pc"],
   },
   {
     slug: "ghost-in-the-shell-stand-alone-complex",
@@ -7481,7 +7481,7 @@ const gameDefinitionsPart63: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Santa Monica Studio 2015 年推出的 PS4《God of War III Remastered》（战神 3 重制版，CUSA01623）。本条目收录针对 Apple Silicon macOS 的 AOT CPU 重编译原生移植，无需 Rosetta 即可在 M2 MacBook Air 上实机战斗。",
-    projectIds: ["god-of-war-iii-remastered-gow3-apple-silicon-native"],
+    projectIds: ["god-of-war-iii-remastered-gow3-apple-silicon-native", "god-of-war-iii-remastered-gow3rehooked"],
   },
   {
     slug: "hyperdimension-neptunia",
@@ -8530,7 +8530,7 @@ const gameDefinitionsPart66: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "id Software 2025 年推出的《毁灭战士》系列新作《DOOM: The Dark Ages》，采用 id Tech 8 引擎并引入硬核光线追踪与复古中世纪地狱战争设定。官方从未发售 Mac 原生版本，本条目收录其 Apple Silicon 原生静态重编译实现。",
-    projectIds: ["doom-the-dark-ages-doom-the-dark-ages-recomp"],
+    projectIds: ["doom-the-dark-ages-doom-the-dark-ages-recomp", "doom-the-dark-ages-mactech-8-recomp"],
   },
   {
     slug: "wolfenstein-ii-the-new-colossus",
@@ -10118,7 +10118,7 @@ const gameDefinitionsPart71: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《Desert Strike: Return to the Gulf》（1992，SFC/SNES）是 EA 旗下 Visual Concepts 打造的等距视角武装直升机射击游戏，玩家驾驶阿帕奇直升机执行多阶段战役任务、救援人质并摧毁敌方目标。",
-    projectIds: ["desert-strike-dssnesrecomp"],
+    projectIds: ["desert-strike-dssnesrecomp", "desert-strike-desert-strike"],
   },
   {
     slug: "flashback",
@@ -12998,7 +12998,7 @@ const gameDefinitionsPart95: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Westwood 于 2001 年推出的《红色警戒 2》资料片（与库内 RA2 本篇页区分），新增尤里心灵控制阵营、全面超级武器对抗与更疯狂的未来科技单位。",
-    projectIds: ["yuris-revenge-vera20k"],
+    projectIds: ["yuris-revenge-vera20k", "yuris-revenge-redalert2-modern"],
   },
   {
     slug: "ambermoon",
@@ -13160,7 +13160,7 @@ const gameDefinitionsPart97: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Bitmap Brothers 于 1996 年推出的经典快节奏 RTS：指挥红色或蓝色机器人军团争夺星球领地，抢占工厂即时产兵、升级单位火力与载具。",
-    projectIds: ["z-bitmap-brothers-z-rust"],
+    projectIds: ["z-bitmap-brothers-z-rust", "z-bitmap-brothers-openz"],
   },
   {
     slug: "gruntz",
@@ -13452,7 +13452,7 @@ const gameDefinitionsPart99: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "德国 Blue Byte 1997 年推出的未来战争动作射击游戏《Extreme Assault》：既驾驶武装战斗直升机执行空中任务，也能切换为重型双足步行机甲在地面推进作战。",
-    projectIds: ["extreme-assault-xa-rust"],
+    projectIds: ["extreme-assault-xa-rust", "extreme-assault-openassault"],
   },
   {
     slug: "freelancer",
@@ -13478,7 +13478,7 @@ const gameDefinitionsPart99: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Ascaron 于 2004 年推出、后与 2005 年 Underworld 资料片整合为 Sacred Gold 的经典暗黑风动作 RPG：八大职业在 Ancaria 大陆展开史诗冒险，以海量装备符文和骑乘战斗闻名。",
-    projectIds: ["sacred-gold-re-sacredgold"],
+    projectIds: ["sacred-gold-re-sacredgold", "sacred-gold-sacred-native", "sacred-gold-opensacred"],
   },
   {
     slug: "startopia",
@@ -27729,7 +27729,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Music,
     cover: "from-[#1a0a1a] via-[#0c050c] to-[#040204]",
     blurb: "360 版静态重编译到 PC，支持吉他控制器。",
-    projectIds: ["guitar-hero-2"],
+    projectIds: ["guitar-hero-2", "guitar-hero-2-guitar-hero-ii-pc"],
   },
   {
     slug: "kirbys-return-to-dream-land",
@@ -27885,7 +27885,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS1 版静态重编译模板工程，需自备原盘。",
-    projectIds: ["oddworld-abes-oddysee"],
+    projectIds: ["oddworld-abes-oddysee", "oddworld-abes-oddysee-alive-reversing"],
   },
   {
     slug: "house-of-the-dead-overkill",
@@ -31863,7 +31863,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "硬核机甲组装战斗：从零件到涂装全部自定义，团队战争。",
-    projectIds: ["armored-core-v"],
+    projectIds: ["armored-core-v", "armored-core-v-venide"],
   },
   {
     slug: "armored-core-verdict-day",
@@ -39494,7 +39494,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "1998 年发售的竞速游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["twisted-metal-iii-alexbeavs-ps1-ports"],
+    projectIds: ["twisted-metal-iii-alexbeavs-ps1-ports", "twisted-metal-iii-nativetm"],
   },
   {
     slug: "sa-ga-frontier-2",
