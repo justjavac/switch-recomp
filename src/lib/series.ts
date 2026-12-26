@@ -9825,6 +9825,27 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Microsoft Flight Simulator",
     description: "微软飞行模拟系列的开山之作（1982 年 IBM PC 版，Bruce Artwick / subLOGIC 开发）的原生移植与重实现项目。",
   },
+
+  {
+    slug: "widget-workshop",
+    name: "Widget Workshop",
+    description: "Maxis 1995 年推出的科学玩具与装置搭建沙盒《Widget Workshop: A Mad Scientist's Laboratory》（瑞典版 Uppfinnarverkstan、法文版 Eurêka, le Laboratoire du savant fou）的原生移植与重实现项目。",
+  },
+  {
+    slug: "cadillacs-and-dinosaurs",
+    name: "Cadillacs and Dinosaurs",
+    description: "Capcom 1993 年 CPS-1 QSound 街机清版动作游戏《Cadillacs and Dinosaurs》（改编自 Mark Schultz 漫画《Xenozoic Tales》，国内街机厅俗称“恐龙快打”）的原生重编译移植项目。",
+  },
+  {
+    slug: "super-bowling",
+    name: "Super Bowling",
+    description: "Athena / KID 推出的保龄球体育游戏《Super Bowling》系列（1992 年 SNES 原版与 1999 年 Nintendo 64 三维重制版 Super Bowling 64，日版 N64 名为 Super Bowling）的原生移植与重实现项目。",
+  },
+  {
+    slug: "slave-zero",
+    name: "Slave Zero",
+    description: "Infogrames 1999 年推出的 60 英尺巨型机甲动作射击游戏《Slave Zero》（登陆 Windows 与 Dreamcast 平台）的开源引擎重实现与原生移植项目。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
