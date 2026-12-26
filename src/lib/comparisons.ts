@@ -7232,4 +7232,12 @@ export const projectNotes: Record<string, string> = {
   "gran-turismo-2-gt2-multiplayer": "MIPS 提前译为 C# 运行，面向美版合并盘 SCUS-94488；新增最多 6 人网络对战（27 道 60 车、房间码），仅验证街机模式、联机 Alpha，未列生涯模拟支持。",
   "castlevania-judgment-pc-castlevaniajudgment": "wiikit 将 Wii 美版 RDGE PowerPC 译为 C++，无指令级模拟；实测标题、NAND 存档与对战可玩；无预编译包，构建还需 Dolphin Sys 与近亲符号目录。",
   "pokemon-x-pokemon-x-native": "Bergamota 运行时 ARM→C 静态重编译宝可梦 X v1.0，Win/Linux 脚本本地构建；实测开局房间探索与存档续玩，后续流程未验证。",
+
+  "mario-sonic-london-2012-lo12-recomp": "上游原版 PowerPC→Rust AOT 无解释器；Win/Linux 原生包本地构建；限欧版 SIIP8P，目前仅百米完整跑完验证。",
+  "mario-sonic-london-2012-london2012-recompiled": "lo12 修改引擎分支，仅 Windows 离线本地构建约 10 分钟；需欧版 SIIP8P 的 .rvz/.wia；跨机联机尚未实测。",
+  "battlefield-3-bf3-pocket": "XenonRecomp AOT 译 ARM64，MoltenVK→Metal 渲染；iOS 17+ 侧载直接导入双 ISO；仅 iPhone 16 Pro Max 实测锁 30 帧，在线 P2P 未跨机实测。",
+  "destruction-derby-destderby-recomp": "DOS CD 版 DD.EXE 提前译 C 原生运行，需含全部 20 音轨的 .cue/.bin；各赛制脚本可玩，宽屏增强齐全，实体手柄未实测。",
+  "jackie-chan-stuntmaster-psx-jackie-chan-recomp": "psxrecomp 译美版 SLUS-00684 并配 LLE 重编译 BIOS；实测 60fps 全 16:9 可玩；仅 Fedora 源码构建，动态代码有回退解释且未通关。",
+  "need-for-speed-nfs-recomp": "译 1995 DOS CD 版 TNFS.EXE（非 1996 特别版）为原生 C 程序；城市关卡与八圈赛道脚本跑通；需自备光盘，仅 Windows。",
+  "nfs-hot-pursuit-nfs3ps1recompiled-android": "PS1 美/欧/日三版 MIPS 提前译 C++ 原生库，零运行时解释；支持触屏分屏与宽屏增强；仅 Galaxy S20+ 实测。",
 };

@@ -9910,6 +9910,12 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Sewer Shark",
     description: "Digital Pictures 于 1992 年推出的经典真人实拍 FMV 轨道射击游戏《Sewer Shark》相关原生移植项目。",
   },
+
+  {
+    slug: "mario-and-sonic",
+    name: "马力欧与索尼克",
+    description: "马力欧与索尼克奥运跨界合作系列游戏的原生静态重编译与 PC 移植项目汇总，均需自备正版游戏转储。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

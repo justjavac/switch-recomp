@@ -3490,6 +3490,12 @@ const recentlyAdded: Record<string, string> = {
   "ultra-street-fighter-iv": "2026-12-26",
   "sewer-shark": "2026-12-26",
   "aliens-a-comic-book-adventure": "2026-12-26",
+
+  "mario-sonic-london-2012": "2026-12-26",
+  "d2": "2026-12-26",
+  "dragon-ball-raging-blast": "2026-12-26",
+  "tales-of-innocence-r": "2026-12-26",
+  "tales-of-hearts-r": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -8918,7 +8924,7 @@ const gameDefinitionsPart67: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2011 年 DICE 使用寒霜 2 引擎推出的现代战争第一人称射击游戏《Battlefield 3》，包含跨越全球的单人剧情战役与大规模多人载具对战。本条目收录其 Xbox 360 版移植到 iPhone 的静态重编译实验。",
-    projectIds: ["battlefield-3-battle3ios"],
+    projectIds: ["battlefield-3-battle3ios", "battlefield-3-bf3-pocket"],
   },
   {
     slug: "crysis-2",
@@ -10863,7 +10869,7 @@ const gameDefinitionsPart74: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1994 年首发于 3DO 的初代《极品飞车》（Road & Track Presents: The Need for Speed）的 ARM60 静态重编译版本，窗口内赛车已实测流畅。",
-    projectIds: ["need-for-speed-pc-theneedforspeed", "need-for-speed-road-and-track-presents-th"],
+    projectIds: ["need-for-speed-pc-theneedforspeed", "need-for-speed-road-and-track-presents-th", "need-for-speed-nfs-recomp"],
   },
   {
     slug: "demolition-man",
@@ -14129,6 +14135,74 @@ const gameDefinitionsPart105: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "将 Cryo 1995 年 DOS 图形冒险游戏《Aliens: A Comic Book Adventure》1.03US 程序经自写 x86 静态重编译器译为 C，配自写 DOS/DPMI/PMODE 运行时原生运行于 Windows；需自备两张 CD 与官方 1.03 补丁（英版）。",
     projectIds: ["aliens-a-comic-book-adventur-aliens-comic-book-adventur"],
+  },
+];
+
+const gameDefinitionsPart106: GameDefinition[] = [
+  {
+    slug: "mario-sonic-london-2012",
+    titleZh: "马力欧与索尼克在伦敦2012奥运会",
+    titleEn: "Mario & Sonic at the London 2012 Olympic Games",
+    series: "马力欧与索尼克",
+    year: 2011,
+    console: "Nintendo Wii",
+    category: "sports",
+    icon: Star,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "任天堂 Wii 于 2011 年推出的马力欧与索尼克奥运跨界第三作，收录 31 项单局比赛项目以及伦敦派对等特色玩法；本页收录两种基于 PowerPC 提前静态重编译的 PC 原生运行方案。",
+    projectIds: ["mario-sonic-london-2012-lo12-recomp", "mario-sonic-london-2012-london2012-recompiled"],
+  },
+  {
+    slug: "d2",
+    titleZh: "D2",
+    titleEn: "D2",
+    series: "D之食卓",
+    year: 2000,
+    console: "Dreamcast",
+    category: "rpg",
+    icon: Mountain,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Dreamcast 独占心理恐怖冒险作品 D2（2000），由 WARP 打造、世嘉发行，讲述雪山幸存者劳拉在四张光盘中的诡异遭遇；本页收录一款已在真机配置完整通关四盘的原生静态重编译移植。",
+    projectIds: ["d2-yuki-no-hi"],
+  },
+  {
+    slug: "dragon-ball-raging-blast",
+    titleZh: "龙珠：怒气爆发",
+    titleEn: "Dragon Ball: Raging Blast",
+    series: "龙珠",
+    year: 2009,
+    console: "Xbox 360",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "2009 年 Spike 开发、万代南梦宫发行的龙珠 3D 空中格斗作品《Raging Blast》初代，以可破坏场景、华丽超必杀与多角色空中激战为特色；本页收录基于欧版 Xbox 360 光盘的静态重编译原生移植。",
+    projectIds: ["dragon-ball-raging-blast-dbz4"],
+  },
+  {
+    slug: "tales-of-innocence-r",
+    titleZh: "圣洁传说 R",
+    titleEn: "Tales of Innocence R",
+    series: "传说",
+    year: 2012,
+    console: "PlayStation Vita",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "《圣洁传说》于 2012 年 1 月登陆 PS Vita 的重制加强版《圣洁传说 R》，由 7th Chord 开发、南梦宫万代发行，讲述转生天使与异能者交织的奇幻动作角色扮演故事；本条收录基于 Project Nativ 静态重编译的 PC 构建套件。",
+    projectIds: ["tales-of-innocence-r-tales-of-innocence-r-recom"],
+  },
+  {
+    slug: "tales-of-hearts-r",
+    titleZh: "心灵传说 R",
+    titleEn: "Tales of Hearts R",
+    series: "传说",
+    year: 2013,
+    console: "PlayStation Vita",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "2008 年 NDS《心灵传说》于 2013 年 3 月在 PS Vita 平台全面重制的《心灵传说 R》，采用全 3D 宽屏画面、双主角路线与全语音演出；本条目收录基于 Project Nativ 静态重编译的 PC 构建套件。",
+    projectIds: ["tales-of-hearts-r-tales-of-hearts-r-recomp"],
   },
 ];
 
@@ -22087,7 +22161,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "PC 版移植到 Android，保留警车追逐。",
-    projectIds: ["nfs-hot-pursuit", "nfs3-mac-recomp", "nfs-hot-pursuit-buyukcaglar", "nfs-hot-pursuit-alexbeavs-ps1-ports", "nfs-hot-pursuit-gutster95", "nfs-hot-pursuit-nfs3-hp-androidevolved"],
+    projectIds: ["nfs-hot-pursuit", "nfs3-mac-recomp", "nfs-hot-pursuit-buyukcaglar", "nfs-hot-pursuit-alexbeavs-ps1-ports", "nfs-hot-pursuit-gutster95", "nfs-hot-pursuit-nfs3-hp-androidevolved", "nfs-hot-pursuit-nfs3ps1recompiled-android"],
   },
   {
     slug: "wwe-2k14",
@@ -39611,7 +39685,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2000 年发售的动作冒险游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["jackie-chan-stuntmaster-alexbeavs-ps1-ports", "jackie-chan-stuntmaster-deivid22srk"],
+    projectIds: ["jackie-chan-stuntmaster-alexbeavs-ps1-ports", "jackie-chan-stuntmaster-deivid22srk", "jackie-chan-stuntmaster-psx-jackie-chan-recomp"],
   },
   {
     slug: "resident-evil-director-s-cut",
@@ -42718,7 +42792,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1995 年发售的动作冒险游戏，最初登陆 Sega Saturn 平台；本作通过静态重编译方式在 Windows、Linux、macOS 上原生运行。",
-    projectIds: ["destruction-derby-alexbeavs-ps1-ports"],
+    projectIds: ["destruction-derby-alexbeavs-ps1-ports", "destruction-derby-destderby-recomp"],
   },
   {
     slug: "super-army-war",
@@ -47831,6 +47905,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart104,
 
   ...gameDefinitionsPart105,
+
+  ...gameDefinitionsPart106,
 ];
 
 export const games: Game[] = gameDefinitions
