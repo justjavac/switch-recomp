@@ -3459,6 +3459,13 @@ const recentlyAdded: Record<string, string> = {
   "tearaway-unfolded": "2026-12-26",
   "disney-illusion-island": "2026-12-26",
   "final-fantasy-iii-3d-remake": "2026-12-26",
+
+  "silent-hill-book-of-memories": "2026-12-26",
+  "sly-cooper-thieves-in-time": "2026-12-26",
+  "wipeout-2048": "2026-12-26",
+  "tokyo-ghoul-jail": "2026-12-26",
+  "spyhunter": "2026-12-26",
+  "vangers": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -7130,7 +7137,7 @@ const gameDefinitionsPart62: GameDefinition[] = [
     icon: Music,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "吉他英雄：摇滚八十年代（Guitar Hero Encore: Rocks the 80's）于 2007 年推出，原作平台为 PlayStation 2。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["guitar-hero-rocks-the-80s-gh80srecomp-ghds"],
+    projectIds: ["guitar-hero-rocks-the-80s-gh80srecomp-ghds", "guitar-hero-rocks-the-80s-prj-gd-engine"],
   },
   {
     slug: "south-park-tower-defense",
@@ -9423,7 +9430,7 @@ const gameDefinitionsPart68: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《魔界战记 3：正义缺席》（Disgaea 3: Absence of Justice，2008）是 Nippon Ichi 开发的 PS3 战棋 RPG，舞台在魔界学院，主角为魔王之子玛奥；以超高等级上限、电梯井般的道具界刷装、议会提案贿赂与极深度职业养成系统著称。",
-    projectIds: ["disgaea-3-disgaea3-absence-of-justic"],
+    projectIds: ["disgaea-3-disgaea3-absence-of-justic", "disgaea-3-disgaea3-absence-of-detent"],
   },
   {
     slug: "scooby-doo-classic-creep-capers",
@@ -13309,7 +13316,7 @@ const gameDefinitionsPart98: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "荷兰 Davilex Games 1998 年推出的本土国民级公路赛车游戏《A2 Racer II》：在阿姆斯特丹、海牙、鹿特丹街头与 A2 高速公路上飙车，还要躲避荷兰交警测速与追捕。",
-    projectIds: ["a2-racer-ii-a2raceriire"],
+    projectIds: ["a2-racer-ii-a2raceriire", "a2-racer-ii-a2racer2-re"],
   },
   {
     slug: "might-and-magic-ix",
@@ -13735,6 +13742,87 @@ const gameDefinitionsPart101: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1990 年 FC 经典《最终幻想 III》于 2006 年登陆 NDS 的全新 3D 重制版（首次引入天野喜孝立绘下的新主角团与洋葱骑士职业造型，2014 年登陆 Steam PC，GOG 亦有 PC 版）。OpenFF 用 C#/.NET 8 重建了其游戏逻辑与原生桌面渲染，直接读取你的 Steam/GOG PC 版资源运行，并附带强大的 Crystal Mod 编辑器。",
     projectIds: ["final-fantasy-iii-3d-remake-openff"],
+  },
+];
+
+const gameDefinitionsPart102: GameDefinition[] = [
+  {
+    slug: "silent-hill-book-of-memories",
+    titleZh: "寂静岭：记忆之书",
+    titleEn: "Silent Hill: Book of Memories",
+    series: "寂静岭",
+    year: 2012,
+    console: "PlayStation Vita",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS Vita 地牢探索动作游戏《寂静岭：记忆之书》的 Windows 与 Linux 原生重编译移植，用自备正版游戏文件和索尼固件在本机编译成独立程序，支持原生 4K 渲染、16:10 画面、免触屏键鼠与手柄操作、局域网/Tailscale 二至四人联机以及公开测试中的 VR 预览。",
+    projectIds: ["silent-hill-book-of-memories-silenthill-bookofmemories"],
+  },
+  {
+    slug: "sly-cooper-thieves-in-time",
+    titleZh: "狡狐大冒险：时光神偷",
+    titleEn: "Sly Cooper: Thieves in Time",
+    series: "狡狐大冒险",
+    year: 2013,
+    console: "PlayStation Vita",
+    category: "action",
+    icon: Ghost,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS Vita 版《Sly Cooper: Thieves in Time》（狡狐大冒险：时光神偷）的 Windows 原生静态重编译移植，基于 Project Nativ 用你自己的美版游戏 PKG、授权文件和 PSV 固件在本地构建，提供最高 6 倍渲染缩放、键鼠与手柄自定义、PS4/PS5 手柄陀螺仪支持以及完整的触控替代快捷键。",
+    projectIds: ["sly-cooper-thieves-in-time-chronovan"],
+  },
+  {
+    slug: "wipeout-2048",
+    titleZh: "反重力赛车：2048",
+    titleEn: "WipEout 2048",
+    series: "反重力赛车",
+    year: 2012,
+    console: "PlayStation Vita",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS Vita 首发竞速游戏《WipEout 2048》（反重力赛车：2048）的 Linux x86-64 静态重编译移植，ARM 代码在本机提前翻译成 C 再编译为原生程序，支持 1.04 版本单人完整生涯、默认 60 fps（最高 120 fps）以及本机多实例 Ad-hoc 联机。",
+    projectIds: ["wipeout-2048-w2k48-recomp"],
+  },
+  {
+    slug: "tokyo-ghoul-jail",
+    titleZh: "东京喰种：JAIL",
+    titleEn: "Tokyo Ghoul: JAIL",
+    series: "东京喰种",
+    year: 2015,
+    console: "PlayStation Vita",
+    category: "rpg",
+    icon: WandSparkles,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "2015 年万代南梦宫在 PS Vita 上推出的视觉小说与卡牌 RPG《东京喰种：JAIL》的非官方原生重编译移植，覆盖 Windows、macOS（Apple Silicon）、Android ARM64 和实验性 Linux，支持 Classic/HD 渲染预设与可选 4 倍高清纹理包。游戏文本为日文，需自备日版游戏与固件。",
+    projectIds: ["tokyo-ghoul-jail-jail-recomp"],
+  },
+  {
+    slug: "spyhunter",
+    titleZh: "间谍猎手（SpyHunter）",
+    titleEn: "SpyHunter",
+    series: "Spy Hunter",
+    year: 2002,
+    console: "Xbox",
+    category: "action",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "2002 年 3 月登陆初代 Xbox 的载具动作射击游戏《SpyHunter》（间谍猎手，北美 2002 年 3 月 12 日发售）的 Windows 与 Linux 原生静态重编译移植，由你自己的美版光盘在本机重编译生成，支持光盘内附带的 1983 年原版街机小游戏、16:9 宽屏、三种渲染后端与双人分屏。",
+    projectIds: ["spyhunter-spyhunter-recompiled"],
+  },
+  {
+    slug: "vangers",
+    titleZh: "Vangers",
+    titleEn: "Vangers",
+    series: "Vangers",
+    year: 1998,
+    console: "Windows / Mac",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "K-D Lab 于 1998 年推出的机械战车（Mechous）驾驶、载具战斗与角色扮演混合游戏《Vangers》。这里收录两个独立的开源实现：官方 GPLv3 原版引擎 KranX/Vangers，以及用 Rust/wgpu 重写的现代渲染与物理实验引擎 vange-rs。",
+    projectIds: ["vangers-vangers", "vangers-vange-rs"],
   },
 ];
 
@@ -27868,7 +27956,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "主机版静态重编译，完整鼠标操作与关卡保留。",
-    projectIds: ["plants-vs-zombies", "plants-vs-zombies-wszqkzqk", "plants-vs-zombies-mewnojs", "plants-vs-zombies-kasugaayumu67", "plants-vs-zombies-nullptr97j", "plants-vs-zombies-pvz-ps2-wii"],
+    projectIds: ["plants-vs-zombies", "plants-vs-zombies-wszqkzqk", "plants-vs-zombies-mewnojs", "plants-vs-zombies-kasugaayumu67", "plants-vs-zombies-nullptr97j", "plants-vs-zombies-pvz-ps2-wii", "plants-vs-zombies-re-plants-vs-zombies"],
   },
   {
     slug: "mario-party-6",
@@ -47057,7 +47145,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Raven Software 于 2003 年推出的第一/第三人称射击游戏，玩家扮演绝地学徒 Jaden Korr 使用光剑与原力。OpenJK 维护多平台跨平台引擎与原版兼容。",
-    projectIds: ["star-wars-jedi-knight-jedi-academy-openjk"],
+    projectIds: ["star-wars-jedi-knight-jedi-academy-openjk", "star-wars-jedi-knight-jedi-a-openjk-shin"],
   },
   {
     slug: "quake-iii-arena",
@@ -47429,6 +47517,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart100,
 
   ...gameDefinitionsPart101,
+
+  ...gameDefinitionsPart102,
 ];
 
 export const games: Game[] = gameDefinitions

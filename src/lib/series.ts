@@ -9846,6 +9846,17 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Slave Zero",
     description: "Infogrames 1999 年推出的 60 英尺巨型机甲动作射击游戏《Slave Zero》（登陆 Windows 与 Dreamcast 平台）的开源引擎重实现与原生移植项目。",
   },
+
+  {
+    slug: "tokyo-ghoul",
+    name: "东京喰种",
+    description: "万代南梦宫根据石田翠漫画《东京喰种》改编的 PS Vita 游戏（含视觉小说与卡牌 RPG 作品 JAIL）相关原生移植与重实现项目汇总。",
+  },
+  {
+    slug: "vangers",
+    name: "Vangers",
+    description: "K-D Lab 于 1998 年推出的机械战车驾驶、载具战斗与角色扮演混合游戏 Vangers（Вангеры）的开源引擎与重实现项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
