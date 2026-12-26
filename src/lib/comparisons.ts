@@ -7337,4 +7337,15 @@ export const projectNotes: Record<string, string> = {
   "yu-gi-oh-gx-tag-force-tagforce-decomp": "PSP 游戏王卡片力量 1 美版反编译与 Linux 原生移植：99.0% 代码匹配，支持 PPSSPP 贴图 Mod，GPL-3.0。",
   "kingdom-hearts-chain-of-memo-kh-com-recomp": "GBA 王国之心记忆之链欧版基于 gbarecomp 的 ARM/Thumb 静态重编译：自带 BIOS 重编译与 HLE/LLE 切换，SRAM 存档可运行，PolyForm 非商业许可。",
   "despiria-despiria-decomp": "DC 日版 deSPIRIA 反编译：1,289/1,372 游戏函数由 C 链接匹配（96.66%），Hitachi SHC 5.1 构建，仅限原版日盘。",
+
+  "harvest-moon-back-to-nature-backtonature-decompiled": "PS1 回归自然美版 SLUS-01115 反编译：主 EXE 与 A_FILE.BIN 内 13 个代码覆盖层均逐字节等于零售，Docker 隔离 PSY-Q 4.6 构建。",
+  "sly-2-sly2-decomp": "PS2 狡狐大冒险 2 逐字节反编译：NTSC-U 代码匹配 94.30%（6,402/6,498 函数）、数据 99.00%，同份 C 验证欧版 v2.01，GPL-3.0-or-later。",
+  "super-smash-bros-melee-desktop-melee": "Melee 桌面悬浮移植 Beta 0.1.3：基于反编译 C 与 melee-pc/aurora，角色站在 Dock/任务栏和窗顶上对打，自带三平台原生包，需美版 1.02。",
+  "luigis-mansion-luigis-mansion-recompiled": "路易吉洋馆重编译盲人无障碍 fork：Prism 语音与盲文、Scanner 盲杖扫描、3D 声像与 DualSense 触觉导引，有全盲玩家独立打通第一区域。",
+  "jazz-jackrabbit-2-jj2-recomp": "爵士兔 2 静态重编译流水线：基于 pcrecomp 与 SDL2 Windows 98 层把原版程序提升为 C 再编原生包，支持逐帧与声音逐字节对拍，MIT。",
+  "ape-escape-ape-escape-decomp": "PS1 捉猴啦欧版 SCES-01564 反编译：5 个程序 5,214 函数全数交代（4,133 游戏 C），镜像逐字节一致，附 .sbi 说明与 GDB 源码调试。",
+  "animal-crossing-new-horizons-animal-crossing-new-horizo": "动森 Switch 版 PC 运行时与启动器 v1.0.0：NVN 转 Vulkan 1.3、FSR 3.1 帧生成与 DLAA，零游戏代码，需自备预处理 acnh_game.dll 目录，MIT。",
+  "vagrant-story-psx-vagrant-story": "PS1 放浪冒险谭 PC 移植（psxport）：真宽屏、8 倍 3D 与插值帧、F5 快存，有 Win/Linux/macOS 包；仅认美版 SLUS_010.40，尚待全程通关验证。",
+  "tales-of-symphonia-tales-of-symphonia-recomp": "GC 仙乐传说重编译至 ARM64 Linux 掌机研究（Gekko Recomp + Starlet）：纯源码 GPL-3.0，需自备美版 GQSEAF 双碟 ISO，公开基线未实机验证。",
+  "xenogears-xenogears-pc": "Rust 编写的异度装甲单文件原生玩家：软件主机模型上跑结构化反编译与追踪重编块，前 36,100 帧对齐 C# 参考版，需 2352 扇区 bin 提取。",
 };

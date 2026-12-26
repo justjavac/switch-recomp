@@ -5718,7 +5718,7 @@ const gameDefinitionsPart59: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "爵士兔 2（Jazz Jackrabbit 2）于 1998 年推出，原作平台为 Windows / Mac。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["jazz-jackrabbit-2-jazz2"],
+    projectIds: ["jazz-jackrabbit-2-jazz2", "jazz-jackrabbit-2-jj2-recomp"],
   },
   {
     slug: "prince-of-persia-2008",
@@ -15942,7 +15942,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#123326] via-[#0a1a13] to-[#050807]",
     blurb: "GameCube 首发护航作：路易吉用吸尘器「波莉」在洋馆里捉鬼，靠手电筒与机关解开房间谜题。",
-    projectIds: ["luigis-mansion-recompiled", "lm-recomp-gcn", "lm-ios", "luigis-mansion-sp00nznet", "luigis-mansion-producdevity", "luigis-mansion-msbunnana", "luigis-mansion-lmcoop"],
+    projectIds: ["luigis-mansion-recompiled", "lm-recomp-gcn", "lm-ios", "luigis-mansion-sp00nznet", "luigis-mansion-producdevity", "luigis-mansion-msbunnana", "luigis-mansion-lmcoop", "luigis-mansion-luigis-mansion-recompiled"],
   },
   {
     slug: "eternal-darkness",
@@ -17255,7 +17255,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Banana,
     cover: "from-[#3a2c0e] via-[#1d1606] to-[#080704]",
     blurb: "PS1 首批双摇杆操作游戏，用网兜捕捉四处逃窜的猴子。",
-    projectIds: ["ape-escape-recomp", "ape-escape-alexbeavs-ps1-ports", "ape-escape-nvd123-yt", "ape-escape-fermatarest", "ape-escape-nvd123-yt-2"],
+    projectIds: ["ape-escape-recomp", "ape-escape-alexbeavs-ps1-ports", "ape-escape-nvd123-yt", "ape-escape-fermatarest", "ape-escape-nvd123-yt-2", "ape-escape-ape-escape-decomp"],
   },
   {
     slug: "tomba",
@@ -17372,7 +17372,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#241a12] via-[#130d09] to-[#070504]",
     blurb: "松野泰己执导的暗黑动作 RPG，以武器合成与部位破坏系统闻名。",
-    projectIds: ["vagrant-story-recomp", "vagrant-story-noprompt", "vagrant-story-mobius", "vagrant-story-aligothenburg", "vagrant-story-jeschete", "vagrant-story-jv-1054", "vagrant-story-vagrant-story-reimagined", "vagrant-story-rood-reverse"],
+    projectIds: ["vagrant-story-recomp", "vagrant-story-noprompt", "vagrant-story-mobius", "vagrant-story-aligothenburg", "vagrant-story-jeschete", "vagrant-story-jv-1054", "vagrant-story-vagrant-story-reimagined", "vagrant-story-rood-reverse", "vagrant-story-psx-vagrant-story"],
   },
   {
     slug: "final-fantasy-tactics",
@@ -18308,7 +18308,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#2a1230] via-[#15091a] to-[#07050a]",
     blurb: "GameCube 首发作，以高速攻防、取消技术与 26 名斗士成为系列竞技化的起点。",
-    projectIds: ["melee-unlocked", "melee-pc", "melee-yampp", "super-smash-bros-melee-mstan", "super-smash-bros-melee-jajdp", "super-smash-bros-melee-nikhilunni", "super-smash-bros-melee-luizfe181", "super-smash-bros-melee-x9x9x9x9x9", "super-smash-bros-melee-meleepad"],
+    projectIds: ["melee-unlocked", "melee-pc", "melee-yampp", "super-smash-bros-melee-mstan", "super-smash-bros-melee-jajdp", "super-smash-bros-melee-nikhilunni", "super-smash-bros-melee-luizfe181", "super-smash-bros-melee-x9x9x9x9x9", "super-smash-bros-melee-meleepad", "super-smash-bros-melee-desktop-melee"],
   },
   {
     slug: "diddy-kong-racing",
@@ -21597,7 +21597,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#0a1a1a] via-[#050d0d] to-[#020505]",
     blurb: "无人岛移居计划，DIY 制作、岛屿改造与季节活动构成长期日常。",
-    projectIds: ["project-dodo", "animal-crossing-new-horizons-projecthorizons", "animal-crossing-new-horizons-gamma12138", "animal-crossing-new-horizons-969981", "animal-crossing-new-horizons-lunarix-1", "animal-crossing-new-horizons-ryriem"],
+    projectIds: ["project-dodo", "animal-crossing-new-horizons-projecthorizons", "animal-crossing-new-horizons-gamma12138", "animal-crossing-new-horizons-969981", "animal-crossing-new-horizons-lunarix-1", "animal-crossing-new-horizons-ryriem", "animal-crossing-new-horizons-animal-crossing-new-horizo"],
   },
   {
     slug: "super-mario-strikers",
@@ -22403,7 +22403,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "PS1 名作重编译，原生分辨率提升。",
-    projectIds: ["xenogears", "xenogears-pc", "xenogears-decomp", "xenogears-yaz0r", "xenogears-blizz127", "xenogears-weltall-port", "xenogears-xenogears-ex-machina"],
+    projectIds: ["xenogears", "xenogears-pc", "xenogears-decomp", "xenogears-yaz0r", "xenogears-blizz127", "xenogears-weltall-port", "xenogears-xenogears-ex-machina", "xenogears-xenogears-pc"],
   },
   {
     slug: "goldeneye-007-reloaded",
@@ -26329,7 +26329,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS2 版重编译，多角色潜行关卡保留。",
-    projectIds: ["sly-2", "sly-2-fridinator1", "sly-2-tanihad"],
+    projectIds: ["sly-2", "sly-2-fridinator1", "sly-2-tanihad", "sly-2-sly2-decomp"],
   },
   {
     slug: "heart-of-darkness",
@@ -30294,7 +30294,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#2f1a1a] via-[#180d0d] to-[#080505]",
     blurb: "系列口碑巅峰：种田、养畜、恋爱与节日，一年四季的慢生活。",
-    projectIds: ["harvest-moon-back-to-nature", "harvest-moon-back-to-nature-ghazifardhan", "harvest-moon-back-to-nature-alexbeavs-ps1-ports", "harvest-moon-back-to-nature-shereneeeee", "harvest-moon-back-to-nature-ramarivansyah", "harvest-moon-back-to-nature-hmbtn-refarmed", "harvest-moon-back-to-nature-harvest-moon-back-to-natur", "harvest-moon-back-to-nature-harvest-moon-btn-psx-recom"],
+    projectIds: ["harvest-moon-back-to-nature", "harvest-moon-back-to-nature-ghazifardhan", "harvest-moon-back-to-nature-alexbeavs-ps1-ports", "harvest-moon-back-to-nature-shereneeeee", "harvest-moon-back-to-nature-ramarivansyah", "harvest-moon-back-to-nature-hmbtn-refarmed", "harvest-moon-back-to-nature-harvest-moon-back-to-natur", "harvest-moon-back-to-nature-harvest-moon-btn-psx-recom", "harvest-moon-back-to-nature-backtonature-decompiled"],
   },
   {
     slug: "db-raging-blast-2",
@@ -30905,7 +30905,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "传说系列走向全球的一作：双世界设定与实时连携战斗。 本条目新增同时发布 Windows 与 Android 安装包的重编译实现 Competing Worlds，附带宽屏与大地图高帧率选项。",
-    projectIds: ["tales-of-symphonia", "tales-of-symphonia-competingworlds"],
+    projectIds: ["tales-of-symphonia", "tales-of-symphonia-competingworlds", "tales-of-symphonia-tales-of-symphonia-recomp"],
   },
   {
     slug: "shrek-extra-large",
