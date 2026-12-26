@@ -48,12 +48,23 @@ import {
 import { cn } from "@/lib/utils";
 
 type GameBrowserProps = {
-  stats: Record<string, GameStats>;
+  initialStats: Record<string, GameStats>;
   initialItems: CardGame[];
   totalCount: number;
 };
 
 type IndexedGame = { game: CardGame; haystack: string };
+
+type BrowserFullData = {
+  indexed: IndexedGame[];
+  stats: Record<string, GameStats>;
+};
+
+const DEFAULT_GAME_STATS: GameStats = {
+  playable: 0,
+  updatedAt: null,
+  updatedDate: null,
+};
 
 const consoleCoverage = browserFilterSummary.consoleCounts;
 const platformCoverage = platforms.map((entry) => ({
@@ -201,7 +212,7 @@ export function GameBrowser(props: GameBrowserProps) {
 }
 
 function GameBrowserInner({
-  stats,
+  initialStats,
   initialItems,
   totalCount,
   initialFilters,
@@ -220,7 +231,7 @@ function GameBrowserInner({
     key: toFilterKey(initialFilters),
     page: initialFilters.page,
   });
-  const [indexed, setIndexed] = useState<IndexedGame[] | null>(null);
+  const [browserData, setBrowserData] = useState<BrowserFullData | null>(null);
   const [showAllConsoles, setShowAllConsoles] = useState(false);
   const deferredQuery = useDeferredValue(query);
   const searchRef = useRef<HTMLInputElement>(null);
@@ -228,9 +239,17 @@ function GameBrowserInner({
 
   useEffect(() => {
     let cancelled = false;
-    import("@/lib/client-browser-data")
-      .then((mod) => {
-        if (!cancelled) setIndexed(mod.indexedGames);
+    Promise.all([
+      import("@/lib/client-browser-data"),
+      import("@/lib/game-stats"),
+    ])
+      .then(([dataMod, statsMod]) => {
+        if (!cancelled) {
+          setBrowserData({
+            indexed: dataMod.indexedGames,
+            stats: statsMod.gameStats,
+          });
+        }
       })
       .catch(() => {});
     return () => {
@@ -261,7 +280,8 @@ function GameBrowserInner({
   }, []);
 
   const results = useMemo(() => {
-    if (!indexed) return initialItems;
+    if (!browserData) return initialItems;
+    const { indexed, stats } = browserData;
     const terms = deferredQuery
       .trim()
       .toLowerCase()
@@ -334,8 +354,7 @@ function GameBrowserInner({
     playableOnly,
     quick,
     sort,
-    stats,
-    indexed,
+    browserData,
     initialItems,
   ]);
 
@@ -348,13 +367,13 @@ function GameBrowserInner({
     playableOnly ? "playable" : "all",
     sort,
   ].join("|");
-  const effectiveCount = indexed ? results.length : totalCount;
+  const effectiveCount = browserData ? results.length : totalCount;
   const totalPages = Math.max(1, Math.ceil(effectiveCount / PAGE_SIZE));
   const currentPage =
-    indexed && pagination.key === filterKey
+    browserData && pagination.key === filterKey
       ? Math.min(Math.max(1, pagination.page), totalPages)
       : 1;
-  const pageResults = indexed
+  const pageResults = browserData
     ? results.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE)
     : initialItems;
   const filtersActive =
@@ -367,8 +386,9 @@ function GameBrowserInner({
     quick !== "all";
   const sortLabel =
     sortOptions.find((option) => option.id === sort)?.label ?? "热度";
-  const playableGameCount = indexed
-    ? results.filter((game) => (stats[game.slug]?.playable ?? 0) > 0).length
+  const playableGameCount = browserData
+    ? results.filter((game) => (browserData.stats[game.slug]?.playable ?? 0) > 0)
+        .length
     : browserFilterSummary.playableGameCount;
   const visibleConsoles = showAllConsoles
     ? consoleCoverage
@@ -918,7 +938,15 @@ function GameBrowserInner({
             <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {pageResults.map((game, index) => (
                 <Fragment key={game.slug}>
-                  <GameCard game={game} stats={stats[game.slug]} index={index} />
+                  <GameCard
+                    game={game}
+                    stats={
+                      browserData?.stats[game.slug] ??
+                      initialStats[game.slug] ??
+                      DEFAULT_GAME_STATS
+                    }
+                    index={index}
+                  />
                   {currentPage === 1 && index === 5 && adSlots.homeInFeed ? (
                     <div className="sm:col-span-2 lg:col-span-3 xl:col-span-4">
                       <AdSlot

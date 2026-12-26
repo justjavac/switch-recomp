@@ -32,6 +32,13 @@ export const metadata: Metadata = {
   },
 };
 
+const initialGameStats = Object.fromEntries(
+  gamesFirstPage.flatMap((game) => {
+    const stats = gameStats[game.slug];
+    return stats ? ([[game.slug, stats]] as const) : [];
+  }),
+);
+
 export default function GamesPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 pt-6 pb-14 sm:px-6">
@@ -65,7 +72,7 @@ export default function GamesPage() {
 
       <div className="mt-7">
         <GameBrowser
-          stats={gameStats}
+          initialStats={initialGameStats}
           initialItems={gamesFirstPage}
           totalCount={gameCount}
         />

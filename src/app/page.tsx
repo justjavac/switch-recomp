@@ -18,7 +18,7 @@ const {
   newGames,
   newGameStats,
   topSeries,
-  indexableGames,
+  indexableGamesTop50,
 } = homeSummary;
 
 const pageDescription = `${siteConfig.description} 当前收录 ${gameCount} 款游戏与 ${projectCount} 个公开社区项目。`;
@@ -96,7 +96,7 @@ export default function Home() {
     sameAs: [siteConfig.repository],
   };
 
-  const listItems = indexableGames.slice(0, 50);
+  const listItems = indexableGamesTop50;
   const listLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",

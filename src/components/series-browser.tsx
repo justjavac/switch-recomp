@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "@/components/app-link";
 import { ArrowUpRight, ChevronLeft, ChevronRight, Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
@@ -42,22 +42,44 @@ function getPageItems(current: number, total: number): (number | "gap")[] {
   return items;
 }
 
-export function SeriesBrowser({ items }: { items: SeriesCardItem[] }) {
+export function SeriesBrowser({
+  initialItems,
+  totalCount,
+}: {
+  initialItems: SeriesCardItem[];
+  totalCount: number;
+}) {
+  const [allItems, setAllItems] = useState<SeriesCardItem[] | null>(null);
   const [query, setQuery] = useState("");
   const [platform, setPlatform] = useState<"all" | PlatformId>("all");
   const [sort, setSort] = useState<SortMode>("stars");
   const [page, setPage] = useState(1);
 
+  useEffect(() => {
+    let cancelled = false;
+    import("@/lib/generated/series-items.json")
+      .then((mod) => {
+        if (!cancelled) {
+          setAllItems(mod.default as unknown as SeriesCardItem[]);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
   const indexed = useMemo(
     () =>
-      items.map((item) => ({
+      (allItems ?? []).map((item) => ({
         item,
         haystack: `${item.name} ${item.slug} ${item.description}`.toLowerCase(),
       })),
-    [items],
+    [allItems],
   );
 
   const filtered = useMemo(() => {
+    if (!allItems) return [];
     const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
     return indexed
       .filter(({ item, haystack }) => {
@@ -70,14 +92,39 @@ export function SeriesBrowser({ items }: { items: SeriesCardItem[] }) {
         if (sort === "playable") return b.playableCount - a.playableCount || b.stars - a.stars;
         return b.stars - a.stars;
       });
-  }, [indexed, query, platform, sort]);
+  }, [allItems, indexed, query, platform, sort]);
 
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const previewItems = useMemo(() => {
+    if (allItems) return [];
+    const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    return initialItems
+      .filter(
+        (item) =>
+          (platform === "all" || item.platforms.includes(platform)) &&
+          terms.every((term) =>
+            `${item.name} ${item.slug} ${item.description}`
+              .toLowerCase()
+              .includes(term),
+          ),
+      )
+      .sort((a, b) => {
+        if (sort === "games") return b.gameCount - a.gameCount || b.stars - a.stars;
+        if (sort === "playable") return b.playableCount - a.playableCount || b.stars - a.stars;
+        return b.stars - a.stars;
+      });
+  }, [allItems, initialItems, query, platform, sort]);
+
+  const filteredCount = allItems ? filtered.length : totalCount;
+  const totalPages = Math.max(1, Math.ceil(filteredCount / PAGE_SIZE));
   const currentPage = Math.min(page, totalPages);
-  const pageItems = filtered.slice(
-    (currentPage - 1) * PAGE_SIZE,
-    currentPage * PAGE_SIZE,
-  );
+  const pageItems = allItems
+    ? filtered.slice(
+        (currentPage - 1) * PAGE_SIZE,
+        currentPage * PAGE_SIZE,
+      )
+    : currentPage === 1
+      ? previewItems
+      : [];
 
   return (
     <div className="mt-8">
@@ -152,7 +199,7 @@ export function SeriesBrowser({ items }: { items: SeriesCardItem[] }) {
           </button>
         ))}
         <span className="ml-auto text-[12px] text-muted-foreground tabular-nums">
-          共 {filtered.length} 个系列
+          共 {filteredCount} 个系列
         </span>
       </div>
 

@@ -180,6 +180,18 @@ const browserFilters = (() => {
 })();
 writeFileSync(join(outDir, "browser-filters.json"), JSON.stringify(browserFilters));
 
+const seriesCardItems = seriesList.map((series) => ({
+  slug: series.slug,
+  name: series.name,
+  description: series.description,
+  gameCount: series.games.length,
+  projectCount: series.projects.length,
+  stars: series.stars,
+  platforms: series.platforms,
+  playableCount: series.playableCount,
+}));
+writeFileSync(join(outDir, "series-items.json"), JSON.stringify(seriesCardItems));
+
 const pageSummaries = {
   home: {
     gameCount: games.length,
@@ -229,7 +241,7 @@ const pageSummaries = {
         leadImage: series.games[0]?.image,
         leadCover: series.games[0]?.cover,
       })),
-    indexableGames: games.filter(isGameIndexable).map((game) => ({
+    indexableGamesTop50: games.filter(isGameIndexable).slice(0, 50).map((game) => ({
       slug: game.slug,
       titleZh: game.titleZh,
     })),
@@ -243,16 +255,9 @@ const pageSummaries = {
       slug: series.slug,
       name: series.name,
     })),
-    items: seriesList.map((series) => ({
-      slug: series.slug,
-      name: series.name,
-      description: series.description,
-      gameCount: series.games.length,
-      projectCount: series.projects.length,
-      stars: series.stars,
-      platforms: series.platforms,
-      playableCount: series.playableCount,
-    })),
+    firstPageItems: [...seriesCardItems]
+      .sort((a, b) => b.stars - a.stars)
+      .slice(0, 36),
   },
   platformsIndex: {
     playableCount: projects.filter((project) => project.status === "playable").length,

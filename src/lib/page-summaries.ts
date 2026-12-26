@@ -19,7 +19,7 @@ type HomeSummary = {
   newGames: CardGame[];
   newGameStats: Record<string, GameStats>;
   topSeries: TopSeriesItem[];
-  indexableGames: { slug: string; titleZh: string }[];
+  indexableGamesTop50: { slug: string; titleZh: string }[];
 };
 
 type SeriesSummary = {
@@ -28,7 +28,7 @@ type SeriesSummary = {
   totalProjects: number;
   totalPlayable: number;
   indexableSeries: { slug: string; name: string }[];
-  items: SeriesCardItem[];
+  firstPageItems: SeriesCardItem[];
 };
 
 type PlatformsIndexSummary = {

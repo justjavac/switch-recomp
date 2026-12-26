@@ -32,7 +32,7 @@ export default function SeriesIndexPage() {
     totalProjects,
     totalPlayable,
     indexableSeries,
-    items,
+    firstPageItems,
   } = seriesSummary;
 
   const listLd = {
@@ -110,7 +110,7 @@ export default function SeriesIndexPage() {
         </div>
       </div>
 
-      <SeriesBrowser items={items} />
+      <SeriesBrowser initialItems={firstPageItems} totalCount={seriesCount} />
 
       <div className="mt-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border bg-card px-5 py-4">
         <p className="text-[12.5px] leading-6 text-muted-foreground">
