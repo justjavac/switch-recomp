@@ -7412,4 +7412,17 @@ export const projectNotes: Record<string, string> = {
   "galaxy-angel-ii-galaxy-angel-ii-decompilat": "银河天使 II 三部曲渐进源码替换：98.33% 函数已合并，锁步与腐坏对照验证，须配开发分支，GPL-3.0。",
   "widget-workshop-widget-workshop-decomp": "Widget Workshop Win95 匹配反编译：Borland C++ 4.52 与 TLINK32 考证，复现主线 17.67% 字节，Apache-2.0。",
   "tomba-2-tomba2-decomp": "PS1 Tomba! 2 美版 MIT splat 配置、符号地图与笔记：三内存槽装载链清晰（命名 12.9%，C 尚 0%），供 psx-tomba 使用。",
+
+  "mad-tv-mad-tv-upscaled": "1991 年 Mad TV（英德 DOS 六文件版）原生运行：Mac Apple Silicon 与 Win10/11 原生跑原版指令并本机 Real-ESRGAN 6 倍放大，GPL-3.0 附安装包。",
+  "frogger-1997-frogger-psx": "1997 PS1 Frogger 9 月开发备份经反编译字节匹配零售 Build 71，Win/Ubuntu 构建 PS1 程序；源自备份非标准开源，权利归属未明。",
+  "simcity-4-simcity4-decomp": "SimCity 4 v1.1.641 逐字节反编译：VC .NET 2003、Intel C++ 6.0 与 VC6 三套工具链在 Docker Windows 容器构建，游戏代码集成 65.03%。",
+  "penumbra-overture-penumbraoverture": "Frictional Games 官方释出的 2007 游戏源码（GPL-3.0）：游戏层 C++ 与 VS2003/Xcode/CMake 工程，需同级 HPL1Engine 等依赖构建。",
+  "pokemon-soulsilver-pokeheartgold": "pret 心金与魂银 WIP 反汇编：make soulsilver 构建魂银美版并核对 SHA-1（C 与大量汇编混合），改函数大小有崩溃风险。",
+  "pokemon-ruby-sapphire-pokeruby": "pret 红宝石与蓝宝石源码工程：agbcc 构建英 v1.0/1.1/1.2 与德文初版，支持 devkitARM modern 构建与可编辑 PNG/MIDI/WAV 资产。",
+  "pokemon-pinball-pokepinball": "pret 宝可梦弹珠台（GBC）反汇编：用 RGBDS 1.0.3 汇编 .asm 源码与数据重建 pokepinball.gbc，make compare 验证零售 SHA-1。",
+  "golden-sun-alchemy": "Alchemy 黄金太阳与失落时代净室源码重建：LLM 辅助推导 C 为主，六语种共 12 零售版 SHA-1 全匹配（约 2% 汇编），未附 LICENSE。",
+  "metal-gear-solid-integral-mgs-reversing": "FoxdieTeam 工程：Integral 主程序三个 EXE 均 100% 反编译，主盘 92 覆盖层完成 84 个，PsyQ 4.3/4.4 构建并联动 PCSX-Redux。",
+  "fallout-3-f3-decomp": "Fallout 3 PC 1.7.0.3 反编译（VC++ 2005 SP1）：范围内 63,681/63,682 函数字节一致，其中 17,041 个过严格规则，CC0 仅源码。",
+  "pokemon-mystery-dungeon-expl-pmd-sky": "pret 空之探险队反编译：MWCC 2.0/sp2p2 与 NitroSDK 构建美欧日 NDS ROM 并核 SHA-1，含 main/sub/filesystem 与非匹配目标。",
+  "spirit-tracks-st": "zeldaret 手工反编译《Spirit Tracks》：支持 eur（默认）/jp/usa/eur1 四版本，dsd 工具链构建 NDS ROM，代码约 14.74%，CC0。",
 };

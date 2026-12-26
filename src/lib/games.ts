@@ -9687,7 +9687,7 @@ const gameDefinitionsPart69: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1997 年版《Frogger》（Millennium Interactive 开发，登陆 PlayStation 与 Windows PC）是经典街机青蛙过河的 3D 化重制：在保留六跳关卡目标的同时扩展为多区域立体地图闯关，包含多层道路、河流、机关与限时挑战。本条目收录面向 PS1 与 PC 光盘数据的原生 PC 移植项目。",
-    projectIds: ["frogger-1997-frogger-1997-recomp"],
+    projectIds: ["frogger-1997-frogger-1997-recomp", "frogger-1997-frogger-psx"],
   },
   {
     slug: "space-hulk-vengeance-of-the-blood-angels",
@@ -11057,7 +11057,7 @@ const gameDefinitionsPart75: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Game Boy Color 经典弹珠游戏《宝可梦弹珠台》（1999）的静态重编译启动器构建版，Release 只发本机启动器，由你自己 ROM 在本机生成并编译游戏。",
-    projectIds: ["pokemon-pinball-pokemonpinballrecompiled"],
+    projectIds: ["pokemon-pinball-pokemonpinballrecompiled", "pokemon-pinball-pokepinball"],
   },
   {
     slug: "jade-cocoon-2",
@@ -13949,7 +13949,7 @@ const gameDefinitionsPart103: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Frictional Games 2007 年第一人称生存恐怖游戏《Penumbra: Overture》的 64 位跨平台现代化引擎移植，基于官方开源 HPL1 源码，去掉闭源 Newton 物理与 Cg 着色器依赖，支持 Windows、macOS、Linux 与 Android 四平台原生运行。",
-    projectIds: ["penumbra-overture-nakedpenumbra"],
+    projectIds: ["penumbra-overture-nakedpenumbra", "penumbra-overture-penumbraoverture"],
   },
   {
     slug: "aliens-versus-predator",
@@ -18451,7 +18451,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#12352a] via-[#0a1a14] to-[#050807]",
     blurb: "以蒸汽火车与触屏操作为核心的 DS 作品，林克与塞尔达之灵一同穿越新海拉鲁。",
-    projectIds: ["spirit-tracks-recomp", "spirit-tracks-linkfarore"],
+    projectIds: ["spirit-tracks-recomp", "spirit-tracks-linkfarore", "spirit-tracks-st"],
   },
   {
     slug: "pokemon-soulsilver",
@@ -18464,7 +18464,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#2a2410] via-[#151208] to-[#070604]",
     blurb: "城都地区的经典重制，加入计步器与跟随宝可梦，洛奇亚与凤王的双版本叙事。",
-    projectIds: ["ssrecomp"],
+    projectIds: ["ssrecomp", "pokemon-soulsilver-pokeheartgold"],
   },
   {
     slug: "mother-3",
@@ -19439,7 +19439,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#10222a] via-[#08131a] to-[#05080a]",
     blurb: "《时之探险队 / 暗之探险队》的加强版，追加特别篇章与新迷宫，以宝可梦视角展开剧情。",
-    projectIds: ["pmd-sky-recomp", "pokemon-mystery-dungeon-expl-skypc"],
+    projectIds: ["pmd-sky-recomp", "pokemon-mystery-dungeon-expl-skypc", "pokemon-mystery-dungeon-expl-pmd-sky"],
   },
   {
     slug: "darkwatch",
@@ -23586,7 +23586,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "GBA 三代正统作重编译，支持联机交换。",
-    projectIds: ["pokemon-ruby-sapphire"],
+    projectIds: ["pokemon-ruby-sapphire", "pokemon-ruby-sapphire-pokeruby"],
   },
   {
     slug: "tony-hawks-proving-ground",
@@ -31009,7 +31009,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "潜行游戏的转折点：影子摩西岛事件、心理螳螂与无数叙事奇招。",
-    projectIds: ["metal-gear-solid-integral", "metal-gear-solid-integral-cheeserlpc"],
+    projectIds: ["metal-gear-solid-integral", "metal-gear-solid-integral-cheeserlpc", "metal-gear-solid-integral-mgs-reversing"],
   },
   {
     slug: "capcom-vs-snk-2",
@@ -32491,7 +32491,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "经营电视台的另类模拟：节目编排、广告竞标与收视率大战。",
-    projectIds: ["mad-tv"],
+    projectIds: ["mad-tv", "mad-tv-mad-tv-upscaled"],
   },
   {
     slug: "prehistorik-2",
@@ -35052,7 +35052,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "模拟城市 4：区域规划、交通与市民诉求的深度模拟。",
-    projectIds: ["simcity-4"],
+    projectIds: ["simcity-4", "simcity-4-simcity4-decomp"],
   },
   {
     slug: "grand-theft-auto",
@@ -35780,7 +35780,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "黄金太阳：炼金术与精灵召唤的 GBA RPG 名作。",
-    projectIds: ["golden-sun", "golden-sun-wootbeer", "golden-sun-spacekillerz"],
+    projectIds: ["golden-sun", "golden-sun-wootbeer", "golden-sun-spacekillerz", "golden-sun-alchemy"],
   },
   {
     slug: "micro-maniacs",
@@ -47090,7 +47090,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2008 年发售，收录平台上的原生移植与重编译项目。",
-    projectIds: ["fallout-3-didge316", "fallout-3-fallout3ios"],
+    projectIds: ["fallout-3-didge316", "fallout-3-fallout3ios", "fallout-3-f3-decomp"],
   },
   {
     slug: "assassins-creed-iii",
