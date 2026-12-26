@@ -9857,6 +9857,22 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Vangers",
     description: "K-D Lab 于 1998 年推出的机械战车驾驶、载具战斗与角色扮演混合游戏 Vangers（Вангеры）的开源引擎与重实现项目汇总。",
   },
+
+  {
+    slug: "celeste",
+    name: "蔚蓝",
+    description: "Maddy Makes Games 于 2018 年推出的像素精准平台跳跃游戏 Celeste（蔚蓝）及其社区移植与重实现项目汇总。",
+  },
+  {
+    slug: "penumbra",
+    name: "Penumbra",
+    description: "Frictional Games 基于自研开源 HPL1 引擎推出的第一人称恐怖冒险系列（含首作 Penumbra: Overture）相关原生移植与重实现项目汇总。",
+  },
+  {
+    slug: "rain-world",
+    name: "雨世界",
+    description: "Videocult 开发、Akupara Games 等发行的生态系统生存平台游戏 Rain World（雨世界）及其原生移植与模组项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

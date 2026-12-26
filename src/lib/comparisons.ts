@@ -7195,4 +7195,8 @@ export const projectNotes: Record<string, string> = {
   "disgaea-3-disgaea3-absence-of-detent": "基于 Project Nativ 重编译 PSV 版 PCSB00098 1.01，Windows 实测、60 fps 与 21:9 宽屏；Android 仅在一台 Odin 2 Portal 实测属实验性",
   "guitar-hero-rocks-the-80s-prj-gd-engine": "净室重实现非静态重编译，经 Guitar Dream Universal Launcher 读取 PS2 版 SLUS_215.86 ISO；完成度自报 93%，鼓与人声未做、贝斯部分完成",
   "plants-vs-zombies-re-plants-vs-zombies": "将 DirectDraw/D3D7 换成 SDL2+OpenGL 并支持 WebP/Opus/zstd；Win/Linux 标 Works，首次启动有全屏拉伸小问题",
+
+  "daggerfall-daggerpad": "Daggerfall Unity 的 iPad 原生 Metal 重构版，IL2CPP 不支持 C# 代码 Mod；已测建角色与 tutorial 地牢存档，无键盘时文本输入未完善",
+  "sonic-r-sonic-r": "针对 1998 PC 版 SONICR.EXE 反编译重建的跨平台 C 引擎，单人行为与原程序高度一致，支持 4 手柄分屏与跨 Dreamcast 联机；Win 有静态包",
+  "command-conquer-red-alert-ratouch": "Vanilla Conquer 引擎 iPad 公开 alpha，免重编直接侧载未签名 IPA 导入 Steam 2229840 数据；证据以盟军战役与模拟器测试为主",
 };
