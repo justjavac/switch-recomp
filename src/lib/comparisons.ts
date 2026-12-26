@@ -7373,4 +7373,17 @@ export const projectNotes: Record<string, string> = {
   "silent-hill-silent-hill-rust-remaster": "PS1 寂静岭 SLUS-00707 v1.1 的 Rust 原生重制：规则译自社区反编译，自研 Metal/wgpu 引擎与光盘转换器，GPL-3.0。",
   "octopath-traveler-2-solistia-android": "Switch 八方旅人 II v1.0.0 安卓 ARM64 NCE 运行时：原 AArch64 码直跑，NVN 转 Vulkan，多 GPU 调校，MIT，需 prod.keys。",
   "mechwarrior-3-mech3-pm-re": "MW3 资料片 Pirate's Moon 独立重建：改写资料片 1.0 EXE，支持跨平台 UDP 联机与免运行安装器导 Mod，MIT 许可。",
+
+  "silent-hill-silent-hill-decomp": "PS1 寂静岭社区反编译主仓：美版代码 100% 匹配、数据 51.88%，GCC 2.8.1/2.7.2 双 cc1 加 maspsx 构建，GPL-3.0，明确不做移植。",
+  "kh-358-2-khdays-decomp": "NDS 358/2 Days 欧版 YKGP 反编译：306/306 模块逐字节一致、23,125 函数纯 C 匹配（clz 等汇编例外单列），CC0，页内 khdays-port 上游。",
+  "eye-of-the-beholder-eob-decomp": "1991 DOS 魔眼杀机初代（需 1.9 补丁）反编译：三 EXE 共 1,011 函数与四显卡驱动，另含 SDL3 窗口移植、Tandy 与 CoCo3 移植，MIT（有范围说明）。",
+  "sheep-dog-n-wolf-sdw-decomp": "PC Sheep Raider 欧版 SheepD3D.exe 整 EXE 哈希一致（3,305 函数），附 v0.1 Mod 加载器与关卡编辑器，与 Rewooled 互补，MIT。",
+  "street-fighter-iii-sfiii-cps3-decomp": "CPS3 街机初代街霸 III（sfiiina/sfiiin）程序反编译：prog.bin 与四 SIMM 芯片哈希全对，SHC 5.0 重编译器构建，AGPL-3.0，需 MAME 清 nvram。",
+  "hot-shots-tennis-get-a-grip-hst-decomp": "PSP UCUS98701 v1.01（含分享版 PRX）匹配反编译：T1 代码 90.35%、整文件 T2 44.0%，严审可重定位层另计，与页内 Nakagawa Recomp 互补。",
+  "pokemon-ultra-sun-solstice": "3DS 究极日月美版 v1.2 更新程序反编译：日月双版交叉核对，ARMCC 4.1 b1049 指定参数，HACK 作弊匹配不计数、禁提交反编译器直出，CC0。",
+  "final-fantasy-tactics-fft-decomp": "PS1 最终幻想战略版美版全函数匹配 C、重建光盘字节一致：Docker/Podman 封装 GCC 2.6.3/2.7.2 双工具链，make check 无需光盘即可核对，无根 LICENSE。",
+  "final-fantasy-x-final-fantasy-x-decomp": "PS2 最终幻想 X 欧版 SCES_504.90 匹配反编译：主程序与 584 个特效覆盖层函数 C 全匹配，另含 IOP 声音驱动与 VU1 微码，EE C 占比 99.92%，MIT。",
+  "street-fighter-iii-3rd-strik-sfiii3-cps3-decomp": "CPS3 三度冲击 sfiii3nr1 反编译：10,066 个 C 例程字节全中、prog.bin 与八 SIMM 全过，重制 SHC 5.0r26 兼容 Fightcade，AGPL-3.0。",
+  "pokemon-black-white-aletheia": "NDS 宝可梦黑白反编译：35,197 函数与 3,396,468 字节全 100% 并用 mwldarm 原链接器链接一致，支持 12 张语种卡带，三平台构建；src 不授许可。",
+  "x-com-apocalypse-reverseapoc": "DOS X-COM 启示录（Steam/GOG 安装后版本）字节匹配反编译：Watcom C 10.6 + Docker，为页内 OpenApoc 提供原逻辑与 AI 考据；早期进度按严格字节计。",
 };

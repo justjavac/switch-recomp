@@ -4526,7 +4526,7 @@ const gameDefinitionsPart56: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Infogrames 与华纳兄弟于 2001 年推出的《乐一通》（Looney Tunes）潜行动作游戏（美版又名 Sheep Raider，登陆 PS1 与 PC），取材自动画里表面上班打卡互不侵犯、下班互相设局的经典设定：玩家扮演狡猾的大灰狼 Ralph，利用各类滑稽发明道具、伪装与声东击西战术潜入牧场，从尽职尽责的牧羊犬 Sam 眼皮底下偷走羊群。",
-    projectIds: ["sheep-dog-n-wolf-sheep-dog-n-wolf-rewooled"],
+    projectIds: ["sheep-dog-n-wolf-sheep-dog-n-wolf-rewooled", "sheep-dog-n-wolf-sdw-decomp"],
   },
   {
     slug: "shadow-of-the-beast-2016",
@@ -8794,7 +8794,7 @@ const gameDefinitionsPart66: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2017 年登陆 3DS 的《宝可梦 太阳／月亮》加强资料片《宝可梦 究极太阳／究极月亮》，扩充了阿罗拉地区剧情与究极空间探索。本条目收录将 3DS 版机器码静态编译为 Rust 原生程序的实验工程。",
-    projectIds: ["pokemon-ultra-sun-usum-recomp", "pokemon-ultra-sun-pokemon-ultra-sun-native"],
+    projectIds: ["pokemon-ultra-sun-usum-recomp", "pokemon-ultra-sun-pokemon-ultra-sun-native", "pokemon-ultra-sun-solstice"],
   },
   {
     slug: "digimon-world-re-digitize-decode",
@@ -11957,7 +11957,7 @@ const gameDefinitionsPart89: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Westwood / SSI 1991–1993 年经典 CRPG《Eye of the Beholder》（魔眼杀机）三部曲的原生移植汇总：收录把 I–III 三代反编译 C 代码链接进单一 64 位原生程序的 EOB64（含自动地图与队伍传承向导），以及从零重写 AESOP 脚本引擎专注运行第 III 代与 Dungeon Hack 的 Thirdeye，均要求自备正版数据。",
-    projectIds: ["eye-of-the-beholder-eob", "eye-of-the-beholder-thirdeye"],
+    projectIds: ["eye-of-the-beholder-eob", "eye-of-the-beholder-thirdeye", "eye-of-the-beholder-eob-decomp"],
   },
   {
     slug: "duke-nukem",
@@ -12814,7 +12814,7 @@ const gameDefinitionsPart93: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1997 年发售的《X-COM》系列第三部正统作品，舞台转入巨型未来都市 Mega-Primus，玩家需在多方势力议会间周旋、调查邪教并对抗维度裂缝中的外星人入侵。",
-    projectIds: ["x-com-apocalypse-openapoc"],
+    projectIds: ["x-com-apocalypse-openapoc", "x-com-apocalypse-reverseapoc"],
   },
   {
     slug: "one-must-fall-2097",
@@ -17385,7 +17385,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1c2236] via-[#0e111b] to-[#05060a]",
     blurb: "以伊瓦利斯为舞台的战棋 RPG，围绕狮子战争与双主角展开。",
-    projectIds: ["fft-recomp", "final-fantasy-tactics-ghostwriter42"],
+    projectIds: ["fft-recomp", "final-fantasy-tactics-ghostwriter42", "final-fantasy-tactics-fft-decomp"],
   },
   {
     slug: "syphon-filter-2",
@@ -22702,7 +22702,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#101418] via-[#080a0c] to-[#030405]",
     blurb: "PSP/PS2 网球作重编译。",
-    projectIds: ["hot-shots-tennis-get-a-grip"],
+    projectIds: ["hot-shots-tennis-get-a-grip", "hot-shots-tennis-get-a-grip-hst-decomp"],
   },
   {
     slug: "doom-eternal",
@@ -24886,7 +24886,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS1 初代移植，雾效与音效保留。",
-    projectIds: ["silent-hill", "silent-hill-keklick1337", "silent-hill-aitorcachero", "silent-hill-otavix010", "silent-hill-woofahrayetcode", "silent-hill-fractal-echo", "silent-hill-psoldunov", "silent-hill-slickamogus", "silent-hill-slickamogus-2", "silent-hill-silent-hill-rust-remaster"],
+    projectIds: ["silent-hill", "silent-hill-keklick1337", "silent-hill-aitorcachero", "silent-hill-otavix010", "silent-hill-woofahrayetcode", "silent-hill-fractal-echo", "silent-hill-psoldunov", "silent-hill-slickamogus", "silent-hill-slickamogus-2", "silent-hill-silent-hill-rust-remaster", "silent-hill-silent-hill-decomp"],
   },
   {
     slug: "mario-kart-wii",
@@ -26485,7 +26485,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "NDS 版原生运行环境，任务制流程保留。",
-    projectIds: ["kh-358-2", "kh358-android"],
+    projectIds: ["kh-358-2", "kh358-android", "kh-358-2-khdays-decomp"],
   },
   {
     slug: "sonic-adventure",
@@ -26719,7 +26719,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "NDS 版原生移植，季节与轮盘对战保留。",
-    projectIds: ["pokemon-black-white", "pokemon-black-white-tbangit"],
+    projectIds: ["pokemon-black-white", "pokemon-black-white-tbangit", "pokemon-black-white-aletheia"],
   },
   {
     slug: "men-in-black",
@@ -30580,7 +30580,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "系列首次全程配音：斯雷与尤娜的朝圣之旅，水晶盘成长系统。",
-    projectIds: ["final-fantasy-x", "final-fantasy-x-finalpantasy", "final-fantasy-x-project-spira"],
+    projectIds: ["final-fantasy-x", "final-fantasy-x-finalpantasy", "final-fantasy-x-project-spira", "final-fantasy-x-final-fantasy-x-decomp"],
   },
   {
     slug: "champions-of-norrath",
@@ -32075,7 +32075,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1f2a1a] via-[#0f150d] to-[#050706]",
     blurb: "格斗系统巅峰：格挡与 EX 必杀，硬核对战的永恒经典。",
-    projectIds: ["street-fighter-iii-3rd-strike", "street-fighter-iii-3rd-strik-sfiii3-cps3-port"],
+    projectIds: ["street-fighter-iii-3rd-strike", "street-fighter-iii-3rd-strik-sfiii3-cps3-port", "street-fighter-iii-3rd-strik-sfiii3-cps3-decomp"],
   },
   {
     slug: "teen-titans",
@@ -38081,7 +38081,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "街霸 III：格挡与连段的 2D 格斗巅峰。",
-    projectIds: ["street-fighter-iii", "street-fighter-iii-manya3084", "street-fighter-iii-jacki3chun", "street-fighter-iii-3sx"],
+    projectIds: ["street-fighter-iii", "street-fighter-iii-manya3084", "street-fighter-iii-jacki3chun", "street-fighter-iii-3sx", "street-fighter-iii-sfiii-cps3-decomp"],
   },
   {
     slug: "sensible-world-of-soccer",
