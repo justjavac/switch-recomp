@@ -7257,4 +7257,11 @@ export const projectNotes: Record<string, string> = {
   "wii-play-playrecomp": "DolRecomp 译 Wii Play 主程序为 C 本地原生编译，九个小游戏流程与存读档经脚本测通、Tanks 联机零失步；限美版 RHAE01 rev1，真 Wiimote 整局与白金奖牌未测。",
   "split-second-pc-decomp-ssv": "pcrecomp 将欧版 PC DVD 版 x86 译 C 编为 ARM64 安卓原生；支持 Season/LAN/分屏与两个 DLC，0.1-dev 实验版，Pixel 10a 约 60 帧。",
   "bioshock-2-pc-decomp-bs2": "x86 提前重编译加 Win32 兼容层移植 GOG Classic 1.5.0.019 至安卓 ARM64，四种渲染后端；0.1-dev 战役覆盖有限，Vulkan 偶缺件。",
+
+  "singularity-singularity-recomp": "ReXGlue 静态译 Xbox 360 版到 Linux（Vulkan），仅认 v1.0 default.xex 精确 SHA-256；修 4 类画面与弹窗重绘补丁，RTX 3050 稳 30 帧但未全通关。",
+  "spider-man-3-spider-man-3-for-ios": "PC 重编译的 iOS 分支（Second Coat 主导），Vulkan 经 MoltenVK 走 Metal；仅 iPhone 14 Pro Max 实测 60 帧，限 Xbox 360 版数据。",
+  "nfs-hot-pursuit-nfs3hp-recomp": "源为 1998 Windows PC 版而非 PS1，Apple Silicon 本地光盘编译运行免 Wine/Rosetta；启动器一键 Build，宽屏/渲染增强/夜赛亮度可调，部分特效未完整。",
+  "doritos-crash-course-2-crash-course-2-static-reco": "合并社区两个 MIT 离线补丁免 Xbox LIVE 启动；需精确 TU2 文件与原版 XBLA 数据本地构建，目前 Release 为空，RX 6750 XT 实测 1440p 60 帧。",
+  "need-for-speed-most-wanted-nfsmw-android-2": "fork 自页内 PC 重编译上游，Windows 端 Builder 重编 speed.exe v1.3 与 d3dx9_26 打签 APK；触控/HUD 编辑器重做，需自备数据。",
+  "crazy-taxi-refare": "DolRecomp+ModernGekko 静态重编 GameCube GCTE51 rev0 main.dol，ReFare.app 拖 ISO 本地编译；M3 Pro 街机轮次满速，未公证需隐私设置放行。",
 };

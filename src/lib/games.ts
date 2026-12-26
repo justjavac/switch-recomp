@@ -3505,6 +3505,15 @@ const recentlyAdded: Record<string, string> = {
 
   "vay": "2026-12-26",
   "wii-sports-resort": "2026-12-26",
+
+  "ncaa-college-football-2k2": "2026-12-26",
+  "sin": "2026-12-26",
+  "top-gun-the-second-mission": "2026-12-26",
+  "nintendo-switch-2-welcome-tour": "2026-12-26",
+  "ignition": "2026-12-26",
+  "super-dragon-ball-z": "2026-12-26",
+  "tetris-the-grand-master-ace": "2026-12-26",
+  "sonic-lost-world": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -4282,7 +4291,7 @@ const gameDefinitionsPart55: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "微软于 2013 年在 Xbox Live Arcade 推出的免费续作，Avatar 障碍闯关规模进一步扩展：4 个主题各异的新世界带来跑、跳、滑与蹬墙跳结合的新机关，并支持更丰富的线上与本地多人对抗以及额外的香港主题 DLC 关卡内容。部分源码仓库名称省略数字“2”，但 README 与 Title ID 均对应本作。",
-    projectIds: ["doritos-crash-course-2-crashcourse2recomp", "doritos-crash-course-2-dorito-s-crash-course-deco"],
+    projectIds: ["doritos-crash-course-2-crashcourse2recomp", "doritos-crash-course-2-dorito-s-crash-course-deco", "doritos-crash-course-2-crash-course-2-static-reco"],
   },
   {
     slug: "naruto-storm-3-full-burst",
@@ -5201,7 +5210,7 @@ const gameDefinitionsPart58: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Raven Software 于 2010 年开发的科幻 FPS，玩家携带时间操控装置 TMD 在苏联孤岛卡托加 12 号改变过去与现在。本条目收录将 PC GOG 版可执行文件重编译并移植到 Android ARM64 的方案。",
-    projectIds: ["singularity-singularity-recompiled", "singularity-alyx-ml-singularity-macos"],
+    projectIds: ["singularity-singularity-recompiled", "singularity-alyx-ml-singularity-macos", "singularity-singularity-recomp"],
   },
   {
     slug: "guitar-hero-aerosmith",
@@ -14312,6 +14321,113 @@ const gameDefinitionsPart108: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart109: GameDefinition[] = [
+  {
+    slug: "ncaa-college-football-2k2",
+    titleZh: "NCAA 大学橄榄球 2K2",
+    titleEn: "NCAA College Football 2K2",
+    series: "NCAA Football",
+    year: 2001,
+    console: "Dreamcast",
+    category: "sports",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Sega Sports 发行、Visual Concepts 开发的 2001 年 Dreamcast 美式橄榄球游戏《NCAA College Football 2K2: Road to the Rose Bowl》美版，由玩家用 dcrecomp 静态重编译到 x86-64 Linux。",
+    projectIds: ["ncaa-college-football-2k2-ncaa2k2-recomp"],
+  },
+  {
+    slug: "sin",
+    titleZh: "SiN",
+    titleEn: "SiN",
+    series: "SiN",
+    year: 1998,
+    console: "Windows / Mac",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Ritual Entertainment 1998 年推出的经典第一人称射击游戏《SiN》，在 Apple Silicon Mac 上利用官方公开的 1.10 版游戏源码本地编译并导入 SiN Gold 素材运行。",
+    projectIds: ["sin-sin-recomp"],
+  },
+  {
+    slug: "top-gun-the-second-mission",
+    titleZh: "Top Gun: The Second Mission",
+    titleEn: "Top Gun: The Second Mission",
+    series: "Top Gun",
+    year: 1990,
+    console: "Nintendo Entertainment System",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Konami 1990 年在红白机（NES）平台推出的飞行射击游戏《Top Gun: The Second Mission》，通过 nesrecomp 静态重编译为 Mac、Windows 与 Linux 原生程序。",
+    projectIds: ["top-gun-the-second-mission-topgun2recomp"],
+  },
+  {
+    slug: "nintendo-switch-2-welcome-tour",
+    titleZh: "Nintendo Switch 2 Welcome Tour",
+    titleEn: "Nintendo Switch 2 Welcome Tour",
+    series: "Nintendo Switch 2",
+    year: 2025,
+    console: "Nintendo Switch 2",
+    category: "simulation",
+    icon: Star,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "任天堂 2025 年随 Switch 2 主机同步推出的机能展示与互动体验软件《Nintendo Switch 2 Welcome Tour》1.0.4 版，被静态提升为原生 Windows PC 程序。",
+    projectIds: ["nintendo-switch-2-welcome-to-byeguide"],
+  },
+  {
+    slug: "ignition",
+    titleZh: "Ignition",
+    titleEn: "Ignition",
+    series: "Ignition",
+    year: 1997,
+    console: "Windows / Mac",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "UDS 开发、Virgin Interactive 1997 年发行的俯视视角街机小赛车游戏《Ignition》（德版又名 Bleifuss Fun），通过 SR/SR-SDK 静态重编译支持三个原版程序。",
+    projectIds: ["ignition-ignition-recomp"],
+  },
+  {
+    slug: "super-dragon-ball-z",
+    titleZh: "Super Dragon Ball Z",
+    titleEn: "Super Dragon Ball Z",
+    series: "龙珠",
+    year: 2006,
+    console: "PlayStation 2",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Arika 开发、Atari 与 Bandai 于 2006 年发行的 PS2 格斗游戏《Super Dragon Ball Z》，游戏逻辑静态重编译为原生 PC 程序并搭配 PCSX2 GSdx 图形运行器。",
+    projectIds: ["super-dragon-ball-z-super-dragon-ball-z-recomp"],
+  },
+  {
+    slug: "tetris-the-grand-master-ace",
+    titleZh: "俄罗斯方块：大师 ACE",
+    titleEn: "Tetris: The Grand Master Ace",
+    series: "俄罗斯方块",
+    year: 2005,
+    console: "Xbox 360",
+    category: "action",
+    icon: Blocks,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Tetris Company 与 Arika 推出、2005 年 12 月 10 日在日本 Xbox 360 首发的高难度方块游戏《Tetris: The Grand Master Ace》经 ReXGlue 移植到 Linux。",
+    projectIds: ["tetris-the-grand-master-ace-tgma-recomp"],
+  },
+  {
+    slug: "sonic-lost-world",
+    titleZh: "索尼克：失落世界",
+    titleEn: "Sonic Lost World",
+    series: "索尼克",
+    year: 2015,
+    console: "Steam",
+    category: "action",
+    icon: Sparkles,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "世嘉 2013 年首发于 Wii U、2015 年移植 PC Steam 的 3D 索尼克平台动作游戏《Sonic Lost World》PC 版，通过 OpenHex 静态重编译在 Apple Silicon Mac 原生运行。",
+    projectIds: ["sonic-lost-world-openhex"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -15273,7 +15389,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#2a1014] via-[#16080a] to-[#070505]",
     blurb: "电影改编的开放世界动作游戏，在城市中荡蛛丝、打击罪犯，黑化战衣带来额外的战斗形态。",
-    projectIds: ["spiderman3-recomp", "spider-man-3-davydovdaniil4406-prog", "spider-man-3-spiderman3ios"],
+    projectIds: ["spiderman3-recomp", "spider-man-3-davydovdaniil4406-prog", "spider-man-3-spiderman3ios", "spider-man-3-spider-man-3-for-ios"],
   },
   {
     slug: "wwf-no-mercy",
@@ -22267,7 +22383,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "PC 版移植到 Android，保留警车追逐。",
-    projectIds: ["nfs-hot-pursuit", "nfs3-mac-recomp", "nfs-hot-pursuit-buyukcaglar", "nfs-hot-pursuit-alexbeavs-ps1-ports", "nfs-hot-pursuit-gutster95", "nfs-hot-pursuit-nfs3-hp-androidevolved", "nfs-hot-pursuit-nfs3ps1recompiled-android"],
+    projectIds: ["nfs-hot-pursuit", "nfs3-mac-recomp", "nfs-hot-pursuit-buyukcaglar", "nfs-hot-pursuit-alexbeavs-ps1-ports", "nfs-hot-pursuit-gutster95", "nfs-hot-pursuit-nfs3-hp-androidevolved", "nfs-hot-pursuit-nfs3ps1recompiled-android", "nfs-hot-pursuit-nfs3hp-recomp"],
   },
   {
     slug: "wwe-2k14",
@@ -25530,7 +25646,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "PC 版重编译，Offspring 曲目保留。",
-    projectIds: ["crazy-taxi", "crazy-taxi-decomp", "crazy-taxi-sp00nznet", "crazy-taxi-sp00nznet-2", "crazy-taxi-sp00nznet-3", "crazy-taxi-consolesplayingconsoles", "crazy-taxi-mcm190"],
+    projectIds: ["crazy-taxi", "crazy-taxi-decomp", "crazy-taxi-sp00nznet", "crazy-taxi-sp00nznet-2", "crazy-taxi-sp00nznet-3", "crazy-taxi-consolesplayingconsoles", "crazy-taxi-mcm190", "crazy-taxi-refare"],
   },
   {
     slug: "crazy-taxi-3",
@@ -37412,7 +37528,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "最高通缉：警匪追逐与黑名单竞速。",
-    projectIds: ["need-for-speed-most-wanted", "need-for-speed-most-wanted-ayarem21", "need-for-speed-most-wanted-gaetanvigner", "need-for-speed-most-wanted-vl0n317", "need-for-speed-most-wanted-bep1s69", "need-for-speed-most-wanted-debarshi-sarkar", "need-for-speed-most-wanted-aribrilliantsyah", "need-for-speed-most-wanted-ariesr91", "need-for-speed-most-wanted-des1roer", "need-for-speed-most-wanted-star0081", "need-for-speed-most-wanted-pablonolascoo", "need-for-speed-most-wanted-nfsmw-android", "need-for-speed-most-wanted-nfsmw-linux", "need-for-speed-most-wanted-nfsmwrecomp-mali"],
+    projectIds: ["need-for-speed-most-wanted", "need-for-speed-most-wanted-ayarem21", "need-for-speed-most-wanted-gaetanvigner", "need-for-speed-most-wanted-vl0n317", "need-for-speed-most-wanted-bep1s69", "need-for-speed-most-wanted-debarshi-sarkar", "need-for-speed-most-wanted-aribrilliantsyah", "need-for-speed-most-wanted-ariesr91", "need-for-speed-most-wanted-des1roer", "need-for-speed-most-wanted-star0081", "need-for-speed-most-wanted-pablonolascoo", "need-for-speed-most-wanted-nfsmw-android", "need-for-speed-most-wanted-nfsmw-linux", "need-for-speed-most-wanted-nfsmwrecomp-mali", "need-for-speed-most-wanted-nfsmw-android-2"],
   },
   {
     slug: "super-mario-3d-world",
@@ -48017,6 +48133,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart107,
 
   ...gameDefinitionsPart108,
+
+  ...gameDefinitionsPart109,
 ];
 
 export const games: Game[] = gameDefinitions

@@ -9933,6 +9933,27 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Vay",
     description: "《Vay》（Sega CD / Mega-CD 奇幻角色扮演游戏）的原生重编译与移植项目汇总。",
   },
+
+  {
+    slug: "sin",
+    name: "SiN",
+    description: "Ritual Entertainment 经典射击游戏 SiN 系列及其资料片、源码移植与重编译项目汇总。",
+  },
+  {
+    slug: "top-gun",
+    name: "Top Gun",
+    description: "Top Gun（壮志凌云）题材相关游戏及其原生重编译、移植项目汇总。",
+  },
+  {
+    slug: "nintendo-switch-2",
+    name: "Nintendo Switch 2",
+    description: "Nintendo Switch 2 世代主机相关游戏与官方体验软件的原生移植、静态重编译项目汇总。",
+  },
+  {
+    slug: "ignition",
+    name: "Ignition",
+    description: "1997 年俯视视角赛车游戏 Ignition（德版 Bleifuss Fun）的静态重编译与多平台移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
