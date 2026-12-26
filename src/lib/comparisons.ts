@@ -7348,4 +7348,16 @@ export const projectNotes: Record<string, string> = {
   "vagrant-story-psx-vagrant-story": "PS1 放浪冒险谭 PC 移植（psxport）：真宽屏、8 倍 3D 与插值帧、F5 快存，有 Win/Linux/macOS 包；仅认美版 SLUS_010.40，尚待全程通关验证。",
   "tales-of-symphonia-tales-of-symphonia-recomp": "GC 仙乐传说重编译至 ARM64 Linux 掌机研究（Gekko Recomp + Starlet）：纯源码 GPL-3.0，需自备美版 GQSEAF 双碟 ISO，公开基线未实机验证。",
   "xenogears-xenogears-pc": "Rust 编写的异度装甲单文件原生玩家：软件主机模型上跑结构化反编译与追踪重编块，前 36,100 帧对齐 C# 参考版，需 2352 扇区 bin 提取。",
+
+  "skies-of-arcadia-legends-skies-eternal": "GC 永恒的阿卡迪亚原生移植：基于匹配反编译、全流程对拍 Dolphin，支持 GC/DC 素材与多国语言、Lua 模组与宽屏，MIT 主体许可。",
+  "wild-9-wild9-decompilation": "PS1 Wild 9 美版 SLUS_004.25 匹配反编译：手写汇编外全 C，三套原版编译流水线，make relink 与 shift-test 校验，AGPL-3.0+。",
+  "tenchu-return-from-darkness-tenchu-3-decomp": "Xbox 版天诛黑暗回归 default.xbe 反编译：5,899 游戏函数逐字节匹配并整理可读性，含 9 个 NV2A 顶点程序，Nix+wibo VC7.1 构建。",
+  "g-nome-g-nome-decompilation": "1997 机甲游戏 G-NOME 的 5 个自研模块静态分析：2,569 函数伪代码、2,342 脚本全解码；衍生伪代码非直接可编译源码。",
+  "spyro-the-dragon-open-spyro": "PS1 斯派罗 SCUS_942.28 反编译加原生源码移植：主程序 37 覆盖层与 WAD 全字节匹配，PsyZ/SDL3 支持 Mac ARM 与 Linux，CC0。",
+  "wind-waker-hd-wwhd": "Wii U 风之杖 HD cking.rpx 反编译：38,828 函数经万输入双种子/覆盖率/变异测试验证，CC0（libjpeg 部分 IJG 许可）。",
+  "earthworm-jim-3d-earthwormjim3d-n64-decomp": "N64 蚯蚓吉姆 3D 美版 NJME rev0 反编译：编译函数与初始化数据全 C，KMC GCC 2.7.2 Docker 构建，make check 对整 ROM 验哈希。",
+  "metal-gear-rising-revengeanc-mgr-recompiled": "Xbox 360 版合金装备崛起经 ReXGlue 移植到 macOS Apple Silicon：MoltenVK 渲染、PC Mod/存档转换与备份，需特定版本镜像。",
+  "halo-combat-evolved-halo-ce-arena-evolved": "Halo CE 原生移植 OpenCE 增强 fork：直连 MCC 与 Workshop 地图、Bots 分屏、新武器与模式；Win/Linux 实测，源码随 Release 附。",
+  "nfs-most-wanted-nfs-most-wanted-macos-arm6": "PC 版 NFSMW 2005 x86 指令译 C 再经 Apple Clang 编 ARM64（Metal/CoreAudio），三档 HQ 模式，需美版 4CD Black Edition。",
+  "harvest-moon-animal-parade-animal-parade-remarched": "Wii 动物大游行美版 RBIEE9 经 NWiiRecomp 本地重编译：Lua 5.4 Mod、全鼠标菜单、捏脸与 165fps 插帧，主体非商业许可。",
 };

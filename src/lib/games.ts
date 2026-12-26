@@ -7917,7 +7917,7 @@ const gameDefinitionsPart64: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "7th Level 1997 年出品的 Windows 95 机甲与步兵混合战斗游戏《G-Nome》（四章剧情战役，驾驶双足/轮式机甲与徒步作战）。本条目收录用 pcrecomp 把原始 x86 代码重编译为原生 C 的现代 Windows 版本，全部 22 个战役任务均可运行。",
-    projectIds: ["g-nome-g-nome-recomp"],
+    projectIds: ["g-nome-g-nome-recomp", "g-nome-g-nome-decompilation"],
   },
   {
     slug: "tsumu-light",
@@ -15968,7 +15968,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#12324a] via-[#0a1a26] to-[#05080b]",
     blurb: "DC 名作的强化移植：空贼少年维塞与伙伴驾驶飞空船环游世界，回合制空战与「发现」系统是核心。",
-    projectIds: ["skies-of-arcadia-recomp", "skies-of-arcadia-legends-ogdanimal", "skies-of-arcadia-legends-bmfrench89", "skies-of-arcadia-legends-rainchus", "skies-of-arcadia-legends-ferij1"],
+    projectIds: ["skies-of-arcadia-recomp", "skies-of-arcadia-legends-ogdanimal", "skies-of-arcadia-legends-bmfrench89", "skies-of-arcadia-legends-rainchus", "skies-of-arcadia-legends-ferij1", "skies-of-arcadia-legends-skies-eternal"],
   },
   {
     slug: "f-zero-gx",
@@ -16137,7 +16137,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1b2030] via-[#0d1018] to-[#05060a]",
     blurb: "系列经典的警匪追逐作：在 Rockport 市从黑名单末尾一路挑战，躲避通缉等级与警察围堵。",
-    projectIds: ["nfs-most-wanted-recomp", "nfsmw-speedbreaker", "mostwanted-android", "nfsmw-mac", "nfsmw-recomp-macos", "nfsmw-android", "nfs-most-wanted-germanalvarez15", "nfs-most-wanted-sasky828373", "nfs-most-wanted-diogograciano", "nfs-most-wanted-nfsmwios"],
+    projectIds: ["nfs-most-wanted-recomp", "nfsmw-speedbreaker", "mostwanted-android", "nfsmw-mac", "nfsmw-recomp-macos", "nfsmw-android", "nfs-most-wanted-germanalvarez15", "nfs-most-wanted-sasky828373", "nfs-most-wanted-diogograciano", "nfs-most-wanted-nfsmwios", "nfs-most-wanted-nfs-most-wanted-macos-arm6"],
   },
   {
     slug: "the-simpsons-game",
@@ -16631,7 +16631,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#12303a] via-[#0a1820] to-[#05090b]",
     blurb: "《风之杖》的 Wii U 高清重制：更快的帆船、更顺滑的拍照与明亮卡通渲染，海上冒险依旧自由。",
-    projectIds: ["wind-waker-hd-recomp", "bluewake-recomp", "wwhd-android", "wind-waker-hd-asadsi", "wind-waker-hd-notaranger97", "wind-waker-hd-dvelaren", "wind-waker-hd-qret", "wind-waker-hd-nelsonj1031", "wind-waker-hd-odinong"],
+    projectIds: ["wind-waker-hd-recomp", "bluewake-recomp", "wwhd-android", "wind-waker-hd-asadsi", "wind-waker-hd-notaranger97", "wind-waker-hd-dvelaren", "wind-waker-hd-qret", "wind-waker-hd-nelsonj1031", "wind-waker-hd-odinong", "wind-waker-hd-wwhd"],
   },
   {
     slug: "driveclub",
@@ -17502,7 +17502,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#2a2410] via-[#161208] to-[#070604]",
     blurb: "用可伸缩的「抓取器」抓住敌人与物件，横版动作解谜。",
-    projectIds: ["wild9-recomp"],
+    projectIds: ["wild9-recomp", "wild-9-wild9-decompilation"],
   },
   {
     slug: "disruptor",
@@ -17996,7 +17996,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#2a2010] via-[#161008] to-[#070604]",
     blurb: "紫色小龙斯派罗的 3D 平台冒险，收集宝石与解救同伴。",
-    projectIds: ["spyro-trilogy-recomp", "spyro-the-dragon-alexbeavs-ps1-ports", "spyro-the-dragon-theeverydayninja", "spyro-the-dragon-openpete"],
+    projectIds: ["spyro-trilogy-recomp", "spyro-the-dragon-alexbeavs-ps1-ports", "spyro-the-dragon-theeverydayninja", "spyro-the-dragon-openpete", "spyro-the-dragon-open-spyro"],
   },
   {
     slug: "def-jam-fight-for-ny",
@@ -20440,7 +20440,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#0e1a10] via-[#070e08] to-[#020403]",
     blurb: "Wii 上的 Harvest Moon 作品，玩家经营牧场、照顾动物并与小镇居民建立关系。",
-    projectIds: ["harvest-moon-animal-parade-recomp", "harvest-moon-animal-parade-abunomaru"],
+    projectIds: ["harvest-moon-animal-parade-recomp", "harvest-moon-animal-parade-abunomaru", "harvest-moon-animal-parade-animal-parade-remarched"],
   },
   {
     slug: "dead-rising-2-case-west",
@@ -26030,7 +26030,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 360 版重编译到 Android，斩夺系统保留。",
-    projectIds: ["metal-gear-rising-revengeance", "metal-gear-rising-revengeance-tuancapoo"],
+    projectIds: ["metal-gear-rising-revengeance", "metal-gear-rising-revengeance-tuancapoo", "metal-gear-rising-revengeanc-mgr-recompiled"],
   },
   {
     slug: "simpsons-arcade",
@@ -28500,7 +28500,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "N64 平台动作，重编译后修复宽屏显示。",
-    projectIds: ["earthworm-jim-3d"],
+    projectIds: ["earthworm-jim-3d", "earthworm-jim-3d-earthwormjim3d-n64-decomp"],
   },
   {
     slug: "link-between-worlds",
@@ -28643,7 +28643,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 版静态重编译进行中，潜行与忍具系统保留。",
-    projectIds: ["tenchu-return-from-darkness", "tenchu-return-from-darkness-tenchu-native"],
+    projectIds: ["tenchu-return-from-darkness", "tenchu-return-from-darkness-tenchu-native", "tenchu-return-from-darkness-tenchu-3-decomp"],
   },
   {
     slug: "phantasy-star-nova",
@@ -38003,7 +38003,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "战斗进化：士官长与星盟的科幻 FPS。",
-    projectIds: ["halo-combat-evolved", "halo-combat-evolved-opencommunityedition", "halo-combat-evolved-generalkidd", "halo-combat-evolved-bnunu", "halo-combat-evolved-zschwendi", "halo-combat-evolved-igiteam", "halo-combat-evolved-channelramble", "halo-combat-evolved-projectreach", "halo-combat-evolved-chupathingyce"],
+    projectIds: ["halo-combat-evolved", "halo-combat-evolved-opencommunityedition", "halo-combat-evolved-generalkidd", "halo-combat-evolved-bnunu", "halo-combat-evolved-zschwendi", "halo-combat-evolved-igiteam", "halo-combat-evolved-channelramble", "halo-combat-evolved-projectreach", "halo-combat-evolved-chupathingyce", "halo-combat-evolved-halo-ce-arena-evolved"],
   },
   {
     slug: "heretic-ii",
