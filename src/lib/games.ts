@@ -3454,6 +3454,11 @@ const recentlyAdded: Record<string, string> = {
   "star-wars-the-force-unleashed-psp": "2026-12-26",
   "spider-man-the-video-game": "2026-12-26",
   "slave-zero": "2026-12-26",
+
+  "everybodys-golf-6": "2026-12-26",
+  "tearaway-unfolded": "2026-12-26",
+  "disney-illusion-island": "2026-12-26",
+  "final-fantasy-iii-3d-remake": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -13675,6 +13680,61 @@ const gameDefinitionsPart100: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Infogrames 1999 年推出的第三人称巨型机甲动作射击游戏（Windows 与 Dreamcast）：在近未来巨型都市中驾驶 60 英尺高的生化机甲，用机炮、能量武器、肩扛火箭和钢铁拳脚碾压装甲部队与反抗军势力。re-slavezero 是从零编写的 C++ 引擎，读取你自有副本的数据运行前六关。",
     projectIds: ["slave-zero-re-slavezero"],
+  },
+];
+
+const gameDefinitionsPart101: GameDefinition[] = [
+  {
+    slug: "everybodys-golf-6",
+    titleZh: "大众高尔夫 6（Hot Shots Golf: World Invitational）",
+    titleEn: "Everybody's Golf 6",
+    series: "大众高尔夫",
+    year: 2011,
+    console: "PlayStation 3",
+    category: "sports",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Clap Hanz 与 Japan Studio 2011 年推出的《大众高尔夫》系列第六代主机正作（北美名 Hot Shots Golf: World Invitational，欧澳名 Everybody's Golf / World Invitational，日版名 みんなのGOLF 6；另有延续发售的 Ultimate Edition 加强版）。finalpantasy 用 ps3recomp 将 PS3 可执行程序静态重编译为 Windows x86-64 原生程序，支持 4K、超宽屏与球场高帧率插值。",
+    projectIds: ["everybodys-golf-6-hot-shots-golf-ps3-recomp"],
+  },
+  {
+    slug: "tearaway-unfolded",
+    titleZh: "Tearaway Unfolded（撕纸小邮差 PS4 版）",
+    titleEn: "Tearaway Unfolded",
+    series: "Tearaway",
+    year: 2015,
+    console: "PlayStation 4",
+    category: "action",
+    icon: Blocks,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Media Molecule 与 Tarsier Studios 2015 年 9 月在 PS4 上发售的纸质世界平台冒险游戏（2013 年 PS Vita《Tearaway / 撕纸小邮差》的大幅扩展重制版）：用 DualShock 触控板画涂鸦、倾斜世界、挥动指引之光（Guiding Light）帮助小邮差把消息送到“你”手中。Tearaway Native 将其原生移植到 Windows PC，用键鼠或手柄巧妙替代触控板与体感。",
+    projectIds: ["tearaway-unfolded-tearaway-native"],
+  },
+  {
+    slug: "disney-illusion-island",
+    titleZh: "迪士尼幻境岛（Disney Illusion Island）",
+    titleEn: "Disney Illusion Island",
+    series: "Mickey Mouse",
+    year: 2023,
+    console: "Nintendo Switch",
+    category: "action",
+    icon: Sparkles,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Disney Games 与 Dlala Studios 2023 年 7 月 28 日在 Switch 首发的手绘风平台跳跃冒险（后以 Disney Illusion Island Starring Mickey & Friends 推展至 PC 与次世代主机）：米老鼠、米妮、唐老鸭和高飞闯入书中魔法世界寻找失落的魔法典籍。本条目收录一款在你自己 Windows PC 上把 GOG 1.3.1 PC 版本地重构打包成 Android APK 的 BYO 构建工具（产出安卓版在手机上玩）。",
+    projectIds: ["disney-illusion-island-illusion-island-android-po"],
+  },
+  {
+    slug: "final-fantasy-iii-3d-remake",
+    titleZh: "最终幻想 III（3D 重制版）",
+    titleEn: "Final Fantasy III (3D Remake)",
+    series: "最终幻想",
+    year: 2014,
+    console: "Steam",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "1990 年 FC 经典《最终幻想 III》于 2006 年登陆 NDS 的全新 3D 重制版（首次引入天野喜孝立绘下的新主角团与洋葱骑士职业造型，2014 年登陆 Steam PC，GOG 亦有 PC 版）。OpenFF 用 C#/.NET 8 重建了其游戏逻辑与原生桌面渲染，直接读取你的 Steam/GOG PC 版资源运行，并附带强大的 Crystal Mod 编辑器。",
+    projectIds: ["final-fantasy-iii-3d-remake-openff"],
   },
 ];
 
@@ -47367,6 +47427,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart99,
 
   ...gameDefinitionsPart100,
+
+  ...gameDefinitionsPart101,
 ];
 
 export const games: Game[] = gameDefinitions
