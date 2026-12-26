@@ -7360,4 +7360,17 @@ export const projectNotes: Record<string, string> = {
   "halo-combat-evolved-halo-ce-arena-evolved": "Halo CE 原生移植 OpenCE 增强 fork：直连 MCC 与 Workshop 地图、Bots 分屏、新武器与模式；Win/Linux 实测，源码随 Release 附。",
   "nfs-most-wanted-nfs-most-wanted-macos-arm6": "PC 版 NFSMW 2005 x86 指令译 C 再经 Apple Clang 编 ARM64（Metal/CoreAudio），三档 HQ 模式，需美版 4CD Black Edition。",
   "harvest-moon-animal-parade-animal-parade-remarched": "Wii 动物大游行美版 RBIEE9 经 NWiiRecomp 本地重编译：Lua 5.4 Mod、全鼠标菜单、捏脸与 165fps 插帧，主体非商业许可。",
+
+  "lego-batman-lb1": "PC 乐高蝙蝠侠（2008）反编译：Steam 与 GOG 游戏代码均 100% 匹配，支持 make hybrid 替换后 Wine 实跑，GPL-3.0。",
+  "lego-star-wars-cs-saga-pc": "GOG PC 完整传奇 MSVC 2005 匹配反编译：14,196 个游戏函数全字节一致、exact 代码 100%，Linux+wibo/Wine 构建，GPL-3.0。",
+  "ratchet-and-clank-rac1-decomp": "PS2 瑞奇与叮当 1 上游反编译底座：四版本函数均 100% 匹配、20/20 程序逐字节重建，容器化三平台构建，GPL-3.0。",
+  "monster-hunter-freedom-unite-mhfu-decomp-2": "PSP 怪物猎人 2nd G 匹配反编译：BOOT.BIN 与 298 覆盖层整游戏口径，欧/美/日三版配置，CC0-1.0，暂不做 PC 移植。",
+  "spider-man-2000-openspidey": "基于页内 spidey-decomp 的 SDL3/OpenGL 原生移植：支持 PC 光盘导入、PS1 素材模式与网页版；34 关过自动测试，属开发预览。",
+  "future-cop-l-a-p-d-mechajudgela": "PS1 Future Cop 三版反编译加 PC/WASM 移植：逐帧对拍 PCSX-ReARMed、双渲染器与 WebRTC 对战，三平台安装包，AGPL-3.0。",
+  "animal-crossing-wild-world-acww-decomp-2": "NDS 动物森友会 Wild World 韩版 ADMK 全 25,251 函数匹配并链接一致，Clean 分级对拍，支持 Windows 窗口游玩，CC0-1.0。",
+  "mechwarrior-1989-mech1-re": "1989 DOS 机甲战士现代 C++20/SDL3 重建：源自 Elthial 移植派生，自带归档导入器、SoundFont 音乐与三平台安装包。",
+  "shining-soul-ii-ss2decomp": "GBA Shining Soul II 欧/美版 ROM 逐字节重建、游戏函数全匹配 C；自定义许可仅限个人学习自用，禁二次分发与派生。",
+  "silent-hill-silent-hill-rust-remaster": "PS1 寂静岭 SLUS-00707 v1.1 的 Rust 原生重制：规则译自社区反编译，自研 Metal/wgpu 引擎与光盘转换器，GPL-3.0。",
+  "octopath-traveler-2-solistia-android": "Switch 八方旅人 II v1.0.0 安卓 ARM64 NCE 运行时：原 AArch64 码直跑，NVN 转 Vulkan，多 GPU 调校，MIT，需 prod.keys。",
+  "mechwarrior-3-mech3-pm-re": "MW3 资料片 Pirate's Moon 独立重建：改写资料片 1.0 EXE，支持跨平台 UDP 联机与免运行安装器导 Mod，MIT 许可。",
 };

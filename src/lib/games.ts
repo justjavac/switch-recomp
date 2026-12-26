@@ -5065,7 +5065,7 @@ const gameDefinitionsPart58: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "任天堂 2005 年推出的 NDS 生活模拟经典作《动物森友会：野生世界》，支持最多四人同时在线互访村庄。本条目收录其完整反编译后脱离原 ROM 构建链的桌面原生程序实现。",
-    projectIds: ["animal-crossing-wild-world-acww-decomp"],
+    projectIds: ["animal-crossing-wild-world-acww-decomp", "animal-crossing-wild-world-acww-decomp-2"],
   },
   {
     slug: "barnyard",
@@ -5653,7 +5653,7 @@ const gameDefinitionsPart59: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "机甲战士（1989）（MechWarrior）于 1989 年推出，原作平台为 Windows / Mac。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["mechwarrior-1989-mechwarrior-sdl-port", "mechwarrior-1989-mech1989-recoded"],
+    projectIds: ["mechwarrior-1989-mechwarrior-sdl-port", "mechwarrior-1989-mech1989-recoded", "mechwarrior-1989-mech1-re"],
   },
   {
     slug: "rugby-world-cup-2011",
@@ -17567,7 +17567,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Link2,
     cover: "from-[#2c1020] via-[#160810] to-[#070407]",
     blurb: "Neversoft 改编的蜘蛛侠动作游戏，含潜入、摆荡与漫画风格演出。",
-    projectIds: ["spider-man-2000-recomp", "spidey2000-decomp", "spider-man-2000-xdivorex-gif", "spider-man-2000-alexbeavs-ps1-ports"],
+    projectIds: ["spider-man-2000-recomp", "spidey2000-decomp", "spider-man-2000-xdivorex-gif", "spider-man-2000-alexbeavs-ps1-ports", "spider-man-2000-openspidey"],
   },
   {
     slug: "digimon-world-2003",
@@ -18191,7 +18191,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a2414] via-[#0e130b] to-[#050604]",
     blurb: "PSP 上的系列集大成作，追加 G 级任务与随从猫系统。",
-    projectIds: ["mhforever", "mhfu-recomp", "monster-hunter-freedom-unite-kiridor123", "monster-hunter-freedom-unite-dwebb-ux", "monster-hunter-freedom-unite-project-cuga", "monster-hunter-freedom-unite-mhfu-decomp", "monster-hunter-freedom-unite-freedomunbound", "monster-hunter-freedom-unite-psprecomp-research"],
+    projectIds: ["mhforever", "mhfu-recomp", "monster-hunter-freedom-unite-kiridor123", "monster-hunter-freedom-unite-dwebb-ux", "monster-hunter-freedom-unite-project-cuga", "monster-hunter-freedom-unite-mhfu-decomp", "monster-hunter-freedom-unite-freedomunbound", "monster-hunter-freedom-unite-psprecomp-research", "monster-hunter-freedom-unite-mhfu-decomp-2"],
   },
   {
     slug: "god-of-war-ghost-of-sparta",
@@ -20024,7 +20024,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#101a2a] via-[#080d15] to-[#05080a]",
     blurb: "系列首作，隆巴克斯族机械师瑞奇与机器人叮当在多个星球间冒险，以创意武器与平台跳跃为特色。",
-    projectIds: ["ratchet-recomp", "ratchet-and-clank-vr", "ratchet-and-clank-openrac", "ratchet-and-clank-asobicodes", "ratchet-and-clank-desynkro", "ratchet-and-clank-rac1-native-game"],
+    projectIds: ["ratchet-recomp", "ratchet-and-clank-vr", "ratchet-and-clank-openrac", "ratchet-and-clank-asobicodes", "ratchet-and-clank-desynkro", "ratchet-and-clank-rac1-native-game", "ratchet-and-clank-rac1-decomp"],
   },
   {
     slug: "inazuma-eleven-3",
@@ -24886,7 +24886,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Ghost,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "PS1 初代移植，雾效与音效保留。",
-    projectIds: ["silent-hill", "silent-hill-keklick1337", "silent-hill-aitorcachero", "silent-hill-otavix010", "silent-hill-woofahrayetcode", "silent-hill-fractal-echo", "silent-hill-psoldunov", "silent-hill-slickamogus", "silent-hill-slickamogus-2"],
+    projectIds: ["silent-hill", "silent-hill-keklick1337", "silent-hill-aitorcachero", "silent-hill-otavix010", "silent-hill-woofahrayetcode", "silent-hill-fractal-echo", "silent-hill-psoldunov", "silent-hill-slickamogus", "silent-hill-slickamogus-2", "silent-hill-silent-hill-rust-remaster"],
   },
   {
     slug: "mario-kart-wii",
@@ -26914,7 +26914,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "六部曲合集的 Switch 移植，双人合作保留。",
-    projectIds: ["lego-star-wars-cs", "lego-star-wars-cs-lswtcs-nx", "lego-star-wars-cs-mtojek"],
+    projectIds: ["lego-star-wars-cs", "lego-star-wars-cs-lswtcs-nx", "lego-star-wars-cs-mtojek", "lego-star-wars-cs-saga-pc"],
   },
   {
     slug: "way-of-the-samurai-2",
@@ -27525,7 +27525,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "360 版重编译到 Switch，双人合作关卡保留。",
-    projectIds: ["lego-batman", "lego-batman-ttom795"],
+    projectIds: ["lego-batman", "lego-batman-ttom795", "lego-batman-lb1"],
   },
   {
     slug: "aegis-wing",
@@ -29332,7 +29332,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "保留原作玩法并现代化核心的原生重编译工程。",
-    projectIds: ["mechwarrior-3", "mechwarrior-3-sp00nznet", "mechwarrior-3-mech3-re"],
+    projectIds: ["mechwarrior-3", "mechwarrior-3-sp00nznet", "mechwarrior-3-mech3-re", "mechwarrior-3-mech3-pm-re"],
   },
   {
     slug: "primal-rage",
@@ -30528,7 +30528,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#241a2f] via-[#120d18] to-[#060508]",
     blurb: "HD-2D 集大成：八位旅人的交错叙事，昼夜切换与路径行动更自由。",
-    projectIds: ["octopath-traveler-2"],
+    projectIds: ["octopath-traveler-2", "octopath-traveler-2-solistia-android"],
   },
   {
     slug: "battletanx",
@@ -36391,7 +36391,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "光明之魂 II：刷装备的 GBA 动作 RPG。",
-    projectIds: ["shining-soul-ii"],
+    projectIds: ["shining-soul-ii", "shining-soul-ii-ss2decomp"],
   },
   {
     slug: "star-trek-voyager-elite-force-ii",
@@ -39108,7 +39108,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1998 年发售的动作冒险游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["future-cop-l-a-p-d-alexbeavs-ps1-ports", "future-cop-l-a-p-d-future-rust-cop", "future-cop-l-a-p-d-re-futurecop"],
+    projectIds: ["future-cop-l-a-p-d-alexbeavs-ps1-ports", "future-cop-l-a-p-d-future-rust-cop", "future-cop-l-a-p-d-re-futurecop", "future-cop-l-a-p-d-mechajudgela"],
   },
   {
     slug: "destruction-derby-2",
