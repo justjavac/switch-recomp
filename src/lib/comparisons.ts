@@ -7240,4 +7240,13 @@ export const projectNotes: Record<string, string> = {
   "jackie-chan-stuntmaster-psx-jackie-chan-recomp": "psxrecomp 译美版 SLUS-00684 并配 LLE 重编译 BIOS；实测 60fps 全 16:9 可玩；仅 Fedora 源码构建，动态代码有回退解释且未通关。",
   "need-for-speed-nfs-recomp": "译 1995 DOS CD 版 TNFS.EXE（非 1996 特别版）为原生 C 程序；城市关卡与八圈赛道脚本跑通；需自备光盘，仅 Windows。",
   "nfs-hot-pursuit-nfs3ps1recompiled-android": "PS1 美/欧/日三版 MIPS 提前译 C++ 原生库，零运行时解释；支持触屏分屏与宽屏增强；仅 Galaxy S20+ 实测。",
+
+  "dragon-quest-viii-dragon-quest-8-recomp": "3dsrecomp 译 ARM 为 C 配 Zakuro 运行时，美/欧版免更新导入解锁 30–120 帧；18 个改帧率函数回退解释约占单帧 1% 指令，Linux 实机仍待测。",
+  "mario-sonic-london-2012-mario-and-sonic-london-201": "wii-recomp 把 PowerPC 代码译为 C 原生编译，无运行时 PowerPC 解释器；限欧版 SIIP8P，菜单 60 帧/项目 30 帧，仅实测 100 米，未通关。",
+  "battletech-battletech": "Genesis 美版 ROM 本地静态译为原生 64 位程序，脚本测试各战役可打到结局；带宽屏、平滑运动、双摇杆转腰与抗减速开关，未覆盖地址回退解释。",
+  "burnout-paradise-bprecomp": "32 位 PC 版 x86 提前译 C11 编为 ARM64，D3D9 转 Metal，原生 macOS 14+ .app 无需 Rosetta；多数内容可端到端玩，Steam DRM 版需先解包。",
+  "call-of-duty-advanced-warfar-aw-android-evolved": "源自 aw-recomp 的 Android 低端机分支，ARM64 静态重编译配独立启动器与触控编辑；Redmi Note 8 与 S25 Ultra 实测战役前段，联机未测。",
+  "n3-ninety-nine-nights-ninety-nine-nights-recomp": "ReXGlue 0.15 AOT 重编译美/欧版 Xbox 360 初代至 Win/Linux，内置游戏内 Video 菜单与 4K/SSAA；仅 Inphyy 首关实测，后续关卡未测。",
+  "final-fantasy-mystic-quest-finalfantasymysticquestwid": "基于 SNESRecomp 重编译美版 SNES ROM 为 Linux AppImage，16:9 真宽屏、120/240Hz 插帧、防闪光护眼菜单齐全；需 glibc 2.43+，非商业许可。",
+  "space-cadet-pinball-fulltilt-recomp": "pcrecomp 把 Win95 Full Tilt! 光盘四个程序译为 C，含 Space Cadet 完整 1,822 函数，三桌脚本测试可玩；需 Full Tilt! 光盘非 XP 自带版。",
 };

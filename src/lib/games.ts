@@ -3496,6 +3496,12 @@ const recentlyAdded: Record<string, string> = {
   "dragon-ball-raging-blast": "2026-12-26",
   "tales-of-innocence-r": "2026-12-26",
   "tales-of-hearts-r": "2026-12-26",
+
+  "blades-of-time": "2026-12-26",
+  "valhalla-knights-3-gold": "2026-12-26",
+  "kof-xiii": "2026-12-26",
+  "extreme-pinball": "2026-12-26",
+  "micro-machines-2": "2026-12-26",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -7235,7 +7241,7 @@ const gameDefinitionsPart63: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Phantagram 与 feelplus 开发的 Xbox 360 即时战术动作游戏《N3: Ninety-Nine Nights》（九十九夜），以数千名士兵同屏的大规模战场和东方奇幻战役著称。本条目收录其基于 ReXGlue 的 Windows 静态重编译项目，已从自有光盘本地导入并完成开场任务与存读档验证。",
-    projectIds: ["n3-ninety-nine-nights-n3-ninety-nine-nights-reco", "n3-ninety-nine-nights-n3-ninety-nine-nights-reco-2"],
+    projectIds: ["n3-ninety-nine-nights-n3-ninety-nine-nights-reco", "n3-ninety-nine-nights-n3-ninety-nine-nights-reco-2", "n3-ninety-nine-nights-ninety-nine-nights-recomp"],
   },
   {
     slug: "starflight",
@@ -14150,7 +14156,7 @@ const gameDefinitionsPart106: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "任天堂 Wii 于 2011 年推出的马力欧与索尼克奥运跨界第三作，收录 31 项单局比赛项目以及伦敦派对等特色玩法；本页收录两种基于 PowerPC 提前静态重编译的 PC 原生运行方案。",
-    projectIds: ["mario-sonic-london-2012-lo12-recomp", "mario-sonic-london-2012-london2012-recompiled"],
+    projectIds: ["mario-sonic-london-2012-lo12-recomp", "mario-sonic-london-2012-london2012-recompiled", "mario-sonic-london-2012-mario-and-sonic-london-201"],
   },
   {
     slug: "d2",
@@ -14203,6 +14209,74 @@ const gameDefinitionsPart106: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2008 年 NDS《心灵传说》于 2013 年 3 月在 PS Vita 平台全面重制的《心灵传说 R》，采用全 3D 宽屏画面、双主角路线与全语音演出；本条目收录基于 Project Nativ 静态重编译的 PC 构建套件。",
     projectIds: ["tales-of-hearts-r-tales-of-hearts-r-recomp"],
+  },
+];
+
+const gameDefinitionsPart107: GameDefinition[] = [
+  {
+    slug: "blades-of-time",
+    titleZh: "时光之刃",
+    titleEn: "Blades of Time",
+    series: "时光之刃",
+    year: 2012,
+    console: "Xbox 360",
+    category: "action",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "2012 年 Gaijin Entertainment 开发、Konami 发行的剑与枪动作冒险游戏《时光之刃》（Blades of Time），以女主角 Ayumi 的时空倒流与时间裂隙分身协同机制为特色；本页收录基于 Xbox 360 光盘静态重编译的原生 Windows 移植。",
+    projectIds: ["blades-of-time-bladesoftime-recomp"],
+  },
+  {
+    slug: "valhalla-knights-3-gold",
+    titleZh: "瓦尔哈拉骑士 3 GOLD",
+    titleEn: "Valhalla Knights 3 GOLD",
+    series: "瓦尔哈拉骑士",
+    year: 2014,
+    console: "PlayStation Vita",
+    category: "rpg",
+    icon: Sword,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "PS Vita 动作 RPG《瓦尔哈拉骑士 3》的日本独占扩充版 GOLD（2014 年 2 月 27 日发售，日版编号 PCSG00307），收录更多内容并以最多七人小队实时战斗为特色；本页收录将其重编译为原生 Windows 游戏并附完整英化与 PC 操控的方案（封面采用美版 3 代零售盒面供平台识别）。",
+    projectIds: ["valhalla-knights-3-gold-vk3g-recomp"],
+  },
+  {
+    slug: "kof-xiii",
+    titleZh: "拳皇 XIII",
+    titleEn: "The King of Fighters XIII",
+    series: "拳皇",
+    year: 2010,
+    console: "Arcade",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "SNK Playmore 2010 年 7 月 14 日在街机（Taito Type X2 基板）推出的 2D 格斗游戏《拳皇 XIII》（KOF XIII），阿修篇三部曲终章，以 EX 必杀、Drive Cancel 与手绘 HD 美术著称；本页收录针对 Taito Type X2 街机程序的原生重编译方案（Android 与 Apple Silicon Mac 验证通关可玩）。",
+    projectIds: ["kof-xiii-typex2-recomp"],
+  },
+  {
+    slug: "extreme-pinball",
+    titleZh: "极限弹珠台",
+    titleEn: "Extreme Pinball",
+    series: "史诗弹珠台",
+    year: 1995,
+    console: "Windows / Mac",
+    category: "party",
+    icon: Sparkles,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Digital Extremes 开发、Epic MegaGames 于 1995 年推出的 DOS 弹珠台游戏《Extreme Pinball》，内置 Medieval Knights、Rock Fantasy、Urban Chaos、Monkey Mayhem 四张主题桌；本页收录基于 pcrecomp 的原生 Windows 重编译，支持整桌同屏与 Xbox 手柄操控。",
+    projectIds: ["extreme-pinball-expinball-recomp"],
+  },
+  {
+    slug: "micro-machines-2",
+    titleZh: "微型狂人 2",
+    titleEn: "Micro Machines 2",
+    series: "微型狂人",
+    year: 1995,
+    console: "Windows / Mac",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Codemasters 与 Supersonic Software 1995 年推出的 DOS CD 俯视角玩具车竞速《Micro Machines 2》特别版（含赛道建造器与 CD 音轨音乐）；本页收录 pcrecomp 原生 Windows 重编译，支持最多 4 人本地手柄同屏各控各车与鼠标编辑赛道。",
+    projectIds: ["micro-machines-2-mm2-recomp"],
   },
 ];
 
@@ -15986,7 +16060,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a2a3e] via-[#0d1520] to-[#05080a]",
     blurb: "系列首次全 3D 化：被诅咒的王国、魔王与伙伴们的公路冒险，鸟山明人设与交响乐配乐是招牌。",
-    projectIds: ["dq8-recomp", "dq8-3ds-pc", "dragon-quest-viii-jackruss9", "dragon-quest-viii-dq8-3ds-recomp"],
+    projectIds: ["dq8-recomp", "dq8-3ds-pc", "dragon-quest-viii-jackruss9", "dragon-quest-viii-dq8-3ds-recomp", "dragon-quest-viii-dragon-quest-8-recomp"],
   },
   {
     slug: "god-hand",
@@ -20497,7 +20571,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14181c] via-[#0a0c10] to-[#030405]",
     blurb: "Sledgehammer 首部 COD，外骨骼未来战争，Xbox 360→Android arm64。",
-    projectIds: ["cod-aw-recomp", "call-of-duty-advanced-warfar-codadvancedwarfareios"],
+    projectIds: ["cod-aw-recomp", "call-of-duty-advanced-warfar-codadvancedwarfareios", "call-of-duty-advanced-warfar-aw-android-evolved"],
   },
   {
     slug: "call-of-duty-world-at-war",
@@ -25853,7 +25927,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "基于反编译的 NDS 移植，物理与音效完整。",
-    projectIds: ["space-cadet-pinball", "space-cadet-pinball-ihaideez", "space-cadet-pinball-k4zmu2a", "space-cadet-pinball-iscle", "space-cadet-pinball-headshot2017"],
+    projectIds: ["space-cadet-pinball", "space-cadet-pinball-ihaideez", "space-cadet-pinball-k4zmu2a", "space-cadet-pinball-iscle", "space-cadet-pinball-headshot2017", "space-cadet-pinball-fulltilt-recomp"],
   },
   {
     slug: "persona-3-portable",
@@ -26516,7 +26590,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "Switch 重制版移植到 Android，开放城市与撞车保留。",
-    projectIds: ["burnout-paradise", "burnout-paradise-gaetanvigner", "burnout-paradise-windchimes678", "burnout-paradise-rayhanorigin"],
+    projectIds: ["burnout-paradise", "burnout-paradise-gaetanvigner", "burnout-paradise-windchimes678", "burnout-paradise-rayhanorigin", "burnout-paradise-bprecomp"],
   },
   {
     slug: "geometry-dash",
@@ -41648,7 +41722,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1994 年发售的动作冒险游戏，最初登陆 Sega Genesis 平台；本作通过静态重编译方式在 Windows、Linux、Android 上原生运行。",
-    projectIds: ["battletech-wootbeer", "battletech-sp00nznet"],
+    projectIds: ["battletech-wootbeer", "battletech-sp00nznet", "battletech-battletech"],
   },
   {
     slug: "kingdom-under-fire-heroes",
@@ -42233,7 +42307,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1992 年发售的角色扮演游戏，最初登陆 Super Nintendo 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["final-fantasy-mystic-quest-rages4calm", "final-fantasy-mystic-quest-aitorcachero"],
+    projectIds: ["final-fantasy-mystic-quest-rages4calm", "final-fantasy-mystic-quest-aitorcachero", "final-fantasy-mystic-quest-finalfantasymysticquestwid"],
   },
   {
     slug: "street-fighter-ex-plus-alpha",
@@ -47907,6 +47981,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart105,
 
   ...gameDefinitionsPart106,
+
+  ...gameDefinitionsPart107,
 ];
 
 export const games: Game[] = gameDefinitions

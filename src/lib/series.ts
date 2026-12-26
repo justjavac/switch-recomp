@@ -9916,6 +9916,17 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "马力欧与索尼克",
     description: "马力欧与索尼克奥运跨界合作系列游戏的原生静态重编译与 PC 移植项目汇总，均需自备正版游戏转储。",
   },
+
+  {
+    slug: "blades-of-time",
+    name: "时光之刃",
+    description: "《时光之刃》（Blades of Time）系列游戏的原生重编译与移植项目汇总。",
+  },
+  {
+    slug: "valhalla-knights",
+    name: "瓦尔哈拉骑士",
+    description: "《瓦尔哈拉骑士》（Valhalla Knights）系列游戏的原生重编译与移植项目汇总。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
