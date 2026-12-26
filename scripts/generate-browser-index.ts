@@ -58,25 +58,52 @@ function buildExtraTerms(game: Game): string {
   return kept.join(" ");
 }
 
-const rows = games.map((game) => [
-  game.slug,
-  game.titleZh,
-  game.titleEn,
-  game.series,
-  game.year,
-  game.console,
-  game.category,
-  game.status,
-  game.platforms,
-  game.stars,
-  game.projects.length,
-  game.cover,
-  game.blurb,
-  game.addedAt ?? "",
-  buildExtraTerms(game),
-]);
+const consoles = [...new Set(games.map((game) => game.console))];
+const categoryIds = [...new Set(games.map((game) => game.category))];
+const statusIds = [...new Set(games.map((game) => game.status))];
+const coverClasses = [...new Set(games.map((game) => game.cover))];
+const platformLists: string[][] = [];
+const platformListIndex = new Map<string, number>();
+const consoleIndex = new Map(consoles.map((id, i) => [id, i]));
+const categoryIndex = new Map(categoryIds.map((id, i) => [id, i]));
+const statusIndex = new Map(statusIds.map((id, i) => [id, i]));
+const coverIndex = new Map(coverClasses.map((value, i) => [value, i]));
 
-const json = JSON.stringify(rows);
+const rows = games.map((game) => {
+  const platformsKey = JSON.stringify(game.platforms);
+  let platformsIdx = platformListIndex.get(platformsKey);
+  if (platformsIdx === undefined) {
+    platformsIdx = platformLists.length;
+    platformLists.push(game.platforms);
+    platformListIndex.set(platformsKey, platformsIdx);
+  }
+  return [
+    game.slug,
+    game.titleZh,
+    game.titleEn,
+    game.series,
+    game.year,
+    consoleIndex.get(game.console) ?? 0,
+    categoryIndex.get(game.category) ?? 0,
+    statusIndex.get(game.status) ?? 0,
+    platformsIdx,
+    game.stars,
+    game.projects.length,
+    coverIndex.get(game.cover) ?? 0,
+    game.blurb,
+    game.addedAt ?? "",
+    buildExtraTerms(game),
+  ];
+});
+
+const json = JSON.stringify({
+  consoles,
+  categories: categoryIds,
+  statuses: statusIds,
+  covers: coverClasses,
+  platforms: platformLists,
+  rows,
+});
 mkdirSync(outDir, { recursive: true });
 writeFileSync(outFile, json);
 

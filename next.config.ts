@@ -13,6 +13,9 @@ const nextConfig: NextConfig = {
     ],
   },
   images: {
+    // 封面原图统一为 640×360，限制最大档位避免无意义的放大变体与冗长 srcSet
+    deviceSizes: [640],
+    imageSizes: [64, 128, 256],
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 2678400,
   },

@@ -1,13 +1,6 @@
-import rawRows from "./generated/browser-index.json";
+import rawData from "./generated/browser-index.json";
 import type { CardGame } from "@/lib/card-game";
-import {
-  categories,
-  platforms,
-  statuses,
-  type CategoryId,
-  type PlatformId,
-  type StatusId,
-} from "@/lib/ui-meta";
+import type { CategoryId, PlatformId, StatusId } from "@/lib/ui-meta";
 import type { GameConsole } from "@/lib/games";
 
 type BrowserRow = [
@@ -16,17 +9,26 @@ type BrowserRow = [
   titleEn: string,
   series: string,
   year: number,
-  console: GameConsole,
-  category: CategoryId,
-  status: StatusId,
-  platforms: PlatformId[],
+  consoleIdx: number,
+  categoryIdx: number,
+  statusIdx: number,
+  platformsIdx: number,
   stars: number,
   projectCount: number,
-  cover: string,
+  coverIdx: number,
   blurb: string,
   addedAt: string,
   extraTerms: string,
 ];
+
+type BrowserIndexData = {
+  consoles: string[];
+  categories: string[];
+  statuses: string[];
+  covers: string[];
+  platforms: string[][];
+  rows: BrowserRow[];
+};
 
 const genreLabels: Record<CategoryId, string> = {
   zelda: "动作冒险",
@@ -43,24 +45,31 @@ const genreLabels: Record<CategoryId, string> = {
   party: "派对",
 };
 
-const decoded = (rawRows as BrowserRow[]).map((row) => {
+const data = rawData as unknown as BrowserIndexData;
+const consoles = data.consoles as GameConsole[];
+const categories = data.categories as CategoryId[];
+const statuses = data.statuses as StatusId[];
+const platformLists = data.platforms as PlatformId[][];
+
+const decoded = data.rows.map((row) => {
   const [
     slug,
     titleZh,
     titleEn,
     series,
     year,
-    console,
-    category,
-    status,
-    gamePlatforms,
+    consoleIdx,
+    categoryIdx,
+    statusIdx,
+    platformsIdx,
     stars,
     projectCount,
-    cover,
+    coverIdx,
     blurb,
     addedAt,
     extraTerms,
   ] = row;
+  const category = categories[categoryIdx];
 
   const game: CardGame = {
     slug,
@@ -69,13 +78,13 @@ const decoded = (rawRows as BrowserRow[]).map((row) => {
     series,
     genre: genreLabels[category],
     year,
-    console,
+    console: consoles[consoleIdx],
     category,
-    status,
-    platforms: gamePlatforms,
+    status: statuses[statusIdx],
+    platforms: platformLists[platformsIdx],
     stars,
     blurb,
-    cover,
+    cover: data.covers[coverIdx],
     image: `/covers/${slug}.jpg`,
     projectCount,
     ...(addedAt ? { addedAt } : {}),
@@ -97,36 +106,3 @@ const decoded = (rawRows as BrowserRow[]).map((row) => {
 
 export const indexedGames: { game: CardGame; haystack: string }[] = decoded;
 export const allCardGames: CardGame[] = decoded.map((entry) => entry.game);
-
-export const platformCoverage = platforms.map((platform) => ({
-  ...platform,
-  count: allCardGames.filter((game) => game.platforms.includes(platform.id)).length,
-}));
-
-export const consoleCoverage = (() => {
-  const counts = new Map<GameConsole, number>();
-  for (const game of allCardGames) {
-    counts.set(game.console, (counts.get(game.console) ?? 0) + 1);
-  }
-  return [...counts.entries()]
-    .map(([id, count]) => ({ id, count }))
-    .sort((a, b) => b.count - a.count);
-})();
-
-export const genreCoverage = categories
-  .map((category) => ({
-    ...category,
-    count: allCardGames.filter((game) => game.category === category.id).length,
-  }))
-  .filter((category) => category.count > 0);
-
-export const statusCoverage: { id: StatusId; label: string; count: number }[] =
-  (["playable", "beta", "experimental"] as StatusId[]).map((id) => ({
-    id,
-    label: statuses[id].label,
-    count: allCardGames.filter((game) => game.status === id).length,
-  }));
-
-export const popularPicks: CardGame[] = [...allCardGames]
-  .sort((a, b) => b.stars - a.stars)
-  .slice(0, 3);
