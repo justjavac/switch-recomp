@@ -4247,7 +4247,7 @@ const gameDefinitionsPart55: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Rainbow Studios 开发、索尼于 2002 年在 PS2 推出的四轮全地形越野摩托竞速续作，收录超过 20 辆授权 ATV 与 40 个多样化户外赛道环境，模式涵盖 Nationals 全国锦标赛、Supercross 超级越野、Freestyle Stunt 特技表演、Enduro 耐力赛以及开放自由骑行。车辆悬挂物理与空中特技动作组合是其核心乐趣。",
-    projectIds: ["atv-offroad-fury-2-atv-offroad-fury-2-recomp", "atv-offroad-fury-2-quadzilla-atv-off-road-fur"],
+    projectIds: ["atv-offroad-fury-2-atv-offroad-fury-2-recomp", "atv-offroad-fury-2-quadzilla-atv-off-road-fur", "atv-offroad-fury-2-atvof2-recomp"],
   },
   {
     slug: "the-legend-of-zelda-twilight-princess-hd",
@@ -4286,7 +4286,7 @@ const gameDefinitionsPart55: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Wanako Games 开发、微软于 2010 年在 Xbox Live Arcade 免费发行的平台障碍竞速游戏（类似电视闯关节目 Wipeout 的化身版本），玩家操控自己的 Xbox 360 Avatar 在美国、欧洲与日本三个国家共 15 个大型障碍关卡中跑跳、攀爬与躲避摆锤，支持最多 4 人本地或 Xbox Live 同场竞技。",
-    projectIds: ["doritos-crash-course-nacho-recomp", "doritos-crash-course-crashcourserecomp"],
+    projectIds: ["doritos-crash-course-nacho-recomp", "doritos-crash-course-crashcourserecomp", "doritos-crash-course-doritoscrashcourse"],
   },
   {
     slug: "doritos-crash-course-2",
@@ -13625,7 +13625,7 @@ const gameDefinitionsPart100: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Blue Byte 2001 年推出的经典城建即时战略《工人物语 IV》（北美盒面称 The Settlers: Fourth Edition）：指挥罗马人、维京人、玛雅人以及新登场的黑暗部族（Dark Tribe），围绕领地扩张、复杂生产链与祭祀信仰展开争夺。ReSettlered IV 把 GOG Gold 版原版代码在你本机翻译为 C 并编译成原生程序运行。",
-    projectIds: ["the-settlers-iv-resettlered4"],
+    projectIds: ["the-settlers-iv-resettlered4", "the-settlers-iv-s4-native"],
   },
   {
     slug: "final-fantasy-xi",
@@ -15975,7 +15975,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#3a1730] via-[#1d0b18] to-[#080509]",
     blurb: "卡比骑乘飞行器竞速：Air Ride、City Trial 与 Top Ride 三种模式，靠吸取能力与载具切换取胜。",
-    projectIds: ["kirby-air-ride-recomp"],
+    projectIds: ["kirby-air-ride-recomp", "kirby-air-ride-kirbyar-decomp-public"],
   },
   {
     slug: "god-of-war",
@@ -16560,7 +16560,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#15303a] via-[#0a181d] to-[#050a0b]",
     blurb: "宝可公园系列第二作：皮卡丘与伙伴在梦境乐园中游玩小游戏、结交宝可梦。",
-    projectIds: ["pokepark-2-recomp", "pokepark-2-thibaudvb", "pokepark-2-mildrain479"],
+    projectIds: ["pokepark-2-recomp", "pokepark-2-thibaudvb", "pokepark-2-mildrain479", "pokepark-2-wonderpark"],
   },
   {
     slug: "devil-may-cry",
@@ -18315,7 +18315,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Axe,
     cover: "from-[#1a2a1a] via-[#0d150d] to-[#050805]",
     blurb: "系列首次加入地形高低差与乘骑，操虫棍与充能斧登场，并带来 G 级任务与随从猫。",
-    projectIds: ["mh4u-native", "monster-hunter-4-ultimate-klark231", "monster-hunter-4-ultimate-zaxparra22", "monster-hunter-4-ultimate-leofyf", "monster-hunter-4-ultimate-g30vamv", "monster-hunter-4-ultimate-emcy3233", "monster-hunter-4-ultimate-klark231-2"],
+    projectIds: ["mh4u-native", "monster-hunter-4-ultimate-klark231", "monster-hunter-4-ultimate-zaxparra22", "monster-hunter-4-ultimate-leofyf", "monster-hunter-4-ultimate-g30vamv", "monster-hunter-4-ultimate-emcy3233", "monster-hunter-4-ultimate-klark231-2", "monster-hunter-4-ultimate-mh4ultimatedc"],
   },
   {
     slug: "daytona-usa",
@@ -22176,7 +22176,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "Model 2 版重编译，60 帧对战。",
-    projectIds: ["virtua-fighter-2", "virtua-fighter-2-danimanx"],
+    projectIds: ["virtua-fighter-2", "virtua-fighter-2-danimanx", "virtua-fighter-2-vf2rekomped"],
   },
   {
     slug: "luigis-mansion-2-hd",
@@ -27012,7 +27012,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#0c0e1a] via-[#06070d] to-[#030305]",
     blurb: "NDS 版原生移植，反转世界与战斗区保留。",
-    projectIds: ["pokemon-platinum", "pokemon-platinum-mathibraps"],
+    projectIds: ["pokemon-platinum", "pokemon-platinum-mathibraps", "pokemon-platinum-platinum"],
   },
   {
     slug: "pokemon-hgss",
@@ -27038,7 +27038,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "Xbox 360 版重编译到 iOS，世界存档可读。",
-    projectIds: ["minecraft-xbox360", "minecraft-xbox360-lcerd"],
+    projectIds: ["minecraft-xbox360", "minecraft-xbox360-lcerd", "minecraft-xbox360-minecraft-xbox360-decompil"],
   },
   {
     slug: "syphon-filter",
@@ -28637,7 +28637,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#0a141a] via-[#05090e] to-[#020405]",
     blurb: "PC 版重写为 64 位原生程序，另附 WebAssembly 版本。",
-    projectIds: ["road-rash", "road-rash-xzyxzy", "road-rash-arkits", "road-rash-pumpk1ns", "road-rash-roadrashtrilogy-recomp"],
+    projectIds: ["road-rash", "road-rash-xzyxzy", "road-rash-arkits", "road-rash-pumpk1ns", "road-rash-roadrashtrilogy-recomp", "road-rash-roadrash-recomp"],
   },
   {
     slug: "plants-vs-zombies",
@@ -30236,7 +30236,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#2c2214] via-[#160f0a] to-[#080604]",
     blurb: "尼克动画改编的低龄冒险：在房子里寻找恐龙雷普塔，穿插多个迷你游戏。",
-    projectIds: ["rugrats-search-for-reptar", "rugrats-recomp-psx", "rugrats-search-for-reptar-alexbeavs-ps1-ports"],
+    projectIds: ["rugrats-search-for-reptar", "rugrats-recomp-psx", "rugrats-search-for-reptar-alexbeavs-ps1-ports", "rugrats-search-for-reptar-rugrats"],
   },
   {
     slug: "carmageddon",
@@ -32381,7 +32381,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1b2b3a] via-[#0d161f] to-[#050809]",
     blurb: "系列第二作：躲避陷阱、与影子分身对抗的中东奇幻平台冒险。 本条目新增 SDLPoP2（用 C 重建的波斯王子 2 源码移植，提供 Windows 与 Linux 每日构建包）。",
-    projectIds: ["pop2-windows", "pop2-sdlpop2"],
+    projectIds: ["pop2-windows", "pop2-sdlpop2", "pop2-windows-prince-of-persia-2-macinto"],
   },
   {
     slug: "openfodder",
@@ -37971,7 +37971,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#152a28] via-[#0a1514] to-[#040707]",
     blurb: "战斗进化：士官长与星盟的科幻 FPS。",
-    projectIds: ["halo-combat-evolved", "halo-combat-evolved-opencommunityedition", "halo-combat-evolved-generalkidd", "halo-combat-evolved-bnunu", "halo-combat-evolved-zschwendi", "halo-combat-evolved-igiteam", "halo-combat-evolved-channelramble", "halo-combat-evolved-projectreach"],
+    projectIds: ["halo-combat-evolved", "halo-combat-evolved-opencommunityedition", "halo-combat-evolved-generalkidd", "halo-combat-evolved-bnunu", "halo-combat-evolved-zschwendi", "halo-combat-evolved-igiteam", "halo-combat-evolved-channelramble", "halo-combat-evolved-projectreach", "halo-combat-evolved-chupathingyce"],
   },
   {
     slug: "heretic-ii",
@@ -39999,7 +39999,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2000 年发售的动作冒险游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["jackie-chan-stuntmaster-alexbeavs-ps1-ports", "jackie-chan-stuntmaster-deivid22srk", "jackie-chan-stuntmaster-psx-jackie-chan-recomp"],
+    projectIds: ["jackie-chan-stuntmaster-alexbeavs-ps1-ports", "jackie-chan-stuntmaster-deivid22srk", "jackie-chan-stuntmaster-psx-jackie-chan-recomp", "jackie-chan-stuntmaster-rechan"],
   },
   {
     slug: "resident-evil-director-s-cut",
