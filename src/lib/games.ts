@@ -10827,7 +10827,7 @@ const gameDefinitionsPart74: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1994 年首发于 3DO 的初代《极品飞车》（Road & Track Presents: The Need for Speed）的 ARM60 静态重编译版本，窗口内赛车已实测流畅。",
-    projectIds: ["need-for-speed-pc-theneedforspeed"],
+    projectIds: ["need-for-speed-pc-theneedforspeed", "need-for-speed-road-and-track-presents-th"],
   },
   {
     slug: "demolition-man",
@@ -12055,7 +12055,7 @@ const gameDefinitionsPart89: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "光荣 2003 年 PS2 动作游戏《真·三国无双 3 猛将传》（Dynasty Warriors 3: Xtreme Legends）的静态重编译 Windows 原生版：安装器从你的美版光盘镜像本机翻译并编译游戏代码（无模拟器、过程无需联网），支持高分辨率、16:9、超远视距、DLSS/FSR 与千人战场，另含可选的全新自研 Empires 模式（开发中）。",
-    projectIds: ["dynasty-warriors-3-xtreme-le-dw3xl-recomp"],
+    projectIds: ["dynasty-warriors-3-xtreme-le-dw3xl-recomp", "dynasty-warriors-3-xtreme-le-dw3-xbe-recomp"],
   },
   {
     slug: "dynasty-warriors-4",
@@ -13103,7 +13103,7 @@ const gameDefinitionsPart96: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Cyparade 开发、Atari 于 2004 年发行的经典 3D 物理平衡滚球游戏（库内此前没有收录），操控一颗小球在悬空轨道机关间变换木球、石球、纸球三种材质滚向终点，考验平衡与物理惯性。",
-    projectIds: ["ballance-ballanced"],
+    projectIds: ["ballance-ballanced", "ballance-ballanceplayer"],
   },
   {
     slug: "worms-2",
@@ -16238,7 +16238,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a2430] via-[#0d1218] to-[#05080a]",
     blurb: "《梦幻之星宇宙》衍生：自定义角色、四人联机与刷装备，后续推出「无限」扩展版。",
-    projectIds: ["psp2i-recomp"],
+    projectIds: ["psp2i-recomp", "phantasy-star-portable-2-phantasystarportable-recom"],
   },
   {
     slug: "fighters-megamix",
@@ -32215,7 +32215,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Car,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "街机版马力欧卡丁车：三圈赛道、道具与 PAC-MAN 参战。",
-    projectIds: ["mario-kart-arcade-gp-2"],
+    projectIds: ["mario-kart-arcade-gp-2", "mario-kart-arcade-gp-2-opengp-launcher"],
   },
   {
     slug: "house-of-the-dead-rewrithe",
@@ -46828,7 +46828,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "EA Maxis 于 1999 年推出的城市建造模拟系列第三作，强化了地标、工业与交通系统。Te Tāone 3000 通过静态重编译让 GOG 版在 Apple Silicon Mac 上原生运行。",
-    projectIds: ["simcity-3000-unlimited-te-taone-3000"],
+    projectIds: ["simcity-3000-unlimited-te-taone-3000", "simcity-3000-sc3k-open-port"],
   },
   {
     slug: "super-stardust-hd",

@@ -7180,4 +7180,11 @@ export const projectNotes: Record<string, string> = {
   "twisted-metal-iii-nativetm": "五款 PS1 Twisted Metal 本机译为 C 编译（本页对应 III 美版 SCUS-94249）：真宽屏与跨作车辆导入",
   "oddworld-abes-oddysee-alive-reversing": "PC 版引擎逆向重实现（AO/AE 全流程可通）：直接放进游戏目录运行；读 PC 版数据非 PS1 镜像",
   "singularity-alyx-ml-singularity-macos": "PC GOG 版 Singularity 在你 Mac 本机静态重编译：D3D9→Metal、XAudio2→CoreAudio；仅限 GOG 指定文件",
+
+  "ballance-ballanceplayer": "反编译增强原版主程序替代 Player.exe：直接解压进 Bin 用原版数据运行，解锁宽屏高刷与超 1600×1200",
+  "mario-kart-arcade-gp-2-opengp-launcher": "GP 2 静态重编译 C++ 原生 PC 版：严格需美版 GGPE02 指定构建 ISO/GCM/CHD，本机构建；支持方向盘/摄像头/四机联网",
+  "phantasy-star-portable-2-phantasystarportable-recom": "allegrexrecomp 静态译为 C/C++ 本机 MSVC 编译：PSP2 美版 ULUS-10529 作者标从头通关可玩，支持 TCP 联机",
+  "dynasty-warriors-3-xtreme-le-dw3-xbe-recomp": "页内为猛将传：需自备 Xbox 美版 DW3 盘（必需）与 PS2 美版猛将传 SLUS-20617（可选）本机编译",
+  "simcity-3000-sc3k-open-port": "清洁室 C23+Ada 2022 自研模拟城市引擎：需 SC3U Unlimited 安装目录与 .sc3 存档；早期预览主要验证 Phase 1",
+  "need-for-speed-road-and-track-presents-th": "PS1 美版 SLUS-00204 本机生成并编译（非预编译游戏）：需 Redump 盘 + 零售 SCPH-1001 BIOS；仅过启动测试",
 };
