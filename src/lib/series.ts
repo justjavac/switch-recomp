@@ -10004,6 +10004,17 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "XG 极限机车",
     description: "XG（Extreme G）是以未来高速机车竞速为核心的系列游戏，强调极限速度、机车物理与赛道对抗，XGIII 为该系列在 PS2 上的第三代作品。",
   },
+
+  {
+    slug: "power-stone",
+    name: "能量宝石",
+    description: "能量宝石（Power Stone）是卡普空推出的 3D 场景道具格斗系列，玩家在立体舞台中争夺武器与能量宝石展开热血对战。",
+  },
+  {
+    slug: "ori",
+    name: "奥日",
+    description: "Moon Studios 开发的银河恶魔城风格动作冒险系列，以森林精灵奥日的跳跃探索、能力解锁与情感叙事为特色。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

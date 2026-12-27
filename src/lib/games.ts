@@ -3535,6 +3535,11 @@ const recentlyAdded: Record<string, string> = {
   "pokemon-y": "2026-12-27",
   "dragon-ball-z-sagas": "2026-12-27",
   "xgiii-extreme-g-racing": "2026-12-27",
+
+  "power-stone-2": "2026-12-27",
+  "sonic-adventure-dx": "2026-12-27",
+  "pokemon-ultra-moon": "2026-12-27",
+  "ori-and-the-will-of-the-wisps": "2026-12-27",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -6592,7 +6597,7 @@ const gameDefinitionsPart61: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Gauntlet IV（Gauntlet IV）于 1993 年推出，原作平台为 Sega Genesis。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["gauntlet-iv-ghost"],
+    projectIds: ["gauntlet-iv-ghost", "gauntlet-iv-gauntlet4-decomp"],
   },
   {
     slug: "turok-2008",
@@ -7115,7 +7120,7 @@ const gameDefinitionsPart62: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "FIFA 07（FIFA 07）于 2006 年推出，原作平台为 Xbox 360。本条目收录 1 个社区原生移植与重编译实现，可在现代桌面或移动操作系统上原生运行游戏内容（需自备原版游戏数据）。",
-    projectIds: ["fifa-07-fifa07-pc"],
+    projectIds: ["fifa-07-fifa07-pc", "fifa-07-fifa07-recomp"],
   },
   {
     slug: "wwe-2k17",
@@ -9054,7 +9059,7 @@ const gameDefinitionsPart67: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "2007 年登陆 NDS 的《Digimon Story: Sunburst》（数码宝贝物语：日光，在欧美以《Digimon World: Dawn》名称发行），玩家扮演阳光训练师培育数码兽并推进光明系剧情章节。本条目收录针对日版 Sunburst ROM 的 NDS 静态重编译版本。",
-    projectIds: ["digimon-world-dawn-digimon-story-sunburst-rec"],
+    projectIds: ["digimon-world-dawn-digimon-story-sunburst-rec", "digimon-world-dawn-digimon-world-dawn"],
   },
   {
     slug: "army-men-ii",
@@ -11993,7 +11998,7 @@ const gameDefinitionsPart89: GameDefinition[] = [
     icon: CircleDot,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "EA Sports 1993 年 Sega Genesis 经典冰球游戏《NHL '94》（冰球运动的街机化巅峰，含 EA 4 Way Play 四人同玩）的全手写 C 原生重实现：约 1,500 个例程全部改写成 C 并无任何 68k/Z80 CPU 模拟，支持 2–4 台机器跨互联网回滚联机、32 队 MOD 名单 CSV/PNG 自由编辑与房主局内实时同步。",
-    projectIds: ["nhl-94-ninety-four"],
+    projectIds: ["nhl-94-ninety-four", "nhl-94-nhl94recomp"],
   },
   {
     slug: "gunstar-heroes",
@@ -14669,6 +14674,61 @@ const gameDefinitionsPart114: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "XGIII - Extreme G Racing（XGIII：极限机车竞速）是 2001 年登陆 PlayStation 2 的未来机车竞速游戏（北美版由 Acclaim 发行）。游戏以高速摩托物理操控与速度对抗为核心，美版可执行文件保留了调试符号记录，为精确还原源码的反编译工程提供了难得条件。",
     projectIds: ["xgiii-extreme-g-racing-xgiii-usa-decomp", "xgiii-extreme-g-racing-xgiii-europe-decomp"],
+  },
+];
+
+const gameDefinitionsPart115: GameDefinition[] = [
+  {
+    slug: "power-stone-2",
+    titleZh: "能量宝石 2",
+    titleEn: "Power Stone 2",
+    series: "能量宝石",
+    year: 2000,
+    console: "Dreamcast",
+    category: "fighting",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "能量宝石 2（Power Stone 2）是卡普空于 2000 年在 Dreamcast 推出的 3D 场地格斗游戏。多名角色在大型立体舞台中混战，拾取武器、道具与能量宝石，集齐三颗能量宝石即可变身为强力形态逆转战局，舞台机关与道具对抗让战局充满变数。",
+    projectIds: ["power-stone-2-power-stone-2", "power-stone-2-powerstone2-decomp"],
+  },
+  {
+    slug: "sonic-adventure-dx",
+    titleZh: "索尼克大冒险 DX",
+    titleEn: "Sonic Adventure DX: Director's Cut",
+    series: "索尼克",
+    year: 2003,
+    console: "Nintendo GameCube",
+    category: "action",
+    icon: Star,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "SEGA 在 GameCube 推出的索尼克 3D 动作冒险强化版。这里收录两个针对 GameCube 版的工程：一个支持日美欧零售版、试玩版与原型版的光盘反编译项目，以及面向 Anbernic RG40XX H 掌机 muOS 系统的 AArch64 原生静态重编译移植。",
+    projectIds: ["sonic-adventure-dx-sadx", "sonic-adventure-dx-sonicdxrecomp"],
+  },
+  {
+    slug: "pokemon-ultra-moon",
+    titleZh: "宝可梦 究极之月",
+    titleEn: "Pokémon Ultra Moon",
+    series: "宝可梦",
+    year: 2017,
+    console: "Nintendo 3DS",
+    category: "rpg",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "任天堂 3DS 平台的宝可梦第七世代资料片《究极之日／究极之月》的月亮版本，故事发生在阿罗拉地区平行世界。新增奈克洛兹玛与露奈雅拉合体形态拂晓之翼奈克洛兹玛、究极异兽与究极之洞探索，封面神兽为拂晓之翼奈克洛兹玛。",
+    projectIds: ["pokemon-ultra-moon-alolahawaicpp", "pokemon-ultra-moon-pokemon-ultra-moon-native"],
+  },
+  {
+    slug: "ori-and-the-will-of-the-wisps",
+    titleZh: "奥日与萤火意志",
+    titleEn: "Ori and the Will of the Wisps",
+    series: "奥日",
+    year: 2020,
+    console: "Windows / Mac",
+    category: "action",
+    icon: Sparkles,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "《Ori and the Will of the Wisps》是 Moon Studios 于 2020 年推出的银河恶魔城风格动作冒险游戏续作，讲述精灵奥日在更广阔森林中跳跃探索与战斗的冒险。PC 版采用 Unity 引擎与 IL2CPP 编译结构。",
+    projectIds: ["ori-and-the-will-of-the-wisp-wotw-recomp", "ori-and-the-will-of-the-wisp-glade"],
   },
 ];
 
@@ -18038,7 +18098,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#2a1418] via-[#150a0c] to-[#070405]",
     blurb: "PSP 上的铁拳 5 强化版，新增角色与模式。",
-    projectIds: ["tkdr-recomp"],
+    projectIds: ["tkdr-recomp", "tekken-dark-resurrection-tekkendarkresurrection-wii"],
   },
   {
     slug: "castlevania-chronicles",
@@ -23888,7 +23948,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sparkles,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "实验性重编译，变身系统部分可用。",
-    projectIds: ["ben-10-cosmic-destruction"],
+    projectIds: ["ben-10-cosmic-destruction", "ben-10-cosmic-destruction-cosmic-recomp-work"],
   },
   {
     slug: "mega-man-zero",
@@ -31844,7 +31904,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#241a2f] via-[#120d18] to-[#060508]",
     blurb: "梦幻之星 MMO 时代代表：四人组队刷装备，科幻与幻想混搭。",
-    projectIds: ["phantasy-star-online-blue-burst"],
+    projectIds: ["phantasy-star-online-blue-burst", "phantasy-star-online-blue-bu-moreno-psobb"],
   },
   {
     slug: "crusader-no-remorse",
@@ -37213,7 +37273,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#1a2333] via-[#0d111a] to-[#05070a]",
     blurb: "怪兽篇：收集与交配怪物的 DQ 外传。",
-    projectIds: ["dragon-warrior-monsters", "dragon-warrior-monsters-dwm-pc-port"],
+    projectIds: ["dragon-warrior-monsters", "dragon-warrior-monsters-dwm-pc-port", "dragon-warrior-monsters-dwm-decomp"],
   },
   {
     slug: "super-punch-out",
@@ -39514,7 +39574,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1998 年发售的动作冒险游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["g-police-weapons-of-justice-alexbeavs-ps1-ports"],
+    projectIds: ["g-police-weapons-of-justice-alexbeavs-ps1-ports", "g-police-weapons-of-justice-gpolice-recommissioned"],
   },
   {
     slug: "tail-concerto",
@@ -40398,7 +40458,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crown,
     cover: "from-[#141418] via-[#0a0a0e] to-[#040405]",
     blurb: "1998 年发售的体育游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["wwf-war-zone-alexbeavs-ps1-ports"],
+    projectIds: ["wwf-war-zone-alexbeavs-ps1-ports", "wwf-war-zone-wwf-war-zone-enhanced"],
   },
   {
     slug: "crazy-frog-racer-2",
@@ -44701,7 +44761,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#141a0a] via-[#0a0e05] to-[#040602]",
     blurb: "2006 年发售的平台动作游戏，最初登陆 Nintendo DS 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["new-super-mario-bros-genissonemilio", "new-super-mario-bros-nsmb-windows-preview", "new-super-mario-bros-nsmb-ds-vanillaplus-releas"],
+    projectIds: ["new-super-mario-bros-genissonemilio", "new-super-mario-bros-nsmb-windows-preview", "new-super-mario-bros-nsmb-ds-vanillaplus-releas", "new-super-mario-bros-replumbed"],
   },
   {
     slug: "tales-of-destiny",
@@ -46131,7 +46191,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2008 年发售的动作冒险游戏，最初登陆 Nintendo Wii 平台；本作通过反编译原生移植方式在 Windows 上原生运行。",
-    projectIds: ["boom-blox-krabuxion"],
+    projectIds: ["boom-blox-krabuxion", "boom-blox-boomblox-recomp"],
   },
   {
     slug: "gex",
@@ -48389,6 +48449,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart113,
 
   ...gameDefinitionsPart114,
+
+  ...gameDefinitionsPart115,
 ];
 
 export const games: Game[] = gameDefinitions
