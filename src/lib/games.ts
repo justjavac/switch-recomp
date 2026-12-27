@@ -3525,6 +3525,11 @@ const recentlyAdded: Record<string, string> = {
 
   "until-dawn": "2026-12-26",
   "custom-robo-arena": "2026-12-26",
+
+  "mario-and-luigi-bowsers-inside-story": "2026-12-27",
+  "full-auto": "2026-12-27",
+  "hot-wheels-turbo-racing": "2026-12-27",
+  "wipeout-64": "2026-12-27",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -10635,7 +10640,7 @@ const gameDefinitionsPart73: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "《Shadow of the Colossus》（旺达与巨像，2005 年 PS2 原版，上田文人执导）是动作冒险艺术经典：少年旺达为复活少女而踏入禁忌之地讨伐 16 座巨型石像。本条目对应 PS2 北美原版光盘重编译版本（区别于 2018 年 PS4 重制版）。",
-    projectIds: ["shadow-of-the-colossus-ps2-sotc-recomps2"],
+    projectIds: ["shadow-of-the-colossus-ps2-sotc-recomps2", "shadow-of-the-colossus-ps2-sotc-vr"],
   },
   {
     slug: "metroid-prime-federation-force",
@@ -14552,6 +14557,61 @@ const gameDefinitionsPart112: GameDefinition[] = [
   },
 ];
 
+const gameDefinitionsPart113: GameDefinition[] = [
+  {
+    slug: "mario-and-luigi-bowsers-inside-story",
+    titleZh: "马力欧与路易吉：酷霸王的体内",
+    titleEn: "Mario & Luigi: Bowser's Inside Story",
+    series: "马力欧与路易吉",
+    year: 2009,
+    console: "Nintendo DS",
+    category: "mario",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "任天堂 DS 平台的马力欧与路易吉系列第三作。酷霸王吞下了马力欧兄弟与碧姬公主，玩家一边在酷霸王体内操控马力欧与路易吉解谜战斗，一边在外部操控酷霸王横冲直撞，双视角交替推进剧情与回合制动作指令战斗。",
+    projectIds: ["mario-and-luigi-bowsers-insi-mlbis-decomp", "mario-and-luigi-bowsers-insi-bowsers-inside-story-decom"],
+  },
+  {
+    slug: "full-auto",
+    titleZh: "Full Auto 战斗赛车",
+    titleEn: "Full Auto",
+    series: "Full Auto",
+    year: 2006,
+    console: "Xbox 360",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "《Full Auto》是 Pseudo Interactive 开发、SEGA 于 2006 年发行的 Xbox 360 载具战斗赛车游戏，玩家在高速城市竞速中用车载武器攻击对手，并利用可破坏街道与捷径改变战局，支持单人对 AI 与最多八人网络对战。",
+    projectIds: ["full-auto-full-auto-xbox-360-recompi", "full-auto-full-auto-360"],
+  },
+  {
+    slug: "hot-wheels-turbo-racing",
+    titleZh: "风火轮：涡轮赛车",
+    titleEn: "Hot Wheels Turbo Racing",
+    series: "风火轮",
+    year: 1999,
+    console: "PlayStation",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "风火轮：涡轮赛车（Hot Wheels Turbo Racing）是艺电于 1999 年在 PlayStation 发行的玩具车街机竞速游戏。玩家驾驶合金小车在布满环道、跳台与立体弯道的赛道上竞速，包含多段 EA 影片演出，配乐以光盘 CD 音轨播放，并支持记忆卡存档。",
+    projectIds: ["hot-wheels-turbo-racing-hot-wheels-turbo-racing-re", "hot-wheels-turbo-racing-hot-wheels-turbo-racing-re-2"],
+  },
+  {
+    slug: "wipeout-64",
+    titleZh: "反重力赛车 64",
+    titleEn: "Wipeout 64",
+    series: "反重力赛车",
+    year: 1998,
+    console: "Nintendo 64",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "1998 年登陆任天堂 N64 的反重力竞速游戏，由 Psygnosis 与 Midway 推出。这里收录两项针对美版 ROM（NWPE）的独立工程：一个美欧双版本字节匹配 C 反编译，以及基于 N64Recomp 与 RT64 的 Windows PC 移植。",
+    projectIds: ["wipeout-64-wipeout-64-decomp", "wipeout-64-wipeout64-pc-port"],
+  },
+];
+
 const gameDefinitions: GameDefinition[] = [
   {
     slug: "links-awakening",
@@ -15448,7 +15508,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#2c1c14] via-[#170f0a] to-[#070504]",
     blurb: "Rare 的 3D 平台经典：熊与鸟搭档闯关，收集拼图与音符，从女巫手中救出妹妹。",
-    projectIds: ["banjo-recomp", "banjo-jiggies", "banjo-nostalgia", "banjo-android", "banjo-kazooie-jajdp", "banjo-kazooie-skoshy", "banjo-kazooie-navjack", "banjo-kazooie-team-resurgent", "bk-harbourmasters-lighthouse", "banjo-kazooie-bearbirdpad"],
+    projectIds: ["banjo-recomp", "banjo-jiggies", "banjo-nostalgia", "banjo-android", "banjo-kazooie-jajdp", "banjo-kazooie-skoshy", "banjo-kazooie-navjack", "banjo-kazooie-team-resurgent", "bk-harbourmasters-lighthouse", "banjo-kazooie-bearbirdpad", "banjo-kazooie-banjo-kazooie"],
   },
   {
     slug: "banjo-tooie",
@@ -16202,7 +16262,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Star,
     cover: "from-[#1d2b45] via-[#0e1622] to-[#05080b]",
     blurb: "在宇宙游乐园中借助威斯普外星人的彩色能力加速、钻地、悬停，关卡节奏轻快，口碑极佳。",
-    projectIds: ["sonic-colors-recomp"],
+    projectIds: ["sonic-colors-recomp", "sonic-colors-colorsrecomp"],
   },
   {
     slug: "silent-hill-downpour",
@@ -16254,7 +16314,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#2a1a10] via-[#150d08] to-[#070504]",
     blurb: "究极三部曲终章，萨姆斯驾驶飞船穿梭多个星球，用体感瞄准与「堕落模式」对抗黑暗腐蚀。",
-    projectIds: ["metroid-prime-3-recomp"],
+    projectIds: ["metroid-prime-3-recomp", "metroid-prime-3-corruption-metroprime3staticrecomp"],
   },
   {
     slug: "dragon-age-origins",
@@ -18139,7 +18199,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#1c2014] via-[#0f120b] to-[#050604]",
     blurb: "以二战欧洲战场为舞台的剧情射击，登陆奥马哈海滩。",
-    projectIds: ["moh-frontline-recomp", "mohfl-gc-recomp", "moh-frontline-liam-strong", "moh-frontline-mrbaldymod", "moh-frontline-kyleckroeger"],
+    projectIds: ["moh-frontline-recomp", "mohfl-gc-recomp", "moh-frontline-liam-strong", "moh-frontline-mrbaldymod", "moh-frontline-kyleckroeger", "moh-frontline-moh-frontline-decomp"],
   },
   {
     slug: "wave-race-blue-storm",
@@ -21038,7 +21098,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#0e1418] via-[#060a0e] to-[#030507]",
     blurb: "343 Industries 接手的 Halo 首部曲，士官长航向 Requiem，Xbox 360→Android。",
-    projectIds: ["halo4-recomp"],
+    projectIds: ["halo4-recomp", "halo-4-halo4ios"],
   },
   {
     slug: "dark-souls-ii",
@@ -28253,7 +28313,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "N64 初代重编译，四人乱斗与道具保留。",
-    projectIds: ["super-smash-bros", "super-smash-bros-sonicdcer", "super-smash-bros-rockenrooster", "super-smash-bros-nvd123-yt", "super-smash-bros-techprogabe", "super-smash-bros-mayo1970", "super-smash-bros-team-resurgent", "super-smash-bros-astelmach20", "super-smash-bros-kikweeisw2012", "super-smash-bros-battleship", "super-smash-bros-brawlerpad"],
+    projectIds: ["super-smash-bros", "super-smash-bros-sonicdcer", "super-smash-bros-rockenrooster", "super-smash-bros-nvd123-yt", "super-smash-bros-techprogabe", "super-smash-bros-mayo1970", "super-smash-bros-team-resurgent", "super-smash-bros-astelmach20", "super-smash-bros-kikweeisw2012", "super-smash-bros-battleship", "super-smash-bros-brawlerpad", "super-smash-bros-battleship-2"],
   },
   {
     slug: "super-mario-64",
@@ -28513,7 +28573,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Link2,
     cover: "from-[#0a1410] via-[#050a08] to-[#020403]",
     blurb: "3DS 版反编译代码原生移植，单屏显示、宽屏与 60 帧支持。 新收录的 Lorule 通过直接从 ROM 静态重编译的方式在 Windows 原生运行美版卡带内容，并附带图形化安装启动器。",
-    projectIds: ["link-between-worlds", "link-between-worlds-lorule", "link-between-worlds-albw"],
+    projectIds: ["link-between-worlds", "link-between-worlds-lorule", "link-between-worlds-albw", "link-between-worlds-albw-decomp-ai"],
   },
   {
     slug: "bloodborne",
@@ -33024,7 +33084,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Mountain,
     cover: "from-[#241a2f] via-[#120d18] to-[#060508]",
     blurb: "第五世代完结篇：合众地区续章与大量新剧情。",
-    projectIds: ["pokemon-black-2"],
+    projectIds: ["pokemon-black-2", "pokemon-black-2-pokemon-black2-white2-new3", "pokemon-black-2-pokeblack2-pc"],
   },
   {
     slug: "rhythm-tengoku",
@@ -33037,7 +33097,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Music,
     cover: "from-[#1b2b3a] via-[#0d161f] to-[#050809]",
     blurb: "用简单按键配合节奏的魔性小游戏合集。",
-    projectIds: ["rhythm-tengoku"],
+    projectIds: ["rhythm-tengoku", "rhythm-tengoku-rhythmtengoku", "rhythm-tengoku-rtpc"],
   },
   {
     slug: "wwf-wrestlefest",
@@ -46128,7 +46188,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2007 年发售的动作冒险游戏，最初登陆 Nintendo Wii 平台；本作通过反编译原生移植方式在 Windows、Linux、macOS 上原生运行。",
-    projectIds: ["fire-emblem-radiant-dawn-cenzo239"],
+    projectIds: ["fire-emblem-radiant-dawn-cenzo239", "fire-emblem-radiant-dawn-radiant-dawn-decomp"],
   },
   {
     slug: "scooby-doo-mystery",
@@ -48265,6 +48325,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart111,
 
   ...gameDefinitionsPart112,
+
+  ...gameDefinitionsPart113,
 ];
 
 export const games: Game[] = gameDefinitions

@@ -9987,6 +9987,17 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "Until Dawn",
     description: "2015 年 PS4 互动恐怖游戏 Until Dawn（直到黎明）的 PC 原生重编译与非官方移植项目汇总。",
   },
+
+  {
+    slug: "full-auto",
+    name: "Full Auto",
+    description: "SEGA 于 2006 年发行的 Xbox 360 战斗赛车系列，以可破坏城市街道与车载武器竞速为特色，后续有《Full Auto 2》续作。",
+  },
+  {
+    slug: "hot-wheels",
+    name: "风火轮",
+    description: "风火轮（Hot Wheels）题材游戏围绕合金玩具小车与夸张特技赛道展开，涵盖竞速、飞跃特技与车辆收集等街机玩法。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions
