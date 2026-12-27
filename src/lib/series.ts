@@ -9998,6 +9998,12 @@ export const seriesDefinitions: SeriesDefinition[] = [
     name: "风火轮",
     description: "风火轮（Hot Wheels）题材游戏围绕合金玩具小车与夸张特技赛道展开，涵盖竞速、飞跃特技与车辆收集等街机玩法。",
   },
+
+  {
+    slug: "xg",
+    name: "XG 极限机车",
+    description: "XG（Extreme G）是以未来高速机车竞速为核心的系列游戏，强调极限速度、机车物理与赛道对抗，XGIII 为该系列在 PS2 上的第三代作品。",
+  },
 ];
 
 export const seriesList: Series[] = seriesDefinitions

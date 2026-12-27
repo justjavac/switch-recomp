@@ -3530,6 +3530,11 @@ const recentlyAdded: Record<string, string> = {
   "full-auto": "2026-12-27",
   "hot-wheels-turbo-racing": "2026-12-27",
   "wipeout-64": "2026-12-27",
+
+  "star-wars-rogue-squadron-iii-rebel-strike": "2026-12-27",
+  "pokemon-y": "2026-12-27",
+  "dragon-ball-z-sagas": "2026-12-27",
+  "xgiii-extreme-g-racing": "2026-12-27",
 };
 
 const gameDefinitionsPart51: GameDefinition[] = [
@@ -11567,7 +11572,7 @@ const gameDefinitionsPart83: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "世嘉 Master System 初代《Phantasy Star》（1987）纯 C++ 重写引擎原生移植：运行时不含 Z80 解释器，ROM 仅作贴图地图文字音乐数据源；全流程英/葡可通关，支持宽屏、跨平台通用存档与多语言脚本。",
-    projectIds: ["phantasy-star-psmodern"],
+    projectIds: ["phantasy-star-psmodern", "phantasy-star-phantasy-star-decomp"],
   },
   {
     slug: "tiny-toon-adventures-acme-all-stars",
@@ -11690,7 +11695,7 @@ const gameDefinitionsPart85: GameDefinition[] = [
     icon: Sword,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "Climax 1992 年 MD 动作 RPG《Landstalker》经 genrecomp 将 68000 代码在你电脑本机译为 C 并用随包 Zig 编译成原生程序：支持 16:9 真实地图边缘扩展与丰富光影/镜头开关，main 分支在实体 Steam Deck 上实测验证，须自备美/欧版 ROM。",
-    projectIds: ["landstalker-project-friday"],
+    projectIds: ["landstalker-project-friday", "landstalker-landstalker-disasm"],
   },
   {
     slug: "littlebigplanet-ps-vita",
@@ -14142,7 +14147,7 @@ const gameDefinitionsPart105: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "把 Steam 版《Ultra Street Fighter IV》（USF4）的 `SSFIV.exe` 与 `cryptopp.dll` 共 44,564 个 x86-32 函数静态重编译为 C 并编译成 Linux x86-64 / Android ARM64 原生程序；D3D9 转 Vulkan 1.1，全部 28 个舞台无异常、支持 60 FPS。",
-    projectIds: ["ultra-street-fighter-iv-ultrastreetfighterivpcreco"],
+    projectIds: ["ultra-street-fighter-iv-ultrastreetfighterivpcreco", "ultra-street-fighter-iv-usf4-mac"],
   },
   {
     slug: "sewer-shark",
@@ -14609,6 +14614,61 @@ const gameDefinitionsPart113: GameDefinition[] = [
     cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
     blurb: "1998 年登陆任天堂 N64 的反重力竞速游戏，由 Psygnosis 与 Midway 推出。这里收录两项针对美版 ROM（NWPE）的独立工程：一个美欧双版本字节匹配 C 反编译，以及基于 N64Recomp 与 RT64 的 Windows PC 移植。",
     projectIds: ["wipeout-64-wipeout-64-decomp", "wipeout-64-wipeout64-pc-port"],
+  },
+];
+
+const gameDefinitionsPart114: GameDefinition[] = [
+  {
+    slug: "star-wars-rogue-squadron-iii-rebel-strike",
+    titleZh: "星球大战：侠盗中队 III 侠盗出击",
+    titleEn: "Star Wars: Rogue Squadron III: Rebel Strike",
+    series: "星球大战",
+    year: 2003,
+    console: "Nintendo GameCube",
+    category: "action",
+    icon: Crosshair,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "Factor 5 开发的 GameCube 空战动作游戏，收录飞行、地面步行与步行机甲任务，以及合作与对抗内容。这里收录两项针对美版光盘 GLRE64 的独立工程：一项字节匹配反编译，以及基于 Red Three 的 PCVR 重编译版本。",
+    projectIds: ["star-wars-rogue-squadron-iii-rebelstrike-decomp", "star-wars-rogue-squadron-iii-redthreevr"],
+  },
+  {
+    slug: "pokemon-y",
+    titleZh: "宝可梦 Y",
+    titleEn: "Pokémon Y",
+    series: "宝可梦",
+    year: 2013,
+    console: "Nintendo 3DS",
+    category: "rpg",
+    icon: CircleDot,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "任天堂 3DS 平台的宝可梦第六世代正作，与《宝可梦 X》同期发售。舞台为以法国为原型的卡洛斯地区，首次引入全 3D 画面、仙子属性与超级进化系统，封面神兽为伊裴尔塔尔，玩家挑战道馆并阻止闪焰队阴谋。",
+    projectIds: ["pokemon-y-xy-project", "pokemon-y-pokemon-y-native"],
+  },
+  {
+    slug: "dragon-ball-z-sagas",
+    titleZh: "龙珠 Z：Sagas",
+    titleEn: "Dragon Ball Z: Sagas",
+    series: "龙珠",
+    year: 2005,
+    console: "Xbox",
+    category: "action",
+    icon: Swords,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "《Dragon Ball Z: Sagas》是 Atari 于 2005 年在初代 Xbox 等平台推出的《龙珠 Z》动作游戏，融合剧情关卡与角色战斗，玩家可操作悟空等角色推进原作章节，并借助重编译在 PC 上原生游玩。",
+    projectIds: ["dragon-ball-z-sagas-dbzsagasrecomp", "dragon-ball-z-sagas-dbzs-xberecomp"],
+  },
+  {
+    slug: "xgiii-extreme-g-racing",
+    titleZh: "XGIII：极限机车竞速",
+    titleEn: "XGIII - Extreme G Racing",
+    series: "XG 极限机车",
+    year: 2001,
+    console: "PlayStation 2",
+    category: "racing",
+    icon: Car,
+    cover: "from-[#1a1410] via-[#0d0a08] to-[#050403]",
+    blurb: "XGIII - Extreme G Racing（XGIII：极限机车竞速）是 2001 年登陆 PlayStation 2 的未来机车竞速游戏（北美版由 Acclaim 发行）。游戏以高速摩托物理操控与速度对抗为核心，美版可执行文件保留了调试符号记录，为精确还原源码的反编译工程提供了难得条件。",
+    projectIds: ["xgiii-extreme-g-racing-xgiii-usa-decomp", "xgiii-extreme-g-racing-xgiii-europe-decomp"],
   },
 ];
 
@@ -17029,7 +17089,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#2a2414] via-[#15120a] to-[#070605]",
     blurb: "Dreamcast 首发格斗：武器对决与 8-way run，被视为 3D 格斗的里程碑。",
-    projectIds: ["soulcalibur-dc-recomp", "soulcalibur-rinnegatamante"],
+    projectIds: ["soulcalibur-dc-recomp", "soulcalibur-rinnegatamante", "soulcalibur-soulcalibur"],
   },
   {
     slug: "sfa3",
@@ -17887,7 +17947,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#16202a] via-[#0b1117] to-[#04070a]",
     blurb: "FromSoftware 的机甲定制动作系列原点。",
-    projectIds: ["armored-core-recomp", "armored-core-alexbeavs-ps1-ports", "armored-core-zexyen", "armored-core-armored-core-pc"],
+    projectIds: ["armored-core-recomp", "armored-core-alexbeavs-ps1-ports", "armored-core-zexyen", "armored-core-armored-core-pc", "armored-core-re-armored-core"],
   },
   {
     slug: "moto-racer",
@@ -27403,7 +27463,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Blocks,
     cover: "from-[#1a1018] via-[#0c080c] to-[#040304]",
     blurb: "N64 立体解谜作，重编译后支持宽屏与高清渲染。",
-    projectIds: ["tetrisphere"],
+    projectIds: ["tetrisphere", "tetrisphere-tetrisphere"],
   },
   {
     slug: "gauntlet-dark-legacy",
@@ -28690,7 +28750,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Crosshair,
     cover: "from-[#14090f] via-[#0a0508] to-[#040204]",
     blurb: "Xbox 版静态重编译，从自有光盘构建。",
-    projectIds: ["predator-concrete-jungle"],
+    projectIds: ["predator-concrete-jungle", "predator-concrete-jungle-concrete-jungle-decomp"],
   },
   {
     slug: "tenchu-return-from-darkness",
@@ -29171,7 +29231,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Sprout,
     cover: "from-[#0a1a12] via-[#050d09] to-[#020504]",
     blurb: "PS1 版静态重编译模板工程，需自备原盘。",
-    projectIds: ["monster-rancher-2"],
+    projectIds: ["monster-rancher-2", "monster-rancher-2-mr23ds"],
   },
   {
     slug: "nhl-hitz-2003",
@@ -34592,7 +34652,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#241a2f] via-[#120d18] to-[#060508]",
     blurb: "宝可梦乐园：皮卡丘在游乐园交友与挑战。",
-    projectIds: ["pokepark-wii"],
+    projectIds: ["pokepark-wii", "pokepark-wii-pokeport"],
   },
   {
     slug: "one-piece-unlimited-cruise",
@@ -40728,7 +40788,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: Swords,
     cover: "from-[#1a0e0a] via-[#0c0704] to-[#040302]",
     blurb: "1997 年发售的格斗游戏，原版平台为 PlayStation，社区围绕本作推出了原生重编译或移植实现。",
-    projectIds: ["rival-schools-united-by-fate-alexbeavs-ps1-ports"],
+    projectIds: ["rival-schools-united-by-fate-alexbeavs-ps1-ports", "rival-schools-united-by-fate-rival-schools-evolution-re"],
   },
   {
     slug: "vampire-hunter-d",
@@ -43328,7 +43388,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2004 年发售的动作冒险游戏，最初登陆 PlayStation 2 平台；本作通过反编译原生移植方式在 Windows、Linux 上原生运行。",
-    projectIds: ["resident-evil-outbreak-file-2-caprado"],
+    projectIds: ["resident-evil-outbreak-file-2-caprado", "resident-evil-outbreak-file-biohazard-1-2-decomp"],
   },
   {
     slug: "lagoon",
@@ -43848,7 +43908,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "1998 年发售的动作冒险游戏，最初登陆 Nintendo 64 平台；本作通过静态重编译方式在 Windows、Linux 上原生运行。",
-    projectIds: ["california-speed-rpf16rj"],
+    projectIds: ["california-speed-rpf16rj", "california-speed-cal-speed-n64-decomp"],
   },
   {
     slug: "street-fighter-ii",
@@ -44290,7 +44350,7 @@ const gameDefinitions: GameDefinition[] = [
     icon: WandSparkles,
     cover: "from-[#1a0a0a] via-[#0c0505] to-[#040202]",
     blurb: "2003 年发售的动作冒险游戏，最初登陆 Game Boy Advance 平台；本作通过静态重编译方式在 Windows 上原生运行。",
-    projectIds: ["fire-emblem-mstan", "fire-emblem-fe7-us"],
+    projectIds: ["fire-emblem-mstan", "fire-emblem-fe7-us", "fire-emblem-fireemblem7u"],
   },
   {
     slug: "onimusha-3-demon-siege",
@@ -48327,6 +48387,8 @@ const gameDefinitions: GameDefinition[] = [
   ...gameDefinitionsPart112,
 
   ...gameDefinitionsPart113,
+
+  ...gameDefinitionsPart114,
 ];
 
 export const games: Game[] = gameDefinitions
