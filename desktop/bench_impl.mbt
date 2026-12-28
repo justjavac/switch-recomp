@@ -30,7 +30,7 @@ fn bench_model(state : String) -> Model {
 
 fn mount_bench(state : String) -> @ui.Session {
   let app = @ui.elmish(model=bench_model(state), update=fn(m, msg, emit) { update(m, msg, emit) }, view=fn(m, emit) { root_view(m, emit) })
-  let theme : @style.Theme = { ..@style.Theme::dark(), font_family: g_font.val, font_size: 14.0, line_height: 1.5 }
+  let theme : @style.Theme = { ..@style.Theme::dark(), font_family: g_font.val, font_size: 16.0, line_height: 1.5 }
   app.mount_headless(width=1440, height=900, theme=theme)
 }
 

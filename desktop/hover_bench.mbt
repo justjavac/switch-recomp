@@ -23,6 +23,7 @@ fn hb_emit(scene : String, metric : String, vals : Array[Double]) -> Unit {
 
 fn run_hover_bench() -> Unit {
   for st in ["discover", "discover_search", "detail_botw", "settings", "downloads"] {
+    let bm = bench_model(st)
     let s = mount_bench(st)
     s.tick(700)
     s.flush()
@@ -36,7 +37,17 @@ fn run_hover_bench() -> Unit {
     }
     hb_emit(st, "static_flush", fl)
 
-    let card_id = "gthumb-disc-ocarina-of-time"
+    // 按场景选择当前真实渲染的交互目标：发现页默认列表视图为 lrow-<slug>，其它页取稳定存在的按钮/输入框 id。
+    // 找不到目标立即非零退出，绝不静默跳过卡片 hover 指标。
+    let card_id = match st {
+      "discover" | "discover_search" => {
+        let list = filter_discover(bm)
+        if list.length() > 0 { "lrow-" + list[0].slug } else { "" }
+      }
+      "detail_botw" => "d-main-act"
+      "settings" => "btn-toggle-proto"
+      _ => "side-nav-discover"
+    }
     match s.bounds(card_id) {
       Some((x, y, w, h)) => {
         let cx = x + w * 0.5
@@ -62,7 +73,10 @@ fn run_hover_bench() -> Unit {
         hb_emit(st, "card_mouse_move", mv)
         hb_emit(st, "active_trans_tick", ticks)
       }
-      None => ()
+      None => {
+        blog("HB|" + st + "|ERROR|target_not_found|" + card_id)
+        @env.exit(1)
+      }
     }
 
     let wh : Array[Double] = []

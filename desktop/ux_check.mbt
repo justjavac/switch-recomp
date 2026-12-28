@@ -5,12 +5,36 @@ fn sel_highlight_color() -> @style.Color {
   ca(0x4096ff, 0.65)
 }
 
+fn collect_lrow_ids(h : @html.Html, out : Array[String]) -> Unit {
+  match h {
+    HElement(_, attrs, kids) => {
+      match attrs.id {
+        Some(id) => if id.has_prefix("lrow-") { out.push(id) }
+        None => ()
+      }
+      for k in kids {
+        collect_lrow_ids(k, out)
+      }
+    }
+    HFragment(kids) => {
+      for k in kids {
+        collect_lrow_ids(k, out)
+      }
+    }
+    _ => ()
+  }
+}
+
 fn selected_row_slug_now(s : @ui.Session) -> String {
-  for g in all_games {
-    match s.style_of("lrow-" + g.slug) {
+  // 只扫描当前渲染树里实际存在的 lrow- 行（默认受 discover_limit 限制仅几十行），
+  // 不再对全量 3430 款游戏逐个调 O(nodes) 线性扫描的 style_of（原写法每次调用约 600 万次字符串比较）。
+  let ids : Array[String] = []
+  collect_lrow_ids(s.html(), ids)
+  for id in ids {
+    match s.style_of(id) {
       Some(cs) =>
         if cs.border.color == sel_highlight_color() {
-          return g.slug
+          return id["lrow-".length():].to_owned()
         }
       None => ()
     }
