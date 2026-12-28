@@ -104,6 +104,10 @@ function pageShell(options: {
   return `<!doctype html><html lang="zh-CN" class="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(options.title)}</title><meta name="description" content="${esc(options.description)}"><meta name="robots" content="${robots}"><meta name="author" content="justjavac"><link rel="canonical" href="${esc(url)}"><meta property="og:title" content="${esc(options.title)}"><meta property="og:description" content="${esc(options.description)}"><meta property="og:url" content="${esc(url)}"><meta property="og:type" content="website"><meta property="og:locale" content="zh_CN"><meta property="og:site_name" content="${esc(siteConfig.name)}"><meta property="og:image" content="${esc(image)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(options.title)}"><meta name="twitter:description" content="${esc(options.description)}"><meta name="twitter:image" content="${esc(image)}"><meta name="theme-color" content="#000000"><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/detail.css"><meta name="google-adsense-account" content="ca-pub-5061364613986259"><script src="/consent.js"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5061364613986259" crossorigin="anonymous"></script>${ld}</head><body><header class="top"><div class="top-inner"><a class="brand" href="/">SwitchRecomp</a><nav class="nav" aria-label="主导航"><a href="/games">游戏库</a><a href="/series">系列</a><a href="/platforms">平台</a><a href="/articles">专题</a></nav></div></header>${options.body}<footer class="foot"><div class="foot-inner"><span>SwitchRecomp · 社区静态重编译与原生移植索引</span><span><a href="/">首页</a> · <a href="/games">游戏库</a> · <a href="/series">系列</a> · <a href="/articles">专题</a> · <a href="/faq">FAQ</a> · <a href="/about">关于</a> · <a href="/privacy">隐私</a> · <a href="/terms">条款</a> · <a href="/contact">联系</a> · <a href="#" data-consent-reset>Cookie 设置</a></span></div></footer></body></html>`;
 }
 
+function switchRecompOpenUrl(repo: string) {
+  return `switchrecomp://open?repo=${encodeURIComponent(repo)}`;
+}
+
 function platformChip(id: PlatformId) {
   const platform = platformMap.get(id);
   if (!platform) return "";
@@ -122,7 +126,11 @@ function projectCard(project: Project, recommendedId?: string) {
   const platformText = project.platforms
     .map((id) => platformMap.get(id)?.short ?? id)
     .join(" / ");
-  return `<article class="proj${rec ? " rec" : ""}"><div class="proj-head"><div><a class="proj-title" href="${esc(repoUrl(project))}" target="_blank" rel="nofollow noopener noreferrer">${esc(project.titleZh)}</a><span class="proj-repo">${esc(project.repo)}</span>${rec ? '<span class="tag-rec">编辑优先参考</span>' : ""}${repoState ? `<span class="tag-state" title="${esc(repoState.hint)}">${esc(repoState.label)}</span>` : ""}</div><span class="stars">★ ${esc(formatStars(project.stars))}</span></div><div class="proj-meta">${statusSpan(project.status)}<span>${esc(platformText)}</span>${pushDate ? `<span>最近推送 ${esc(pushDate)}</span>` : ""}<a href="${esc(repoUrl(project))}" target="_blank" rel="nofollow noopener noreferrer">查看仓库 ↗</a></div><p class="proj-desc">${esc(project.description)}</p>${note ? `<p class="proj-note">${esc(note)}</p>` : ""}</article>`;
+  const srLink =
+    project.host === "github"
+      ? `<a class="sr-link" href="${esc(switchRecompOpenUrl(project.repo))}" title="唤起 SwitchRecomp 桌面客户端查看该项目官方 GitHub Release 构建（需已安装客户端并在设置中启用网页唤起；应用内确认后才会下载，不提供 ROM/密钥）">桌面端打开</a>`
+      : "";
+  return `<article class="proj${rec ? " rec" : ""}"><div class="proj-head"><div><a class="proj-title" href="${esc(repoUrl(project))}" target="_blank" rel="nofollow noopener noreferrer">${esc(project.titleZh)}</a><span class="proj-repo">${esc(project.repo)}</span>${rec ? '<span class="tag-rec">编辑优先参考</span>' : ""}${repoState ? `<span class="tag-state" title="${esc(repoState.hint)}">${esc(repoState.label)}</span>` : ""}</div><span class="stars">★ ${esc(formatStars(project.stars))}</span></div><div class="proj-meta">${statusSpan(project.status)}<span>${esc(platformText)}</span>${pushDate ? `<span>最近推送 ${esc(pushDate)}</span>` : ""}<a href="${esc(repoUrl(project))}" target="_blank" rel="nofollow noopener noreferrer">查看仓库 ↗</a>${srLink}</div><p class="proj-desc">${esc(project.description)}</p>${note ? `<p class="proj-note">${esc(note)}</p>` : ""}</article>`;
 }
 
 function comparisonTable(projects: Project[]) {
@@ -348,7 +356,7 @@ function gamePage(game: Game) {
       : `<span>${esc(game.series)}</span>`
   }<span class="sep">/</span><span>${esc(game.titleZh)}</span></nav><section class="hero"><div><h1>${esc(game.titleZh)}</h1><p class="en">${esc(game.titleEn)}</p><div class="meta">${statusSpan(game.status)}<span>${esc(game.year)}</span>${
     game.console !== "Nintendo Switch" ? `<span>${esc(game.console)}</span>` : ""
-  }<span>${esc(game.genre)}</span><span class="stars">★ ${esc(formatStars(game.stars))}</span></div><p class="blurb">${esc(game.blurb)}</p><div class="conclusion"><strong>快速结论</strong><p>${esc(summaryHeadline)}</p><p>优先参考 <a href="${esc(repoUrl(recommended))}" target="_blank" rel="nofollow noopener noreferrer">${esc(recommended.titleZh)}</a> · ${esc(formatStars(recommended.stars))} Star · ${esc(statuses[recommended.status].label)} · ${esc(recommendedPlatforms)}</p></div><div class="chips">${game.platforms.map(platformChip).join("")}</div><div class="cta"><a class="btn" href="${esc(repoUrl(recommended))}" target="_blank" rel="nofollow noopener noreferrer">前往参考项目仓库 ↗</a>${
+  }<span>${esc(game.genre)}</span><span class="stars">★ ${esc(formatStars(game.stars))}</span></div><p class="blurb">${esc(game.blurb)}</p><div class="conclusion"><strong>快速结论</strong><p>${esc(summaryHeadline)}</p><p>优先参考 <a href="${esc(repoUrl(recommended))}" target="_blank" rel="nofollow noopener noreferrer">${esc(recommended.titleZh)}</a> · ${esc(formatStars(recommended.stars))} Star · ${esc(statuses[recommended.status].label)} · ${esc(recommendedPlatforms)}</p></div><div class="chips">${game.platforms.map(platformChip).join("")}</div><div class="cta"><a class="btn" href="${esc(repoUrl(recommended))}" target="_blank" rel="nofollow noopener noreferrer">前往参考项目仓库 ↗</a>${recommended.host === "github" ? `<a class="btn ghost" href="${esc(switchRecompOpenUrl(recommended.repo))}" title="唤起 SwitchRecomp 桌面客户端查看推荐项目官方 Release（需安装客户端并在设置中启用网页唤起）">桌面端查看 Release</a>` : ""}${
     game.projects.length > 1
       ? `<a class="btn ghost" href="#projects">全部 ${game.projects.length} 个项目</a>`
       : ""
@@ -365,7 +373,7 @@ function gamePage(game: Game) {
     sortedProjects.length >= 2
       ? `<section class="section" id="comparison"><h2>项目横向对比</h2><p class="section-sub">按维护状态与 Star 排序；“最近推送”来自 GitHub pushed_at 快照，日期越近通常代表代码仍在活跃变动。</p>${comparisonTable(sortedProjects)}</section>`
       : ""
-  }<section class="section" id="projects"><h2>收录项目详情 <span class="count">${game.projects.length}</span></h2><p class="section-sub">点击项目标题可跳转到原作者的公开仓库；标注仓库状态的条目建议优先查看其他活跃分支。</p><div class="list">${sortedProjects
+  }<section class="section" id="projects"><h2>收录项目详情 <span class="count">${game.projects.length}</span></h2><p class="section-sub">点击项目标题可跳转到原作者的公开仓库；标注仓库状态的条目建议优先查看其他活跃分支。「桌面端打开」仅唤起 SwitchRecomp 客户端定位官方仓库 Releases（需在客户端设置中启用 switchrecomp:// 网页唤起，并在客户端内确认后下载，不含 ROM / 密钥）。</p><div class="list">${sortedProjects
     .map((project) => projectCard(project, recommended.id))
     .join("")}</div></section>${
     guide

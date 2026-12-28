@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "tsx scripts/generate-static-pages.ts && tsx scripts/generate-browser-index.ts",
+    "prebuild": "tsx scripts/generate-static-pages.ts && tsx scripts/generate-browser-index.ts && tsx scripts/generate-desktop-catalog.ts",
+    "desktop:snapshot": "tsx scripts/generate-desktop-catalog.ts --write-desktop-snapshot",
     "build": "next build",
     "postbuild": "node scripts/clean-build.mjs",
     "start": "next start",

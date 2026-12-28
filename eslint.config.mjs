@@ -15,6 +15,8 @@ const eslintConfig = defineConfig([
     // Project skills are standalone tooling, not part of the app build.
     ".trae/**",
     ".agents/**",
+    // Native MoonBit desktop subproject and its registry checkouts are not site code.
+    "desktop/**",
   ]),
 ]);
 
