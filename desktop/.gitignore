@@ -1,0 +1,12 @@
+/_build/
+/.mooncakes/
+/build/
+/shots/
+/run_out/
+/downloads/
+/*.png
+*.exe
+*.pdb
+*.ilk
+__pycache__/
+*.pyc

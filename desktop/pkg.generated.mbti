@@ -1,0 +1,148 @@
+// Generated file, DON'T EDIT IT
+package "switch-recomp/desktop"
+
+import {
+  "moonbitlang/core/async",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn dlc_engine_attach(DlcEngine, @async.TaskGroup) -> Unit
+
+pub fn dlc_engine_cancel(DlcEngine, Int32) -> Unit
+
+pub fn dlc_engine_detach(DlcEngine) -> Unit
+
+pub fn dlc_engine_new() -> DlcEngine
+
+pub fn dlc_engine_pause(DlcEngine, Int32) -> Unit
+
+pub fn dlc_engine_remove(DlcEngine, Int32) -> Unit
+
+pub fn dlc_engine_resume(DlcEngine, Int32, restart? : Bool) -> Int32
+
+pub fn dlc_engine_set_limit_kbps(DlcEngine, Int32) -> Unit
+
+pub fn dlc_engine_shutdown(DlcEngine) -> Unit
+
+pub fn dlc_engine_snapshot(DlcEngine) -> Array[DlcTaskInfo]
+
+pub fn dlc_engine_start(DlcEngine, String, String, String, sha256? : String) -> Int32
+
+pub async fn run_dlc_self_test() -> (Int32, Int32, Array[String])
+
+pub async fn run_lib_self_test() -> (Int32, Int32, Array[String])
+
+pub async fn run_tea_dl_self_test() -> (Int32, Int32, Array[String])
+
+// Errors
+#derive(Eq, @debug.Debug)
+type GhMetaError
+
+type SpProtoError
+
+#derive(Eq, @debug.Debug)
+type ZeExtractError
+
+// Types and methods
+#derive(Eq)
+type DlbCfgResult
+
+pub struct DlcEngine {
+  tasks : Map[Int32, DlcTaskState]
+  mut next_slot : Int32
+  mut limit_kbps : Int32
+  mut group : @async.TaskGroup?
+  mut closing : Bool
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct DlcTaskInfo {
+  slot : Int32
+  state : String
+  url : String
+  dir : String
+  filename : String
+  http_status : Int32
+  err_code : Int32
+  err_detail : Int32
+  downloaded : Double
+  total : Double
+  sha256_expected : String
+  sha256_actual : String
+  final_path : String
+}
+
+pub struct DlcTaskState {
+  slot : Int32
+  url : String
+  dir : String
+  filename : String
+  final_path : String
+  sha256_expected : String
+  mut state : String
+  mut http_status : Int32
+  mut err_code : Int32
+  mut err_detail : Int32
+  mut downloaded : Double
+  mut total : Double
+  mut sha256_actual : String
+  mut etag : String
+  mut lastmod : String
+  mut cancel_flag : Bool
+  mut pause_flag : Bool
+  mut dead : Bool
+  mut active : Bool
+  mut task : @async.Task[Unit]?
+}
+
+#derive(Eq, @debug.Debug)
+type GhAsset
+
+#derive(Eq, @debug.Debug)
+type GhRelease
+
+type GhReleaseCache
+
+type GhSelftestServerData
+
+#derive(Eq)
+type LibCfgResult
+
+#derive(Eq)
+type LibInboxEvent
+
+#derive(Eq)
+type LibPostJob
+
+type Msg
+
+#derive(Eq)
+type RelInboxEvent
+
+#derive(Eq)
+type SpInboxEvent
+
+#derive(Eq, @debug.Debug)
+type SrPendingDownload
+
+#derive(Eq, @debug.Debug)
+type SrProtoAction
+
+#derive(Eq, @debug.Debug)
+type ZeLimits
+
+#derive(Eq, @debug.Debug)
+type ZePathCheck
+
+#derive(Eq, @debug.Debug)
+type ZePlanItem
+
+#derive(Eq, @debug.Debug)
+type ZeResult
+
+type ZeTestCtx
+
+// Type aliases
+
+// Traits

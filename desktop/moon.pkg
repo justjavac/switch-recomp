@@ -1,0 +1,36 @@
+import {
+  "justjavac/bui/ui" @ui,
+  "justjavac/bui/kit" @kit,
+  "justjavac/bui/ui/html" @html,
+  "justjavac/bui/ui/style" @style,
+  "justjavac/bui/ui/cmd" @cmd,
+  "justjavac/bui/ui/sub" @sub,
+  "justjavac/bui/ui/common" @common,
+  "moonbitlang/core/math" @math,
+  "moonbitlang/core/env" @env,
+  "justjavac/bui/ui/async_window" @async_window,
+  "moonbitlang/core/async" @async,
+  "moonbitlang/core/async/http" @http,
+  "moonbitlang/core/async/fs" @fs,
+  "moonbitlang/core/async/socket" @socket,
+  "moonbitlang/core/async/process" @process,
+  "moonbitlang/core/crypto/sha256" @sha256,
+  "moonbitlang/core/encoding/utf8" @utf8,
+  "moonbitlang/core/json" @json,
+  "moonbitlang/core/buffer" @buffer,
+  "moonbitlang/core/archive/zip" @zip,
+}
+
+pkgtype(kind: "executable")
+
+// BEGIN gen-link-config
+options(
+  "allow-experimental-packages": [ "moonbitlang/core/archive/zip" ],
+  "native-stub": [ "perf_stub.c" ],
+  link: {
+    "native": {
+      "cc-link-flags": ".mooncakes/justjavac/bui/build/kit-full/kit/bui_kit.lib .mooncakes/justjavac/bui/build/kit-full/api/bui_api.lib .mooncakes/justjavac/bui/build/kit-full/gpu/bui_gpu.lib .mooncakes/justjavac/bui/build/kit-full/core/bui_core.lib user32.lib gdi32.lib imm32.lib",
+    },
+  },
+)
+// END gen-link-config
