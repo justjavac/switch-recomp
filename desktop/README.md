@@ -1,12 +1,12 @@
 # SwitchRecomp 桌面客户端（`desktop/`）
 
-SwitchRecomp 的原生桌面客户端（窗口标题 **SwitchRecomp**），基于 MoonBit native 与 `justjavac/bui`（锁定 `0.1.5`）的高层 TEA `@ui` 实现，视觉沿用 Ant Design 收敛规范（主色 `#1677ff` 克制使用、整数音律字阶、默认列表视图、正文默认字号 16）。下载引擎、GitHub Releases 客户端与 ZIP 安全解压均为纯 MoonBit `moonbitlang/core/async` 协程实现；除开发期性能/鼠标探针辅助 `perf_stub.c`（仅计时与探针注入，保留在 `native-stub`）外无业务 C stub。
+SwitchRecomp 的原生桌面客户端（窗口标题 **SwitchRecomp**），基于 MoonBit native 与 `justjavac/bui`（锁定 `0.1.6`）的高层 TEA `@ui` 实现，视觉沿用 Ant Design 收敛规范（主色 `#1677ff` 克制使用、整数音律字阶、默认列表视图、正文默认字号 16）。下载引擎、GitHub Releases 客户端与 ZIP 安全解压均为纯 MoonBit `moonbitlang/core/async` 协程实现；除开发期性能/鼠标探针辅助 `perf_stub.c`（仅计时与探针注入，保留在 `native-stub`）外无业务 C stub。
 
 ## 目录结构
 
 - `main.mbt`：CLI 入口（`async fn main`）、`Model`/`Msg`/`update`、组件视图（侧边栏、顶栏搜索、列表/网格、详情、下载队列、设置、弹窗）与 `--interact`/`--state`/`--out` 自检入口。
 - `ux_kit.mbt` / `ux_check.mbt`：键盘/焦点/选择契约 `key_to_cmd`、订阅配置、弹窗焦点闭环，以及 `--ux-test` 42 项 UX 回归测试。
-- `live_app.mbt`：`--live` 原生窗口入口。用 `@async_window.run_window`（`justjavac/bui/ui/async_window`）托管 `WindowEventLoop` 外部事件循环、窗口挂载与任务组收尾；在 `on_mounted` 中保存 borrowed `host.session()` 到 `g_active_session`（供焦点/滚动辅助）与 borrowed `host` 到 `g_live_host`（供前台聚焦，二者均不手动 `free()`），引擎 attach 在 `on_start`、`dlc_engine_shutdown` 在 `on_close`。
+- `live_app.mbt` + `bg_wake.mbt`：`--live` 原生窗口入口。用 `@async_window.run_window` 托管 `WindowEventLoop` 外部事件循环、窗口挂载与任务组收尾；`on_mounted` 保存 borrowed `host.session()`/`host`（均不手动 `free()`）并开启后台唤醒门闩。单实例 `sp_run_election` 在 `on_start` 派生（先 bind 后 connect）；引擎 attach、配置/库加载与注册表查询只在确认成为主实例（`on_primary` 或 `--no-ipc`）时启动一次，`dlc_engine_shutdown` 在 `on_close`。所有后台 inbox（协议、配置、库、Releases）统一经 `*_push_*` 包装入队后调用 `host.post_cmd(emit(Msg::DlTick))` 立即唤醒 TEA drain，不依赖 `DlTick` 周期定时器是否挂载。
 - `data_gen.mbt`（脚本生成，勿手改）+ `catalog_store.mbt`：从网站 `games.ts` / `projects.ts` / `project-updates.ts` 生成的全量 TSV 分块（3,430 款游戏、8,271 个唯一仓库、12 分类、5 平台）及 O(1) Map 索引、预计算搜索词、归并预排序数组。`Inst` 为真实安装记录类型。
 - `github_releases.mbt` + `github_meta_selftest.mbt`：官方 GitHub Releases 拉取与 JSON 解析（手动跟随重定向、15s 超时、限流/404 中文错误）。只列 `assets` 上传产物，`Source code`（`zipball_url`/`tarball_url`）绝不进入资产列表，校验清单文件单独存放；SHA-256 来源优先级：GitHub API `digest` → Release 正文校验清单 → `SHA256SUMS` 等校验文件异步补全。
 - `engine.mbt` + `engine_selftest.mbt`：真实断点续传引擎 `DlcEngine`（HTTP Range 206、强 ETag / `Last-Modified` `If-Range`、200 回退从 0 重下、416 处理、多跳 3xx、限速窗口重锚定、暂停/续传/取消/删除、`.part` 完成后原子改名、改名前流式 SHA-256 核对）。哈希不匹配时先删 `.part` 再报 `failed`（`err_code=7`）；有官方哈希且匹配时写 `<file>.sha256` sidecar。
@@ -18,7 +18,7 @@ SwitchRecomp 的原生桌面客户端（窗口标题 **SwitchRecomp**），基�
 - `icons_gen.mbt`：矢量图标路径数据。`bench_impl.mbt` / `hover_bench.mbt` / `perf_probe.mbt` / `perf_stub.c`：性能与鼠标探针（`--perf-probe`、`--hover-bench`）。
 - `assets/covers/`：54 张内置官方封面 JPG（约 1.5 MB，**必须随源码提交**）。运行时统一经 `open_cover`/`cover_of` 向上查找并缓存；未内置封面的游戏显示深色占位。
 - `scripts/setup.py`：拉取 mooncakes `bui`、编译 4 个 C 静态库、写相对链接 flags（保留 `native-stub` 与 `allow-experimental-packages`）。
-- `scripts/verify.py`：一键完整自检（release 构建 + 9 个测试套件 + 损伤漏画检查 + 7 张场景 PNG）。
+- `scripts/verify.py`：一键完整自检（release 构建 + 9 个测试套件 + 损伤漏画检查 + 7 张场景 PNG + 真实窗口单实例 IPC 聚焦门禁）。
 
 ## 首次准备
 
@@ -68,7 +68,7 @@ moon -C desktop run . --target native --release -- --live "switchrecomp://open?r
     - `switchrecomp://focus`（别名 `show`）：收到唤起提示，并在主线程调用 `host.request_focus()` 请求还原最小化/隐藏并前置聚焦主窗口（受 Windows 前台锁或 WM 策略约束时不保证一定抢到前台）。
   - 所有链接的 `repo` 都必须在 SwitchRecomp 收录清单内，URL 参数必须百分号解码后仍满足白名单。
   - 浏览器能唤起的前提：已安装本客户端并在 **设置 → 网页端唤起协议** 手动点击「启用网页唤起」（写入 `HKCU\Software\Classes\switchrecomp`，当前用户免管理员权限；Linux 写用户 `.desktop` + `xdg-mime`）。未手动启用前 OS 不会关联该协议。
-  - 单实例转发：默认监听 `127.0.0.1:39271`（`--ipc-port N` 或 `SWITCHRECOMP_IPC_PORT` 可改，`--no-ipc` 关闭）。重复启动或协议二次唤起时，新实例把链接发给已有实例后自行关闭退出（`exit 0`）；监听 socket 在任务组 `group.add_defer` 中延迟关闭，保证 Windows IOCP `CancelIoEx` 正常收尾、关窗不挂死。
+  - 单实例转发：默认监听 `127.0.0.1:39271`（`--ipc-port N` 或 `SWITCHRECOMP_IPC_PORT` 可改，`--no-ipc` 关闭）。启动选举**先 bind 后 connect**：主实例 bind 立即监听就绪（无需先等 connect 超时）；副进程 bind 失败后再 connect 已监听的主实例，转发链接后立即自关退出（`exit 0`），副进程不加载配置/库文件、不派生 `reg.exe`。主实例 `accept` 循环并发处理连接（每连接独立协程、单连接读超时 1.5s），慢客户端/端口扫描不会阻塞后续唤起；链接到达后经 `host.post_cmd` 立即驱动 `update`（窗口最小化无人按键也能即时消费并还原聚焦）。监听 socket 在任务组 `group.add_defer` 中延迟关闭（后台任务均 `no_wait=true`），保证 Windows IOCP 正常收尾、关窗不挂死。
 
 ## 合规边界
 
@@ -92,13 +92,14 @@ npm run desktop:snapshot
 在仓库根执行：
 
 ```sh
-python -B desktop/scripts/verify.py                    # release 构建 + 9 套件 + 7 场景截图（从仓库外临时 cwd 运行）
+python -B desktop/scripts/verify.py                    # release 构建 + 9 套件 + 7 场景截图 + live IPC 门禁
 python -B desktop/scripts/verify.py --debug           # debug 构建
 python -B desktop/scripts/verify.py --keep-shots shots # 保留 7 张场景 PNG 到 desktop/shots（gitignored）
 python -B desktop/scripts/verify.py --no-build --keep-shots desktop/_build/shots
+python -B desktop/scripts/verify.py --no-live-ipc      # 无桌面会话环境跳过真实窗口项
 ```
 
-`verify.py` 设置 `BUI_CHECK_DAMAGE=1` 并断言所有套件 `damage missed` 计数为 0：
+`verify.py` 设置 `BUI_CHECK_DAMAGE=1` 并断言所有套件与真实窗口用例 `damage missed` 计数为 0：
 
 | 套件 | CLI 参数 | 当前通过规模 |
 |---|---|---|
@@ -111,6 +112,11 @@ python -B desktop/scripts/verify.py --no-build --keep-shots desktop/_build/shots
 | `ze_test` | `--ze-test` | `ZE SELFTEST SUMMARY pass=97 fail=0`（含 Zip Slip/bomb/symlink/CRC 回滚） |
 | `lib_test` | `--lib-test` | `LIB SELFTEST SUMMARY pass=54 fail=0`（安装库/解压/哈希/启动/协议 TEA） |
 | `proto_test` | `--proto-test` | `PROTO SELFTEST SUMMARY pass=114 fail=0`（纯同步白名单解析） |
+
+除上述 9 套件与 7 张场景 PNG 外，默认还运行 `live_ipc` 真实 `--live` 窗口门禁（独立临时 `SWITCHRECOMP_STATE_DIR` 与随机回环端口）：
+- 窗口可见与 bind-first IPC 监听就绪；
+- 主窗口最小化并挂着一个不发数据的 stall TCP 连接时，副进程 `--live switchrecomp://focus` 转发后自退，主进程**在无任何额外按键/鼠标输入下** 3 秒内自动还原（直接回归验证 `host.post_cmd` 即时唤醒与并发连接处理）；
+- 第二次无 stall 转发同样 `rc=0` 且主进程存活；主窗口 `WM_CLOSE` 后限时 `rc=0` 干净退出，`damage missed=0`。
 
 以上全部离线（只连 `127.0.0.1` 回环）、不访问真实 GitHub API、不写真实用户配置目录、不写真实注册表。改交互时同步维护 `--ux-test`/`--interact` 用例（当前固定 42/15/16 项），不能靠删测试过门禁；新增普通源码自检文件不要命名为 `*_test.mbt` 或 `*_wbtest.mbt`。
 
