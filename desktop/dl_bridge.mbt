@@ -12,6 +12,12 @@ let g_dl_persist_enabled : Ref[Bool] = Ref(false)
 
 let g_dlb_cfg_inbox : Array[DlbCfgResult] = []
 
+// 配置 inbox 入队唯一入口：push 后立即唤醒 TEA drain。
+fn dlb_push_cfg_inbox(res : DlbCfgResult) -> Unit {
+  g_dlb_cfg_inbox.push(res)
+  sp_post_bg_wake()
+}
+
 #derive(Eq)
 struct DlbCfgResult {
   found : Bool
@@ -1082,7 +1088,7 @@ fn dlb_spawn_config_load(group : @async.TaskGroup) -> Unit {
           empty_cfg
         }
       }
-      g_dlb_cfg_inbox.push(res)
+      dlb_push_cfg_inbox(res)
     },
     no_wait=true,
     allow_failure=true,

@@ -9,6 +9,12 @@ let g_rel_cache : GhReleaseCache = gh_release_cache_new()
 
 let g_rel_inbox : Array[RelInboxEvent] = []
 
+// Releases inbox 入队唯一入口：push 后立即唤醒 TEA drain。
+fn rel_push_inbox(ev : RelInboxEvent) -> Unit {
+  g_rel_inbox.push(ev)
+  sp_post_bg_wake()
+}
+
 let g_rel_enrich_active : Array[Int] = []
 
 #derive(Eq)
@@ -286,11 +292,11 @@ fn rel_spawn_fetch(group : @async.TaskGroup, repo : String, req_id : Int) -> Uni
         if ok {
           gh_release_cache_put(g_rel_cache, repo, rels)
         }
-        g_rel_inbox.push(RelFetchDone(repo, req_id, ok, rels, err))
+        rel_push_inbox(RelFetchDone(repo, req_id, ok, rels, err))
       } catch {
         err if @async.is_being_cancelled() => raise err
         err => {
-          g_rel_inbox.push(
+          rel_push_inbox(
             RelFetchDone(repo, req_id, false, [], "拉取 Releases 出现异常：" + err.to_string()),
           )
         }
@@ -308,13 +314,13 @@ fn rel_spawn_enrich_batch(group : @async.TaskGroup, repo : String, req_id : Int,
         try {
           let er = gh_enrich_release_checksums(r)
           rel_cache_store_enriched(repo, er)
-          g_rel_inbox.push(RelEnrichOne(repo, req_id, er))
+          rel_push_inbox(RelEnrichOne(repo, req_id, er))
         } catch {
           err if @async.is_being_cancelled() => raise err
           _ => ()
         }
       }
-      g_rel_inbox.push(RelEnrichBatchDone(repo, req_id))
+      rel_push_inbox(RelEnrichBatchDone(repo, req_id))
     },
     no_wait=true,
     allow_failure=true,

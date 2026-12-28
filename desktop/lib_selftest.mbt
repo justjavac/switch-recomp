@@ -959,7 +959,7 @@ async fn lbs_run_cases(root_raw : String, base_url : String, st : LbsServerState
   let saved_eng_ui = g_dl_engine_group_attached.val
   g_dl_engine_group_attached.val = false
   let dls_before_esc = lbs_cur_model().dls.length()
-  g_sp_inbox.push(SpLinkArrived(dl_link1))
+  sp_push_inbox(SpLinkArrived(dl_link1))
   lbs_dispatch(s, Msg::DlTick)
   s.tick(60)
   let m_ui_open = lbs_cur_model()
@@ -976,13 +976,13 @@ async fn lbs_run_cases(root_raw : String, base_url : String, st : LbsServerState
     m_after_esc.dls.length() == dls_before_esc, "proto-session-modal-tab-and-escape-loop", "card=" + card_ok.to_string() + " tab=" + focus_tab_ok.to_string() + " focus_after=" + s.focused().unwrap_or("NONE"))
 
   let dls_n0 = lbs_cur_model().dls.length()
-  g_sp_inbox.push(SpLinkArrived(dl_link1))
+  sp_push_inbox(SpLinkArrived(dl_link1))
   lbs_dispatch(s, Msg::DlTick)
   s.tick(30)
   let click_pmc = s.click_id("pmcancel")
   s.tick(40)
   let after_pmc = lbs_cur_model()
-  g_sp_inbox.push(SpLinkArrived(dl_link1))
+  sp_push_inbox(SpLinkArrived(dl_link1))
   lbs_dispatch(s, Msg::DlTick)
   s.tick(30)
   let dls_n1 = lbs_cur_model().dls.length()
@@ -1000,7 +1000,7 @@ async fn lbs_run_cases(root_raw : String, base_url : String, st : LbsServerState
   let fix_rel : GhRelease = { tag_name: "v9.9", name: "v9.9", html_url: "https://github.com/" + canon_r + "/releases/tag/v9.9", published_at: "2026-12-27", prerelease: false, assets: [fix_asset], checksum_assets: [] }
   gh_release_cache_put(g_rel_cache, canon_r, [fix_rel])
   let dls_n_open = lbs_cur_model().dls.length()
-  g_sp_inbox.push(SpLinkArrived(sr_build_open_link(p_repo)))
+  sp_push_inbox(SpLinkArrived(sr_build_open_link(p_repo)))
   lbs_dispatch(s, Msg::DlTick)
   s.tick(40)
   let m_open_repo = lbs_cur_model()

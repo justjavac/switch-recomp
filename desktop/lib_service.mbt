@@ -8,6 +8,17 @@ let g_lib_inbox : Array[LibInboxEvent] = []
 
 let g_lib_cfg_inbox : Array[LibCfgResult] = []
 
+// 库配置与库事件 inbox 入队唯一入口：push 后立即唤醒 TEA drain（含校验/启动完成等低频事件）。
+fn lib_push_cfg_inbox(res : LibCfgResult) -> Unit {
+  g_lib_cfg_inbox.push(res)
+  sp_post_bg_wake()
+}
+
+fn lib_push_event(ev : LibInboxEvent) -> Unit {
+  g_lib_inbox.push(ev)
+  sp_post_bg_wake()
+}
+
 let g_lib_persist_enabled : Ref[Bool] = Ref(false)
 
 let g_lib_loading_expected : Ref[Bool] = Ref(false)
@@ -586,7 +597,7 @@ fn lib_spawn_lib_load(group : @async.TaskGroup) -> Unit {
           fallback
         }
       }
-      g_lib_cfg_inbox.push(res)
+      lib_push_cfg_inbox(res)
     },
     no_wait=true,
     allow_failure=true,
@@ -734,7 +745,7 @@ async fn lib_exec_post_job(job : LibPostJob) -> Unit {
     e if @async.is_being_cancelled() => raise e
     e => LibPostDone(job.task_id, false, lib_make_inst(job.slug, job.ver, job.ver, 1, 0.0, "", ""), "解压异常：" + e.to_string())
   }
-  g_lib_inbox.push(ev)
+  lib_push_event(ev)
 }
 
 fn lib_post_job_of_task(d : DlTask) -> LibPostJob {
@@ -888,7 +899,7 @@ fn lib_handle_verify(m : Model, slug : String, can_run : Bool) -> (Model, @cmd.C
                   e if @async.is_being_cancelled() => raise e
                   e => ("error", e.to_string())
                 }
-                g_lib_inbox.push(LibVerifyDone(slug, outcome.0, outcome.1))
+                lib_push_event(LibVerifyDone(slug, outcome.0, outcome.1))
               },
               no_wait=true,
               allow_failure=true,
@@ -974,7 +985,7 @@ fn lib_handle_play(m : Model, slug : String, can_run : Bool) -> (Model, @cmd.Cmd
               e if @async.is_being_cancelled() => raise e
               _ => false
             }
-            g_lib_inbox.push(LibPlayDone(slug, kind, ok))
+            lib_push_event(LibPlayDone(slug, kind, ok))
           },
           no_wait=true,
           allow_failure=true,

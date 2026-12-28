@@ -20,6 +20,12 @@ enum SpInboxEvent {
   SpIpcNote(String)
 }
 
+// 所有协议 inbox 入队的唯一入口：push 后立即通过 post_cmd 唤醒 TEA drain（不再依赖 DlTick 定时器恰好在线）。
+fn sp_push_inbox(ev : SpInboxEvent) -> Unit {
+  g_sp_inbox.push(ev)
+  sp_post_bg_wake()
+}
+
 suberror SpProtoError {
   SpProtoError(String)
 }
@@ -359,7 +365,7 @@ fn sp_spawn_reg_query(group : @async.TaskGroup) -> Unit {
         e if @async.is_being_cancelled() => raise e
         _ => false
       }
-      g_sp_inbox.push(SpRegChecked(reg))
+      sp_push_inbox(SpRegChecked(reg))
     },
     no_wait=true,
     allow_failure=true,
@@ -384,7 +390,7 @@ fn sp_toggle_register(m : Model) -> (Model, @cmd.Cmd) {
               e if @async.is_being_cancelled() => raise e
               _ => (target, "协议注册操作出现异常，请稍后重试")
             }
-            g_sp_inbox.push(SpRegDone(out.0, out.1))
+            sp_push_inbox(SpRegDone(out.0, out.1))
           },
           no_wait=true,
           allow_failure=true,
@@ -449,75 +455,118 @@ async fn sp_serve_ipc_conn(conn : @socket.Tcp) -> Unit {
       if line.length() > 0 && line.length() <= 8192 {
         let (act, _) = sr_parse_deeplink(line, cs_is_known_repo)
         if act is Some(_) {
-          g_sp_inbox.push(SpLinkArrived(line))
+          sp_push_inbox(SpLinkArrived(line))
         }
       }
     }
   }
 }
 
-async fn sp_ipc_accept_loop(srv : @socket.TcpServer) -> Unit {
+// 每个连接独立协程处理，单连接读超时 1500ms：避免外部端口扫描/慢连接挂住 accept 循环阻塞后续正常唤起。
+const SP_IPC_CONN_READ_TIMEOUT_MS : Int = 1500
+
+async fn sp_ipc_accept_loop(srv : @socket.TcpServer, group : @async.TaskGroup) -> Unit {
   for ;; {
     let conn_opt : @socket.Tcp? = try {
       Some(srv.accept())
     } catch {
+      e if @async.is_being_cancelled() => raise e
       _ => None
     }
     match conn_opt {
       None => break
       Some(conn) => {
-        try {
-          ignore(@async.with_timeout(4000, () => sp_serve_ipc_conn(conn), error=SpProtoError("ipc read timeout")))
-        } catch {
-          e if @async.is_being_cancelled() => raise e
-          _ => ()
-        }
+        // 连接 socket 只由 sp_serve_ipc_conn 自己的 defer conn.close() 关闭（含超时/取消展开路径）；
+        // group 取消时子协程先结束，监听 socket srv 再由 group.add_defer 最后关闭。
+        group.spawn_bg(
+          async fn() -> Unit {
+            try {
+              ignore(@async.with_timeout(SP_IPC_CONN_READ_TIMEOUT_MS, () => sp_serve_ipc_conn(conn), error=SpProtoError("ipc read timeout")))
+            } catch {
+              e if @async.is_being_cancelled() => raise e
+              _ => ()
+            }
+          },
+          no_wait=true,
+          allow_failure=true,
+        )
       }
     }
   }
 }
 
-async fn sp_run_election(port : Int, startup_links : Array[String], host : @ui.WindowHost, group : @async.TaskGroup) -> Unit {
-  let to_send = if startup_links.is_empty() { ["switchrecomp://focus"] } else { startup_links }
-  if sp_try_forward(port, to_send) {
-    host.close()
-    return
-  }
+async fn sp_try_bind_ipc(port : Int) -> @socket.TcpServer? {
   let bind_addr = try {
     Some(@socket.Addr::parse("127.0.0.1:" + port.to_string()))
   } catch {
     _ => None
   }
-  let srv_opt : @socket.TcpServer? = match bind_addr {
+  match bind_addr {
     None => None
     Some(a) =>
       try {
         Some(@socket.TcpServer(a, reuse_addr=false))
       } catch {
-        e if @async.is_being_cancelled() => raise e
         _ => None
       }
   }
-  match srv_opt {
+}
+
+fn sp_become_primary(
+  port : Int,
+  srv : @socket.TcpServer,
+  group : @async.TaskGroup,
+  on_primary : (() -> Unit)?,
+) -> Unit {
+  // IOCP 红线：监听 socket 只在 group.add_defer 关闭（所有子协程退出后统一执行），绝不在其它地方提前 close。
+  group.add_defer(() => srv.close())
+  group.spawn_bg(
+    async fn() -> Unit {
+      sp_ipc_accept_loop(srv, group)
+    },
+    no_wait=true,
+    allow_failure=true,
+  )
+  // 先挂监听与 on_primary 服务，再发 SpIpcStarted（经 sp_push_inbox 立即唤醒 TEA），避免主实例 tick 早于引擎 attach。
+  match on_primary {
+    Some(f) => f()
+    None => ()
+  }
+  sp_push_inbox(SpIpcStarted(port))
+}
+
+// 先 bind 后 connect 的单实例选举：
+// 1) 主实例 bind 是同步系统调用立即返回，无需先白等 connect 超时（部分机器回环未监听端口 RST 延迟可达秒级）；
+// 2) bind 失败说明端口已被占用，走 connect 转发给已监听主实例（已监听端口握手立即成功），成功后立即关窗自退；
+// 3) 端口被第三方占用且两次转发均失败时降级单机模式，仍执行 on_primary 启动本地服务并放行本地 startup 链接。
+async fn sp_run_election(port : Int, startup_links : Array[String], host : @ui.WindowHost, group : @async.TaskGroup, on_primary? : () -> Unit) -> Unit {
+  let to_send = if startup_links.is_empty() { ["switchrecomp://focus"] } else { startup_links }
+  match sp_try_bind_ipc(port) {
     Some(srv) => {
-      // IOCP 红线：监听 socket 只在 group.add_defer 关闭（所有子协程退出后统一执行），绝不在其它地方提前 close。
-      group.add_defer(() => srv.close())
-      g_sp_inbox.push(SpIpcStarted(port))
-      group.spawn_bg(
-        async fn() -> Unit {
-          sp_ipc_accept_loop(srv)
-        },
-        no_wait=true,
-        allow_failure=true,
-      )
+      sp_become_primary(port, srv, group, on_primary)
+      return
     }
-    None => {
-      @async.sleep(200)
-      if sp_try_forward(port, to_send) {
-        host.close()
-      } else {
-        g_sp_inbox.push(SpIpcNote("本机唤起端口被占用，跳过单实例监听"))
-      }
+    None => ()
+  }
+  if sp_try_forward(port, to_send) {
+    host.close()
+    return
+  }
+  @async.sleep(150)
+  match sp_try_bind_ipc(port) {
+    Some(srv) => {
+      sp_become_primary(port, srv, group, on_primary)
+      return
     }
+    None => ()
+  }
+  if sp_try_forward(port, to_send) {
+    host.close()
+  } else {
+    match on_primary {
+      Some(f) => f()
+      None => ()
+    }
+    sp_push_inbox(SpIpcNote("本机唤起端口被占用，跳过单实例监听"))
   }
 }

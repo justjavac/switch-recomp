@@ -417,11 +417,9 @@ fn app_subscriptions(m : Model, emit : @cmd.Emit[Msg]) -> @sub.Sub {
   let subs : Array[@sub.Sub] = [
     @sub.on_key_down(@cmd.Emit(fn(k : @common.Keyboard) { key_to_cmd(m, k, emit) })),
   ]
-  if dl_has_pending_ticks(m) || (!m.config_loaded && g_dl_engine_group_attached.val) ||
-    m.lib_inflight > 0 || lib_has_pending_posts(m) || (!m.lib_loaded && g_lib_loading_expected.val) ||
-    m.proto_ipc_on || m.proto_busy || !g_sp_inbox.is_empty() ||
-    (m.startup_sr_ready && !m.startup_sr_links.is_empty()) ||
-    g_lib_inbox.length() > 0 || g_lib_cfg_inbox.length() > 0 {
+  // 纯 Model 条件：后台 inbox 事件（含单实例 IPC 链接）通过 push 时的 sp_post_bg_wake() 立即投递 DlTick 消费，
+  // 不在此处读取全局 inbox 数组或 Ref；proto_ipc_on 也不驱动周期 tick，让窗口空闲时零定时器唤醒（CPU 0%）。
+  if dl_has_pending_ticks(m) || m.lib_inflight > 0 || lib_has_pending_posts(m) || m.proto_busy {
     subs.push(@sub.every(200, emit(Msg::DlTick)))
   }
   @sub.batch(subs)

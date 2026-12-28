@@ -15,5 +15,5 @@ preferred_target = "native"
 supported_targets = "native"
 
 import {
-  "justjavac/bui@0.1.5",
+  "justjavac/bui@0.1.6",
 }
