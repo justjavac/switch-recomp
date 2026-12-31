@@ -85,7 +85,7 @@ moon -C desktop run . --target native --release -- --live "switchrecomp://open?r
 npm run desktop:snapshot
 ```
 
-普通 `npm run prebuild` 只额外生成 `public/desktop/catalog.json`（JSON v2，`v: 2`，已 gitignore，供线上静态分发/后续在线同步），**绝不向 `desktop/` 写文件**，干净 checkout 无 `desktop/` 目录也能正常执行。EdgeOne 部署时 `scripts/prepare-edgeone-assets.mjs` 会把 `.edgeone/assets/desktop/catalog.json` 拆成 ≤512 KiB 的分片到 `desktop/catalog/`（`manifest.json` 记录 `bytes`/`sha256`/`parts`，拼接原始字节即还原原 JSON），避免平台静态上传器因单文件过大超时。网站 `public/detail.css` 与静态详情页生成脚本含 `switchrecomp://open?repo=...` 链接。
+普通 `npm run prebuild` 只额外生成 `public/desktop/catalog.json`（JSON v2，`v: 2`，已 gitignore，供线上静态分发/后续在线同步），**绝不向 `desktop/` 写文件**，干净 checkout 无 `desktop/` 目录也能正常执行。EdgeOne 部署时 `scripts/prepare-edgeone-assets.mjs` 会把 `.edgeone/assets/desktop/catalog.json` 拆成 ≤256 KiB 的分片到 `desktop/catalog/`（`manifest.json` 记录 `bytes`/`sha256`/`parts`，拼接原始字节即还原原 JSON），避免平台静态上传器因单文件过大超时。网站 `public/detail.css` 与静态详情页生成脚本含 `switchrecomp://open?repo=...` 链接。
 
 ## 自动化自检
 

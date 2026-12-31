@@ -38,6 +38,9 @@ jobs:
       - name: Prepare prebuilt assets
         run: node scripts/prepare-edgeone-assets.mjs
 
+      - name: Generate routes
+        run: edgeone makers generate-routes
+
       # 传 ./.edgeone 跳过 CLI 重复构建，直接上传预构建产物；
       # 目标为 Upload 项目 switch-recomp（旧 Git 项目 switch-recomp-legacy 已解除关联）。
       - name: Deploy prebuilt bundle to EdgeOne Makers
@@ -49,16 +52,25 @@ jobs:
       - name: Smoke check deployment URL
         env:
           DEPLOY_URL: ${{ steps.deploy.outputs.url }}
+          CJ: ${{ runner.temp }}/smoke-cookies.txt
         run: |
           set -e
-          for attempt in $(seq 1 18); do
-            code=$(curl -sSL -o "${{ runner.temp }}/smoke.html" -w '%{http_code}' --max-time 30 "$DEPLOY_URL" || true)
-            if [ "$code" = "200" ] && grep -q "SwitchRecomp" "${{ runner.temp }}/smoke.html"; then
-              echo "Deployment URL smoke OK (200)"
-              exit 0
+          ORIGIN=$(node -e 'console.log(new URL(process.env.DEPLOY_URL).origin)')
+          curl -sSL -c "$CJ" -b "$CJ" -o /dev/null --max-time 30 "$DEPLOY_URL"
+          for path in / /games /games/ocarina-of-time /series/11eyes-franchise /robots.txt /desktop/catalog/manifest.json; do
+            ok=0
+            for attempt in $(seq 1 12); do
+              code=$(curl -sSL -c "$CJ" -b "$CJ" -o "${{ runner.temp }}/smoke.out" -w '%{http_code}' --max-time 30 "$ORIGIN$path" || true)
+              if [ "$code" = "200" ]; then
+                echo "OK $path -> 200"
+                ok=1
+                break
+              fi
+              echo "retry $path -> $code (attempt $attempt)"
+              sleep 5
+            done
+            if [ "$ok" != "1" ]; then
+              echo "::error::Smoke check failed for $path"
+              exit 1
             fi
-            echo "smoke retry -> $code (attempt $attempt)"
-            sleep 5
           done
-          echo "::error::Deployment URL smoke failed"
-          exit 1
