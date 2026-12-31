@@ -17,7 +17,8 @@
 /.next/
 /out/
 
-# generated static detail pages
+# generated static detail pages and EdgeOne build/link output
+/.edgeone/
 /public/games-static/
 /public/series-static/
 /public/desktop/

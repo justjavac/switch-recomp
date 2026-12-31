@@ -1,0 +1,64 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      EDGEONE_PAGES_API_TOKEN: ${{ secrets.EDGEONE_PAGES_API_TOKEN }}
+      EDGEONE_PAGES_API_REGION: china
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22.11.0"
+          cache: npm
+
+      - name: Install dependencies and EdgeOne CLI
+        run: |
+          npm ci
+          npm install -g edgeone@1.7.7
+
+      - name: Build EdgeOne bundle
+        run: edgeone makers build
+
+      - name: Prepare prebuilt assets
+        run: node scripts/prepare-edgeone-assets.mjs
+
+      # 传 ./.edgeone 跳过 CLI 重复构建，直接上传预构建产物；
+      # 目标为 Upload 项目 switch-recomp（旧 Git 项目 switch-recomp-legacy 已解除关联）。
+      - name: Deploy prebuilt bundle to EdgeOne Makers
+        id: deploy
+        run: |
+          edgeone makers deploy ./.edgeone -n switch-recomp -e production --platform github-actions --json | tee "${{ runner.temp }}/edgeone-deploy.log"
+          node -e 'const fs=require("fs");const lines=fs.readFileSync(process.env.RUNNER_TEMP+"/edgeone-deploy.log","utf8").trim().split(/\r?\n/);const last=JSON.parse(lines[lines.length-1]);if(last.status!=="success"||!last.url)process.exit(1);fs.appendFileSync(process.env.GITHUB_OUTPUT,`url=${last.url}\n`)'
+
+      - name: Smoke check deployment URL
+        env:
+          DEPLOY_URL: ${{ steps.deploy.outputs.url }}
+        run: |
+          set -e
+          for attempt in $(seq 1 18); do
+            code=$(curl -sSL -o "${{ runner.temp }}/smoke.html" -w '%{http_code}' --max-time 30 "$DEPLOY_URL" || true)
+            if [ "$code" = "200" ] && grep -q "SwitchRecomp" "${{ runner.temp }}/smoke.html"; then
+              echo "Deployment URL smoke OK (200)"
+              exit 0
+            fi
+            echo "smoke retry -> $code (attempt $attempt)"
+            sleep 5
+          done
+          echo "::error::Deployment URL smoke failed"
+          exit 1
